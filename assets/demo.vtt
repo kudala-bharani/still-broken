@@ -1,0 +1,53 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.500
+An overnight shift shows zero minutes.
+
+00:00:02.500 --> 00:00:05.500
+The report describes the problem
+without a code sample.
+
+00:00:05.500 --> 00:00:08.500
+Qwen3 searches a local source index
+and finds the method.
+
+00:00:08.500 --> 00:00:11.500
+It identifies the break length
+and the expected 225 minutes.
+
+00:00:11.500 --> 00:00:14.500
+Review the report, the source
+and the model’s actions.
+
+00:00:14.500 --> 00:00:16.500
+No project code has run yet.
+
+00:00:16.500 --> 00:00:19.500
+The Python test checks both
+the value and its type.
+
+00:00:19.500 --> 00:00:22.000
+Edit the test or approve the run.
+
+00:00:22.000 --> 00:00:25.000
+Each revision gets two observations
+and one test run.
+
+00:00:25.000 --> 00:00:28.000
+The old code returns zero minutes.
+The new code returns 225.
+
+00:00:28.000 --> 00:00:31.500
+The fix adds a day if the end time
+is earlier than the start.
+
+00:00:31.500 --> 00:00:33.500
+This test covers one input.
+
+00:00:33.500 --> 00:00:36.500
+Save the exact test and a receipt
+linked to both snapshots.
+
+00:00:36.500 --> 00:00:39.000
+Replay the receipt locally
+to check the result again.

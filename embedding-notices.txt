@@ -1,0 +1,86 @@
+Potion embedding model
+======================
+
+Still Broken? includes a locally converted copy of Minish Lab's
+minishlab/potion-base-2M model (revision 389b9f64be5aa4ae7a6bc6fe95ef20ce485ae5da).
+The model card identifies the license as MIT and describes the model as
+distilled from BAAI/bge-base-en-v1.5 and trained using Tokenlearn.
+
+Model card and source files
+https://huggingface.co/minishlab/potion-base-2M/blob/389b9f64be5aa4ae7a6bc6fe95ef20ce485ae5da/README.md
+https://huggingface.co/minishlab/potion-base-2M/resolve/389b9f64be5aa4ae7a6bc6fe95ef20ce485ae5da/tokenizer.json
+https://huggingface.co/minishlab/potion-base-2M/resolve/389b9f64be5aa4ae7a6bc6fe95ef20ce485ae5da/model.safetensors
+
+Citation requested by the model card
+Stephan Tulkens and Thomas van Dongen (2024).
+Model2Vec: Fast State-of-the-Art Static Embeddings. Zenodo.
+https://doi.org/10.5281/zenodo.17270888
+https://github.com/MinishLab/model2vec
+
+Local modifications and limitations
+-----------------------------------
+
+scripts/pack_embeddings.py preserves the WordPiece vocabulary in token ID
+order and converts each 64-dimensional float32 row to signed 8-bit values
+with a float32 scale. The resulting stillbroken/potion-int8.bin contains the
+vocabulary and weights. Still Broken? supplies its own Python encoder. No
+upstream endorsement of these changes or this application is implied.
+
+The encoder is intended for English text. It approximates the pinned BERT
+normalizer with Python's Unicode database. Some Unicode boundaries, case
+mappings and combining marks may differ from the upstream tokenizer.
+It uses greedy WordPiece splitting, omits unknown words and adds no sequence
+markers. It sums the original token weights after dequantization and L2
+normalizes the result. Text with no recognized tokens returns a zero vector.
+Static embeddings ignore word order.
+
+Reproduction and verification
+------------------------------
+
+Save the two pinned source files above in one directory. From the project
+root run the following command, replacing MODEL_DIR with its path.
+
+    python3 -B scripts/pack_embeddings.py MODEL_DIR --check
+
+Omit --check to rebuild the pack. Both modes verify the source hashes and
+the rebuilt hash, then compare each decoded row with the source tensor.
+The application uses only the bundled pack and verifies it on first load.
+
+SHA-256 digests
+e67e803f624fb4d67dea1c730d06e1067e1b14d830e2c2202569e3ef0f70bb50  tokenizer.json
+f95ffde02ad06f63ae38eb9d400038cd5ccaf8411ec3cb650c6025113f96cbb8  model.safetensors
+d361ff840d898b2bc4d10d239b628cbcdf63b08d3e7cab54f63072996db3f7da  potion-int8.bin
+
+Across all 29,528 rows the mean cosine similarity was 0.99998039, the minimum
+was 0.99992193 and the maximum relative L2 error was 0.01252294. These values
+measure the conversion of individual rows. They do not establish tokenizer
+parity, sentence-level accuracy or performance on any downstream task.
+
+License
+-------
+
+The pinned model repository declares MIT in its model card and has no
+separate license file. The following notice is from upstream Model2Vec.
+https://github.com/MinishLab/model2vec/blob/main/LICENSE
+
+MIT License
+
+Copyright (c) 2024 Thomas van Dongen
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
