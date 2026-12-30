@@ -69,7 +69,15 @@ def main() -> None:
     source = ROOT / "showcase"
     for name in ("index.html", "screen.css", "app.js"):
         assets[name] = (source / name).read_bytes()
-    for name in ("demo.mp4", "demo.vtt", "poster.jpg", "favicon.svg", "geist.woff2", "mono.woff2"):
+    for name in (
+        "demo.mp4",
+        "demo.vtt",
+        "poster.jpg",
+        "favicon.svg",
+        "circuit.svg",
+        "geist.woff2",
+        "mono.woff2",
+    ):
         assets["assets/" + name] = (source / "assets" / name).read_bytes()
     assets[".nojekyll"] = b""
     for name in ("embedding-notices.txt", "test-notices.txt", "web-notices.txt"):

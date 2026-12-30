@@ -6,20 +6,20 @@ const copy = {
   O16: {
     title: 'Should true equal 1?',
     problem:
-      'JSONata treats a Boolean and a number as equal. The reporter expected the comparison to return False.',
+      'JSONata treated true and 1 as equal. The reporter expected a Boolean and a number to be different.',
     reason:
-      'The report shows the same call twice. Qwen3 selected the call, and the reader followed “instead should be” to the intended answer on line 15.',
+      'Qwen3 picked the call. The phrase “instead should be” linked it to the second example, where the reporter expected False.',
   },
   G02: {
     title: 'Zero disappears in Turkish',
     problem: 'Asking for the Turkish word for zero returns an empty string. It should return “sıfır”.',
     reason:
-      'The translation appears near the top of the report, eight lines above the call. The reader paired them directly. This example also works with the model off.',
+      'The report gives the translation eight lines above the code. A simple rule matched the two, even with the model off.',
   },
   G01: {
     title: 'A hundred million in Portuguese',
     problem:
-      'The Brazilian Portuguese translation starts with “cento”. For exactly 100 million, the correct phrase is “cem milhões”.',
+      'In Brazilian Portuguese, 100 million should read “cem milhões”. The library returned “cento milhões”.',
     reason:
       'Qwen3 selected the first number in a four-item loop. The reader paired it with the first requested translation. This test covers just that input.',
   },
@@ -89,11 +89,13 @@ function showFile(receipt) {
     ...lines.map((text, index) => {
       const row = element('span', '', 'line')
       row.dataset.line = index + 1
+      if (!receipt && text.includes('self.assertEqual(')) row.classList.add('assertion')
       row.append(highlight(text, receipt), '\n')
       return row
     }),
   )
   source.scrollTop = 0
+  source.scrollLeft = 0
   $('save').querySelector('span').textContent = receipt ? 'Download receipt' : 'Download test'
 }
 async function digest(text) {
@@ -120,9 +122,50 @@ async function verify(item) {
   if (hash !== sha256 || body !== record.test_sha256) throw new Error('File changed')
   return 'Test & receipt verified'
 }
+// Walk through the saved evidence. No Python or generative model runs in this page.
+let ticker
+function stopPlayback() {
+  clearInterval(ticker)
+  ticker = undefined
+  delete $('work').dataset.step
+  $('replayBtn').querySelector('span').textContent = 'Replay'
+  $('replayBtn').title = 'Replay the recorded test'
+  $('compareTitle').textContent = 'Same test, two revisions'
+}
+
+$('replayBtn').onclick = () => {
+  if (ticker !== undefined) {
+    stopPlayback()
+    $('narration').textContent = 'Replay skipped. Both results are visible.'
+    return
+  }
+  showFile(false)
+  const steps = [
+    ['input', 'The reported input', current.call + '. Expected ' + current.expected],
+    ['check', 'The expected result', 'The test checks the result and its type.'],
+    ['before', 'Before the fix', 'Failed. The code returned ' + current.before],
+    ['after', 'After the fix', 'Passed. The code returned ' + current.expected],
+  ]
+  $('replayBtn').querySelector('span').textContent = 'Skip'
+  $('replayBtn').title = 'Skip to the recorded results'
+  function next() {
+    if (!steps.length) return stopPlayback()
+    const [step, label, detail] = steps.shift()
+    $('work').dataset.step = step
+    $('compareTitle').textContent = label
+    $('narration').textContent = label + '. ' + detail
+  }
+  next()
+  ticker = setInterval(next, 1300)
+}
+
 async function replay(key) {
   const item = cases.find((c) => c.id === key) ?? cases[0]
+  if (current !== item) isReceipt = false
   current = item
+  for (const button of $('examples').children) {
+    button.setAttribute('aria-pressed', String(button.dataset.example === item.id))
+  }
   const info = copy[item.id]
   $('case').value = item.id
   gitLink($('issueUrl'), item.issueUrl)
@@ -144,16 +187,16 @@ async function replay(key) {
     link.setAttribute('aria-label', link.title)
   }
   $('load').hidden = true
-  $('work').hidden = false
+  $('work').hidden = $('reading').hidden = false
   $('outcomes').hidden = true
-  $('copy').disabled = $('save').disabled = true
+  $('replayBtn').disabled = $('copy').disabled = $('save').disabled = true
   $('hashStatus').textContent = 'Checking files…'
   showFile(isReceipt)
   try {
     const status = await verify(item)
     if (current !== item) return
     $('hashStatus').textContent = status
-    $('save').disabled = $('copy').disabled = false
+    $('replayBtn').disabled = $('save').disabled = $('copy').disabled = false
     $('outcomes').hidden = false
   } catch {
     if (current !== item) return
@@ -162,10 +205,13 @@ async function replay(key) {
     $('load').hidden = false
   }
 }
-$('testTab').onclick = () => showFile(false)
-$('receiptTab').onclick = () => showFile(true)
+for (const id of ['testTab', 'receiptTab']) {
+  $(id).onclick = () => {
+    stopPlayback()
+    showFile(id === 'receiptTab')
+  }
+}
 $('case').onchange = () => {
-  isReceipt = false
   location.hash = 'case-' + $('case').value
 }
 $('copy').onclick = async () => {
@@ -293,6 +339,7 @@ document.querySelectorAll('[data-method]').forEach((b) => {
 const movie = $('movie'),
   video = movie.querySelector('video')
 function showMovie() {
+  stopPlayback()
   movie.showModal()
   video.play().catch(() => {})
 }
@@ -310,6 +357,7 @@ movie.onclose = () => {
   $('watch').focus()
 }
 function route() {
+  stopPlayback()
   const find = location.hash === '#search'
   if (movie.open && location.hash !== '#demo') movie.close()
   $('searchSection').hidden = !find
@@ -317,12 +365,12 @@ function route() {
   $('replayLink').setAttribute('aria-current', find ? 'false' : 'page')
   $('searchLink').setAttribute('aria-current', find ? 'page' : 'false')
   $('headline').replaceChildren(
-    find ? 'Find a ' : 'From issue to ',
-    element('em', find ? 'related test.' : 'regression test.'),
+    find ? 'Search existing ' : 'From bug report to ',
+    element('em', find ? 'Python tests.' : 'regression test.'),
   )
   $('description').textContent = find
-    ? 'Search upstream Python tests with a local embedding model. Your text stays in this tab.'
-    : 'Explore how a local AI copilot tests a Python fix against the original bug report.'
+    ? 'Find tests related to a bug. Your search stays in this tab.'
+    : 'See how local AI checks a Python fix against the original bug report.'
   if (find && !$('query').value) useExample()
   if (!find && cases) replay(location.hash.startsWith('#case-') ? location.hash.slice(6) : current?.id)
   if (location.hash === '#demo' && !movie.open) showMovie()
@@ -336,6 +384,17 @@ async function init() {
   route()
   try {
     cases = await data('cases.json')
+    $('examples').replaceChildren(
+      ...cases.map(({ repo, number, id }) => {
+        const button = element('button', repo.split('/')[1] + ' ')
+        button.append(element('span', '#' + number))
+        button.dataset.example = id
+        button.onclick = () => {
+          location.hash = 'case-' + id
+        }
+        return button
+      }),
+    )
     $('case').replaceChildren(
       ...cases.map(({ repo, number, id }) => {
         const node = element('option', repo.split('/')[1] + ' #' + number)
@@ -347,6 +406,10 @@ async function init() {
   } catch {
     $('load').textContent = 'Unable to load the recorded files. Refresh to retry.'
   }
+}
+document.querySelector('.skip').onclick = (e) => {
+  e.preventDefault()
+  $('main').focus()
 }
 window.addEventListener('hashchange', route)
 init()
