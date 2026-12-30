@@ -1,0 +1,50 @@
+{
+  "frozen": "2026-12-29T04:40:11+00:00",
+  "policy": {
+    "pins": {
+      "synthetic": {
+        "reports.json": "c6a1de880a13199fd0406e4db9c0237ab32073b4d1e7d30377c6371608405797",
+        "labels.json": "dc29ac790d9ac35e23eb5fb8e3a22e81bd3cdb2a20c894e92233adc0002910ed",
+        "method.md": "88c320a84bc5a75161e7e327f5edc8a5ed2c9552cba54e07ce156339fdb72f5d",
+        "lock.json": "a1631af89e93195425298eff33544bce1e0ba0eb0359761555ef0203d316b44a"
+      },
+      "reports": {
+        "precommit.json": "86c3c620fee512637dae86bc0dbb4d4c2ae49693590b69f295c3bf5da06a517c",
+        "manifest.json": "8496058e7e317049c4ab95ca07b61f15cf6743ebb4749e35ac11b6d1e9fe083a",
+        "reports.json": "c56b44d510ced167f7badbbed550641eba580d94bf3b7af93e762472d1165aa6",
+        "labels.json": "da2012468196b163c9a1e7bc24f25fbc89bac2cc8293a440ed5fcb6522891279",
+        "lock.json": "7de399f77ce6a43159415295b3ba510ef288ab872beec71df1890073e1718656"
+      }
+    },
+    "sources": {
+      "workbench/answer_spans.py": "f873a08fd930d8c4ec1c28ef567d765999c341b165a9ef5c9cd9dd0d70306e13",
+      "workbench/intent_review.py": "19342a828225b4f401585a61577bd666f912ca7191ec03abccf6025966d1c7bd",
+      "workbench/check_privacy.py": "e105c05639d5a58fe66f242121f76fff3654d0c138cd191bada6d7973afa3787",
+      "workbench/intent.py": "84c735c814317d36c30dbcc9de937fc3d8d303fc4819d4276f3b10d1db18098d",
+      "workbench/expressions.py": "2347560d50453f5c0128a2c44ee86b7529a6159c6d5ccc2ad4d41dfbf8b14783",
+      "workbench/contract.py": "b24bbf7dc617a839c5a5712df4bd0a9a2521c9ba430f2d3146a7b0788c64e342",
+      "workbench/evidence.py": "813b003eb1b025ca2a5dc22b1b128c0f8fe11b39aa9b1877a3a2bcfea6d7c6ff",
+      "workbench/model.py": "4eac50cd1248dae48e24c496f6b560affe671f5bd8c24b6f1ef9e401f3cfa59b",
+      "workbench/mlx_worker.py": "0e2de6df4524b3cd593961d42c970194bb7cf19ee977982e243df871199b52af",
+      "workbench/tools.py": "31b5b79e78d177498e0551fae2e139f9cac2e243accfa503a98f3b858c4f619b",
+      "workbench/model.lock.json": "51aed94d5e6ff29781685ae7fd2dd45b60f1e693f6f547a0ba882d4b28d435d0",
+      "stillbroken/intake.py": "dcfd9da23c098e3fc8635cdf4229887784d3a8f2b90240b4954d974b24b09b6b",
+      "stillbroken/json_input.py": "78542593b8a03c60706958acc63cf8726f95b1a10dc10423eb57c724a4010f32",
+      "docs/result-review-plan.md": "2c1fee5f253c680143965027c36f57b31f69fccc9bf3e7d5091598aadf8e5730",
+      "benchmarks/assistance/predict.py": "a9efa99d3661061c09fb36cbff8893c225c49874e7cdd0c283a32423442b4267"
+    },
+    "engine": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+    "revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+    "budget": 64,
+    "component": "result-review/1",
+    "arms": [
+      "rules",
+      "local"
+    ],
+    "samples": {
+      "synthetic": 60,
+      "reports": 14
+    }
+  },
+  "python": "3.12.14"
+}

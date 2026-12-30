@@ -1,0 +1,197 @@
+[
+  {
+    "id": "R01",
+    "repo": "python-humanize/humanize",
+    "number": 134,
+    "sha256": "e1a6b49e219d1f9d64dd9aaead47865734a0aa1eef92c84e6206622765dcda67",
+    "input": [
+      26,
+      27
+    ],
+    "expectation": [
+      7
+    ]
+  },
+  {
+    "id": "R02",
+    "repo": "more-itertools/more-itertools",
+    "number": 1227,
+    "sha256": "60b3fc7cccde0ba65d7c615ff1463adaf21609b06f7fb59231e2fc58ef863806",
+    "input": [
+      10,
+      11
+    ],
+    "expectation": [
+      14
+    ]
+  },
+  {
+    "id": "R03",
+    "repo": "carpedm20/emoji",
+    "number": 92,
+    "sha256": "aa794ae86fce86ff5891c60dad8d9d1fa697de8dba289eef0371dadfa669e136",
+    "input": [
+      21
+    ],
+    "expectation": [
+      15,
+      19
+    ]
+  },
+  {
+    "id": "R04",
+    "repo": "trentm/python-markdown2",
+    "number": 192,
+    "sha256": "cfe16534c23b3e2b17e59605c9994dd9c769e3539a90538ddd71be0ded084c92",
+    "input": [
+      1,
+      6
+    ],
+    "expectation": [
+      10
+    ]
+  },
+  {
+    "id": "R05",
+    "repo": "trentm/python-markdown2",
+    "number": 648,
+    "sha256": "8c36b1e55a2d4ce7c6ec6c349a04d34a02bee541044d6adaf0307da3e5a8e1e2",
+    "input": [
+      21,
+      22,
+      24,
+      25,
+      26,
+      27
+    ],
+    "expectation": [
+      11,
+      13,
+      14
+    ]
+  },
+  {
+    "id": "R06",
+    "repo": "python-babel/babel",
+    "number": 817,
+    "sha256": "f0515f380aade577d667fe544dcb13a3be3d44ea7099833d0b9c7ae25924f428",
+    "input": [
+      13
+    ],
+    "expectation": [
+      7,
+      16
+    ]
+  },
+  {
+    "id": "R07",
+    "repo": "python-babel/babel",
+    "number": 1217,
+    "sha256": "503ecb7fb650989be0d8c480d777fe9c437fde0ed08a5cef5160c805e50ac765",
+    "input": [
+      5
+    ],
+    "expectation": [
+      6
+    ]
+  },
+  {
+    "id": "R08",
+    "repo": "astanin/python-tabulate",
+    "number": 89,
+    "sha256": "a0e502f2edf788d08f8b5625baf6aa60c44dfb364791d3c480414ed5ce6f6d1e",
+    "input": [
+      16
+    ],
+    "expectation": [
+      8,
+      9,
+      25
+    ]
+  },
+  {
+    "id": "R09",
+    "repo": "andialbrecht/sqlparse",
+    "number": 628,
+    "sha256": "77a6019ae7830226ce509dd069681d66dc978208a746136a65c5da978b945951",
+    "input": [
+      5
+    ],
+    "expectation": [
+      5
+    ]
+  },
+  {
+    "id": "R10",
+    "repo": "simplejson/simplejson",
+    "number": 328,
+    "sha256": "f367421aba8f3f520e5406611ab6aa04e33c24926efe030345ba3a12207f32e1",
+    "input": [
+      8
+    ],
+    "expectation": [
+      10
+    ]
+  },
+  {
+    "id": "R11",
+    "repo": "yaml/pyyaml",
+    "number": 350,
+    "sha256": "401ca922fb2302420c62a2df1d59defb2f6c601b53bec666bdc13b630755b02e",
+    "input": [
+      11,
+      12,
+      13,
+      15
+    ],
+    "expectation": [
+      15
+    ]
+  },
+  {
+    "id": "R12",
+    "repo": "jmespath/jmespath.py",
+    "number": 85,
+    "sha256": "28afd3750fd94ff10d1913339606266421724a514ae85e586b3847548183b3d7",
+    "input": [
+      7
+    ],
+    "expectation": [
+      14
+    ]
+  },
+  {
+    "id": "R13",
+    "repo": "mahmoud/boltons",
+    "number": 333,
+    "sha256": "5cd464f8089062a7e2e9a9eb99cc566f47925a7079ab4a20e3e6eeaafbbf392c",
+    "input": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "expectation": [
+      1,
+      16
+    ]
+  },
+  {
+    "id": "R14",
+    "repo": "scrapy/w3lib",
+    "number": 408,
+    "sha256": "2a9383f9d9f17caabee850ca1ac9ccf7e81ca574b8072214c0fe7bd36d79c199",
+    "input": [
+      14,
+      16
+    ],
+    "expectation": [
+      20,
+      29
+    ]
+  }
+]

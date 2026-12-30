@@ -1,0 +1,38 @@
+[
+  {
+    "case": "K05",
+    "repo": "eliben/pycparser",
+    "number": 603,
+    "base": "89c9f3d8642b9ec84cfdd6921faffaba7e95c43c",
+    "merge": "313d292c37e37bd498d8d867d247b596590e166f",
+    "phase": "development",
+    "call": "pycparser.c_parser.CParser().parse('}', filename='minimal.c')",
+    "scope": "exception",
+    "expected": "raises ParseError",
+    "before": "raises AssertionError",
+    "test": {
+      "filename": "test_regression_4c49b679dd45.py",
+      "source": "\"\"\"Regression check ba6066a0286be0ac. Run with the intended package installed.\"\"\"\n\nimport inspect\nimport unittest\n\nfrom pycparser.c_parser import CParser as subject\n\n\nclass RegressionTest(unittest.TestCase):\n    def test_reported_behavior(self):\n        instance = subject()\n        inspect.signature(instance.parse).bind('}', filename='minimal.c')\n        with self.assertRaises(Exception) as raised:\n            instance.parse('}', filename='minimal.c')\n        self.assertEqual(type(raised.exception).__name__, 'ParseError')\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n",
+      "sha256": "4c49b679dd45171ce059a42a45bca8fdbdbc12f2d27ebe4eba8f9855e5261ef3"
+    },
+    "receipt": "{\"schema\":\"still-broken.repository/1\",\"spec\":{\"module\":\"pycparser.c_parser\",\"function\":\"CParser\",\"args\":[],\"kwargs\":{},\"method\":\"parse\",\"method_args\":[\"}\"],\"method_kwargs\":{\"filename\":\"minimal.c\"}},\"expected\":{\"status\":\"exception\",\"exception\":\"ParseError\"},\"verdict\":\"changed_to_expected\",\"snapshots\":[{\"digest\":\"5c07fd2fb756b85eebbe79e5f46947c37f386c1b3d95f390462e472f90ee14a4\",\"outcome\":{\"status\":\"exception\",\"exception\":\"AssertionError\"},\"stable\":true,\"runs\":2,\"test\":\"fail\",\"backend\":\"macos\"},{\"digest\":\"1a0f17a6395960fdc3213f0de20b1c354693f99a469cc246d95c948f02786343\",\"outcome\":{\"status\":\"exception\",\"exception\":\"ParseError\"},\"stable\":true,\"runs\":2,\"test\":\"pass\",\"backend\":\"macos\"}],\"test_sha256\":\"4c49b679dd45171ce059a42a45bca8fdbdbc12f2d27ebe4eba8f9855e5261ef3\",\"sha256\":\"c652284d1d7161d48f6fe9cd85b321d91535a6947a83c2f43a3829013633721a\"}"
+  },
+  {
+    "case": "K14",
+    "repo": "ppannuto/python-titlecase",
+    "number": 21,
+    "base": "b095020e0e0c3f76aefb6667a14c418121d6356f",
+    "merge": "9bbfee556545ebe6bafa7199121149f3e0b21c3a",
+    "phase": "development",
+    "call": "titlecase.titlecase('a title and/or string')",
+    "scope": "value",
+    "expected": "'A Title and/or String'",
+    "before": "'A Title And/Or String'",
+    "test": {
+      "filename": "test_regression_2810a492f126.py",
+      "source": "\"\"\"Regression check 0d7688670b75adb9. Run with the intended package installed.\"\"\"\n\nimport unittest\n\nfrom titlecase import titlecase as subject\n\n\nclass RegressionTest(unittest.TestCase):\n    def test_reported_behavior(self):\n        actual = subject('a title and/or string')\n        self.assertIs(type(actual), str)\n        self.assertEqual(actual, 'A Title and/or String')\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n",
+      "sha256": "2810a492f1260defae76a77f8b73b8e0e307f93197caec7bd2742bd99ed523aa"
+    },
+    "receipt": "{\"schema\":\"still-broken.repository/1\",\"spec\":{\"module\":\"titlecase\",\"function\":\"titlecase\",\"args\":[\"a title and/or string\"],\"kwargs\":{}},\"expected\":{\"status\":\"ok\",\"value\":\"A Title and/or String\"},\"verdict\":\"changed_to_expected\",\"snapshots\":[{\"digest\":\"ac1658b60c8eb4ca70f092c1437f2704dd4c8d827782c98b9179719a814cb3b7\",\"outcome\":{\"status\":\"ok\",\"value\":\"A Title And/Or String\"},\"stable\":true,\"runs\":2,\"test\":\"fail\",\"backend\":\"macos\"},{\"digest\":\"27c25b4870bd0e35fcee123526f2d68d74c8b58f7c0ab82ffc3e03f2765db447\",\"outcome\":{\"status\":\"ok\",\"value\":\"A Title and/or String\"},\"stable\":true,\"runs\":2,\"test\":\"pass\",\"backend\":\"macos\"}],\"test_sha256\":\"2810a492f1260defae76a77f8b73b8e0e307f93197caec7bd2742bd99ed523aa\",\"sha256\":\"e0dabcb76fd87c5425fb7397f2168473572b473c6604e76ea0da7d552ae7374e\"}"
+  }
+]

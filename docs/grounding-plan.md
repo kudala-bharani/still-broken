@@ -1,0 +1,20 @@
+# Can the lab predict a complete regression test?
+
+## Evaluation H
+
+The earlier [group G](transform-trial-plan.md) is development data for this change. Its original scores stay fixed. The other earlier groups, editor studies and example reports are also development material. A separate curator committed the ordering, eligibility and exclusions for a new group before inspecting GitHub issues. The original sampling commitment SHA-256 was `2af408b205b897fce9ae831772ac6872af88ecc6a56b4f717445a479239070b5`. It covers up to 72 projects and targets 28 issue and merge pairs. Keep shortfalls, unsuccessful imports, ambiguous cases, errors, partial indexes and abstentions in the denominator. Do not substitute a different issue because a planner struggled.
+
+Select literal transformations with a stated expected result and a linked upstream regression. The order, report and merge checks are fixed separately. This is deliberately selective. No rate estimates general issue coverage. Projects can recur, reports may have been edited after the fix and pretraining exposure is unknown.
+
+## Pairing and blinding
+
+1. Freeze the executable planner and scoring policy before exposing new issue identities or bodies to the planner developer. The same report title and body and the indexed first parent are available to each arm. No comments, fix, new tests, runtime observations or labels enter planning. No issue-specific dispatch or training on the new issues.
+2. Compare the previous `repo-v4` planner, the revised planner with the same local model, and the revised planner with inference disabled. Use one plan per arm. Rotate arm order across reports. Keep the original bounded generation budget of four calls of at most 384 new tokens each, a 12,288-token context limit per call and a 90-second planning budget. No optional editor lookup or human edits. Use the ordinary strict source snapshot with no dependency wheel, synthetic file or guessed version. Publish any distinct exploratory setup separately.
+3. Seal the first decisions before measurement. Resume an interrupted process only for unsaved jobs. Keep invalid, late or rejected answers in the record. Blind two independent AI reviewers to planner names, evidence traces, post-merge code and measurements. Have each decide if a proposed operation addresses the report and if its exact value, projection or exception is supported by the report. Identical proposals share one pair of judgments.
+4. Seal the judgments before running either revision. Run each unique operation twice per revision in fresh isolated workers. Independently replay the exact exported `unittest` against each revision. Keep the measured verdict separate from judgments of relevance and intent. Record failure causes and the correspondence between each strict success and the upstream check. No retries to repair an initial plan.
+
+## Metrics
+
+The primary outcome is the count of reports with a **correctly predicted fail-to-pass test**. Both reviewers must accept the operation and expected behavior. Both observations must agree on each side. The test must independently fail on the earlier version and pass after the change, in agreement with observed behavior. A setup failure or an inconclusive worker never counts. The expectation must be set before either run. A later characterization cannot become a predicted test.
+
+Report narrow properties such as a parse succeeding or a display comparison explicitly. Never claim that this proves equality of whole objects, line endings or other unchecked behavior. Also report how many successes make a direct typed value or exception assertion. Report proposals, first expectations, reviewer rejections, stable results, paired wins and losses, costs and time. Include a paired exact two-sided sign test on discordant primary outcomes, descriptive under project clustering. Break out the number of projects contributing successes. Do not infer user time savings from laboratory outcomes or present changes on G as independent results.

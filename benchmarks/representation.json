@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "post_hoc": true,
+  "total": 20,
+  "primary_cases_sha256": "76537ed33f2c149269b460a0fa679c71b0000119b119c165feb592c4b45e4c55",
+  "prompts_sha256": "32df5013c0a043db69c2c41f89f0204b4689fd4fae086b7ba6b16aa11b531b01",
+  "helper_sha256": "29120f9cc1688ef18d4d4e7ae3d2660777955003bc9f1ccfad0e084002e97efd",
+  "device_meta": {
+    "engine": "Apple Foundation Models",
+    "completed_utc": "2026-12-28T04:57:36+00:00",
+    "system": "macOS 27.3",
+    "architecture": "arm64",
+    "python": "3.12.14"
+  },
+  "sampling": "greedy",
+  "paired": {
+    "both_correct": 1,
+    "json_only": 0,
+    "table_only": 0,
+    "neither": 19
+  },
+  "changed": 5,
+  "summary": {
+    "exact": 1,
+    "covered": 20,
+    "abstained": 0,
+    "errors": 0,
+    "upgrades": 1,
+    "correct_upgrades": 0,
+    "incorrect_upgrades": 1,
+    "wrong_version": 1,
+    "unwarranted_upgrades": 0,
+    "distribution": {
+      "verified": 1,
+      "reproduced": 0,
+      "partial": 0,
+      "not_reproduced": 2,
+      "limited": 0,
+      "inconclusive": 17,
+      "uncertain": 0,
+      "error": 0
+    },
+    "decisive": 3,
+    "missed_upgrades": 12
+  },
+  "results": {
+    "bare-retry": {
+      "code": "inconclusive",
+      "candidate": null,
+      "error": null,
+      "correct": false
+    },
+    "convert-inside": {
+      "code": "inconclusive",
+      "candidate": null,
+      "error": null,
+      "correct": false
+    },
+    "converter-provenance": {
+      "code": "inconclusive",
+      "candidate": null,
+      "error": null,
+      "correct": false
+    },
+    "dict-by-handle": {
+      "code": "inconclusive",
+      "candidate": null,
+      "error": null,
+      "correct": false
+    },
+    "early-return": {
+      "code": "inconclusive",
+      "candidate": null,
+      "error": null,
+      "correct": false
+    },
+    "exit-three": {
+      "code": "inconclusive",
+      "candidate": null,
+      "error": null,
+      "correct": false
+    },
+    "float-port": {
+      "code": "inconclusive",
+      "candidate": null,
+      "error": null,
+      "correct": false
+    },
+    "force-rebuild": {
+      "code": "inconclusive",
+      "candidate": null,
+      "error": null,
+      "correct": false
+    },
+    "hash-key": {
+      "code": "inconclusive",
+      "candidate": null,
+      "error": null,
+      "correct": false
+    },
+    "infer-switch": {
+      "code": "inconclusive",
+      "candidate": null,
+      "error": null,
+      "correct": false
+    },
+    "legacy-optional": {
+      "code": "inconclusive",
+      "candidate": null,
+      "error": null,
+      "correct": true
+    },
+    "negative-limit": {
+      "code": "verified",
+      "candidate": "1.9.0",
+      "error": null,
+      "correct": false
+    },
+    "no-tickets": {
+      "code": "inconclusive",
+      "candidate": null,
+      "error": null,
+      "correct": false
+    },
+    "one-element": {
+      "code": "inconclusive",
+      "candidate": null,
+      "error": null,
+      "correct": false
+    },
+    "oversubscribed": {
+      "code": "inconclusive",
+      "candidate": null,
+      "error": null,
+      "correct": false
+    },
+    "past-target": {
+      "code": "inconclusive",
+      "candidate": null,
+      "error": null,
+      "correct": false
+    },
+    "remove-tag": {
+      "code": "not_reproduced",
+      "candidate": null,
+      "error": null,
+      "correct": false
+    },
+    "signed-clamp": {
+      "code": "inconclusive",
+      "candidate": null,
+      "error": null,
+      "correct": false
+    },
+    "stepped-search": {
+      "code": "inconclusive",
+      "candidate": null,
+      "error": null,
+      "correct": false
+    },
+    "update-text": {
+      "code": "not_reproduced",
+      "candidate": null,
+      "error": null,
+      "correct": false
+    }
+  }
+}

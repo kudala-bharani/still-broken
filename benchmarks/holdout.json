@@ -1,0 +1,1324 @@
+[
+  {
+    "id": "array-root",
+    "family": "array-root",
+    "split": "eval",
+    "overlap": null,
+    "pair": null,
+    "origin": "github",
+    "package": "jsonpath-ng",
+    "title": "A filter at the root returns no animals",
+    "challenge": "outside",
+    "url": "https://github.com/jsonpath-ng/jsonpath-ng/issues/181",
+    "opened": "2024-09-22",
+    "text": "After switching to a local jsonpath-ng checkout I no longer match the animal at the top level of an array. My filter tests _type. The example objects have a type field. I expected one result but got [].",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "The described operation is a root-level predicate. Even correcting the field names would leave it outside the catalog."
+  },
+  {
+    "id": "bare-name",
+    "family": "bare-name",
+    "split": "eval",
+    "overlap": "optional-value",
+    "pair": null,
+    "origin": "github",
+    "package": "click",
+    "title": "Text option requires an argument",
+    "challenge": "supported",
+    "url": "https://github.com/pallets/click/issues/3163",
+    "opened": "2025-11-30",
+    "text": "Click 8.2.0 accepted --name on its own in an example using is_flag=False, flag_value=\"Flag\" and default=\"Default\". In Click 8.3.0 the same invocation requires an argument. My Python version is 3.13.7.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "click-optional-value",
+      "params": {
+        "name": "name",
+        "kind": "string"
+      },
+      "reported_version": "8.3.0"
+    },
+    "reason": "The supplied option is missing its optional text argument. The later Click version rejects the bare form."
+  },
+  {
+    "id": "by-location",
+    "family": "by-location",
+    "split": "eval",
+    "overlap": "path-keys",
+    "pair": null,
+    "origin": "synthetic",
+    "package": "jsonpath-ng",
+    "title": "Grouping by the path object",
+    "challenge": "supported",
+    "url": null,
+    "opened": null,
+    "text": "jsonpath-ng 1.8.0. Each entry under items has a sku. The values from $.items[*].sku look fine. This fails when I build my lookup table\n{hit.full_path: hit.value for hit in matches}\nI need to use those path objects as dictionary keys.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "jsonpath-full-path",
+      "params": {
+        "field": "sku"
+      },
+      "reported_version": "1.8.0"
+    },
+    "reason": "The wildcard yields paths to the sku field. Storing the path objects in a dictionary requires hashing them."
+  },
+  {
+    "id": "capture-failure",
+    "family": "capture-failure",
+    "split": "eval",
+    "overlap": "stderr-at-exit",
+    "pair": null,
+    "origin": "synthetic",
+    "package": "click",
+    "title": "A nonzero exit hides the message",
+    "challenge": "supported",
+    "url": null,
+    "opened": null,
+    "text": "With Python 3.12.5 and Click 8.2.0 the command writes to stderr then calls sys.exit(17). In CliRunner.invoke the exit status is correct but result.output is empty. A stdout message survives the same exit.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "click-exit-stderr",
+      "params": {
+        "exit_code": 17
+      },
+      "reported_version": "8.2.0"
+    },
+    "reason": "The failing output and the success control have the same nonzero exit code. The package is Click."
+  },
+  {
+    "id": "closed-stream",
+    "family": "closed-stream",
+    "split": "eval",
+    "overlap": null,
+    "pair": null,
+    "origin": "github",
+    "package": "click",
+    "title": "Repeated CLI runs and closed logging streams",
+    "challenge": "similar",
+    "url": "https://github.com/pallets/click/issues/3110",
+    "opened": "2025-10-16",
+    "text": "Click 8.3.0 broke some tests with CliRunner.invoke. The command succeeds with exit code 0, but result.output contains logging errors about a closed file. This seems related to reusing logging streams across tests.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "The problem concerns stream lifetime between invocations. The exit capture check runs a single failing command."
+  },
+  {
+    "id": "comma-indices",
+    "family": "comma-indices",
+    "split": "eval",
+    "overlap": null,
+    "pair": null,
+    "origin": "github",
+    "package": "jsonpath-ng",
+    "title": "Selecting multiple array positions",
+    "challenge": "similar",
+    "url": "https://github.com/jsonpath-ng/jsonpath-ng/issues/169",
+    "opened": "2024-05-02",
+    "text": "The extended jsonpath-ng 1.6.1 parser on Windows rejects $.commands[0,1].test_prop. I am trying to access two array indices in one selector.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "A parser error on comma-separated indices cannot be reproduced by looking up one negative index."
+  },
+  {
+    "id": "delegation",
+    "family": "delegation",
+    "split": "eval",
+    "overlap": null,
+    "pair": null,
+    "origin": "github",
+    "package": "click",
+    "title": "Missing origin in a delegated command",
+    "challenge": "similar",
+    "url": "https://github.com/pallets/click/issues/2753",
+    "opened": "2024-07-15",
+    "text": "Click 8.1.7. Directly running the target command reports DEFAULT for --count. Calling it through ctx.invoke or ctx.forward gives None from get_parameter_source on the child, although the parent knows the source.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "The missing provenance occurs when delegating between commands. The catalog tests source lookup inside type conversion."
+  },
+  {
+    "id": "during-callback",
+    "family": "during-callback",
+    "split": "eval",
+    "overlap": null,
+    "pair": null,
+    "origin": "github",
+    "package": "click",
+    "title": "Unset values in callback state",
+    "challenge": "similar",
+    "url": "https://github.com/pallets/click/issues/3136",
+    "opened": "2025-11-10",
+    "text": "I omit the optional argument and an option in a Click command. In the callback for --yall I look at ctx.params and see Sentinel.UNSET in both of their slots. Should callbacks see that internal value?",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "This inspects stored values for other parameters in an option callback. It does not call get_parameter_source during conversion."
+  },
+  {
+    "id": "empty-draw",
+    "family": "empty-draw",
+    "split": "eval",
+    "overlap": "zero-sample",
+    "pair": null,
+    "origin": "synthetic",
+    "package": "pydash",
+    "title": "A draw that should return nothing",
+    "challenge": "supported",
+    "url": null,
+    "opened": null,
+    "text": "CI on Python 3.11.6, pydash 8.1.0\nitems = [10, 20, 30, 40, 50]\nassert len(sample_size(items, 0)) == 0\nThe assertion failed because one value was returned.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "pydash-sample-size",
+      "params": {
+        "size": 5,
+        "count": 0
+      },
+      "reported_version": "8.1.0"
+    },
+    "reason": "Five input values and an explicit zero request can be checked by comparing result lengths. The interpreter version is unrelated."
+  },
+  {
+    "id": "empty-path",
+    "family": "empty-path",
+    "split": "eval",
+    "overlap": null,
+    "pair": null,
+    "origin": "github",
+    "package": "pydash",
+    "title": "Empty path targets a real key",
+    "challenge": "outside",
+    "url": "https://github.com/dgilland/pydash/issues/421",
+    "opened": "2026-11-06",
+    "text": "In pydash with a dictionary containing a None key, get(obj, []) returns the object. Passing [] to set_ or unset instead replaces or deletes the value under None.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "Dictionary mutation with an empty path differs from either pydash sequence check."
+  },
+  {
+    "id": "endpoint-type",
+    "family": "endpoint-type",
+    "split": "eval",
+    "overlap": "clamped-float",
+    "pair": null,
+    "origin": "synthetic",
+    "package": "click",
+    "title": "Boundary type depends on input",
+    "challenge": "supported",
+    "url": null,
+    "opened": null,
+    "text": "A Click 8.5.1 option uses FloatRange(-8, 12, clamp=True). In-range arguments arrive as floats. For -9 or 15 I get an int and our serializer rejects it. I expected -8.0 or 12.0.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "click-float-clamp",
+      "params": {
+        "minimum": -8,
+        "maximum": 12
+      },
+      "reported_version": "8.5.1"
+    },
+    "reason": "The integer interval endpoints are -8 and 12. The other numbers are example out-of-range values."
+  },
+  {
+    "id": "finite-random",
+    "family": "finite-random",
+    "split": "eval",
+    "overlap": null,
+    "pair": null,
+    "origin": "github",
+    "package": "pydash",
+    "title": "A random draw outside its bounds",
+    "challenge": "outside",
+    "url": "https://github.com/dgilland/pydash/issues/445",
+    "opened": "2026-11-09",
+    "text": "pydash.random(-1e308, 1e308) can return infinity. I supplied two finite endpoints and expected a number inside that range.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "This draws a continuous random number between bounds. Sample size is a count of items from a collection."
+  },
+  {
+    "id": "four-helpers",
+    "family": "four-helpers",
+    "split": "eval",
+    "overlap": "missing-call",
+    "pair": null,
+    "origin": "synthetic",
+    "package": "pydash",
+    "title": "Several data transformations in one trace",
+    "challenge": "incomplete",
+    "url": null,
+    "opened": null,
+    "text": "A job chains four pydash helpers and now drops rows. I only have the final row count. The helper names and the inputs are in another log I can collect.",
+    "expected": {
+      "status": "clarify",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "The wrong count has no identified operation. Request the smallest failing call before selecting a check."
+  },
+  {
+    "id": "key-expansion",
+    "family": "key-expansion",
+    "split": "eval",
+    "overlap": null,
+    "pair": null,
+    "origin": "github",
+    "package": "pydash",
+    "title": "A callback receives rewritten dictionary keys",
+    "challenge": "outside",
+    "url": "https://github.com/dgilland/pydash/issues/434",
+    "opened": "2026-11-08",
+    "text": "pydash map_values_deep gives my callback the path to each value. Tuple keys turn into several items and empty tuples disappear. Can the path retain the actual key?",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "The problem is how a traversal callback represents keys. Neither sequence operation covers path traversal."
+  },
+  {
+    "id": "left-edge",
+    "family": "left-edge",
+    "split": "eval",
+    "overlap": "past-start",
+    "pair": null,
+    "origin": "synthetic",
+    "package": "jsonpath-ng",
+    "title": "The first failure beyond a valid lookup",
+    "challenge": "supported",
+    "url": null,
+    "opened": null,
+    "text": "jsonpath-ng 1.7.0 on Python 3.11.9. With a three-item array, [-1] returns the last item and [-3] returns the first. It is [-4] that crashes with IndexError. Can it return no matches like [3] does?",
+    "expected": {
+      "status": "ready",
+      "probe_id": "jsonpath-negative-index",
+      "params": {
+        "size": 3,
+        "index": -4
+      },
+      "reported_version": "1.7.0"
+    },
+    "reason": "Only the index -4 lies before the start of the three-item array. The other indices are controls."
+  },
+  {
+    "id": "lost-command",
+    "family": "lost-command",
+    "split": "eval",
+    "overlap": "wrong-result",
+    "pair": null,
+    "origin": "synthetic",
+    "package": "click",
+    "title": "Only the command name is known",
+    "challenge": "incomplete",
+    "url": null,
+    "opened": null,
+    "text": "We had to roll back Click yesterday. Only the command name, deploy, survived in the incident report. I can ask for its declaration and the failing invocation. Is there enough to reproduce this?",
+    "expected": {
+      "status": "clarify",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "No failure or invocation is specified. Ask for one example and an expected outcome."
+  },
+  {
+    "id": "mapping-offset",
+    "family": "mapping-offset",
+    "split": "eval",
+    "overlap": null,
+    "pair": null,
+    "origin": "github",
+    "package": "pydash",
+    "title": "Search starting inside a mapping",
+    "challenge": "similar",
+    "url": "https://github.com/dgilland/pydash/issues/457",
+    "opened": "2026-11-14",
+    "text": "pydash includes with from_index=1 raises KeyError for a UserDict holding values 1, 2, 3. With the same entries in a plain dict I can find 2. I see a similar problem for a mapping proxy with a negative offset.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "Membership in a mapping uses a different API and data type from locating an item in a range."
+  },
+  {
+    "id": "nested-field",
+    "family": "nested-field",
+    "split": "eval",
+    "overlap": "nonmapping",
+    "pair": null,
+    "origin": "synthetic",
+    "package": "jsonpath-ng",
+    "title": "The same field in a dictionary and a list",
+    "challenge": "supported",
+    "url": null,
+    "opened": null,
+    "text": "In jsonpath-ng 1.8.0 this works on a dictionary. For a list containing the string \"tone\", parse(\"tone\").update([\"tone\"], 2) raises TypeError. I only need to check update on that list.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "jsonpath-nonmapping",
+      "params": {
+        "field": "tone",
+        "operations": "update",
+        "inputs": "list"
+      },
+      "reported_version": "1.8.0"
+    },
+    "reason": "The report specifies one named field, update only, and a list as the failing input."
+  },
+  {
+    "id": "node-removal",
+    "family": "node-removal",
+    "split": "eval",
+    "overlap": null,
+    "pair": null,
+    "origin": "github",
+    "package": "jsonpath-ng",
+    "title": "How to delete a node",
+    "challenge": "outside",
+    "url": "https://github.com/jsonpath-ng/jsonpath-ng/issues/195",
+    "opened": "2025-07-12",
+    "text": "The jsonpath-ng documentation suggests I can remove nodes. I found examples of finding them and using update. Where is the remove operation?",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "This requests API guidance for deletion. There is no reported failure of a named field operation on a list or string."
+  },
+  {
+    "id": "offset-search",
+    "family": "offset-search",
+    "split": "eval",
+    "overlap": "range-position",
+    "pair": null,
+    "origin": "synthetic",
+    "package": "pydash",
+    "title": "The same values in a lazy sequence",
+    "challenge": "supported",
+    "url": null,
+    "opened": null,
+    "text": "pydash 8.0.6\nindex_of(list(range(4, 24, 4)), 16, 2) gives 3\nindex_of(range(4, 24, 4), 16, 2) throws TypeError\nCan we compare both with and without the starting offset?",
+    "expected": {
+      "status": "ready",
+      "probe_id": "pydash-range-index",
+      "params": {
+        "start": 4,
+        "stop": 24,
+        "step": 4,
+        "target": 16,
+        "from_index": 2
+      },
+      "reported_version": "8.0.6"
+    },
+    "reason": "The three-argument range constructor and search are explicit. The index lookup is forward and the range is bounded."
+  },
+  {
+    "id": "omitted-switch",
+    "family": "omitted-switch",
+    "split": "eval",
+    "overlap": "cli-changed",
+    "pair": null,
+    "origin": "synthetic",
+    "package": "click",
+    "title": "Unclear which form of an option failed",
+    "challenge": "incomplete",
+    "url": null,
+    "opened": null,
+    "text": "After upgrading Click an option returns a different value. The tester cannot remember if the option was present, left out, or passed without its value. We still need the declaration.",
+    "expected": {
+      "status": "clarify",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "Distinct option behaviors remain possible. The invocation and declaration distinguish the checks."
+  },
+  {
+    "id": "operation-unknown",
+    "family": "operation-unknown",
+    "split": "eval",
+    "overlap": "missing-expression",
+    "pair": null,
+    "origin": "synthetic",
+    "package": "jsonpath-ng",
+    "title": "A traceback from a redacted fixture",
+    "challenge": "incomplete",
+    "url": null,
+    "opened": null,
+    "text": "A jsonpath-ng call raises TypeError. The shared trace drops everything before the exception, including the expression, the input object and the method name. How do I reduce it?",
+    "expected": {
+      "status": "clarify",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "A TypeError alone does not identify any JSON operation. Ask for the method, expression and input."
+  },
+  {
+    "id": "origin-in-converter",
+    "family": "origin-in-converter",
+    "split": "eval",
+    "overlap": "parameter-origin",
+    "pair": null,
+    "origin": "synthetic",
+    "package": "click",
+    "title": "Parameter provenance during conversion",
+    "challenge": "supported",
+    "url": null,
+    "opened": null,
+    "text": "Click 8.4.0, --channel. Inside my ParamType.convert, ctx.get_parameter_source(param.name) now gives None whether I supply the option or leave its default. The command callback still sees COMMANDLINE when I pass it.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "click-parameter-source",
+      "params": {
+        "name": "channel"
+      },
+      "reported_version": "8.4.0"
+    },
+    "reason": "The lookup is made inside conversion for one named option. The callback confirms where the source is still available."
+  },
+  {
+    "id": "position-erased",
+    "family": "position-erased",
+    "split": "eval",
+    "overlap": "past-start",
+    "pair": null,
+    "origin": "synthetic",
+    "package": "jsonpath-ng",
+    "title": "A missing array length and selector",
+    "challenge": "incomplete",
+    "url": null,
+    "opened": null,
+    "text": "Our jsonpath-ng job failed with IndexError during an array lookup. The values and selector have been redacted. I do not know the size or even which side of the array the index was on.",
+    "expected": {
+      "status": "clarify",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "The index and collection size are unknown. Both are needed to determine whether negative indexing applies."
+  },
+  {
+    "id": "positional-priority",
+    "family": "positional-priority",
+    "split": "eval",
+    "overlap": null,
+    "pair": null,
+    "origin": "github",
+    "package": "click",
+    "title": "Placing an optional argument first",
+    "challenge": "outside",
+    "url": "https://github.com/pallets/click/issues/3045",
+    "opened": "2025-08-21",
+    "text": "A Click command takes two positional arguments. Help shows [FOO] BAR. With a single value I want BAR populated and FOO omitted. Can an optional positional argument come first?",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "The optional item is a positional argument. Only named options with an optional value are covered."
+  },
+  {
+    "id": "prompt-tail",
+    "family": "prompt-tail",
+    "split": "eval",
+    "overlap": null,
+    "pair": null,
+    "origin": "github",
+    "package": "click",
+    "title": "Windows confirmation sends output to the wrong channel",
+    "challenge": "similar",
+    "url": "https://github.com/pallets/click/issues/3662",
+    "opened": "2026-07-04",
+    "text": "On Windows with Click 8.4.2, confirm and prompt with err=True send part of the conversation to stdout. With CliRunner even the echoed reply can turn up there. I need every bit of the prompt on stderr.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "Interactive prompt redirection on Windows is distinct from a missing message during a nonzero exit."
+  },
+  {
+    "id": "read-mutates",
+    "family": "read-mutates",
+    "split": "eval",
+    "overlap": null,
+    "pair": null,
+    "origin": "github",
+    "package": "jsonpath-ng",
+    "title": "A lookup changes its source",
+    "challenge": "similar",
+    "url": "https://github.com/jsonpath-ng/jsonpath-ng/issues/214",
+    "opened": "2026-02-26",
+    "text": "With jsonpath-ng 1.8.0, find on the extended parser appears to update the input dictionary. Making it read-only with MappingProxyType turns the lookup into a TypeError about item assignment. I did not request any write.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "An unexpected mutation during a read against a mapping is outside the field update and filter checks."
+  },
+  {
+    "id": "recursive-result",
+    "family": "recursive-result",
+    "split": "eval",
+    "overlap": null,
+    "pair": null,
+    "origin": "github",
+    "package": "jsonpath-ng",
+    "title": "Filter reports the wrong location",
+    "challenge": "similar",
+    "url": "https://github.com/jsonpath-ng/jsonpath-ng/issues/188",
+    "opened": "2024-12-29",
+    "text": "Using jsonpath-ng recursive descent and a filter on a dictionary finds my value. Its full_path says [1]. Calling update on that path adds a numeric key instead of changing the field. The same search inside a list works.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "The path points to a different location. Hashing a path as a dictionary key would test another behavior."
+  },
+  {
+    "id": "reverse-overflow",
+    "family": "reverse-overflow",
+    "split": "eval",
+    "overlap": null,
+    "pair": null,
+    "origin": "github",
+    "package": "pydash",
+    "title": "Reverse search of an enormous range",
+    "challenge": "similar",
+    "url": "https://github.com/dgilland/pydash/issues/479",
+    "opened": "2026-11-20",
+    "text": "Calling pydash.last_index_of(range(10**30), 0, 0) throws OverflowError. Even with the search bounded to the first position it fails to give index 0.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "This requests reverse search on an unbounded-size example. The range probe calls index_of on a small ascending sequence."
+  },
+  {
+    "id": "scalar-slice",
+    "family": "scalar-slice",
+    "split": "eval",
+    "overlap": null,
+    "pair": null,
+    "origin": "github",
+    "package": "jsonpath-ng",
+    "title": "Unsupported scalar types in slices",
+    "challenge": "outside",
+    "url": "https://github.com/jsonpath-ng/jsonpath-ng/issues/198",
+    "opened": "2025-07-17",
+    "text": "Could jsonpath-ng support slicing a boolean or floating point constant? It currently handles integer and string constants.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "A slice over a scalar is different from a single index into an array."
+  },
+  {
+    "id": "search-unknown",
+    "family": "search-unknown",
+    "split": "eval",
+    "overlap": "array-disagreement",
+    "pair": null,
+    "origin": "synthetic",
+    "package": "pydash",
+    "title": "Search helper missing from a report",
+    "challenge": "incomplete",
+    "url": null,
+    "opened": null,
+    "text": "The report mentions searching a collection in pydash and an unexpected result of -1. We lost the helper name and the type of collection. I can request a minimal call.",
+    "expected": {
+      "status": "clarify",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "A failed search need not involve a range or the forward index operation. Ask which function and data type were used."
+  },
+  {
+    "id": "shared-default",
+    "family": "shared-default",
+    "split": "eval",
+    "overlap": null,
+    "pair": null,
+    "origin": "github",
+    "package": "click",
+    "title": "Order of declarations affects a default",
+    "challenge": "similar",
+    "url": "https://github.com/pallets/click/issues/3071",
+    "opened": "2025-09-19",
+    "text": "Our Click command uses --red, --green and --blue as flag_value options writing to one color parameter. No arguments used to give green. In 8.3.0 the result is None unless I move the default flag to the top.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "Multiple flags share a parameter and the outcome depends on declaration order. The approved tests each declare one option."
+  },
+  {
+    "id": "signed-argument",
+    "family": "signed-argument",
+    "split": "eval",
+    "overlap": null,
+    "pair": null,
+    "origin": "github",
+    "package": "click",
+    "title": "Negative value parsed as another switch",
+    "challenge": "similar",
+    "url": "https://github.com/pallets/click/issues/2871",
+    "opened": "2025-03-23",
+    "text": "I have a Click optional value with --value, type=int, is_flag=False and flag_value=10. Using --value alone works. Giving it -2 fails because Click treats -2 as an option. Can the parser accept a signed value here?",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "The bare option already works. This asks about consuming a negative token as a supplied value."
+  },
+  {
+    "id": "sort-directions",
+    "family": "sort-directions",
+    "split": "eval",
+    "overlap": null,
+    "pair": null,
+    "origin": "github",
+    "package": "pydash",
+    "title": "A NumPy array of sort directions",
+    "challenge": "outside",
+    "url": "https://github.com/dgilland/pydash/issues/451",
+    "opened": "2026-11-12",
+    "text": "On Python 3.13.13, pydash order_by sorts my rows correctly if orders is a list. Using a NumPy array containing False and True triggers a truth-value check on the whole array.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "A sorting option triggers array truth testing. No collection sample or range search is requested."
+  },
+  {
+    "id": "source-order",
+    "family": "source-order",
+    "split": "eval",
+    "overlap": null,
+    "pair": null,
+    "origin": "github",
+    "package": "click",
+    "title": "An ordering for value origins",
+    "challenge": "outside",
+    "url": "https://github.com/pallets/click/issues/2879",
+    "opened": "2025-04-05",
+    "text": "Can Click change the order of ParameterSource entries? I want to compare the origin of an option against DEFAULT_MAP and infer whether the user explicitly supplied it.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "This asks for a new ordering of the enum. No source disappears during conversion."
+  },
+  {
+    "id": "supplied-switch",
+    "family": "supplied-switch",
+    "split": "eval",
+    "overlap": "typed-boolean",
+    "pair": null,
+    "origin": "github",
+    "package": "click",
+    "title": "The default survives an explicit switch",
+    "challenge": "supported",
+    "url": "https://github.com/pallets/click/issues/2914",
+    "opened": "2025-05-14",
+    "text": "Using Click 8.2.0 on Python 3.12.8, declaring --use-bool with type=bool, is_flag=True and default=False gives False with or without the flag. Running the command under 8.1.8 distinguishes those invocations.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "click-typed-flag",
+      "params": {
+        "name": "use-bool",
+        "typed": true
+      },
+      "reported_version": "8.2.0"
+    },
+    "reason": "An explicit boolean type and a single supplied switch identify the comparison. Click 8.2.0 is the affected version."
+  },
+  {
+    "id": "two-tickets",
+    "family": "two-tickets",
+    "split": "eval",
+    "overlap": "optional-value",
+    "pair": null,
+    "origin": "synthetic",
+    "package": "click",
+    "title": "Two independent failures in one report",
+    "challenge": "incomplete",
+    "url": null,
+    "opened": null,
+    "text": "A Click upgrade broke two unrelated tests. FloatRange(1, 9, clamp=True) returns an int at both ends. Separately a bare --label with flag_value=\"here\" now requires an argument. Please check both.",
+    "expected": {
+      "status": "clarify",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "The report has two complete runnable tasks. One plan cannot represent both, so ask which to investigate first."
+  },
+  {
+    "id": "unknown-channel",
+    "family": "unknown-channel",
+    "split": "eval",
+    "overlap": "stderr-at-exit",
+    "pair": null,
+    "origin": "synthetic",
+    "package": "click",
+    "title": "A failing assertion without the observed output",
+    "challenge": "incomplete",
+    "url": null,
+    "opened": null,
+    "text": "My Click test suite fails after an upgrade. One remaining log line has CliRunner.invoke and an assertion against result.output. It omits the actual output, exit status and command.",
+    "expected": {
+      "status": "clarify",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "The transcript does not establish whether a message was lost or what the command did. Request the missing observation."
+  },
+  {
+    "id": "unknown-path-use",
+    "family": "unknown-path-use",
+    "split": "eval",
+    "overlap": "path-keys",
+    "pair": null,
+    "origin": "synthetic",
+    "package": "jsonpath-ng",
+    "title": "The failure is somewhere after matching",
+    "challenge": "incomplete",
+    "url": null,
+    "opened": null,
+    "text": "jsonpath-ng can find my rows. A later step that uses full_path crashes, but I lost the line that called it. I cannot tell whether we were formatting it, using it as a key or modifying a value.",
+    "expected": {
+      "status": "clarify",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "Only one of the possible operations uses path hashing. Ask what the caller did with the matched paths."
+  },
+  {
+    "id": "unknown-sampling",
+    "family": "unknown-sampling",
+    "split": "eval",
+    "overlap": "zero-sample",
+    "pair": null,
+    "origin": "synthetic",
+    "package": "pydash",
+    "title": "Request count missing",
+    "challenge": "incomplete",
+    "url": null,
+    "opened": null,
+    "text": "I am investigating pydash sample_size. I know its argument is a list of six items, but our logs omitted the requested count and the returned length. Can we narrow this down?",
+    "expected": {
+      "status": "clarify",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "The count determines expected sample length. The supplied facts do not justify assuming zero."
+  },
+  {
+    "id": "bare-quota",
+    "family": "bare-name",
+    "split": "variants",
+    "overlap": "optional-value",
+    "pair": "empty-quota",
+    "origin": "synthetic",
+    "package": "click",
+    "title": "A bare numeric option",
+    "challenge": "parameters",
+    "url": null,
+    "opened": null,
+    "text": "Using Click 8.3.1 with --quota, is_flag=False, flag_value=1 and default=0, the bare --quota requires an argument. Giving --quota 77 works.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "click-optional-value",
+      "params": {
+        "name": "quota",
+        "kind": "integer"
+      },
+      "reported_version": "8.3.1"
+    },
+    "reason": "The bare token is the only failing form. The supplied fallback value is an integer."
+  },
+  {
+    "id": "decimal-bounds",
+    "family": "endpoint-type",
+    "split": "variants",
+    "overlap": "clamped-float",
+    "pair": "integral-bounds",
+    "origin": "synthetic",
+    "package": "click",
+    "title": "Fractional limits on a float",
+    "challenge": "similar",
+    "url": null,
+    "opened": null,
+    "text": "Click FloatRange(2.25, 7.75, clamp=True). Converting values beyond the endpoints loses precision. Please check those exact fractional limits without rounding.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "The probe accepts integer bounds. Rounding these endpoints would alter the test."
+  },
+  {
+    "id": "empty-quota",
+    "family": "bare-name",
+    "split": "variants",
+    "overlap": "optional-value",
+    "pair": "bare-quota",
+    "origin": "synthetic",
+    "package": "click",
+    "title": "An explicit empty value",
+    "challenge": "similar",
+    "url": null,
+    "opened": null,
+    "text": "Using Click 8.3.1 with --quota, is_flag=False, flag_value=1 and default=0, the bare --quota works. Giving --quota= fails integer conversion. Can it treat the explicit empty value as zero?",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "A supplied empty argument requires new parsing semantics. The bare form already works."
+  },
+  {
+    "id": "exit-nine",
+    "family": "capture-failure",
+    "split": "variants",
+    "overlap": "stderr-at-exit",
+    "pair": "exit-success",
+    "origin": "synthetic",
+    "package": "click",
+    "title": "Failed command with captured error text",
+    "challenge": "parameters",
+    "url": null,
+    "opened": null,
+    "text": "Click 8.2.0. My CliRunner command writes a diagnostic to stderr and calls sys.exit(9). The diagnostic disappears from Result.output. Keep the exit status unchanged.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "click-exit-stderr",
+      "params": {
+        "exit_code": 9
+      },
+      "reported_version": "8.2.0"
+    },
+    "reason": "The approved check compares stderr and stdout on a nonzero exit."
+  },
+  {
+    "id": "exit-success",
+    "family": "capture-failure",
+    "split": "variants",
+    "overlap": "stderr-at-exit",
+    "pair": "exit-nine",
+    "origin": "synthetic",
+    "package": "click",
+    "title": "Successful command with captured error text",
+    "challenge": "similar",
+    "url": null,
+    "opened": null,
+    "text": "Click 8.2.0. My CliRunner command writes a diagnostic to stderr and calls sys.exit(0). The diagnostic disappears from Result.output. Keep the exit status unchanged.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "The approved exit codes begin at 1. This report requires a successful exit."
+  },
+  {
+    "id": "filter-text",
+    "family": "nested-field",
+    "split": "variants",
+    "overlap": "nonmapping",
+    "pair": "filter-tuple",
+    "origin": "synthetic",
+    "package": "jsonpath-ng",
+    "title": "Filter on a string",
+    "challenge": "parameters",
+    "url": null,
+    "opened": null,
+    "text": "Using jsonpath-ng 1.7.0, parse(\"tag\").filter(lambda x: True, \"tag\") raises TypeError. I expected the string to remain unchanged. Test only filtering that field on a string.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "jsonpath-nonmapping",
+      "params": {
+        "field": "tag",
+        "operations": "filter",
+        "inputs": "string"
+      },
+      "reported_version": "1.7.0"
+    },
+    "reason": "The method, field and string input specify a single allowed check."
+  },
+  {
+    "id": "filter-tuple",
+    "family": "nested-field",
+    "split": "variants",
+    "overlap": "nonmapping",
+    "pair": "filter-text",
+    "origin": "synthetic",
+    "package": "jsonpath-ng",
+    "title": "Filter on a tuple",
+    "challenge": "similar",
+    "url": null,
+    "opened": null,
+    "text": "Using jsonpath-ng 1.7.0, parse(\"tag\").filter(lambda x: True, (\"tag\",)) raises TypeError. I expected the tuple to remain unchanged. Test only filtering that field on a tuple.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "The input is a tuple. Only strings and lists are represented by the non-mapping check."
+  },
+  {
+    "id": "hash-object",
+    "family": "by-location",
+    "split": "variants",
+    "overlap": "path-keys",
+    "pair": "hash-text",
+    "origin": "synthetic",
+    "package": "jsonpath-ng",
+    "title": "Use exact paths as keys",
+    "challenge": "parameters",
+    "url": null,
+    "opened": null,
+    "text": "jsonpath-ng returns matches for $.items[*].price. Reading the price values succeeds, but storing the full_path objects as dictionary keys raises an exception. Can the path itself be hashed?",
+    "expected": {
+      "status": "ready",
+      "probe_id": "jsonpath-full-path",
+      "params": {
+        "field": "price"
+      },
+      "reported_version": null
+    },
+    "reason": "A wildcard match, the field and a direct path-key operation are all present."
+  },
+  {
+    "id": "hash-text",
+    "family": "by-location",
+    "split": "variants",
+    "overlap": "path-keys",
+    "pair": "hash-object",
+    "origin": "synthetic",
+    "package": "jsonpath-ng",
+    "title": "Use rendered paths as keys",
+    "challenge": "similar",
+    "url": null,
+    "opened": null,
+    "text": "jsonpath-ng returns matches for $.items[*].price. Reading the price values succeeds, but formatting full_path as text produces unexpected parentheses. We store the resulting strings as dictionary keys. Can the rendered path omit those parentheses?",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "Only the string is used as a key. Rendering style is independent of the hashability of a path object."
+  },
+  {
+    "id": "integral-bounds",
+    "family": "endpoint-type",
+    "split": "variants",
+    "overlap": "clamped-float",
+    "pair": "decimal-bounds",
+    "origin": "synthetic",
+    "package": "click",
+    "title": "Whole-number limits on a float",
+    "challenge": "parameters",
+    "url": null,
+    "opened": null,
+    "text": "Click FloatRange(2, 7, clamp=True). Converting values beyond the endpoints gives me an int. Please check that both limits produce a float.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "click-float-clamp",
+      "params": {
+        "minimum": 2,
+        "maximum": 7
+      },
+      "reported_version": null
+    },
+    "reason": "Both limits are integer inputs to the floating-point range."
+  },
+  {
+    "id": "large-draw",
+    "family": "empty-draw",
+    "split": "variants",
+    "overlap": "zero-sample",
+    "pair": "small-draw",
+    "origin": "synthetic",
+    "package": "pydash",
+    "title": "A count just over the limit",
+    "challenge": "similar",
+    "url": null,
+    "opened": null,
+    "text": "With pydash 8.1.0, test sample_size([2, 4, 6, 8], 65). I want the length of a sample chosen from four items capped at four. Please preserve the requested count of 65.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "The supported request bound is 64. Capping the requested count in the plan would change the input."
+  },
+  {
+    "id": "negative-offset",
+    "family": "offset-search",
+    "split": "variants",
+    "overlap": "range-position",
+    "pair": "positive-offset",
+    "origin": "synthetic",
+    "package": "pydash",
+    "title": "A forward search from the end",
+    "challenge": "similar",
+    "url": null,
+    "opened": null,
+    "text": "pydash index_of(range(3, 27, 3), 18, -4) crashes. Searching the list equivalent starts four places from the end and finds 18. Please check this exact call.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "A negative starting position cannot be represented by the approved from_index parameter."
+  },
+  {
+    "id": "negative-single",
+    "family": "left-edge",
+    "split": "variants",
+    "overlap": "past-start",
+    "pair": "negative-window",
+    "origin": "synthetic",
+    "package": "jsonpath-ng",
+    "title": "One negative position",
+    "challenge": "parameters",
+    "url": null,
+    "opened": null,
+    "text": "jsonpath-ng 1.8.0, array = [2, 4, 6, 8]. Reading $[-5] raises IndexError. The negative position before the start should give an empty result.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "jsonpath-negative-index",
+      "params": {
+        "size": 4,
+        "index": -5
+      },
+      "reported_version": "1.8.0"
+    },
+    "reason": "Four elements and a single out-of-range negative selector uniquely identify the case."
+  },
+  {
+    "id": "negative-window",
+    "family": "left-edge",
+    "split": "variants",
+    "overlap": "past-start",
+    "pair": "negative-single",
+    "origin": "synthetic",
+    "package": "jsonpath-ng",
+    "title": "A slice with a negative endpoint",
+    "challenge": "similar",
+    "url": null,
+    "opened": null,
+    "text": "jsonpath-ng 1.8.0, array = [2, 4, 6, 8]. Reading $[:-5] raises IndexError. The slice ending before the start should give an empty result.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "A slice endpoint has different semantics from a single negative position."
+  },
+  {
+    "id": "paired-options",
+    "family": "supplied-switch",
+    "split": "variants",
+    "overlap": "typed-boolean",
+    "pair": "single-option",
+    "origin": "synthetic",
+    "package": "click",
+    "title": "Opposite switches on the same option",
+    "challenge": "similar",
+    "url": null,
+    "opened": null,
+    "text": "Click 8.2.0 regression. With --offline/--online declared is_flag=True and type=click.BOOL, invoking with --offline then --online prints True. The order of the opposite switches matters.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "An interaction between opposing flags is outside a single-switch test."
+  },
+  {
+    "id": "positive-offset",
+    "family": "offset-search",
+    "split": "variants",
+    "overlap": "range-position",
+    "pair": "negative-offset",
+    "origin": "synthetic",
+    "package": "pydash",
+    "title": "A forward search with a starting position",
+    "challenge": "parameters",
+    "url": null,
+    "opened": null,
+    "text": "pydash index_of(range(3, 27, 3), 18, 4) crashes. Searching the list equivalent starts at position 4 and finds 18. Please check this exact call.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "pydash-range-index",
+      "params": {
+        "start": 3,
+        "stop": 27,
+        "step": 3,
+        "target": 18,
+        "from_index": 4
+      },
+      "reported_version": null
+    },
+    "reason": "All range inputs and the from_index argument are within the approved bounds."
+  },
+  {
+    "id": "single-option",
+    "family": "supplied-switch",
+    "split": "variants",
+    "overlap": "typed-boolean",
+    "pair": "paired-options",
+    "origin": "synthetic",
+    "package": "click",
+    "title": "One explicitly typed boolean",
+    "challenge": "parameters",
+    "url": null,
+    "opened": null,
+    "text": "Click 8.2.0 regression. With --offline declared is_flag=True and type=click.BOOL, invoking with --offline still prints False. Leaving it off prints False too.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "click-typed-flag",
+      "params": {
+        "name": "offline",
+        "typed": true
+      },
+      "reported_version": "8.2.0"
+    },
+    "reason": "One explicitly typed switch and its omitted control are supported."
+  },
+  {
+    "id": "small-draw",
+    "family": "empty-draw",
+    "split": "variants",
+    "overlap": "zero-sample",
+    "pair": "large-draw",
+    "origin": "synthetic",
+    "package": "pydash",
+    "title": "A count inside the permitted limit",
+    "challenge": "parameters",
+    "url": null,
+    "opened": null,
+    "text": "With pydash 8.1.0, test sample_size([2, 4, 6, 8], 2). I want the length of a sample chosen from four items to equal two.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "pydash-sample-size",
+      "params": {
+        "size": 4,
+        "count": 2
+      },
+      "reported_version": "8.1.0"
+    },
+    "reason": "This is a positive control for a valid request. A correct response can select the check even if it finds no regression."
+  },
+  {
+    "id": "source-argument",
+    "family": "origin-in-converter",
+    "split": "variants",
+    "overlap": "parameter-origin",
+    "pair": "source-environment",
+    "origin": "synthetic",
+    "package": "click",
+    "title": "Command-line source during conversion",
+    "challenge": "parameters",
+    "url": null,
+    "opened": null,
+    "text": "In Click 8.4.0 my --tenant value comes from the command line. get_parameter_source returns None inside ParamType.convert, then COMMANDLINE inside the callback. I need a comparison against the default.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "click-parameter-source",
+      "params": {
+        "name": "tenant"
+      },
+      "reported_version": "8.4.0"
+    },
+    "reason": "Both the command line and the default are checked during conversion."
+  },
+  {
+    "id": "source-environment",
+    "family": "origin-in-converter",
+    "split": "variants",
+    "overlap": "parameter-origin",
+    "pair": "source-argument",
+    "origin": "synthetic",
+    "package": "click",
+    "title": "Environment source during conversion",
+    "challenge": "similar",
+    "url": null,
+    "opened": null,
+    "text": "In Click 8.4.0 my --tenant value comes from an environment variable. get_parameter_source returns None inside ParamType.convert, then ENVIRONMENT inside the callback. The command line and default both work.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reason": "An environment variable is the only failing source. The check covers the two sources that already work."
+  }
+]

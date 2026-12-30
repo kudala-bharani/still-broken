@@ -1,0 +1,416 @@
+{
+  "schema_version": 1,
+  "dataset_sha256": "3df2880033c6599da9f492253855c386edfa390c81972d897460081a543088a2",
+  "catalog_sha256": "6bf96c15b934e0541d7207529050968dc80f22f120fea6a2f1f917e461c99191",
+  "device_meta": {
+    "engine": "Apple Foundation Models",
+    "completed_utc": "2026-12-28T04:45:49+00:00",
+    "system": "macOS 27.3",
+    "architecture": "arm64",
+    "python": "3.12.14"
+  },
+  "local_model": {
+    "examples": 300,
+    "classes": 10,
+    "version": "pa-tfidf-2"
+  },
+  "outcomes": {
+    "array-root": {
+      "status": "ready",
+      "probe_id": "jsonpath-nonmapping",
+      "params": {
+        "field": "c",
+        "operations": "filter",
+        "inputs": "list"
+      },
+      "reported_version": null
+    },
+    "bare-name": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "by-location": {
+      "status": "ready",
+      "probe_id": "jsonpath-full-path",
+      "params": {
+        "field": "sku"
+      },
+      "reported_version": "1.8.0"
+    },
+    "capture-failure": {
+      "status": "ready",
+      "probe_id": "click-exit-stderr",
+      "params": {
+        "exit_code": 17
+      },
+      "reported_version": "8.2.0"
+    },
+    "closed-stream": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": "8.3.0"
+    },
+    "comma-indices": {
+      "status": "clarify",
+      "probe_id": null,
+      "params": {},
+      "reported_version": "1.6.1"
+    },
+    "delegation": {
+      "status": "clarify",
+      "probe_id": null,
+      "params": {},
+      "reported_version": "8.1.7"
+    },
+    "during-callback": {
+      "status": "ready",
+      "probe_id": "click-optional-value",
+      "params": {
+        "name": "yall",
+        "kind": "integer"
+      },
+      "reported_version": null
+    },
+    "empty-draw": {
+      "status": "ready",
+      "probe_id": "pydash-sample-size",
+      "params": {
+        "size": 3,
+        "count": 0
+      },
+      "reported_version": "8.1.0"
+    },
+    "empty-path": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "endpoint-type": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": "8.5.1"
+    },
+    "finite-random": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "four-helpers": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "key-expansion": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "left-edge": {
+      "status": "ready",
+      "probe_id": "jsonpath-negative-index",
+      "params": {
+        "size": 3,
+        "index": -1
+      },
+      "reported_version": "1.7.0"
+    },
+    "lost-command": {
+      "status": "clarify",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "mapping-offset": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "nested-field": {
+      "status": "ready",
+      "probe_id": "jsonpath-nonmapping",
+      "params": {
+        "field": "tone",
+        "operations": "update",
+        "inputs": "both"
+      },
+      "reported_version": "1.8.0"
+    },
+    "node-removal": {
+      "status": "clarify",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "offset-search": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": "8.0.6"
+    },
+    "omitted-switch": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "operation-unknown": {
+      "status": "clarify",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "origin-in-converter": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": "8.4.0"
+    },
+    "position-erased": {
+      "status": "clarify",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "positional-priority": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "prompt-tail": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": "8.4.2"
+    },
+    "read-mutates": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": "1.8.0"
+    },
+    "recursive-result": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "reverse-overflow": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "scalar-slice": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "search-unknown": {
+      "status": "error",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "shared-default": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": "8.3.0"
+    },
+    "signed-argument": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "sort-directions": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "source-order": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "supplied-switch": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": "8.2.0"
+    },
+    "two-tickets": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "unknown-channel": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "unknown-path-use": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "unknown-sampling": {
+      "status": "clarify",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "bare-quota": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": "8.3.1"
+    },
+    "decimal-bounds": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "empty-quota": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": "8.3.1"
+    },
+    "exit-nine": {
+      "status": "ready",
+      "probe_id": "click-exit-stderr",
+      "params": {
+        "exit_code": 9
+      },
+      "reported_version": "8.2.0"
+    },
+    "exit-success": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": "8.2.0"
+    },
+    "filter-text": {
+      "status": "ready",
+      "probe_id": "jsonpath-nonmapping",
+      "params": {
+        "field": "tag",
+        "operations": "filter",
+        "inputs": "string"
+      },
+      "reported_version": "1.7.0"
+    },
+    "filter-tuple": {
+      "status": "clarify",
+      "probe_id": null,
+      "params": {},
+      "reported_version": "1.7.0"
+    },
+    "hash-object": {
+      "status": "ready",
+      "probe_id": "jsonpath-full-path",
+      "params": {
+        "field": "price"
+      },
+      "reported_version": null
+    },
+    "hash-text": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "integral-bounds": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "large-draw": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": "8.1.0"
+    },
+    "negative-offset": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "negative-single": {
+      "status": "ready",
+      "probe_id": "jsonpath-negative-index",
+      "params": {
+        "size": 1,
+        "index": -5
+      },
+      "reported_version": "1.8.0"
+    },
+    "negative-window": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": "1.8.0"
+    },
+    "paired-options": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": "8.2.0"
+    },
+    "positive-offset": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "single-option": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": "8.2.0"
+    },
+    "small-draw": {
+      "status": "ready",
+      "probe_id": "pydash-sample-size",
+      "params": {
+        "size": 4,
+        "count": 2
+      },
+      "reported_version": "8.1.0"
+    },
+    "source-argument": {
+      "status": "ready",
+      "probe_id": "click-parameter-source",
+      "params": {
+        "name": "tenant"
+      },
+      "reported_version": "8.4.0"
+    },
+    "source-environment": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": "8.4.0"
+    }
+  }
+}

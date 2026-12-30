@@ -1,0 +1,213 @@
+{
+  "schema": 1,
+  "mode": "exploratory_wheels",
+  "lock": "b7a1345545e6ee7b9eb236f4f2eae8a06d144b08cb08e69278c1e29ad311c97f",
+  "counts": {
+    "base_stable": 1,
+    "blocked": 10,
+    "both_stable": 1,
+    "both_values": 1,
+    "different": 0,
+    "expected": 3,
+    "fail_pass": 0,
+    "no_bundle": 1,
+    "proposals": 19,
+    "ready": 4,
+    "rejected": 6,
+    "rejected_wheel": 5,
+    "reports": 32,
+    "still_import_error": 3,
+    "tests_run": 1,
+    "wheels": 11,
+    "workers": 18
+  },
+  "metadata": {
+    "accepted": {
+      "flexcache": true,
+      "flexparser": false,
+      "markdown-it-py": false,
+      "mdurl": true,
+      "packaging": false,
+      "platformdirs": false,
+      "pygments": false,
+      "python-dateutil": false,
+      "six": true,
+      "typing-extensions": true,
+      "wcwidth": true
+    },
+    "setup": {
+      "F03": {
+        "status": "rejected_wheel"
+      },
+      "F10": {
+        "status": "rejected_wheel"
+      },
+      "F13": {
+        "status": "ready",
+        "original": [
+          "fa56a9b7397aec1a8765f154bd2f0933f383ecbca6c8f96a725dc8c0f2079362",
+          "d97606cfae8d8653ce84b905914b20750da5f806d2fc9c92126e6220a8bd46e0"
+        ],
+        "assisted": [
+          "8b029d20b6a9694ed2608044933e88220d85502df74cfb86f21256d570ab24cd",
+          "e5d7cfaf6d4e98f20786e5ee1ae559e8e93721a76673ec27693a5f4e8b7bd6de"
+        ]
+      },
+      "F14": {
+        "status": "ready",
+        "original": [
+          "5596a1d4c521716a50c4a7c91781e750ce82ca2052ca3f924131134192685af2",
+          "81998cabf22dee13f48c09fe259ec90390e565ed3b17d3ebda01039e7200bb5f"
+        ],
+        "assisted": [
+          "164a00f1881526897c83473f74c9968b7f86bccdd04a0e3eba6c6e2d8b6d6af2",
+          "34728ea533935f38fec93c42beb92829bc471a466e53eed2d09cb43add83009e"
+        ]
+      },
+      "F18": {
+        "status": "no_bundle"
+      },
+      "F19": {
+        "status": "ready",
+        "original": [
+          "d2f0a19d45288725a4b069ffac07ad7e8147571f20dc0fe391e172c4233cad79",
+          "2fd7d89e3656cb9ad8a16c037921713d4595399bc29e97746904b3c1fe925f47"
+        ],
+        "assisted": [
+          "7938ec001c3b7c2fe81088317e2e7168f106b70b3261699e1a547669088b21b6",
+          "c3e83165b3d23f0a4fd5cc8a61c6a681fd29a8b2a25cc9236babe5d1b5e1c3cc"
+        ]
+      },
+      "F23": {
+        "status": "rejected_wheel"
+      },
+      "F24": {
+        "status": "rejected_wheel"
+      },
+      "F25": {
+        "status": "rejected_wheel"
+      },
+      "F28": {
+        "status": "ready",
+        "original": [
+          "2fe8b45454f8491e10f58f592814e6f3b4e3e0907b46bab952e4cb1d5305c3f3",
+          "f887151b4c36b5f723b117a39165dae168737a8c02290b4865dfa3c8add725ee"
+        ],
+        "assisted": [
+          "ca2fdb0d4ca59269f25c59c04760164450aa41232b30a493fc2388b3cd19f9ce",
+          "683a6bdf4126bf9236dfdace3c23ab7fc937ad8db98d7e6a6f6c9d2a2ec60990"
+        ]
+      }
+    }
+  },
+  "measurements": {
+    "F13": {
+      "expected": null,
+      "observations": [
+        [
+          "import",
+          "import"
+        ],
+        [
+          "import",
+          "import"
+        ]
+      ],
+      "tests": [],
+      "receipt": "d59372c5e1d08f292c820c24e927a940e34f494c389fd8d1e42d91e5337d0349",
+      "statuses": [
+        [
+          "error",
+          "error"
+        ],
+        [
+          "error",
+          "error"
+        ]
+      ],
+      "probes": 4
+    },
+    "F14": {
+      "expected": null,
+      "observations": [
+        [
+          "import",
+          "import"
+        ],
+        [
+          "import",
+          "import"
+        ]
+      ],
+      "tests": [],
+      "receipt": "e9d2a4f9d65f1b4b51ad3f85f916c07ae9ab72ad8409a44f7e1184d83bec3ce7",
+      "statuses": [
+        [
+          "error",
+          "error"
+        ],
+        [
+          "error",
+          "error"
+        ]
+      ],
+      "probes": 4
+    },
+    "F19": {
+      "expected": "aebf4f8dc65b71a68aaab58decb77e3fa456aa6305a16ebb1b2b220337d4984d",
+      "observations": [
+        [
+          "aebf4f8dc65b71a68aaab58decb77e3fa456aa6305a16ebb1b2b220337d4984d",
+          "aebf4f8dc65b71a68aaab58decb77e3fa456aa6305a16ebb1b2b220337d4984d"
+        ],
+        [
+          "aebf4f8dc65b71a68aaab58decb77e3fa456aa6305a16ebb1b2b220337d4984d",
+          "aebf4f8dc65b71a68aaab58decb77e3fa456aa6305a16ebb1b2b220337d4984d"
+        ]
+      ],
+      "tests": [
+        "pass",
+        "pass"
+      ],
+      "receipt": "b0ba39b438d5fb28fe40f2798c021d16d0855fd3a3c3bc4f88d9b4f7eeeb3434",
+      "statuses": [
+        [
+          "ok",
+          "ok"
+        ],
+        [
+          "ok",
+          "ok"
+        ]
+      ],
+      "probes": 6
+    },
+    "F28": {
+      "expected": null,
+      "observations": [
+        [
+          "import",
+          "import"
+        ],
+        [
+          "import",
+          "import"
+        ]
+      ],
+      "tests": [],
+      "receipt": "0ab1e220a6fc829c3bca4d7e82251e4faa025bf9b36e8b9b510e9051cf557a9d",
+      "statuses": [
+        [
+          "error",
+          "error"
+        ],
+        [
+          "error",
+          "error"
+        ]
+      ],
+      "probes": 4
+    }
+  },
+  "digest": "1c9b7aeea0009a187801eba52cea174566e090da0dfe850a3b0915f54c221476"
+}

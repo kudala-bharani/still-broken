@@ -1,0 +1,12 @@
+{
+  "frozen_at": "2026-12-28T23:24:24Z",
+  "sha256": {
+    "protocol.txt": "20f2452e2b460d4aab3493b1baabbe33a25e183ba25123dccea7edbbcb1e7044",
+    "sources.json": "ece030debc8e54875a6a6f7933a9f2d221b0bab47386c10c425f7ad5298dc251",
+    "exclusions.json": "f899ca9061bc8fd14cc71d29b1e05a4431200432e4dd7a65f8aa586620f67733",
+    "prior-sha256.json": "284fc23c777f06a68b49ff0fc619376d343389e9870ea8fc30a0bc5c853fe091",
+    "extra-prior-sha256.json": "828945d3545f1b27bdbbc3713280fdebe0467b5050b2d4e991b095e0152e8c62",
+    "issues.json": "4e70978185fbfa1e9229e208eba4d382ac188d509381f6bf533027fe0fcd11c4",
+    "methods.json": "6c2da25b953d459267a4eafc716bf27fcc0534067b1ada9ee7191045edaacb98"
+  }
+}

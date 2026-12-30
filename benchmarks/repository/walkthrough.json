@@ -1,0 +1,370 @@
+{
+  "model": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+  "revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+  "python": "3.12.14",
+  "rows": [
+    {
+      "report": {
+        "name": "Break deduction",
+        "title": "After a late shift the timesheet says I worked zero minutes",
+        "body": "I created a Shift with start \"22:30\" and end \"02:30\". I called billable with break_minutes set to 15. I get 0. I expected 225 minutes."
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 865,
+        "output_tokens": 56,
+        "model_ms": 3428,
+        "api_fee_usd": 0,
+        "errors": 0,
+        "rejections": 0,
+        "dropped_expectations": 0
+      },
+      "elapsed_ms": 3462,
+      "route": "model",
+      "question": null,
+      "events": [
+        {
+          "stage": "parse",
+          "detail": "Bound 0 literal examples to the source."
+        },
+        {
+          "stage": "retrieve",
+          "detail": "Ranked 4 definitions and 3 nearby tests."
+        },
+        {
+          "stage": "model",
+          "detail": "Local step 1 · 56 output tokens.",
+          "elapsed_ms": 3428
+        },
+        {
+          "stage": "validate",
+          "detail": "Checked the signature and the report inputs."
+        },
+        {
+          "stage": "review",
+          "detail": "Review the call before running it."
+        }
+      ],
+      "call": "shiftlog.clock.Shift('22:30', '02:30').billable(break_minutes=15)",
+      "evidence": "I created a Shift with start \"22:30\" and end \"02:30\". I called billable with break_minutes set to 15. I get 0. I expected 225 minutes.",
+      "at": {
+        "name": "shiftlog.clock.Shift.billable",
+        "signature": "billable(*, break_minutes: int = 0) -> int",
+        "path": "src/shiftlog/clock.py",
+        "line": 40,
+        "end": 44
+      },
+      "receipt": {
+        "schema": "still-broken.repository/1",
+        "spec": {
+          "module": "shiftlog.clock",
+          "function": "Shift",
+          "args": [
+            "22:30",
+            "02:30"
+          ],
+          "kwargs": {},
+          "method": "billable",
+          "method_args": [],
+          "method_kwargs": {
+            "break_minutes": 15
+          }
+        },
+        "expected": {
+          "status": "ok",
+          "value": 225
+        },
+        "verdict": "changed_to_expected",
+        "snapshots": [
+          {
+            "digest": "18fbe05ae77baa3d4e56fcca63187478982d24297f2adb24c25ca7687c0ddb7a",
+            "outcome": {
+              "status": "ok",
+              "value": 0
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "fail",
+            "backend": "macos"
+          },
+          {
+            "digest": "cc940aa97fbdec49d92ac41a55dc96cffe618435eca801ba593aae4cef29619d",
+            "outcome": {
+              "status": "ok",
+              "value": 225
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "pass",
+            "backend": "macos"
+          }
+        ],
+        "test_sha256": "6dc457b1194a0c97a3982e085d797fbd83ad2f09789cbd1e004348bc2fd947a0",
+        "sha256": "69ed9322c8ae2db43948af6bb615f3e61a44a5db3b21327fdadda747f2a5676e"
+      },
+      "probes": 6,
+      "execution_ms": 189,
+      "test": {
+        "filename": "test_regression_6dc457b1194a.py",
+        "sha256": "6dc457b1194a0c97a3982e085d797fbd83ad2f09789cbd1e004348bc2fd947a0",
+        "source": "\"\"\"Regression check dcf6fdd456a1d161. Run with the intended package installed.\"\"\"\n\nimport unittest\n\nfrom shiftlog.clock import Shift as subject\n\n\nclass RegressionTest(unittest.TestCase):\n    def test_reported_behavior(self):\n        instance = subject('22:30', '02:30')\n        actual = instance.billable(break_minutes=15)\n        self.assertIs(type(actual), int)\n        self.assertEqual(actual, 225)\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+      },
+      "outputs": [
+        "0",
+        "225"
+      ],
+      "expected": "225"
+    },
+    {
+      "report": {
+        "name": "Overnight shift",
+        "title": "An overnight shift produces negative minutes",
+        "body": "My shift starts at 23:45 and finishes at 00:15 the following day. I get -1410 minutes instead of 30.\n\n```python\nfrom shiftlog import elapsed_minutes\n\nassert elapsed_minutes(\"23:45\", \"00:15\") == 30\n```"
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "api_fee_usd": 0,
+        "errors": 0,
+        "rejections": 0,
+        "dropped_expectations": 0
+      },
+      "elapsed_ms": 17,
+      "route": "literal",
+      "question": null,
+      "events": [
+        {
+          "stage": "parse",
+          "detail": "Bound 1 literal examples to the source."
+        },
+        {
+          "stage": "retrieve",
+          "detail": "Ranked 4 definitions and 4 nearby tests."
+        },
+        {
+          "stage": "validate",
+          "detail": "Found a single explicit assertion. No model call needed."
+        },
+        {
+          "stage": "review",
+          "detail": "Review the call before running it."
+        }
+      ],
+      "call": "shiftlog.elapsed_minutes('23:45', '00:15')",
+      "evidence": "assert elapsed_minutes(\"23:45\", \"00:15\") == 30",
+      "at": {
+        "name": "shiftlog.clock.elapsed_minutes",
+        "signature": "elapsed_minutes(start: str, end: str) -> int",
+        "path": "src/shiftlog/clock.py",
+        "line": 13,
+        "end": 22
+      },
+      "receipt": {
+        "schema": "still-broken.repository/1",
+        "spec": {
+          "module": "shiftlog",
+          "function": "elapsed_minutes",
+          "args": [
+            "23:45",
+            "00:15"
+          ],
+          "kwargs": {}
+        },
+        "expected": {
+          "status": "ok",
+          "value": 30
+        },
+        "verdict": "changed_to_expected",
+        "snapshots": [
+          {
+            "digest": "18fbe05ae77baa3d4e56fcca63187478982d24297f2adb24c25ca7687c0ddb7a",
+            "outcome": {
+              "status": "ok",
+              "value": -1410
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "fail",
+            "backend": "macos"
+          },
+          {
+            "digest": "cc940aa97fbdec49d92ac41a55dc96cffe618435eca801ba593aae4cef29619d",
+            "outcome": {
+              "status": "ok",
+              "value": 30
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "pass",
+            "backend": "macos"
+          }
+        ],
+        "test_sha256": "e6be7afbf15aba380feafd983ee2d9b7f7980b88ceb6a0398b7deeb5bfda74ff",
+        "sha256": "f2eea5e50066313538aa52cf619dda0307e1794027bece106e5f95d73dc85503"
+      },
+      "probes": 6,
+      "execution_ms": 199,
+      "test": {
+        "filename": "test_regression_e6be7afbf15a.py",
+        "sha256": "e6be7afbf15aba380feafd983ee2d9b7f7980b88ceb6a0398b7deeb5bfda74ff",
+        "source": "\"\"\"Regression check 4d122f988d92594a. Run with the intended package installed.\"\"\"\n\nimport unittest\n\nfrom shiftlog import elapsed_minutes as subject\n\n\nclass RegressionTest(unittest.TestCase):\n    def test_reported_behavior(self):\n        actual = subject('23:45', '00:15')\n        self.assertIs(type(actual), int)\n        self.assertEqual(actual, 30)\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+      },
+      "outputs": [
+        "-1410",
+        "30"
+      ],
+      "expected": "30"
+    },
+    {
+      "report": {
+        "name": "Same result",
+        "title": "Midday durations seem wrong",
+        "body": "I expected the text \"2:15\" for 75 minutes. This fails on my machine.\n\n```python\nfrom shiftlog import format_duration\nassert format_duration(75) == \"2:15\"\n```"
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "api_fee_usd": 0,
+        "errors": 0,
+        "rejections": 0,
+        "dropped_expectations": 0
+      },
+      "elapsed_ms": 18,
+      "route": "literal",
+      "question": null,
+      "events": [
+        {
+          "stage": "parse",
+          "detail": "Bound 1 literal examples to the source."
+        },
+        {
+          "stage": "retrieve",
+          "detail": "Ranked 4 definitions and 4 nearby tests."
+        },
+        {
+          "stage": "validate",
+          "detail": "Found a single explicit assertion. No model call needed."
+        },
+        {
+          "stage": "review",
+          "detail": "Review the call before running it."
+        }
+      ],
+      "call": "shiftlog.format_duration(75)",
+      "evidence": "assert format_duration(75) == \"2:15\"",
+      "at": {
+        "name": "shiftlog.clock.format_duration",
+        "signature": "format_duration(minutes: int) -> str",
+        "path": "src/shiftlog/clock.py",
+        "line": 25,
+        "end": 30
+      },
+      "receipt": {
+        "schema": "still-broken.repository/1",
+        "spec": {
+          "module": "shiftlog",
+          "function": "format_duration",
+          "args": [
+            75
+          ],
+          "kwargs": {}
+        },
+        "expected": {
+          "status": "ok",
+          "value": "2:15"
+        },
+        "verdict": "missed",
+        "snapshots": [
+          {
+            "digest": "18fbe05ae77baa3d4e56fcca63187478982d24297f2adb24c25ca7687c0ddb7a",
+            "outcome": {
+              "status": "ok",
+              "value": "1:15"
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "fail",
+            "backend": "macos"
+          },
+          {
+            "digest": "cc940aa97fbdec49d92ac41a55dc96cffe618435eca801ba593aae4cef29619d",
+            "outcome": {
+              "status": "ok",
+              "value": "1:15"
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "fail",
+            "backend": "macos"
+          }
+        ],
+        "test_sha256": "1b3932d4483f7745d6a6bba69966e1067da98aada07d78011790fa406f9492bb",
+        "sha256": "405b4b96a6eefc0268b4393be2fd857a692f57dace045eb84d2618f5a8745e57"
+      },
+      "probes": 6,
+      "execution_ms": 189,
+      "test": {
+        "filename": "test_regression_1b3932d4483f.py",
+        "sha256": "1b3932d4483f7745d6a6bba69966e1067da98aada07d78011790fa406f9492bb",
+        "source": "\"\"\"Regression check 509d77fe1119522f. Run with the intended package installed.\"\"\"\n\nimport unittest\n\nfrom shiftlog import format_duration as subject\n\n\nclass RegressionTest(unittest.TestCase):\n    def test_reported_behavior(self):\n        actual = subject(75)\n        self.assertIs(type(actual), str)\n        self.assertEqual(actual, '2:15')\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+      },
+      "outputs": [
+        "'1:15'",
+        "'1:15'"
+      ],
+      "expected": "'2:15'"
+    },
+    {
+      "report": {
+        "name": "Missing input",
+        "title": "The time on my payslip looks wrong",
+        "body": "Could the exporter be losing a day? This only happened once. What else would help you debug it?"
+      },
+      "usage": {
+        "calls": 2,
+        "input_tokens": 1465,
+        "output_tokens": 57,
+        "model_ms": 1756,
+        "api_fee_usd": 0,
+        "errors": 0,
+        "rejections": 1,
+        "dropped_expectations": 0
+      },
+      "elapsed_ms": 1790,
+      "route": "model",
+      "question": "What is the smallest failing call, including its literal arguments?",
+      "events": [
+        {
+          "stage": "parse",
+          "detail": "Bound 0 literal examples to the source."
+        },
+        {
+          "stage": "retrieve",
+          "detail": "Ranked 2 definitions and 2 nearby tests."
+        },
+        {
+          "stage": "model",
+          "detail": "Local step 1 · 44 output tokens.",
+          "elapsed_ms": 1157
+        },
+        {
+          "stage": "rejected",
+          "detail": "Every input value must appear in the report. Ask for missing inputs."
+        },
+        {
+          "stage": "model",
+          "detail": "Local step 2 · 13 output tokens.",
+          "elapsed_ms": 599
+        },
+        {
+          "stage": "abstain",
+          "detail": "What is the smallest failing call, including its literal arguments?"
+        }
+      ]
+    }
+  ]
+}

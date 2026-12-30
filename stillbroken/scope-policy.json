@@ -1,0 +1,14 @@
+{
+  "needs_review": {
+    "heading": "Scope needs review",
+    "detail": "These measurements apply only to the selected checks. They may miss the behavior in the report.",
+    "action": "Confirm the failing operation and its expected result before giving release advice.",
+    "draft": "I need to confirm that these checks cover the reported behavior before suggesting an upgrade. Could you share the smallest failing example with the expected and actual results?"
+  },
+  "unlinked": {
+    "heading": "Measurements only",
+    "detail": "This file contains a test and its observations. The original report is unavailable for comparison.",
+    "action": "Compare the test with the original report before giving release advice.",
+    "draft": "I reran the selected checks. Could you share the original failing example so I can confirm that the test covers it?"
+  }
+}

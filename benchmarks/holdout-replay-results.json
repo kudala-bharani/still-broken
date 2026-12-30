@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "device_info": "Apple Foundation Models \u00b7 macOS 27.3 \u00b7 arm64 \u00b7 2026-12-28 UTC",
+  "python": "3.12.14",
+  "dataset_sha256": "3df2880033c6599da9f492253855c386edfa390c81972d897460081a543088a2",
+  "reference_sha256": "1eb0e9f4de1d70d727d254fba9136ed4c05030b1826ee80eb92b900ac68c51f7",
+  "release_rows": 50,
+  "controls": 78,
+  "symptoms": 70,
+  "splits": {
+    "eval": {
+      "supported": 10,
+      "evidence_matches": 10,
+      "end_to_end": {
+        "local": 6,
+        "rules": 6,
+        "device": 2
+      }
+    }
+  },
+  "policy_controls": [],
+  "cases": [
+    {
+      "id": "bare-name",
+      "split": "eval",
+      "probe_id": "click-optional-value",
+      "versions": {
+        "8.2.1": "pass",
+        "8.3.0": "fail",
+        "8.3.1": "fail",
+        "8.3.2": "pass",
+        "8.5.1": "pass"
+      },
+      "symptoms": 5,
+      "controls": 10,
+      "code": "verified",
+      "candidate": "8.3.2",
+      "evidence_matches": true,
+      "end_to_end": {
+        "local": false,
+        "rules": false,
+        "device": false
+      },
+      "errors": []
+    },
+    {
+      "id": "by-location",
+      "split": "eval",
+      "probe_id": "jsonpath-full-path",
+      "versions": {
+        "1.7.0": "pass",
+        "1.8.0": "fail",
+        "1.9.0": "pass",
+        "1.9.1": "pass",
+        "1.18.0": "pass"
+      },
+      "symptoms": 5,
+      "controls": 5,
+      "code": "verified",
+      "candidate": "1.9.1",
+      "evidence_matches": true,
+      "end_to_end": {
+        "local": true,
+        "rules": true,
+        "device": true
+      },
+      "errors": []
+    },
+    {
+      "id": "capture-failure",
+      "split": "eval",
+      "probe_id": "click-exit-stderr",
+      "versions": {
+        "8.1.8": "pass",
+        "8.2.0": "fail",
+        "8.2.1": "pass",
+        "8.3.2": "pass",
+        "8.5.1": "pass"
+      },
+      "symptoms": 5,
+      "controls": 5,
+      "code": "verified",
+      "candidate": "8.2.1",
+      "evidence_matches": true,
+      "end_to_end": {
+        "local": true,
+        "rules": true,
+        "device": true
+      },
+      "errors": []
+    },
+    {
+      "id": "empty-draw",
+      "split": "eval",
+      "probe_id": "pydash-sample-size",
+      "versions": {
+        "8.0.4": "fail",
+        "8.0.5": "fail",
+        "8.0.6": "fail",
+        "8.1.0": "fail"
+      },
+      "symptoms": 8,
+      "controls": 8,
+      "code": "reproduced",
+      "candidate": null,
+      "evidence_matches": true,
+      "end_to_end": {
+        "local": false,
+        "rules": false,
+        "device": false
+      },
+      "errors": []
+    },
+    {
+      "id": "endpoint-type",
+      "split": "eval",
+      "probe_id": "click-float-clamp",
+      "versions": {
+        "8.3.3": "fail",
+        "8.4.0": "fail",
+        "8.4.1": "fail",
+        "8.4.2": "fail",
+        "8.5.0": "fail",
+        "8.5.1": "fail"
+      },
+      "symptoms": 12,
+      "controls": 6,
+      "code": "reproduced",
+      "candidate": null,
+      "evidence_matches": true,
+      "end_to_end": {
+        "local": true,
+        "rules": true,
+        "device": false
+      },
+      "errors": []
+    },
+    {
+      "id": "left-edge",
+      "split": "eval",
+      "probe_id": "jsonpath-negative-index",
+      "versions": {
+        "1.7.0": "fail",
+        "1.8.0": "fail",
+        "1.9.0": "pass",
+        "1.9.1": "pass",
+        "1.18.0": "pass"
+      },
+      "symptoms": 5,
+      "controls": 15,
+      "code": "verified",
+      "candidate": "1.9.1",
+      "evidence_matches": true,
+      "end_to_end": {
+        "local": false,
+        "rules": false,
+        "device": false
+      },
+      "errors": []
+    },
+    {
+      "id": "nested-field",
+      "split": "eval",
+      "probe_id": "jsonpath-nonmapping",
+      "versions": {
+        "1.7.0": "fail",
+        "1.8.0": "fail",
+        "1.9.0": "pass",
+        "1.9.1": "pass",
+        "1.18.0": "pass"
+      },
+      "symptoms": 5,
+      "controls": 5,
+      "code": "verified",
+      "candidate": "1.9.1",
+      "evidence_matches": true,
+      "end_to_end": {
+        "local": false,
+        "rules": false,
+        "device": false
+      },
+      "errors": []
+    },
+    {
+      "id": "offset-search",
+      "split": "eval",
+      "probe_id": "pydash-range-index",
+      "versions": {
+        "8.0.4": "fail",
+        "8.0.5": "fail",
+        "8.0.6": "fail",
+        "8.1.0": "fail"
+      },
+      "symptoms": 8,
+      "controls": 8,
+      "code": "reproduced",
+      "candidate": null,
+      "evidence_matches": true,
+      "end_to_end": {
+        "local": true,
+        "rules": true,
+        "device": false
+      },
+      "errors": []
+    },
+    {
+      "id": "origin-in-converter",
+      "split": "eval",
+      "probe_id": "click-parameter-source",
+      "versions": {
+        "8.3.3": "pass",
+        "8.4.0": "fail",
+        "8.4.1": "pass",
+        "8.4.2": "pass",
+        "8.5.0": "pass",
+        "8.5.1": "pass"
+      },
+      "symptoms": 12,
+      "controls": 6,
+      "code": "verified",
+      "candidate": "8.4.1",
+      "evidence_matches": true,
+      "end_to_end": {
+        "local": true,
+        "rules": true,
+        "device": false
+      },
+      "errors": []
+    },
+    {
+      "id": "supplied-switch",
+      "split": "eval",
+      "probe_id": "click-typed-flag",
+      "versions": {
+        "8.1.8": "pass",
+        "8.2.0": "fail",
+        "8.2.1": "pass",
+        "8.3.2": "pass",
+        "8.5.1": "pass"
+      },
+      "symptoms": 5,
+      "controls": 10,
+      "code": "verified",
+      "candidate": "8.2.1",
+      "evidence_matches": true,
+      "end_to_end": {
+        "local": true,
+        "rules": true,
+        "device": false
+      },
+      "errors": []
+    }
+  ]
+}

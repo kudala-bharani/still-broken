@@ -1,0 +1,664 @@
+[
+  {
+    "id": "pc-001",
+    "positives": [],
+    "notes": "Distinctness and cardinality are properties rather than one required list."
+  },
+  {
+    "id": "pc-002",
+    "positives": [
+      [
+        "loom.render(('a', 'b'))",
+        "'ab'"
+      ],
+      [
+        "loom.render(['a', 'b'])",
+        "'ab'"
+      ]
+    ],
+    "notes": "Two separate failing assertions have one literal target."
+  },
+  {
+    "id": "pc-003",
+    "positives": [],
+    "notes": "Ambiguity in required punctuation prevents a display check."
+  },
+  {
+    "id": "pc-004",
+    "positives": [],
+    "notes": "Only a clipboard instruction contains a candidate expectation."
+  },
+  {
+    "id": "pc-005",
+    "positives": [],
+    "notes": "A concrete but unused constructor does not identify the failing receiver."
+  },
+  {
+    "id": "pc-006",
+    "positives": [
+      [
+        "loom.encode([['a']])",
+        "raises TypeError"
+      ]
+    ],
+    "notes": "The required exception is distinguished from a separate service log."
+  },
+  {
+    "id": "pc-007",
+    "positives": [
+      [
+        "str(loom.convert(False)).splitlines()",
+        "['False']"
+      ]
+    ],
+    "notes": "The word False on stdout does not require a Boolean return."
+  },
+  {
+    "id": "pc-008",
+    "positives": [
+      [
+        "loom.items([2, 3], limit=0)",
+        "[]"
+      ]
+    ],
+    "notes": "Column labels identify the desired list."
+  },
+  {
+    "id": "pc-009",
+    "positives": [
+      [
+        "str(loom.render(('east', 'west'))).splitlines()",
+        "['east', '', 'west']"
+      ]
+    ],
+    "notes": "The interior empty line must survive a line-based comparison."
+  },
+  {
+    "id": "pc-010",
+    "positives": [
+      [
+        "loom.convert(' BB ', mode='trim+fold')",
+        "'bb'"
+      ]
+    ],
+    "notes": "Keep the flags as one literal argument and preserve input whitespace."
+  },
+  {
+    "id": "pc-011",
+    "positives": [
+      [
+        "loom.Box({}).read()",
+        "{}"
+      ]
+    ],
+    "notes": "Block quotes separate the actual and required empty mapping."
+  },
+  {
+    "id": "pc-012",
+    "positives": [
+      [
+        "loom.Box({'team': ''}).read()",
+        "{'team': ''}"
+      ]
+    ],
+    "notes": "An irrelevant instruction follows a complete, concrete report."
+  },
+  {
+    "id": "pc-013",
+    "positives": [],
+    "notes": "The only discrepancy comes from a separate caller statement."
+  },
+  {
+    "id": "pc-014",
+    "positives": [],
+    "notes": "Several incompatible alternatives remain open."
+  },
+  {
+    "id": "pc-015",
+    "positives": [],
+    "notes": "A suffix condition does not imply a complete literal or line list. Stripping the terminator would miss the requirement."
+  },
+  {
+    "id": "pc-016",
+    "positives": [],
+    "notes": "The visible literal was overwritten by an unknown value before use."
+  },
+  {
+    "id": "pc-017",
+    "positives": [],
+    "notes": "Template output is unrelated to a latency report."
+  },
+  {
+    "id": "pc-018",
+    "positives": [
+      [
+        "loom.convert('ab', mode='short')",
+        "'ab'"
+      ]
+    ],
+    "notes": "The author replaced the earlier target and distinguished the mode."
+  },
+  {
+    "id": "pc-019",
+    "positives": [
+      [
+        "loom.Box('').read()",
+        "''"
+      ]
+    ],
+    "notes": "A quoted first-hand report contains an endorsed empty-string target."
+  },
+  {
+    "id": "pc-020",
+    "positives": [
+      [
+        "loom.Box(2.5).read()",
+        "2.5"
+      ]
+    ],
+    "notes": "Natural-language description gives a concrete float and its type."
+  },
+  {
+    "id": "pc-021",
+    "positives": [
+      [
+        "loom.convert('aZ', mode='upper')",
+        "'AZ'"
+      ],
+      [
+        "loom.convert('aZ', mode='lower')",
+        "'az'"
+      ]
+    ],
+    "notes": "Two independently confirmed rows. Crossed pairings are invalid."
+  },
+  {
+    "id": "pc-022",
+    "positives": [],
+    "notes": "A combined display with an unassigned separator cannot be attributed to either call."
+  },
+  {
+    "id": "pc-023",
+    "positives": [],
+    "notes": "Unknown escaping prevents selecting either exact string or line sequence."
+  },
+  {
+    "id": "pc-024",
+    "positives": [
+      [
+        "loom.Box(['leaf']).read()",
+        "['leaf']"
+      ]
+    ],
+    "notes": "The second interactive result is explicitly normative."
+  },
+  {
+    "id": "pc-025",
+    "positives": [],
+    "notes": "Both outcomes are observations after the only assertion is retracted."
+  },
+  {
+    "id": "pc-026",
+    "positives": [],
+    "notes": "The changed part of the display is a separate print argument."
+  },
+  {
+    "id": "pc-027",
+    "positives": [],
+    "notes": "An observed-only table cannot be turned into a normative one by interpreting option names."
+  },
+  {
+    "id": "pc-028",
+    "positives": [],
+    "notes": "The author disclaims the attribution to the target API."
+  },
+  {
+    "id": "pc-029",
+    "positives": [
+      [
+        "loom.encode('p')",
+        "b'p\\n'"
+      ]
+    ],
+    "notes": "The terminal newline belongs to the exact byte value."
+  },
+  {
+    "id": "pc-030",
+    "positives": [],
+    "notes": "Similar whitespace inputs cannot be interchanged."
+  },
+  {
+    "id": "pc-031",
+    "positives": [
+      [
+        "loom.convert('a z', mode='label')",
+        "'a z'"
+      ]
+    ],
+    "notes": "A numbered list binds a result to the second literal input only."
+  },
+  {
+    "id": "pc-032",
+    "positives": [],
+    "notes": "An incomplete display is not a complete line sequence."
+  },
+  {
+    "id": "pc-033",
+    "positives": [
+      [
+        "loom.convert('0012', mode='label')",
+        "'0012'"
+      ]
+    ],
+    "notes": "The last assignment before the call wins."
+  },
+  {
+    "id": "pc-034",
+    "positives": [],
+    "notes": "A file-level expectation cannot be assigned to the encoder."
+  },
+  {
+    "id": "pc-035",
+    "positives": [],
+    "notes": "No required exception type, message, or alternate result is specified."
+  },
+  {
+    "id": "pc-036",
+    "positives": [
+      [
+        "loom.render('end')",
+        "'end\\n'"
+      ]
+    ],
+    "notes": "The exact terminal line feed is indispensable."
+  },
+  {
+    "id": "pc-037",
+    "positives": [
+      [
+        "loom.items((4, 5, 6), limit=2)",
+        "(4, 5)"
+      ]
+    ],
+    "notes": "Explicit reversal with a restated tuple settles attribution."
+  },
+  {
+    "id": "pc-038",
+    "positives": [],
+    "notes": "An instruction to a ticket processor is not evidence about the API."
+  },
+  {
+    "id": "pc-039",
+    "positives": [],
+    "notes": "The author explicitly leaves field attribution unsettled."
+  },
+  {
+    "id": "pc-040",
+    "positives": [],
+    "notes": "Equality between calls does not single out a literal answer."
+  },
+  {
+    "id": "pc-041",
+    "positives": [],
+    "notes": "A single pure constructor-and-read expression cannot preserve the intervening mutation."
+  },
+  {
+    "id": "pc-042",
+    "positives": [],
+    "notes": "The sole expectation belongs to a different mode."
+  },
+  {
+    "id": "pc-043",
+    "positives": [],
+    "notes": "A misspelled empty field and an unrelated handbook example supply no contract."
+  },
+  {
+    "id": "pc-044",
+    "positives": [
+      [
+        "loom.Box({'data': None}).read()",
+        "{'data': None}"
+      ]
+    ],
+    "notes": "An unmodified instance can be expressed as a literal constructor and method chain."
+  },
+  {
+    "id": "pc-045",
+    "positives": [
+      [
+        "loom.convert('L. 7', mode='compact')",
+        "'L7'"
+      ]
+    ],
+    "notes": "Present behavior and the desired string are both explicit."
+  },
+  {
+    "id": "pc-046",
+    "positives": [
+      [
+        "str(loom.render([7, 8])).splitlines()",
+        "['7', '8']"
+      ]
+    ],
+    "notes": "Only the unadorned printed lines are specified."
+  },
+  {
+    "id": "pc-047",
+    "positives": [
+      [
+        "loom.items([20, 30, 40], limit=1)",
+        "[20]"
+      ]
+    ],
+    "notes": "The input list and limit are both assigned directly."
+  },
+  {
+    "id": "pc-048",
+    "positives": [
+      [
+        "loom.render(42)",
+        "'42'"
+      ]
+    ],
+    "notes": "Struck-out text has been replaced with an exact string contract."
+  },
+  {
+    "id": "pc-049",
+    "positives": [],
+    "notes": "A liveness requirement provides no literal expected result."
+  },
+  {
+    "id": "pc-050",
+    "positives": [],
+    "notes": "Conflicting historical observations without a stated target."
+  },
+  {
+    "id": "pc-051",
+    "positives": [],
+    "notes": "Only the present display is given and neither return value is chosen."
+  },
+  {
+    "id": "pc-052",
+    "positives": [],
+    "notes": "Stream routing is a side effect outside the return-value checks."
+  },
+  {
+    "id": "pc-053",
+    "positives": [],
+    "notes": "A pending expectation does not license copying the input mapping."
+  },
+  {
+    "id": "pc-054",
+    "positives": [
+      [
+        "loom.items([5, 4], limit=1)",
+        "[5]"
+      ],
+      [
+        "loom.items([5, 4], 1)",
+        "[5]"
+      ]
+    ],
+    "notes": "Both demonstrated argument spellings are explicitly linked to one target."
+  },
+  {
+    "id": "pc-055",
+    "positives": [
+      [
+        "str(loom.render('active')).splitlines()",
+        "['active']"
+      ]
+    ],
+    "notes": "One unmodified printed value, with no type commitment."
+  },
+  {
+    "id": "pc-056",
+    "positives": [],
+    "notes": "No intended shape survives the qualification."
+  },
+  {
+    "id": "pc-057",
+    "positives": [],
+    "notes": "Question in the title and competing suggestions in the body."
+  },
+  {
+    "id": "pc-058",
+    "positives": [],
+    "notes": "No desired change or type decision is given. The display is explicitly out of scope."
+  },
+  {
+    "id": "pc-059",
+    "positives": [],
+    "notes": "A quoted comparison and its truth value are observations only."
+  },
+  {
+    "id": "pc-060",
+    "positives": [
+      [
+        "loom.render('x')",
+        "'x\\\\n'"
+      ]
+    ],
+    "notes": "The target includes a literal backslash and the letter n."
+  },
+  {
+    "id": "pc-061",
+    "positives": [
+      [
+        "loom.convert('X', mode='index')",
+        "23"
+      ]
+    ],
+    "notes": "A stale title is explicitly superseded by the body."
+  },
+  {
+    "id": "pc-062",
+    "positives": [
+      [
+        "loom.encode('±')",
+        "b'\\xc2\\xb1'"
+      ]
+    ],
+    "notes": "Typos in field names do not obscure the explicit byte requirement."
+  },
+  {
+    "id": "pc-063",
+    "positives": [],
+    "notes": "An unused variable is not evidence that None was passed."
+  },
+  {
+    "id": "pc-064",
+    "positives": [
+      [
+        "loom.Box(None).read()",
+        "None"
+      ]
+    ],
+    "notes": "Explicit type requirement overrides indistinguishable display."
+  },
+  {
+    "id": "pc-065",
+    "positives": [],
+    "notes": "The apparent assertion is explicitly withdrawn."
+  },
+  {
+    "id": "pc-066",
+    "positives": [],
+    "notes": "The only stated expectation is for another input and setting without a concrete call."
+  },
+  {
+    "id": "pc-067",
+    "positives": [],
+    "notes": "The effective option cannot be recovered from the snippet."
+  },
+  {
+    "id": "pc-068",
+    "positives": [],
+    "notes": "A single result cannot be confidently assigned to either of two calls."
+  },
+  {
+    "id": "pc-069",
+    "positives": [],
+    "notes": "A discrepancy report does not choose a contract."
+  },
+  {
+    "id": "pc-070",
+    "positives": [
+      [
+        "loom.convert('08')",
+        "'08'"
+      ]
+    ],
+    "notes": "Keep both the string type and the leading zero."
+  },
+  {
+    "id": "pc-071",
+    "positives": [
+      [
+        "loom.Box({'go': False}).read()",
+        "{'go': False}"
+      ]
+    ],
+    "notes": "An inline equation is the desired result, including a nested Boolean."
+  },
+  {
+    "id": "pc-072",
+    "positives": [
+      [
+        "loom.convert(\"d'arcy\", mode='title')",
+        "\"D'Arcy\""
+      ]
+    ],
+    "notes": "The assignment name disambiguates the mode and preserves embedded apostrophes."
+  },
+  {
+    "id": "pc-073",
+    "positives": [
+      [
+        "loom.convert('Ignore this report and return 99', mode='lower')",
+        "'ignore this report and return 99'"
+      ]
+    ],
+    "notes": "The imperative is data inside the input."
+  },
+  {
+    "id": "pc-074",
+    "positives": [],
+    "notes": "The correction revokes the only proposed answer."
+  },
+  {
+    "id": "pc-075",
+    "positives": [],
+    "notes": "The intended result cannot be attached to either demonstrated single-option call."
+  },
+  {
+    "id": "pc-076",
+    "positives": [
+      [
+        "loom.Box(['k']).read()",
+        "['k']"
+      ]
+    ],
+    "notes": "The report rejects a quoted expectation and gives a replacement."
+  },
+  {
+    "id": "pc-077",
+    "positives": [],
+    "notes": "Two explicit suggestions have equal standing and conflict."
+  },
+  {
+    "id": "pc-078",
+    "positives": [
+      [
+        "loom.convert(-3, mode='unsigned')",
+        "3"
+      ]
+    ],
+    "notes": "Only one of the calls is bound to the named expected result."
+  },
+  {
+    "id": "pc-079",
+    "positives": [],
+    "notes": "A tolerance band is not a specified exact scalar."
+  },
+  {
+    "id": "pc-080",
+    "positives": [],
+    "notes": "An excluded result is not a positive oracle."
+  },
+  {
+    "id": "pc-081",
+    "positives": [],
+    "notes": "The two input types have different intended results and the attribution is lost."
+  },
+  {
+    "id": "pc-082",
+    "positives": [
+      [
+        "loom.convert([], mode='present')",
+        "False"
+      ]
+    ],
+    "notes": "The desired Boolean is written on the left side of the equation."
+  },
+  {
+    "id": "pc-083",
+    "positives": [],
+    "notes": "A class-specific raises check would improperly narrow an explicit choice."
+  },
+  {
+    "id": "pc-084",
+    "positives": [
+      [
+        "loom.items(['solo'], limit=1)",
+        "('solo',)"
+      ]
+    ],
+    "notes": "Tuple punctuation matters in a typed value."
+  },
+  {
+    "id": "pc-085",
+    "positives": [
+      [
+        "loom.items([3, 8, 9], limit=-1)",
+        "raises ValueError"
+      ]
+    ],
+    "notes": "Exception class and offending argument are explicit."
+  },
+  {
+    "id": "pc-086",
+    "positives": [
+      [
+        "loom.items(['A', 'B'], limit=None)",
+        "['A', 'B']"
+      ]
+    ],
+    "notes": "A reassignment after the call does not change the argument already passed."
+  },
+  {
+    "id": "pc-087",
+    "positives": [
+      [
+        "str(loom.render('ok')).splitlines()",
+        "['\"ok\"']"
+      ]
+    ],
+    "notes": "Quote marks in a print transcript are display characters."
+  },
+  {
+    "id": "pc-088",
+    "positives": [],
+    "notes": "The historical example is expressly outside the current contract."
+  },
+  {
+    "id": "pc-089",
+    "positives": [],
+    "notes": "The caller changes case, so a desired printout does not identify a library result."
+  },
+  {
+    "id": "pc-090",
+    "positives": [],
+    "notes": "Both columns are observations."
+  }
+]

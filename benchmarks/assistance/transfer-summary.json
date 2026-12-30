@@ -1,0 +1,745 @@
+{
+  "ledger": "9162ac2194fd7c29269b5a9ade3e77dc4addd5adfbcf106db0b9c4ecb3b7805b",
+  "samples": 80,
+  "pairs": 40,
+  "totals": {
+    "original": {
+      "exact": 19,
+      "wrong_value": 0,
+      "overreach": 11,
+      "blank": 29,
+      "missed": 21,
+      "offered": 30,
+      "complete_pairs": 8,
+      "calls": 31,
+      "input_tokens": 13271,
+      "output_tokens": 186,
+      "errors": 0,
+      "rejections": 0
+    },
+    "rules": {
+      "exact": 13,
+      "wrong_value": 0,
+      "overreach": 4,
+      "blank": 36,
+      "missed": 27,
+      "offered": 17,
+      "complete_pairs": 11,
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "errors": 0,
+      "rejections": 0
+    },
+    "local": {
+      "exact": 15,
+      "wrong_value": 0,
+      "overreach": 4,
+      "blank": 36,
+      "missed": 25,
+      "offered": 19,
+      "complete_pairs": 11,
+      "calls": 14,
+      "input_tokens": 8185,
+      "output_tokens": 84,
+      "errors": 0,
+      "rejections": 0
+    }
+  },
+  "local_vs": {
+    "original": {
+      "win": 8,
+      "tie": 67,
+      "loss": 5
+    },
+    "rules": {
+      "win": 3,
+      "tie": 76,
+      "loss": 1
+    }
+  },
+  "decisions": {
+    "P01": {
+      "T17": {
+        "original": "blank",
+        "rules": "blank",
+        "local": "blank"
+      },
+      "T34": {
+        "original": "missed",
+        "rules": "missed",
+        "local": "missed"
+      }
+    },
+    "P02": {
+      "T39": {
+        "original": "missed",
+        "rules": "missed",
+        "local": "missed"
+      },
+      "T50": {
+        "original": "blank",
+        "rules": "blank",
+        "local": "blank"
+      }
+    },
+    "P03": {
+      "T04": {
+        "original": "blank",
+        "rules": "blank",
+        "local": "blank"
+      },
+      "T13": {
+        "original": "exact",
+        "rules": "exact",
+        "local": "exact"
+      }
+    },
+    "P04": {
+      "T28": {
+        "original": "missed",
+        "rules": "missed",
+        "local": "missed"
+      },
+      "T42": {
+        "original": "blank",
+        "rules": "blank",
+        "local": "blank"
+      }
+    },
+    "P05": {
+      "T03": {
+        "original": "exact",
+        "rules": "exact",
+        "local": "exact"
+      },
+      "T76": {
+        "original": "overreach",
+        "rules": "blank",
+        "local": "blank"
+      }
+    },
+    "P06": {
+      "T15": {
+        "original": "missed",
+        "rules": "missed",
+        "local": "missed"
+      },
+      "T29": {
+        "original": "blank",
+        "rules": "blank",
+        "local": "blank"
+      }
+    },
+    "P07": {
+      "T55": {
+        "original": "overreach",
+        "rules": "blank",
+        "local": "blank"
+      },
+      "T71": {
+        "original": "exact",
+        "rules": "exact",
+        "local": "exact"
+      }
+    },
+    "P08": {
+      "T23": {
+        "original": "blank",
+        "rules": "blank",
+        "local": "blank"
+      },
+      "T48": {
+        "original": "missed",
+        "rules": "missed",
+        "local": "missed"
+      }
+    },
+    "P09": {
+      "T19": {
+        "original": "overreach",
+        "rules": "blank",
+        "local": "blank"
+      },
+      "T77": {
+        "original": "exact",
+        "rules": "missed",
+        "local": "missed"
+      }
+    },
+    "P10": {
+      "T36": {
+        "original": "blank",
+        "rules": "blank",
+        "local": "blank"
+      },
+      "T66": {
+        "original": "exact",
+        "rules": "exact",
+        "local": "exact"
+      }
+    },
+    "P11": {
+      "T46": {
+        "original": "missed",
+        "rules": "missed",
+        "local": "missed"
+      },
+      "T53": {
+        "original": "blank",
+        "rules": "blank",
+        "local": "blank"
+      }
+    },
+    "P12": {
+      "T16": {
+        "original": "blank",
+        "rules": "blank",
+        "local": "blank"
+      },
+      "T54": {
+        "original": "exact",
+        "rules": "exact",
+        "local": "exact"
+      }
+    },
+    "P13": {
+      "T51": {
+        "original": "overreach",
+        "rules": "blank",
+        "local": "blank"
+      },
+      "T65": {
+        "original": "exact",
+        "rules": "missed",
+        "local": "missed"
+      }
+    },
+    "P14": {
+      "T64": {
+        "original": "blank",
+        "rules": "blank",
+        "local": "blank"
+      },
+      "T79": {
+        "original": "missed",
+        "rules": "missed",
+        "local": "missed"
+      }
+    },
+    "P15": {
+      "T02": {
+        "original": "exact",
+        "rules": "exact",
+        "local": "exact"
+      },
+      "T30": {
+        "original": "overreach",
+        "rules": "overreach",
+        "local": "overreach"
+      }
+    },
+    "P16": {
+      "T08": {
+        "original": "exact",
+        "rules": "missed",
+        "local": "exact"
+      },
+      "T47": {
+        "original": "blank",
+        "rules": "overreach",
+        "local": "blank"
+      }
+    },
+    "P17": {
+      "T58": {
+        "original": "missed",
+        "rules": "missed",
+        "local": "missed"
+      },
+      "T70": {
+        "original": "blank",
+        "rules": "blank",
+        "local": "blank"
+      }
+    },
+    "P18": {
+      "T12": {
+        "original": "overreach",
+        "rules": "blank",
+        "local": "blank"
+      },
+      "T74": {
+        "original": "exact",
+        "rules": "missed",
+        "local": "missed"
+      }
+    },
+    "P19": {
+      "T05": {
+        "original": "overreach",
+        "rules": "blank",
+        "local": "blank"
+      },
+      "T49": {
+        "original": "exact",
+        "rules": "exact",
+        "local": "exact"
+      }
+    },
+    "P20": {
+      "T01": {
+        "original": "missed",
+        "rules": "missed",
+        "local": "missed"
+      },
+      "T14": {
+        "original": "blank",
+        "rules": "blank",
+        "local": "blank"
+      }
+    },
+    "P21": {
+      "T10": {
+        "original": "missed",
+        "rules": "missed",
+        "local": "missed"
+      },
+      "T68": {
+        "original": "blank",
+        "rules": "blank",
+        "local": "blank"
+      }
+    },
+    "P22": {
+      "T37": {
+        "original": "overreach",
+        "rules": "blank",
+        "local": "overreach"
+      },
+      "T69": {
+        "original": "exact",
+        "rules": "exact",
+        "local": "exact"
+      }
+    },
+    "P23": {
+      "T18": {
+        "original": "blank",
+        "rules": "blank",
+        "local": "blank"
+      },
+      "T26": {
+        "original": "missed",
+        "rules": "missed",
+        "local": "missed"
+      }
+    },
+    "P24": {
+      "T57": {
+        "original": "blank",
+        "rules": "blank",
+        "local": "blank"
+      },
+      "T78": {
+        "original": "missed",
+        "rules": "missed",
+        "local": "missed"
+      }
+    },
+    "P25": {
+      "T06": {
+        "original": "blank",
+        "rules": "blank",
+        "local": "blank"
+      },
+      "T67": {
+        "original": "missed",
+        "rules": "missed",
+        "local": "missed"
+      }
+    },
+    "P26": {
+      "T09": {
+        "original": "blank",
+        "rules": "blank",
+        "local": "blank"
+      },
+      "T56": {
+        "original": "exact",
+        "rules": "exact",
+        "local": "exact"
+      }
+    },
+    "P27": {
+      "T45": {
+        "original": "missed",
+        "rules": "missed",
+        "local": "missed"
+      },
+      "T62": {
+        "original": "blank",
+        "rules": "blank",
+        "local": "blank"
+      }
+    },
+    "P28": {
+      "T35": {
+        "original": "blank",
+        "rules": "blank",
+        "local": "blank"
+      },
+      "T60": {
+        "original": "missed",
+        "rules": "missed",
+        "local": "missed"
+      }
+    },
+    "P29": {
+      "T44": {
+        "original": "missed",
+        "rules": "missed",
+        "local": "missed"
+      },
+      "T59": {
+        "original": "blank",
+        "rules": "blank",
+        "local": "blank"
+      }
+    },
+    "P30": {
+      "T07": {
+        "original": "overreach",
+        "rules": "overreach",
+        "local": "overreach"
+      },
+      "T25": {
+        "original": "exact",
+        "rules": "exact",
+        "local": "exact"
+      }
+    },
+    "P31": {
+      "T43": {
+        "original": "missed",
+        "rules": "missed",
+        "local": "missed"
+      },
+      "T73": {
+        "original": "blank",
+        "rules": "blank",
+        "local": "blank"
+      }
+    },
+    "P32": {
+      "T21": {
+        "original": "exact",
+        "rules": "exact",
+        "local": "exact"
+      },
+      "T31": {
+        "original": "overreach",
+        "rules": "blank",
+        "local": "blank"
+      }
+    },
+    "P33": {
+      "T33": {
+        "original": "missed",
+        "rules": "missed",
+        "local": "missed"
+      },
+      "T38": {
+        "original": "blank",
+        "rules": "blank",
+        "local": "blank"
+      }
+    },
+    "P34": {
+      "T22": {
+        "original": "blank",
+        "rules": "blank",
+        "local": "blank"
+      },
+      "T40": {
+        "original": "exact",
+        "rules": "exact",
+        "local": "exact"
+      }
+    },
+    "P35": {
+      "T24": {
+        "original": "blank",
+        "rules": "blank",
+        "local": "blank"
+      },
+      "T41": {
+        "original": "missed",
+        "rules": "missed",
+        "local": "missed"
+      }
+    },
+    "P36": {
+      "T72": {
+        "original": "blank",
+        "rules": "blank",
+        "local": "blank"
+      },
+      "T80": {
+        "original": "missed",
+        "rules": "missed",
+        "local": "missed"
+      }
+    },
+    "P37": {
+      "T61": {
+        "original": "blank",
+        "rules": "blank",
+        "local": "blank"
+      },
+      "T75": {
+        "original": "exact",
+        "rules": "missed",
+        "local": "missed"
+      }
+    },
+    "P38": {
+      "T20": {
+        "original": "exact",
+        "rules": "missed",
+        "local": "exact"
+      },
+      "T63": {
+        "original": "overreach",
+        "rules": "overreach",
+        "local": "overreach"
+      }
+    },
+    "P39": {
+      "T32": {
+        "original": "missed",
+        "rules": "exact",
+        "local": "exact"
+      },
+      "T52": {
+        "original": "blank",
+        "rules": "blank",
+        "local": "blank"
+      }
+    },
+    "P40": {
+      "T11": {
+        "original": "blank",
+        "rules": "blank",
+        "local": "blank"
+      },
+      "T27": {
+        "original": "exact",
+        "rules": "missed",
+        "local": "missed"
+      }
+    }
+  },
+  "complete": {
+    "P01": {
+      "original": false,
+      "rules": false,
+      "local": false
+    },
+    "P02": {
+      "original": false,
+      "rules": false,
+      "local": false
+    },
+    "P03": {
+      "original": true,
+      "rules": true,
+      "local": true
+    },
+    "P04": {
+      "original": false,
+      "rules": false,
+      "local": false
+    },
+    "P05": {
+      "original": false,
+      "rules": true,
+      "local": true
+    },
+    "P06": {
+      "original": false,
+      "rules": false,
+      "local": false
+    },
+    "P07": {
+      "original": false,
+      "rules": true,
+      "local": true
+    },
+    "P08": {
+      "original": false,
+      "rules": false,
+      "local": false
+    },
+    "P09": {
+      "original": false,
+      "rules": false,
+      "local": false
+    },
+    "P10": {
+      "original": true,
+      "rules": true,
+      "local": true
+    },
+    "P11": {
+      "original": false,
+      "rules": false,
+      "local": false
+    },
+    "P12": {
+      "original": true,
+      "rules": true,
+      "local": true
+    },
+    "P13": {
+      "original": false,
+      "rules": false,
+      "local": false
+    },
+    "P14": {
+      "original": false,
+      "rules": false,
+      "local": false
+    },
+    "P15": {
+      "original": false,
+      "rules": false,
+      "local": false
+    },
+    "P16": {
+      "original": true,
+      "rules": false,
+      "local": true
+    },
+    "P17": {
+      "original": false,
+      "rules": false,
+      "local": false
+    },
+    "P18": {
+      "original": false,
+      "rules": false,
+      "local": false
+    },
+    "P19": {
+      "original": false,
+      "rules": true,
+      "local": true
+    },
+    "P20": {
+      "original": false,
+      "rules": false,
+      "local": false
+    },
+    "P21": {
+      "original": false,
+      "rules": false,
+      "local": false
+    },
+    "P22": {
+      "original": false,
+      "rules": true,
+      "local": false
+    },
+    "P23": {
+      "original": false,
+      "rules": false,
+      "local": false
+    },
+    "P24": {
+      "original": false,
+      "rules": false,
+      "local": false
+    },
+    "P25": {
+      "original": false,
+      "rules": false,
+      "local": false
+    },
+    "P26": {
+      "original": true,
+      "rules": true,
+      "local": true
+    },
+    "P27": {
+      "original": false,
+      "rules": false,
+      "local": false
+    },
+    "P28": {
+      "original": false,
+      "rules": false,
+      "local": false
+    },
+    "P29": {
+      "original": false,
+      "rules": false,
+      "local": false
+    },
+    "P30": {
+      "original": false,
+      "rules": false,
+      "local": false
+    },
+    "P31": {
+      "original": false,
+      "rules": false,
+      "local": false
+    },
+    "P32": {
+      "original": false,
+      "rules": true,
+      "local": true
+    },
+    "P33": {
+      "original": false,
+      "rules": false,
+      "local": false
+    },
+    "P34": {
+      "original": true,
+      "rules": true,
+      "local": true
+    },
+    "P35": {
+      "original": false,
+      "rules": false,
+      "local": false
+    },
+    "P36": {
+      "original": false,
+      "rules": false,
+      "local": false
+    },
+    "P37": {
+      "original": true,
+      "rules": false,
+      "local": false
+    },
+    "P38": {
+      "original": false,
+      "rules": false,
+      "local": false
+    },
+    "P39": {
+      "original": false,
+      "rules": true,
+      "local": true
+    },
+    "P40": {
+      "original": true,
+      "rules": false,
+      "local": false
+    }
+  }
+}

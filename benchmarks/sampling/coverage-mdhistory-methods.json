@@ -1,0 +1,102 @@
+{
+  "study": "Unfiltered Python-Markdown historical release comparison sample",
+  "protocol_sha256": "b6e0ff8eb6665ef48e67f231407f875dbdb8d6d3084fe2b4083ac9b050a9a1a9",
+  "cutoff": "2026-12-28T22:10:51Z",
+  "source": "GitHub connector search_issues",
+  "sort": "created",
+  "order": "desc",
+  "topn": 100,
+  "states": [
+    "open",
+    "closed"
+  ],
+  "sort_and_paging": "Inclusive cutoff. Descending creation timestamp, then higher issue number. Advance full pages at the inclusive oldest timestamp, deduplicate by repository and number and check strictly older after short pages if needed. Stop once the quota and all ties are covered or search is exhausted.",
+  "quota_per_repository": {
+    "Python-Markdown/markdown": 120
+  },
+  "annual_quota_click": null,
+  "redistribution": false,
+  "expected_total": 120,
+  "selected": 120,
+  "skipped": 1,
+  "ordinary": 119,
+  "shortfall": 0,
+  "inputs": "Original public issue title and body only. No linked context, comments, code execution, labels, keyword or topic filters. Null bodies become empty.",
+  "intake": "Match the canonical upstream issue URL, number, state and creation timestamp. Exclude pull requests and invalid text under the prior holdout text limits.",
+  "identity_exclusion": "All screened identities in benchmarks/coverage-routing-exclusions.json. Retained identities include withheld records. Unused, unreviewed search results remain eligible.",
+  "identity_exclusions_total": 3085,
+  "identity_exclusions_upstream": 360,
+  "normalization": "SHA-256 of UTF-8 title and body separately stripped with Python str.strip(), nonempty parts joined with two LF characters. Case and internal line endings preserved.",
+  "digest_exclusion": "Every normalized digest in benchmarks/coverage-routing-exclusions.json. Include additional prior hashes observed in this and earlier samples. Deduplicate retained text.",
+  "before_search_digests": 3378,
+  "additional_encountered_prior_digests": 0,
+  "prior_digests_total": 3378,
+  "sensitive_handling": "Conservative automated screening for security issues, exploits, exposed secrets and other sensitive subjects. Withheld reports have blank title and body and count against the quota and denominator. Screening is heuristic.",
+  "limitations": [
+    "Selection favors the most recent remaining reports after exclusion of three earlier Python-Markdown samples. Some reports may predate the historical release archive.",
+    "Do not extrapolate to the current incoming issue queue.",
+    "The creation cutoff does not freeze edits, deletions or indexing. The connector provides no independent completeness indicator or raw HTTP response size.",
+    "Prior identities remain excluded even when a prior digest is unavailable."
+  ],
+  "repositories": [
+    {
+      "repo": "Python-Markdown/markdown",
+      "exclusions": 360,
+      "target": 120,
+      "pages": [
+        {
+          "query": "repo:Python-Markdown/markdown is:issue created:<=2026-12-28T22:10:51Z",
+          "received": 100,
+          "unique_new_ids": 100,
+          "eligible_before_digest_check": 0,
+          "oldest": "2024-09-27T08:00:39Z"
+        },
+        {
+          "query": "repo:Python-Markdown/markdown is:issue created:<=2024-09-27T08:00:39Z",
+          "received": 100,
+          "unique_new_ids": 99,
+          "eligible_before_digest_check": 0,
+          "oldest": "2022-10-28T00:38:47Z"
+        },
+        {
+          "query": "repo:Python-Markdown/markdown is:issue created:<=2022-10-28T00:38:47Z",
+          "received": 100,
+          "unique_new_ids": 99,
+          "eligible_before_digest_check": 0,
+          "oldest": "2021-05-23T11:42:09Z"
+        },
+        {
+          "query": "repo:Python-Markdown/markdown is:issue created:<=2021-05-23T11:42:09Z",
+          "received": 100,
+          "unique_new_ids": 99,
+          "eligible_before_digest_check": 36,
+          "oldest": "2020-05-31T12:11:36Z"
+        },
+        {
+          "query": "repo:Python-Markdown/markdown is:issue created:<=2020-05-31T12:11:36Z",
+          "received": 100,
+          "unique_new_ids": 99,
+          "eligible_before_digest_check": 99,
+          "oldest": "2019-03-07T06:15:00Z"
+        }
+      ],
+      "received": 500,
+      "page_repeats": 4,
+      "unavailable_identity_or_pr": 0,
+      "unique_public_ids": 496,
+      "prior_ids": 360,
+      "invalid_intake": 1,
+      "eligible_before_digest_check": 135,
+      "previous_text": 0,
+      "duplicate_text": 0,
+      "below_quota_cutoff": 15,
+      "selected": 120,
+      "sensitive_skips": 1,
+      "ordinary": 119,
+      "shortfall": 0,
+      "newest_selected": "2020-10-07T06:47:09Z",
+      "oldest_selected": "2019-06-05T05:09:11Z",
+      "stop": "quota met with older results present"
+    }
+  ]
+}

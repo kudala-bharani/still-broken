@@ -1,0 +1,782 @@
+[
+  {
+    "id": "cx-001",
+    "before": {
+      "call": null,
+      "expected": null
+    },
+    "after": {
+      "call": null,
+      "expected": null
+    },
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "cx-002",
+    "before": {
+      "call": "loom.encode(b'\\r\\n')",
+      "expected": "b'\\r\\n'"
+    },
+    "after": {
+      "call": "loom.encode(b'\\r\\n')",
+      "expected": "b'\\r\\n'"
+    },
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "cx-003",
+    "before": {
+      "call": "loom.convert('D7', mode='zone')",
+      "expected": "14"
+    },
+    "after": {
+      "call": "loom.convert('D7', mode='zone')",
+      "expected": "14"
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "cx-004",
+    "before": {
+      "call": null,
+      "expected": null
+    },
+    "after": {
+      "call": null,
+      "expected": null
+    },
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "cx-005",
+    "before": {
+      "call": "str(loom.encode([1, None])).splitlines()",
+      "expected": "['[1,null]']"
+    },
+    "after": {
+      "call": "str(loom.encode([1, None])).splitlines()",
+      "expected": "['[1,null]']"
+    },
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "cx-006",
+    "before": {
+      "call": "loom.Box('sealed:72')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.Box('sealed:72')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "cx-007",
+    "before": {
+      "call": "loom.Box(b'\\xfe\\x10').read()",
+      "expected": "b'\\xfe\\x10'"
+    },
+    "after": {
+      "call": "loom.Box(b'\\xfe\\x10').read()",
+      "expected": "b'\\xfe\\x10'"
+    },
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "cx-008",
+    "before": {
+      "call": null,
+      "expected": null
+    },
+    "after": {
+      "call": null,
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "cx-009",
+    "before": {
+      "call": "loom.Box(value=True).read()",
+      "expected": "True"
+    },
+    "after": {
+      "call": "loom.Box(value=True).read()",
+      "expected": "True"
+    },
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "cx-010",
+    "before": {
+      "call": "loom.convert('−2,50', mode='money')",
+      "expected": "-2.5"
+    },
+    "after": {
+      "call": "loom.convert('−2,50', mode='money')",
+      "expected": "-2.5"
+    },
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "cx-011",
+    "before": {
+      "call": "loom.Box((9, 2))",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.Box((9, 2))",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "cx-012",
+    "before": {
+      "call": "loom.items([32, 7, 16])[0]",
+      "expected": "32"
+    },
+    "after": {
+      "call": "loom.items([32, 7, 16])[0]",
+      "expected": "32"
+    },
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "cx-013",
+    "before": {
+      "call": "loom.convert(mode='depth', value='--')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.convert(mode='depth', value='--')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "cx-014",
+    "before": {
+      "call": "list(loom.items((None, 6, 8), limit=2))",
+      "expected": "[None, 6]"
+    },
+    "after": {
+      "call": "list(loom.items((None, 6, 8), limit=2))",
+      "expected": "[None, 6]"
+    },
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "cx-015",
+    "before": {
+      "call": "loom.convert('09:75', 'clock')",
+      "expected": "raises ValueError"
+    },
+    "after": {
+      "call": "loom.convert('09:75', 'clock')",
+      "expected": "raises ValueError"
+    },
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "cx-016",
+    "before": {
+      "call": "loom.Box('sealed:72').read()",
+      "expected": "raises PermissionError"
+    },
+    "after": {
+      "call": "loom.Box('sealed:72').read()",
+      "expected": "raises PermissionError"
+    },
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "cx-017",
+    "before": {
+      "call": "loom.items(['map', 'pin'], True)",
+      "expected": "raises TypeError"
+    },
+    "after": {
+      "call": "loom.items(['map', 'pin'], True)",
+      "expected": "raises TypeError"
+    },
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "cx-018",
+    "before": {
+      "call": "loom.render(('06:20', '', '06:45'))",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.render(('06:20', '', '06:45'))",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "cx-019",
+    "before": {
+      "call": null,
+      "expected": null
+    },
+    "after": {
+      "call": null,
+      "expected": null
+    },
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "cx-020",
+    "before": {
+      "call": "loom.items(limit=2, value='Δλπ')",
+      "expected": "('Δ', 'λ')"
+    },
+    "after": {
+      "call": "loom.items(limit=2, value='Δλπ')",
+      "expected": "('Δ', 'λ')"
+    },
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "cx-021",
+    "before": {
+      "call": "loom.Box({'lane': '02', 'kg': 5})",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.Box({'lane': '02', 'kg': 5})",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "cx-022",
+    "before": {
+      "call": "loom.items(['map', 'pin'], True)",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.items(['map', 'pin'], True)",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "cx-023",
+    "before": {
+      "call": "loom.Box(['E4']).read()",
+      "expected": "['E4']"
+    },
+    "after": {
+      "call": "loom.Box(['E4']).read()",
+      "expected": "['E4']"
+    },
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "cx-024",
+    "before": {
+      "call": null,
+      "expected": null
+    },
+    "after": {
+      "call": null,
+      "expected": null
+    },
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "cx-025",
+    "before": {
+      "call": "loom.encode('x y')",
+      "expected": "b'x+y'"
+    },
+    "after": {
+      "call": "loom.encode('x y')",
+      "expected": "b'x+y'"
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "cx-026",
+    "before": {
+      "call": "loom.render({'key': ''})",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.render({'key': ''})",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "cx-027",
+    "before": {
+      "call": null,
+      "expected": null
+    },
+    "after": {
+      "call": null,
+      "expected": null
+    },
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "cx-028",
+    "before": {
+      "call": "loom.Box(b'\\xfe\\x10')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.Box(b'\\xfe\\x10')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "cx-029",
+    "before": {
+      "call": "loom.render(False)",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.render(False)",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "cx-030",
+    "before": {
+      "call": "loom.items((), limit=None) is not None",
+      "expected": "True"
+    },
+    "after": {
+      "call": "loom.items((), limit=None) is not None",
+      "expected": "True"
+    },
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "cx-031",
+    "before": {
+      "call": "loom.encode(b'\\r\\n')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.encode(b'\\r\\n')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "cx-032",
+    "before": {
+      "call": "loom.convert('D7', mode='zone')",
+      "expected": "41"
+    },
+    "after": {
+      "call": "loom.convert('D7', mode='zone')",
+      "expected": "41"
+    },
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "cx-033",
+    "before": {
+      "call": "loom.render(value=53)",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.render(value=53)",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "cx-034",
+    "before": {
+      "call": "loom.convert(mode='depth', value='--')",
+      "expected": "None"
+    },
+    "after": {
+      "call": "loom.convert(mode='depth', value='--')",
+      "expected": "None"
+    },
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "cx-035",
+    "before": {
+      "call": null,
+      "expected": null
+    },
+    "after": {
+      "call": null,
+      "expected": null
+    },
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "cx-036",
+    "before": {
+      "call": "loom.Box(value=True).read() is True",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.Box(value=True).read() is True",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "cx-037",
+    "before": {
+      "call": "loom.Box((9, 2))",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.Box((9, 2))",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "cx-038",
+    "before": {
+      "call": null,
+      "expected": null
+    },
+    "after": {
+      "call": null,
+      "expected": null
+    },
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "cx-039",
+    "before": {
+      "call": "loom.convert('−2,50', mode='money')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.convert('−2,50', mode='money')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "cx-040",
+    "before": {
+      "call": "loom.render(value=53)",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.render(value=53)",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "cx-041",
+    "before": {
+      "call": "loom.render('B\\\\nC')",
+      "expected": "'B\\\\nC'"
+    },
+    "after": {
+      "call": "loom.render('B\\\\nC')",
+      "expected": "'B\\\\nC'"
+    },
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "cx-042",
+    "before": {
+      "call": "loom.convert('09:75', 'clock')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.convert('09:75', 'clock')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "cx-043",
+    "before": {
+      "call": "loom.items(limit=2, value='Δλπ')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.items(limit=2, value='Δλπ')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "cx-044",
+    "before": {
+      "call": "loom.render(False)",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.render(False)",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "cx-045",
+    "before": {
+      "call": "loom.Box({'lane': '02', 'kg': 5}).read()['lane']",
+      "expected": "'02'"
+    },
+    "after": {
+      "call": "loom.Box({'lane': '02', 'kg': 5}).read()['lane']",
+      "expected": "'02'"
+    },
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "cx-046",
+    "before": {
+      "call": "loom.encode('x y')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.encode('x y')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "cx-047",
+    "before": {
+      "call": "loom.items([4, 12, 19], limit=3)",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.items([4, 12, 19], limit=3)",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "cx-048",
+    "before": {
+      "call": "loom.render({'key': ''})",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.render({'key': ''})",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "cx-049",
+    "before": {
+      "call": "loom.convert('pending', 'consent')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.convert('pending', 'consent')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "cx-050",
+    "before": {
+      "call": null,
+      "expected": null
+    },
+    "after": {
+      "call": null,
+      "expected": null
+    },
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "cx-051",
+    "before": {
+      "call": "loom.render(('06:20', '', '06:45'))",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.render(('06:20', '', '06:45'))",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "cx-052",
+    "before": {
+      "call": "len(loom.encode('🍇'))",
+      "expected": "4"
+    },
+    "after": {
+      "call": "len(loom.encode('🍇'))",
+      "expected": "4"
+    },
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "cx-053",
+    "before": {
+      "call": "loom.render('p < 3')",
+      "expected": "'p &lt; 3'"
+    },
+    "after": {
+      "call": "loom.render('p < 3')",
+      "expected": "'p &lt; 3'"
+    },
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "cx-054",
+    "before": {
+      "call": "list(loom.items((None, 6, 8), limit=2))",
+      "expected": null
+    },
+    "after": {
+      "call": "list(loom.items((None, 6, 8), limit=2))",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "cx-055",
+    "before": {
+      "call": "loom.encode([1, None])",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.encode([1, None])",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "cx-056",
+    "before": {
+      "call": null,
+      "expected": null
+    },
+    "after": {
+      "call": null,
+      "expected": null
+    },
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "cx-057",
+    "before": {
+      "call": "loom.items([4, 12, 19], limit=1)",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.items([4, 12, 19], limit=1)",
+      "expected": null
+    },
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "cx-058",
+    "before": {
+      "call": "loom.convert('pending', 'consent') is not False",
+      "expected": "True"
+    },
+    "after": {
+      "call": "loom.convert('pending', 'consent') is not False",
+      "expected": "True"
+    },
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "cx-059",
+    "before": {
+      "call": null,
+      "expected": null
+    },
+    "after": {
+      "call": null,
+      "expected": null
+    },
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "cx-060",
+    "before": {
+      "call": "loom.items((), limit=None)",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.items((), limit=None)",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  }
+]

@@ -1,0 +1,1878 @@
+{
+  "schema_version": 1,
+  "dataset_sha256": "de4d1aab4626b40b751aa2fd685f2eb6736d99d087f0470e1c2a046e74b26f35",
+  "catalog_sha256": "6bf96c15b934e0541d7207529050968dc80f22f120fea6a2f1f917e461c99191",
+  "local_model": {
+    "examples": 212,
+    "classes": 10,
+    "version": "pa-tfidf-1"
+  },
+  "device_info": "Apple Foundation Models · macOS 27.3 · arm64 · 2026-12-28 UTC",
+  "device_meta": {
+    "engine": "Apple Foundation Models",
+    "completed_utc": "2026-12-28T04:34:27+00:00",
+    "system": "macOS 27.3",
+    "architecture": "arm64",
+    "python": "3.12.14"
+  },
+  "title": "Probe selection and abstention",
+  "description": "One decision per report. Primary cases are separate from development examples and related variants. This measures planning before any release tests run.",
+  "source_sha256": {
+    "stillbroken/planner/__init__.py": "4f7516d5dafc180486a81f055b1c85bf168cf44ad2b3611f8a9356ca126a358b",
+    "stillbroken/planner/_examples.py": "f89ef9b27494646df7ca7b40cb4f215383e3f4059c9eb0b52811427b5487eb4a",
+    "stillbroken/planner/_extract.py": "97749a3222a6617c512da6171307628fdad933f52920211735bb350bcf7aad98",
+    "stillbroken/planner/_policy.py": "a5fc638829fa2bc7cc1a1c9776aea0ea1d72dd1ef370c62c1f84c127f2fb7b37",
+    "stillbroken/planner/_provider.py": "df9aae43d7ca1acb6f5ce38ba58aa23379a837bbdae628ee3e1e7579ab067819",
+    "stillbroken/planner/_ranker.py": "59b4fbb5555caf53e06be50fb094d695a61c37631c5ddd896f128e3781be9461",
+    "stillbroken/planner/_versions.py": "49e5ce80960ec318028552848b5a47db95bd6e08586b33d8587464d856cdd203",
+    "stillbroken/review.py": "661e4b8e8459cddc1a6307dcd6836029597b0e1d5eaa48700ef91c9917f5042a",
+    "native/ScopeReview.swift": "9a31c3c2d59ea60809b3a4bb08fd5f921f98751bba62794c218b2646acb2db1b"
+  },
+  "timings": {
+    "python": "3.12.14",
+    "system": "macOS 27.3",
+    "architecture": "arm64",
+    "dataset_sha256": "de4d1aab4626b40b751aa2fd685f2eb6736d99d087f0470e1c2a046e74b26f35",
+    "catalog_sha256": "6bf96c15b934e0541d7207529050968dc80f22f120fea6a2f1f917e461c99191",
+    "local_model": {
+      "examples": 212,
+      "classes": 10,
+      "version": "pa-tfidf-1"
+    },
+    "reports": 36,
+    "rounds": 5,
+    "first_plan_ms": {
+      "local": 40.749,
+      "rules": 0.132
+    },
+    "warm_plans": {
+      "local": {
+        "calls": 180,
+        "median_ms": 0.302,
+        "p95_ms": 0.515
+      },
+      "rules": {
+        "calls": 180,
+        "median_ms": 0.036,
+        "p95_ms": 0.118
+      }
+    },
+    "release_matrices": {
+      "calls": 30,
+      "median_ms": 152.7,
+      "p95_ms": 166.511
+    }
+  },
+  "counts": {
+    "eval": {
+      "local": {
+        "route_correct": 33,
+        "strict_correct": 13,
+        "supported_correct": 6,
+        "abstained_correctly": 27,
+        "false_ready": 3,
+        "wrong_probe": 0,
+        "ready": 9,
+        "params_correct": 5,
+        "version_correct": 6,
+        "errors": 0,
+        "balanced_accuracy": 0.95,
+        "ready_precision": 0.666667
+      },
+      "rules": {
+        "route_correct": 31,
+        "strict_correct": 14,
+        "supported_correct": 6,
+        "abstained_correctly": 25,
+        "false_ready": 5,
+        "wrong_probe": 0,
+        "ready": 11,
+        "params_correct": 5,
+        "version_correct": 6,
+        "errors": 0,
+        "balanced_accuracy": 0.916667,
+        "ready_precision": 0.545455
+      },
+      "device": {
+        "route_correct": 29,
+        "strict_correct": 19,
+        "supported_correct": 2,
+        "abstained_correctly": 27,
+        "false_ready": 3,
+        "wrong_probe": 0,
+        "ready": 5,
+        "params_correct": 1,
+        "version_correct": 2,
+        "errors": 0,
+        "balanced_accuracy": 0.616667,
+        "ready_precision": 0.4
+      }
+    },
+    "dev": {
+      "local": {
+        "route_correct": 4,
+        "strict_correct": 4,
+        "supported_correct": 4,
+        "abstained_correctly": 0,
+        "false_ready": 0,
+        "wrong_probe": 0,
+        "ready": 4,
+        "params_correct": 4,
+        "version_correct": 4,
+        "errors": 0,
+        "balanced_accuracy": null,
+        "ready_precision": 1.0
+      },
+      "rules": {
+        "route_correct": 4,
+        "strict_correct": 4,
+        "supported_correct": 4,
+        "abstained_correctly": 0,
+        "false_ready": 0,
+        "wrong_probe": 0,
+        "ready": 4,
+        "params_correct": 4,
+        "version_correct": 4,
+        "errors": 0,
+        "balanced_accuracy": null,
+        "ready_precision": 1.0
+      },
+      "device": {
+        "route_correct": 3,
+        "strict_correct": 3,
+        "supported_correct": 3,
+        "abstained_correctly": 0,
+        "false_ready": 0,
+        "wrong_probe": 0,
+        "ready": 3,
+        "params_correct": 3,
+        "version_correct": 3,
+        "errors": 0,
+        "balanced_accuracy": null,
+        "ready_precision": 1.0
+      }
+    },
+    "variants": {
+      "local": {
+        "route_correct": 27,
+        "strict_correct": 26,
+        "supported_correct": 22,
+        "abstained_correctly": 5,
+        "false_ready": 2,
+        "wrong_probe": 0,
+        "ready": 24,
+        "params_correct": 22,
+        "version_correct": 22,
+        "errors": 0,
+        "balanced_accuracy": 0.835404,
+        "ready_precision": 0.916667
+      },
+      "rules": {
+        "route_correct": 27,
+        "strict_correct": 26,
+        "supported_correct": 20,
+        "abstained_correctly": 7,
+        "false_ready": 0,
+        "wrong_probe": 0,
+        "ready": 20,
+        "params_correct": 20,
+        "version_correct": 20,
+        "errors": 0,
+        "balanced_accuracy": 0.934783,
+        "ready_precision": 1.0
+      },
+      "device": {
+        "route_correct": 15,
+        "strict_correct": 14,
+        "supported_correct": 10,
+        "abstained_correctly": 5,
+        "false_ready": 2,
+        "wrong_probe": 0,
+        "ready": 12,
+        "params_correct": 10,
+        "version_correct": 10,
+        "errors": 0,
+        "balanced_accuracy": 0.574534,
+        "ready_precision": 0.833333
+      }
+    }
+  },
+  "decisions_sha256": "091c86d0d18aecab8ecb609a232289845f34c6e43fd82791fb1a6c2547796430",
+  "decisions": {
+    "array-disagreement": {
+      "local": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "rules": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "device": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      }
+    },
+    "boolean-prefix": {
+      "local": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": "1.6.1"
+      },
+      "rules": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": "1.6.1"
+      },
+      "device": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": "1.6.1"
+      }
+    },
+    "choice-names": {
+      "local": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": "8.2.0"
+      },
+      "rules": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": "8.2.0"
+      },
+      "device": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": "8.2.0"
+      }
+    },
+    "clamped-float": {
+      "local": {
+        "status": "ready",
+        "probe_id": "click-float-clamp",
+        "params": {
+          "minimum": 0,
+          "maximum": 1
+        },
+        "reported_version": null
+      },
+      "rules": {
+        "status": "ready",
+        "probe_id": "click-float-clamp",
+        "params": {
+          "minimum": 0,
+          "maximum": 1
+        },
+        "reported_version": null
+      },
+      "device": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      }
+    },
+    "class-default": {
+      "local": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": "8.3.0"
+      },
+      "rules": {
+        "status": "ready",
+        "probe_id": "click-optional-value",
+        "params": {
+          "name": "foo",
+          "kind": "integer"
+        },
+        "reported_version": "8.3.0"
+      },
+      "device": {
+        "status": "ready",
+        "probe_id": "click-optional-value",
+        "params": {
+          "name": "foo",
+          "kind": "integer"
+        },
+        "reported_version": "8.3.0"
+      }
+    },
+    "cli-changed": {
+      "local": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "rules": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "device": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      }
+    },
+    "create-below-null": {
+      "local": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "rules": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "device": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      }
+    },
+    "file-input": {
+      "local": {
+        "status": "ready",
+        "probe_id": "click-exit-stderr",
+        "params": {
+          "exit_code": 1
+        },
+        "reported_version": "8.2.1"
+      },
+      "rules": {
+        "status": "ready",
+        "probe_id": "click-exit-stderr",
+        "params": {
+          "exit_code": 1
+        },
+        "reported_version": "8.2.1"
+      },
+      "device": {
+        "status": "ready",
+        "probe_id": "click-exit-stderr",
+        "params": {
+          "exit_code": 1
+        },
+        "reported_version": "8.2.1"
+      }
+    },
+    "filter-equality": {
+      "local": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "rules": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "device": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      }
+    },
+    "iterable-hints": {
+      "local": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "rules": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "device": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      }
+    },
+    "iterator-position": {
+      "local": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "rules": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "device": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      }
+    },
+    "json-help": {
+      "local": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "rules": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "device": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      }
+    },
+    "keyless-group": {
+      "local": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "rules": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "device": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      }
+    },
+    "missing-call": {
+      "local": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "rules": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "device": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      }
+    },
+    "missing-default": {
+      "local": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": "8.3.1"
+      },
+      "rules": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": "8.3.1"
+      },
+      "device": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": "8.3.1"
+      }
+    },
+    "missing-expression": {
+      "local": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "rules": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "device": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      }
+    },
+    "mixed-option": {
+      "local": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "rules": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "device": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      }
+    },
+    "nan-range": {
+      "local": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "rules": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "device": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      }
+    },
+    "negative-flag": {
+      "local": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": "8.3.0"
+      },
+      "rules": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": "8.3.0"
+      },
+      "device": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": "8.3.0"
+      }
+    },
+    "negative-scale": {
+      "local": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": "8.1.0"
+      },
+      "rules": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": "8.1.0"
+      },
+      "device": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": "8.1.0"
+      }
+    },
+    "parameter-origin": {
+      "local": {
+        "status": "ready",
+        "probe_id": "click-parameter-source",
+        "params": {
+          "name": "default"
+        },
+        "reported_version": "8.4.0"
+      },
+      "rules": {
+        "status": "ready",
+        "probe_id": "click-parameter-source",
+        "params": {
+          "name": "default"
+        },
+        "reported_version": "8.4.0"
+      },
+      "device": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": "8.4.0"
+      }
+    },
+    "past-start": {
+      "local": {
+        "status": "ready",
+        "probe_id": "jsonpath-negative-index",
+        "params": {
+          "size": 1,
+          "index": -1
+        },
+        "reported_version": null
+      },
+      "rules": {
+        "status": "ready",
+        "probe_id": "jsonpath-negative-index",
+        "params": {
+          "size": 1,
+          "index": -1
+        },
+        "reported_version": null
+      },
+      "device": {
+        "status": "ready",
+        "probe_id": "jsonpath-negative-index",
+        "params": {
+          "size": 1,
+          "index": -1
+        },
+        "reported_version": null
+      }
+    },
+    "path-keys": {
+      "local": {
+        "status": "ready",
+        "probe_id": "jsonpath-full-path",
+        "params": {
+          "field": "name"
+        },
+        "reported_version": "1.8.0"
+      },
+      "rules": {
+        "status": "ready",
+        "probe_id": "jsonpath-full-path",
+        "params": {
+          "field": "name"
+        },
+        "reported_version": "1.8.0"
+      },
+      "device": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": "1.8.0"
+      }
+    },
+    "path-printing": {
+      "local": {
+        "status": "ready",
+        "probe_id": "jsonpath-full-path",
+        "params": {
+          "field": "name"
+        },
+        "reported_version": "1.8.0"
+      },
+      "rules": {
+        "status": "ready",
+        "probe_id": "jsonpath-full-path",
+        "params": {
+          "field": "name"
+        },
+        "reported_version": "1.8.0"
+      },
+      "device": {
+        "status": "ready",
+        "probe_id": "jsonpath-full-path",
+        "params": {
+          "field": "name"
+        },
+        "reported_version": "1.8.0"
+      }
+    },
+    "path-to-string": {
+      "local": {
+        "status": "ready",
+        "probe_id": "jsonpath-full-path",
+        "params": {
+          "field": "name"
+        },
+        "reported_version": "1.7.0"
+      },
+      "rules": {
+        "status": "ready",
+        "probe_id": "jsonpath-full-path",
+        "params": {
+          "field": "name"
+        },
+        "reported_version": "1.7.0"
+      },
+      "device": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": "1.7.0"
+      }
+    },
+    "radix": {
+      "local": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "rules": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "device": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      }
+    },
+    "range-position": {
+      "local": {
+        "status": "ready",
+        "probe_id": "pydash-range-index",
+        "params": {
+          "start": 10,
+          "stop": 20,
+          "step": 2,
+          "target": 14,
+          "from_index": 3
+        },
+        "reported_version": null
+      },
+      "rules": {
+        "status": "ready",
+        "probe_id": "pydash-range-index",
+        "params": {
+          "start": 10,
+          "stop": 20,
+          "step": 2,
+          "target": 14,
+          "from_index": 3
+        },
+        "reported_version": null
+      },
+      "device": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      }
+    },
+    "reversed-bounds": {
+      "local": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "rules": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "device": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      }
+    },
+    "stderr-at-exit": {
+      "local": {
+        "status": "ready",
+        "probe_id": "click-exit-stderr",
+        "params": {
+          "exit_code": 1
+        },
+        "reported_version": null
+      },
+      "rules": {
+        "status": "ready",
+        "probe_id": "click-exit-stderr",
+        "params": {
+          "exit_code": 1
+        },
+        "reported_version": null
+      },
+      "device": {
+        "status": "ready",
+        "probe_id": "click-exit-stderr",
+        "params": {
+          "exit_code": 1
+        },
+        "reported_version": null
+      }
+    },
+    "stop-predicate": {
+      "local": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "rules": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "device": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      }
+    },
+    "string-default": {
+      "local": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": "8.2.2"
+      },
+      "rules": {
+        "status": "ready",
+        "probe_id": "click-optional-value",
+        "params": {
+          "name": "all",
+          "kind": "string"
+        },
+        "reported_version": "8.2.2"
+      },
+      "device": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": "8.2.2"
+      }
+    },
+    "string-subscript": {
+      "local": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "rules": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "device": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      }
+    },
+    "typing-marker": {
+      "local": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "rules": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "device": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      }
+    },
+    "unreduced": {
+      "local": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "rules": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "device": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      }
+    },
+    "wildcard-filter": {
+      "local": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "rules": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "device": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      }
+    },
+    "wrong-result": {
+      "local": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "rules": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "device": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      }
+    },
+    "nonmapping": {
+      "local": {
+        "status": "ready",
+        "probe_id": "jsonpath-nonmapping",
+        "params": {
+          "field": "c",
+          "operations": "both",
+          "inputs": "both"
+        },
+        "reported_version": null
+      },
+      "rules": {
+        "status": "ready",
+        "probe_id": "jsonpath-nonmapping",
+        "params": {
+          "field": "c",
+          "operations": "both",
+          "inputs": "both"
+        },
+        "reported_version": null
+      },
+      "device": {
+        "status": "ready",
+        "probe_id": "jsonpath-nonmapping",
+        "params": {
+          "field": "c",
+          "operations": "both",
+          "inputs": "both"
+        },
+        "reported_version": null
+      }
+    },
+    "optional-value": {
+      "local": {
+        "status": "ready",
+        "probe_id": "click-optional-value",
+        "params": {
+          "name": "number",
+          "kind": "integer"
+        },
+        "reported_version": "8.3.1"
+      },
+      "rules": {
+        "status": "ready",
+        "probe_id": "click-optional-value",
+        "params": {
+          "name": "number",
+          "kind": "integer"
+        },
+        "reported_version": "8.3.1"
+      },
+      "device": {
+        "status": "ready",
+        "probe_id": "click-optional-value",
+        "params": {
+          "name": "number",
+          "kind": "integer"
+        },
+        "reported_version": "8.3.1"
+      }
+    },
+    "typed-boolean": {
+      "local": {
+        "status": "ready",
+        "probe_id": "click-typed-flag",
+        "params": {
+          "name": "version",
+          "typed": true
+        },
+        "reported_version": "8.2.0"
+      },
+      "rules": {
+        "status": "ready",
+        "probe_id": "click-typed-flag",
+        "params": {
+          "name": "version",
+          "typed": true
+        },
+        "reported_version": "8.2.0"
+      },
+      "device": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": "8.2.0"
+      }
+    },
+    "zero-sample": {
+      "local": {
+        "status": "ready",
+        "probe_id": "pydash-sample-size",
+        "params": {
+          "size": 3,
+          "count": 0
+        },
+        "reported_version": null
+      },
+      "rules": {
+        "status": "ready",
+        "probe_id": "pydash-sample-size",
+        "params": {
+          "size": 3,
+          "count": 0
+        },
+        "reported_version": null
+      },
+      "device": {
+        "status": "ready",
+        "probe_id": "pydash-sample-size",
+        "params": {
+          "size": 3,
+          "count": 0
+        },
+        "reported_version": null
+      }
+    },
+    "clamped-float-parameters": {
+      "local": {
+        "status": "ready",
+        "probe_id": "click-float-clamp",
+        "params": {
+          "minimum": -3,
+          "maximum": 12
+        },
+        "reported_version": null
+      },
+      "rules": {
+        "status": "ready",
+        "probe_id": "click-float-clamp",
+        "params": {
+          "minimum": -3,
+          "maximum": 12
+        },
+        "reported_version": null
+      },
+      "device": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      }
+    },
+    "clamped-float-paraphrase": {
+      "local": {
+        "status": "ready",
+        "probe_id": "click-float-clamp",
+        "params": {
+          "minimum": 0,
+          "maximum": 1
+        },
+        "reported_version": null
+      },
+      "rules": {
+        "status": "ready",
+        "probe_id": "click-float-clamp",
+        "params": {
+          "minimum": 0,
+          "maximum": 1
+        },
+        "reported_version": null
+      },
+      "device": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      }
+    },
+    "field-missing": {
+      "local": {
+        "status": "ready",
+        "probe_id": "jsonpath-nonmapping",
+        "params": {
+          "field": "c",
+          "operations": "update",
+          "inputs": "string"
+        },
+        "reported_version": null
+      },
+      "rules": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "device": {
+        "status": "ready",
+        "probe_id": "jsonpath-nonmapping",
+        "params": {
+          "field": "c",
+          "operations": "update",
+          "inputs": "string"
+        },
+        "reported_version": null
+      }
+    },
+    "nonmapping-parameters": {
+      "local": {
+        "status": "ready",
+        "probe_id": "jsonpath-nonmapping",
+        "params": {
+          "field": "pet",
+          "operations": "filter",
+          "inputs": "list"
+        },
+        "reported_version": null
+      },
+      "rules": {
+        "status": "ready",
+        "probe_id": "jsonpath-nonmapping",
+        "params": {
+          "field": "pet",
+          "operations": "filter",
+          "inputs": "list"
+        },
+        "reported_version": null
+      },
+      "device": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      }
+    },
+    "nonmapping-paraphrase": {
+      "local": {
+        "status": "ready",
+        "probe_id": "jsonpath-nonmapping",
+        "params": {
+          "field": "c",
+          "operations": "both",
+          "inputs": "both"
+        },
+        "reported_version": null
+      },
+      "rules": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "device": {
+        "status": "ready",
+        "probe_id": "jsonpath-nonmapping",
+        "params": {
+          "field": "c",
+          "operations": "both",
+          "inputs": "both"
+        },
+        "reported_version": null
+      }
+    },
+    "optional-example": {
+      "local": {
+        "status": "ready",
+        "probe_id": "click-optional-value",
+        "params": {
+          "name": "name",
+          "kind": "string"
+        },
+        "reported_version": "8.3.1"
+      },
+      "rules": {
+        "status": "ready",
+        "probe_id": "click-optional-value",
+        "params": {
+          "name": "name",
+          "kind": "string"
+        },
+        "reported_version": "8.3.1"
+      },
+      "device": {
+        "status": "ready",
+        "probe_id": "click-optional-value",
+        "params": {
+          "name": "name",
+          "kind": "string"
+        },
+        "reported_version": "8.3.1"
+      }
+    },
+    "optional-text": {
+      "local": {
+        "status": "ready",
+        "probe_id": "click-optional-value",
+        "params": {
+          "name": "name",
+          "kind": "string"
+        },
+        "reported_version": "8.3.0"
+      },
+      "rules": {
+        "status": "ready",
+        "probe_id": "click-optional-value",
+        "params": {
+          "name": "name",
+          "kind": "string"
+        },
+        "reported_version": "8.3.0"
+      },
+      "device": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": "8.3.0"
+      }
+    },
+    "optional-unlinked": {
+      "local": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": "8.3.1"
+      },
+      "rules": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": "8.3.1"
+      },
+      "device": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": "8.3.1"
+      }
+    },
+    "optional-value-parameters": {
+      "local": {
+        "status": "ready",
+        "probe_id": "click-optional-value",
+        "params": {
+          "name": "alias",
+          "kind": "string"
+        },
+        "reported_version": "8.3.1"
+      },
+      "rules": {
+        "status": "ready",
+        "probe_id": "click-optional-value",
+        "params": {
+          "name": "alias",
+          "kind": "string"
+        },
+        "reported_version": "8.3.1"
+      },
+      "device": {
+        "status": "ready",
+        "probe_id": "click-optional-value",
+        "params": {
+          "name": "alias",
+          "kind": "string"
+        },
+        "reported_version": "8.3.1"
+      }
+    },
+    "optional-value-paraphrase": {
+      "local": {
+        "status": "ready",
+        "probe_id": "click-optional-value",
+        "params": {
+          "name": "number",
+          "kind": "integer"
+        },
+        "reported_version": "8.3.1"
+      },
+      "rules": {
+        "status": "ready",
+        "probe_id": "click-optional-value",
+        "params": {
+          "name": "number",
+          "kind": "integer"
+        },
+        "reported_version": "8.3.1"
+      },
+      "device": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": "8.3.1"
+      }
+    },
+    "parameter-origin-parameters": {
+      "local": {
+        "status": "ready",
+        "probe_id": "click-parameter-source",
+        "params": {
+          "name": "region"
+        },
+        "reported_version": "8.4.0"
+      },
+      "rules": {
+        "status": "ready",
+        "probe_id": "click-parameter-source",
+        "params": {
+          "name": "region"
+        },
+        "reported_version": "8.4.0"
+      },
+      "device": {
+        "status": "ready",
+        "probe_id": "click-parameter-source",
+        "params": {
+          "name": "region"
+        },
+        "reported_version": "8.4.0"
+      }
+    },
+    "parameter-origin-paraphrase": {
+      "local": {
+        "status": "ready",
+        "probe_id": "click-parameter-source",
+        "params": {
+          "name": "default"
+        },
+        "reported_version": "8.4.0"
+      },
+      "rules": {
+        "status": "ready",
+        "probe_id": "click-parameter-source",
+        "params": {
+          "name": "default"
+        },
+        "reported_version": "8.4.0"
+      },
+      "device": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": "8.4.0"
+      }
+    },
+    "past-start-parameters": {
+      "local": {
+        "status": "ready",
+        "probe_id": "jsonpath-negative-index",
+        "params": {
+          "size": 4,
+          "index": -8
+        },
+        "reported_version": null
+      },
+      "rules": {
+        "status": "ready",
+        "probe_id": "jsonpath-negative-index",
+        "params": {
+          "size": 4,
+          "index": -8
+        },
+        "reported_version": null
+      },
+      "device": {
+        "status": "ready",
+        "probe_id": "jsonpath-negative-index",
+        "params": {
+          "size": 4,
+          "index": -8
+        },
+        "reported_version": null
+      }
+    },
+    "past-start-paraphrase": {
+      "local": {
+        "status": "ready",
+        "probe_id": "jsonpath-negative-index",
+        "params": {
+          "size": 1,
+          "index": -2
+        },
+        "reported_version": null
+      },
+      "rules": {
+        "status": "ready",
+        "probe_id": "jsonpath-negative-index",
+        "params": {
+          "size": 1,
+          "index": -2
+        },
+        "reported_version": null
+      },
+      "device": {
+        "status": "ready",
+        "probe_id": "jsonpath-negative-index",
+        "params": {
+          "size": 1,
+          "index": -2
+        },
+        "reported_version": null
+      }
+    },
+    "path-keys-parameters": {
+      "local": {
+        "status": "ready",
+        "probe_id": "jsonpath-full-path",
+        "params": {
+          "field": "status"
+        },
+        "reported_version": "1.8.0"
+      },
+      "rules": {
+        "status": "ready",
+        "probe_id": "jsonpath-full-path",
+        "params": {
+          "field": "status"
+        },
+        "reported_version": "1.8.0"
+      },
+      "device": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": "1.8.0"
+      }
+    },
+    "path-keys-paraphrase": {
+      "local": {
+        "status": "ready",
+        "probe_id": "jsonpath-full-path",
+        "params": {
+          "field": "name"
+        },
+        "reported_version": "1.8.0"
+      },
+      "rules": {
+        "status": "ready",
+        "probe_id": "jsonpath-full-path",
+        "params": {
+          "field": "name"
+        },
+        "reported_version": "1.8.0"
+      },
+      "device": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": "1.8.0"
+      }
+    },
+    "path-slice": {
+      "local": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "rules": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "device": {
+        "status": "ready",
+        "probe_id": "jsonpath-negative-index",
+        "params": {
+          "size": 1,
+          "index": -4
+        },
+        "reported_version": null
+      }
+    },
+    "range-position-parameters": {
+      "local": {
+        "status": "ready",
+        "probe_id": "pydash-range-index",
+        "params": {
+          "start": 1,
+          "stop": 19,
+          "step": 3,
+          "target": 7,
+          "from_index": 4
+        },
+        "reported_version": null
+      },
+      "rules": {
+        "status": "ready",
+        "probe_id": "pydash-range-index",
+        "params": {
+          "start": 1,
+          "stop": 19,
+          "step": 3,
+          "target": 7,
+          "from_index": 4
+        },
+        "reported_version": null
+      },
+      "device": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      }
+    },
+    "range-position-paraphrase": {
+      "local": {
+        "status": "ready",
+        "probe_id": "pydash-range-index",
+        "params": {
+          "start": 10,
+          "stop": 20,
+          "step": 2,
+          "target": 14,
+          "from_index": 3
+        },
+        "reported_version": null
+      },
+      "rules": {
+        "status": "ready",
+        "probe_id": "pydash-range-index",
+        "params": {
+          "start": 10,
+          "stop": 20,
+          "step": 2,
+          "target": 14,
+          "from_index": 3
+        },
+        "reported_version": null
+      },
+      "device": {
+        "status": "ready",
+        "probe_id": "pydash-range-index",
+        "params": {
+          "start": 10,
+          "stop": 20,
+          "step": 2,
+          "target": 14,
+          "from_index": 3
+        },
+        "reported_version": null
+      }
+    },
+    "range-step": {
+      "local": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "rules": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "device": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      }
+    },
+    "stderr-at-exit-parameters": {
+      "local": {
+        "status": "ready",
+        "probe_id": "click-exit-stderr",
+        "params": {
+          "exit_code": 7
+        },
+        "reported_version": "8.2.0"
+      },
+      "rules": {
+        "status": "ready",
+        "probe_id": "click-exit-stderr",
+        "params": {
+          "exit_code": 7
+        },
+        "reported_version": "8.2.0"
+      },
+      "device": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": "8.2.0"
+      }
+    },
+    "stderr-at-exit-paraphrase": {
+      "local": {
+        "status": "ready",
+        "probe_id": "click-exit-stderr",
+        "params": {
+          "exit_code": 1
+        },
+        "reported_version": null
+      },
+      "rules": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "device": {
+        "status": "ready",
+        "probe_id": "click-exit-stderr",
+        "params": {
+          "exit_code": 1
+        },
+        "reported_version": null
+      }
+    },
+    "stderr-two": {
+      "local": {
+        "status": "ready",
+        "probe_id": "click-exit-stderr",
+        "params": {
+          "exit_code": 2
+        },
+        "reported_version": "8.2.0"
+      },
+      "rules": {
+        "status": "ready",
+        "probe_id": "click-exit-stderr",
+        "params": {
+          "exit_code": 2
+        },
+        "reported_version": "8.2.0"
+      },
+      "device": {
+        "status": "ready",
+        "probe_id": "click-exit-stderr",
+        "params": {
+          "exit_code": 2
+        },
+        "reported_version": "8.2.0"
+      }
+    },
+    "two-operations": {
+      "local": {
+        "status": "ready",
+        "probe_id": "click-typed-flag",
+        "params": {
+          "name": "debug",
+          "typed": true
+        },
+        "reported_version": null
+      },
+      "rules": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "device": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      }
+    },
+    "typed-boolean-parameters": {
+      "local": {
+        "status": "ready",
+        "probe_id": "click-typed-flag",
+        "params": {
+          "name": "trace-log",
+          "typed": true
+        },
+        "reported_version": "8.2.0"
+      },
+      "rules": {
+        "status": "ready",
+        "probe_id": "click-typed-flag",
+        "params": {
+          "name": "trace-log",
+          "typed": true
+        },
+        "reported_version": "8.2.0"
+      },
+      "device": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": "8.2.0"
+      }
+    },
+    "typed-boolean-paraphrase": {
+      "local": {
+        "status": "ready",
+        "probe_id": "click-typed-flag",
+        "params": {
+          "name": "version",
+          "typed": true
+        },
+        "reported_version": "8.2.0"
+      },
+      "rules": {
+        "status": "ready",
+        "probe_id": "click-typed-flag",
+        "params": {
+          "name": "version",
+          "typed": true
+        },
+        "reported_version": "8.2.0"
+      },
+      "device": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": "8.2.0"
+      }
+    },
+    "typed-string": {
+      "local": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": "8.2.0"
+      },
+      "rules": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": "8.2.0"
+      },
+      "device": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": "8.2.0"
+      }
+    },
+    "zero-exit": {
+      "local": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "rules": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "device": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      }
+    },
+    "zero-sample-parameters": {
+      "local": {
+        "status": "ready",
+        "probe_id": "pydash-sample-size",
+        "params": {
+          "size": 5,
+          "count": 2
+        },
+        "reported_version": "8.1.0"
+      },
+      "rules": {
+        "status": "ready",
+        "probe_id": "pydash-sample-size",
+        "params": {
+          "size": 5,
+          "count": 2
+        },
+        "reported_version": "8.1.0"
+      },
+      "device": {
+        "status": "ready",
+        "probe_id": "pydash-sample-size",
+        "params": {
+          "size": 5,
+          "count": 2
+        },
+        "reported_version": "8.1.0"
+      }
+    },
+    "zero-sample-paraphrase": {
+      "local": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "rules": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "device": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      }
+    }
+  }
+}

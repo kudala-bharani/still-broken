@@ -1,0 +1,85 @@
+{
+  "ledger": "fb8cf4ed1fc2d13da000d4640f1ced0c85f2c2f91bc83401b25ebaa9a4b22c99",
+  "sets": {
+    "synthetic": {
+      "n": 60,
+      "positive": 30,
+      "abstain": 30,
+      "rules": {
+        "exact": 14,
+        "wrong_value": 1,
+        "overreach": 12,
+        "blank": 18,
+        "missed": 15,
+        "unresolved": 0,
+        "offered": 27,
+        "wrong": 13,
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "errors": 0,
+        "rejections": 0
+      },
+      "local": {
+        "exact": 21,
+        "wrong_value": 2,
+        "overreach": 13,
+        "blank": 17,
+        "missed": 7,
+        "unresolved": 0,
+        "offered": 36,
+        "wrong": 15,
+        "calls": 38,
+        "input_tokens": 16319,
+        "output_tokens": 228,
+        "errors": 0,
+        "rejections": 0
+      },
+      "paired": {
+        "win": 9,
+        "tie": 48,
+        "loss": 3
+      }
+    },
+    "reports": {
+      "n": 14,
+      "positive": 13,
+      "abstain": 1,
+      "rules": {
+        "exact": 3,
+        "wrong_value": 1,
+        "overreach": 0,
+        "blank": 1,
+        "missed": 9,
+        "unresolved": 0,
+        "offered": 4,
+        "wrong": 1,
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "errors": 0,
+        "rejections": 0
+      },
+      "local": {
+        "exact": 3,
+        "wrong_value": 1,
+        "overreach": 0,
+        "blank": 1,
+        "missed": 9,
+        "unresolved": 0,
+        "offered": 4,
+        "wrong": 1,
+        "calls": 4,
+        "input_tokens": 4005,
+        "output_tokens": 24,
+        "errors": 0,
+        "rejections": 0
+      },
+      "paired": {
+        "win": 0,
+        "tie": 14,
+        "loss": 0
+      }
+    }
+  }
+}

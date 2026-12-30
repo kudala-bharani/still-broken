@@ -1,0 +1,92 @@
+[
+  {
+    "case": "J01",
+    "repo": "dpath-maintainers/dpath-python",
+    "number": 67,
+    "base": "fcd901504ed373b4f12b84e9f12625f3877d6cb3",
+    "merge": "1491b73e6fe4bf8bf2b0232c81740340eb6a7f87",
+    "phase": "development",
+    "call": "dpath.util.search({'a': [{'b': [{'c': 1}, {'c': 2}, {'c': 3}]}]}, 'a/*/b/*/c')",
+    "scope": "value",
+    "expected": "{'a': [{'b': [{'c': 1}, {'c': 2}, {'c': 3}]}]}",
+    "before": "raises PathNotFound",
+    "test": {
+      "filename": "test_regression_3255e59d2a45.py",
+      "source": "\"\"\"Regression check 825f2adc1de7ab22. Run with the intended package installed.\"\"\"\n\nimport unittest\n\nfrom dpath.util import search as subject\n\n\nclass RegressionTest(unittest.TestCase):\n    def test_reported_behavior(self):\n        actual = subject({'a': [{'b': [{'c': 1}, {'c': 2}, {'c': 3}]}]}, 'a/*/b/*/c')\n        def assert_same(got, wanted):\n            self.assertIs(type(got), type(wanted))\n            if type(wanted) is dict:\n                assert_same(list(got.items()), list(wanted.items()))\n            elif type(wanted) in (tuple, list):\n                self.assertEqual(len(got), len(wanted))\n                for left, right in zip(got, wanted):\n                    assert_same(left, right)\n            elif type(wanted) is float:\n                self.assertEqual(got.hex(), wanted.hex())\n            else:\n                self.assertEqual(got, wanted)\n\n        assert_same(actual, {'a': [{'b': [{'c': 1}, {'c': 2}, {'c': 3}]}]})\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n",
+      "sha256": "3255e59d2a45a394f3b8b8a95160f1a618100b6b3334882292ce7b66a6812225"
+    },
+    "receipt": "{\"schema\":\"still-broken.repository/1\",\"spec\":{\"module\":\"dpath.util\",\"function\":\"search\",\"args\":[{\"a\":[{\"b\":[{\"c\":1},{\"c\":2},{\"c\":3}]}]},\"a/*/b/*/c\"],\"kwargs\":{}},\"expected\":{\"status\":\"ok\",\"value\":{\"a\":[{\"b\":[{\"c\":1},{\"c\":2},{\"c\":3}]}]}},\"verdict\":\"changed_to_expected\",\"snapshots\":[{\"digest\":\"c137bf3a4ca3b0009447d1df533d6969f5a8c4189ebc947dafcb626d0d972dc3\",\"outcome\":{\"status\":\"exception\",\"exception\":\"PathNotFound\"},\"stable\":true,\"runs\":2,\"test\":\"fail\",\"backend\":\"macos\"},{\"digest\":\"ad6448abb2c04325268c9c602982e103c420d6761fadb1b2cbc8339bbd2dd7a6\",\"outcome\":{\"status\":\"ok\",\"value\":{\"a\":[{\"b\":[{\"c\":1},{\"c\":2},{\"c\":3}]}]}},\"stable\":true,\"runs\":2,\"test\":\"pass\",\"backend\":\"macos\"}],\"test_sha256\":\"3255e59d2a45a394f3b8b8a95160f1a618100b6b3334882292ce7b66a6812225\",\"sha256\":\"92492b56deb02625d907dd811c42fd9a08dc80f5201c18149ce473758738d0a7\"}"
+  },
+  {
+    "case": "J04",
+    "repo": "wolph/python-utils",
+    "number": 92,
+    "base": "9138e3cf11ff2416763e56e2ebed06f4bfa84571",
+    "merge": "37135dd2892173d7daffd206e6fad0c679135bee",
+    "phase": "development",
+    "call": "str(python_utils.formatters.camel_to_underscore('ΟΣ'))",
+    "scope": "property",
+    "expected": "'ος'",
+    "before": "'οσ'",
+    "test": {
+      "filename": "test_regression_36175ba61ee5.py",
+      "source": "\"\"\"Regression check 3b103f51b8bfb56f. Run with the intended package installed.\"\"\"\n\nimport unittest\n\nfrom python_utils.formatters import camel_to_underscore as subject\n\n\nclass RegressionTest(unittest.TestCase):\n    def test_reported_behavior(self):\n        actual = str(subject('ΟΣ'))\n        self.assertIs(type(actual), str)\n        self.assertEqual(actual, 'ος')\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n",
+      "sha256": "36175ba61ee533008cd60943c18b04dc36467ef70404144ebd5f3c137ca27435"
+    },
+    "receipt": "{\"schema\":\"still-broken.repository/1\",\"spec\":{\"module\":\"python_utils.formatters\",\"function\":\"camel_to_underscore\",\"args\":[\"ΟΣ\"],\"kwargs\":{},\"observe\":\"str\"},\"expected\":{\"status\":\"ok\",\"value\":\"ος\"},\"verdict\":\"changed_to_expected\",\"snapshots\":[{\"digest\":\"be7337da2875aefd9ead4c17637fa7ff2f541c5c13365a6eefa2409d08a41260\",\"outcome\":{\"status\":\"ok\",\"value\":\"οσ\"},\"stable\":true,\"runs\":2,\"test\":\"fail\",\"backend\":\"macos\"},{\"digest\":\"4aff7f3936e64ad665a9bc9b33f2ef868e833623ccaa314ff1407b328fbd02ed\",\"outcome\":{\"status\":\"ok\",\"value\":\"ος\"},\"stable\":true,\"runs\":2,\"test\":\"pass\",\"backend\":\"macos\"}],\"test_sha256\":\"36175ba61ee533008cd60943c18b04dc36467ef70404144ebd5f3c137ca27435\",\"sha256\":\"f448293a11d31fe2868c9a762f843bf8f15cf44927bb821cab5defc45753dfc1\"}"
+  },
+  {
+    "case": "J06",
+    "repo": "tobymao/sqlglot",
+    "number": 8953,
+    "base": "774063800ff49f08a2f3ce459427e717878a66b6",
+    "merge": "0c1b5ee65056ffd90b68705f469b8d36fc459b13",
+    "phase": "development",
+    "call": "str(sqlglot.transpile('SELECT a % b FROM t', read='sqlite', write='duckdb')[0])",
+    "scope": "property",
+    "expected": "'SELECT a % NULLIF(b, 0) FROM t'",
+    "before": "'SELECT a % b FROM t'",
+    "test": {
+      "filename": "test_regression_a09c22b05c93.py",
+      "source": "\"\"\"Regression check de4b43fd8802dbc7. Run with the intended package installed.\"\"\"\n\nimport inspect\nimport unittest\n\nfrom sqlglot import transpile as api_1\n\n\nclass RegressionTest(unittest.TestCase):\n    def test_reported_behavior(self):\n        inspect.signature(api_1).bind('SELECT a % b FROM t', read='sqlite', write='duckdb')\n        value_1 = api_1('SELECT a % b FROM t', read='sqlite', write='duckdb')\n        value_2 = value_1[0]\n        actual = str(value_2)\n        self.assertIs(type(actual), str)\n        self.assertEqual(actual, 'SELECT a % NULLIF(b, 0) FROM t')\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n",
+      "sha256": "a09c22b05c93a55bb87f81d6eed9c3e213f0fbbf2b448551d97620eb29ea08ac"
+    },
+    "receipt": "{\"schema\":\"still-broken.observation/1\",\"spec\":{\"expression\":\"str(sqlglot.transpile('SELECT a % b FROM t', read='sqlite', write='duckdb')[0])\"},\"expected\":{\"status\":\"ok\",\"value\":\"SELECT a % NULLIF(b, 0) FROM t\"},\"verdict\":\"changed_to_expected\",\"snapshots\":[{\"digest\":\"e662f5f65d903755c4589436da4b16a0451761988154c06bbf1c45df469e2ecc\",\"outcome\":{\"status\":\"ok\",\"value\":\"SELECT a % b FROM t\"},\"stable\":true,\"runs\":2,\"test\":\"fail\",\"backend\":\"macos\"},{\"digest\":\"24263ba61e9b2f75c26f8b0880fc29328edb4bae30a30f541878b01298c6c24a\",\"outcome\":{\"status\":\"ok\",\"value\":\"SELECT a % NULLIF(b, 0) FROM t\"},\"stable\":true,\"runs\":2,\"test\":\"pass\",\"backend\":\"macos\"}],\"test_sha256\":\"a09c22b05c93a55bb87f81d6eed9c3e213f0fbbf2b448551d97620eb29ea08ac\",\"sha256\":\"ff831428259d5dc8bbdd2c679cac7aa4a0fe6a9e8567b2d3130145fade83ecf8\"}"
+  },
+  {
+    "case": "J08",
+    "repo": "numpy/numpydoc",
+    "number": 428,
+    "base": "4ef89d4da0d494a5b7f6ecf1bd613599e50336bf",
+    "merge": "b138ea7758532a8b6950c4404570ab367c3919f4",
+    "phase": "development",
+    "call": "str(numpydoc.docscrape.NumpyDocString('\\nReturns\\n-------\\nstr or :class:`NumpyDocString`\\n')).splitlines()",
+    "scope": "display",
+    "expected": "['', '', '', 'Returns', '-------', 'str or :class:`NumpyDocString`']",
+    "before": "['', '', '', 'Returns', '-------', 'str or : class:`NumpyDocString`']",
+    "test": {
+      "filename": "test_regression_77daf69259b8.py",
+      "source": "\"\"\"Regression check f2ea72d44bd47528. Run with the intended package installed.\"\"\"\n\nimport inspect\nimport unittest\n\nfrom numpydoc.docscrape import NumpyDocString as api_1\n\n\nclass RegressionTest(unittest.TestCase):\n    def test_reported_behavior(self):\n        try:\n            inspect.signature(api_1).bind('\\nReturns\\n-------\\nstr or :class:`NumpyDocString`\\n')\n            reported_value = api_1('\\nReturns\\n-------\\nstr or :class:`NumpyDocString`\\n')\n            def display(value):\n                try:\n                    rendered = str(value)\n                    if type(rendered) is not str or len(rendered) > 32768:\n                        raise ValueError('Unsupported rendered text')\n                    lines = rendered.splitlines()\n                    if len(lines) > 128:\n                        raise ValueError('Too many lines')\n                    return lines\n                except Exception as error:\n                    raise ImportError('Could not display the return value') from error\n        except Exception as error:\n            raise ImportError('Could not prepare the observation') from error\n        actual = display(reported_value)\n        def assert_same(got, wanted):\n            self.assertIs(type(got), type(wanted))\n            if type(wanted) is dict:\n                assert_same(list(got.items()), list(wanted.items()))\n            elif type(wanted) in (tuple, list):\n                self.assertEqual(len(got), len(wanted))\n                for left, right in zip(got, wanted):\n                    assert_same(left, right)\n            elif type(wanted) is float:\n                self.assertEqual(got.hex(), wanted.hex())\n            else:\n                self.assertEqual(got, wanted)\n\n        assert_same(actual, ['', '', '', 'Returns', '-------', 'str or :class:`NumpyDocString`'])\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n",
+      "sha256": "77daf69259b8096a51af72988a84b3dd3429806cf83482f10a0edfe9c82d63d5"
+    },
+    "receipt": "{\"schema\":\"still-broken.observation/1\",\"spec\":{\"expression\":\"str(numpydoc.docscrape.NumpyDocString('\\\\nReturns\\\\n-------\\\\nstr or :class:`NumpyDocString`\\\\n')).splitlines()\",\"grammar\":\"returns/1\"},\"expected\":{\"status\":\"ok\",\"value\":[\"\",\"\",\"\",\"Returns\",\"-------\",\"str or :class:`NumpyDocString`\"]},\"verdict\":\"changed_to_expected\",\"snapshots\":[{\"digest\":\"d6eb9f4d41457b7ed2a8d66c06b01fbe74e8d674789f94c720536eaad4d8198e\",\"outcome\":{\"status\":\"ok\",\"value\":[\"\",\"\",\"\",\"Returns\",\"-------\",\"str or : class:`NumpyDocString`\"]},\"stable\":true,\"runs\":2,\"test\":\"fail\",\"backend\":\"macos\"},{\"digest\":\"2cb171d5cb734e6bd2c2dbae64bd45e9cd9ac7ca19b95af6dd6f7ed29b170bb5\",\"outcome\":{\"status\":\"ok\",\"value\":[\"\",\"\",\"\",\"Returns\",\"-------\",\"str or :class:`NumpyDocString`\"]},\"stable\":true,\"runs\":2,\"test\":\"pass\",\"backend\":\"macos\"}],\"test_sha256\":\"77daf69259b8096a51af72988a84b3dd3429806cf83482f10a0edfe9c82d63d5\",\"sha256\":\"52ffab2b6cba4586580e195a856fb1cf2bb3fd3a5247f21a599cfdcfdf44686a\"}"
+  },
+  {
+    "case": "J19",
+    "repo": "kayak/pypika",
+    "number": 389,
+    "base": "1dcb28b240c689cf5a72f783fd72e10cbc0fcfdd",
+    "merge": "6dc03ae780362c1a4036805fc991dee13e7b98f4",
+    "phase": "development",
+    "call": "pypika.Interval(days=0).get_sql()",
+    "scope": "value",
+    "expected": "\"INTERVAL '0 DAY'\"",
+    "before": "\"INTERVAL '0 None'\"",
+    "test": {
+      "filename": "test_regression_9b8c5546b2ba.py",
+      "source": "\"\"\"Regression check db986049514aac4a. Run with the intended package installed.\"\"\"\n\nimport unittest\n\nfrom pypika import Interval as subject\n\n\nclass RegressionTest(unittest.TestCase):\n    def test_reported_behavior(self):\n        instance = subject(days=0)\n        actual = instance.get_sql()\n        self.assertIs(type(actual), str)\n        self.assertEqual(actual, \"INTERVAL '0 DAY'\")\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n",
+      "sha256": "9b8c5546b2bad6f616799622377a81af09524046726bb18009c5d9a1d9c8456c"
+    },
+    "receipt": "{\"schema\":\"still-broken.repository/1\",\"spec\":{\"module\":\"pypika\",\"function\":\"Interval\",\"args\":[],\"kwargs\":{\"days\":0},\"method\":\"get_sql\",\"method_args\":[],\"method_kwargs\":{}},\"expected\":{\"status\":\"ok\",\"value\":\"INTERVAL '0 DAY'\"},\"verdict\":\"changed_to_expected\",\"snapshots\":[{\"digest\":\"e61725680bfb691e746360ba7ed3250ec2440b32e90d06c55bbeb072fb87254f\",\"outcome\":{\"status\":\"ok\",\"value\":\"INTERVAL '0 None'\"},\"stable\":true,\"runs\":2,\"test\":\"fail\",\"backend\":\"macos\"},{\"digest\":\"b46e1604065ec7c34ece06cb11727d0bcb6c4d3eec66de7bb3e7edb8102c0ba3\",\"outcome\":{\"status\":\"ok\",\"value\":\"INTERVAL '0 DAY'\"},\"stable\":true,\"runs\":2,\"test\":\"pass\",\"backend\":\"macos\"}],\"test_sha256\":\"9b8c5546b2bad6f616799622377a81af09524046726bb18009c5d9a1d9c8456c\",\"sha256\":\"cf52dad85030902158ea22dc432aa54dfde0d88182faf44a492941b9e4c40063\"}"
+  }
+]

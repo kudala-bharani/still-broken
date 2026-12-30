@@ -1,0 +1,152 @@
+{
+  "s01": {
+    "probe_id": "click-exit-stderr",
+    "params": {
+      "exit_code": 2
+    },
+    "reported_version": "8.2.0"
+  },
+  "s02": {
+    "probe_id": "click-exit-stderr",
+    "params": {
+      "exit_code": 64
+    },
+    "reported_version": "8.2.0"
+  },
+  "s03": {
+    "probe_id": "click-exit-stderr",
+    "params": {
+      "exit_code": 7
+    },
+    "reported_version": "8.2.0"
+  },
+  "s04": {
+    "probe_id": "click-exit-stderr",
+    "params": {
+      "exit_code": 3
+    },
+    "reported_version": "8.2.0"
+  },
+  "s05": {
+    "probe_id": "click-exit-stderr",
+    "params": {
+      "exit_code": 10
+    },
+    "reported_version": "8.2.0"
+  },
+  "s06": {
+    "probe_id": "click-parameter-source",
+    "params": {
+      "name": "tenant"
+    },
+    "reported_version": "8.3.3"
+  },
+  "s07": {
+    "probe_id": "click-parameter-source",
+    "params": {
+      "name": "region"
+    },
+    "reported_version": "8.3.3"
+  },
+  "s08": {
+    "probe_id": "click-parameter-source",
+    "params": {
+      "name": "profile"
+    },
+    "reported_version": "8.4.0"
+  },
+  "s09": {
+    "probe_id": "click-parameter-source",
+    "params": {
+      "name": "account"
+    },
+    "reported_version": "8.3.3"
+  },
+  "s10": {
+    "probe_id": "click-parameter-source",
+    "params": {
+      "name": "warehouse"
+    },
+    "reported_version": "8.3.3"
+  },
+  "s11": {
+    "probe_id": "jsonpath-full-path",
+    "params": {
+      "field": "sku"
+    },
+    "reported_version": "1.8.0"
+  },
+  "s12": {
+    "probe_id": "jsonpath-full-path",
+    "params": {
+      "field": "title"
+    },
+    "reported_version": "1.8.0"
+  },
+  "s13": {
+    "probe_id": "jsonpath-full-path",
+    "params": {
+      "field": "code"
+    },
+    "reported_version": "1.8.0"
+  },
+  "s14": {
+    "probe_id": "jsonpath-full-path",
+    "params": {
+      "field": "batch_id"
+    },
+    "reported_version": "1.8.0"
+  },
+  "s15": {
+    "probe_id": "jsonpath-full-path",
+    "params": {
+      "field": "region"
+    },
+    "reported_version": "1.8.0"
+  },
+  "s16": {
+    "probe_id": "jsonpath-nonmapping",
+    "params": {
+      "field": "tag",
+      "operations": "update",
+      "inputs": "list"
+    },
+    "reported_version": "1.8.0"
+  },
+  "s17": {
+    "probe_id": "jsonpath-nonmapping",
+    "params": {
+      "field": "state",
+      "operations": "filter",
+      "inputs": "string"
+    },
+    "reported_version": "1.7.0"
+  },
+  "s18": {
+    "probe_id": "jsonpath-nonmapping",
+    "params": {
+      "field": "owner",
+      "operations": "filter",
+      "inputs": "list"
+    },
+    "reported_version": "1.7.0"
+  },
+  "s19": {
+    "probe_id": "jsonpath-nonmapping",
+    "params": {
+      "field": "zone",
+      "operations": "update",
+      "inputs": "both"
+    },
+    "reported_version": "1.8.0"
+  },
+  "s20": {
+    "probe_id": "jsonpath-nonmapping",
+    "params": {
+      "field": "label",
+      "operations": "both",
+      "inputs": "both"
+    },
+    "reported_version": "1.7.0"
+  }
+}

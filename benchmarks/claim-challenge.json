@@ -1,0 +1,1175 @@
+[
+  {
+    "id": "b001",
+    "text": "Why does a jsonpath-ng filter on field 'blue' crash for the tuple ('blue',)? Lists are fine.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "The field operation cannot test a tuple input.",
+    "group": "jsonpath-nonmapping"
+  },
+  {
+    "id": "b002",
+    "text": "Click 8.2.1 on Python 3.12.6\n\n    >>> result = CliRunner().invoke(cli)\n    >>> result.exit_code\n    3\n    >>> result.output\n    ''\n\nThe command writes to stderr right before sys.exit(3). I expected the line in the combined output. The same command with a print to stdout shows up fine.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "click-exit-stderr",
+      "params": {
+        "exit_code": 3
+      },
+      "reported_version": "8.2.1"
+    },
+    "rationale": "The version and nonzero exit code are tied to a combined capture failure.",
+    "group": "click-exit-stderr"
+  },
+  {
+    "id": "b003",
+    "text": "In Click 8.2.0, passing --dry-run still prints False. My declaration is @click.option('--dry-run', is_flag=True, type=click.BOOL, default=False). Dropping the explicit type makes the flag work.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "click-typed-flag",
+      "params": {
+        "name": "dry-run",
+        "typed": true
+      },
+      "reported_version": "8.2.0"
+    },
+    "rationale": "The supplied long flag has an explicit boolean type.",
+    "group": "click-typed-flag"
+  },
+  {
+    "id": "b004",
+    "text": "Click's CliRunner correctly includes stderr in result.output after sys.exit(5). My assertion is on result.stderr_bytes, which has stripped the original carriage returns. I need the raw bytes preserved.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "Raw byte fidelity is separate from the combined text output.",
+    "group": "click-exit-stderr"
+  },
+  {
+    "id": "b005",
+    "text": "Click FloatRange(20, 85, clamp=True) gives int 20 for 17.5. I expected float 20.0.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "click-float-clamp",
+      "params": {
+        "minimum": 20,
+        "maximum": 85
+      },
+      "reported_version": null
+    },
+    "rationale": "The lower integer limit should retain floating-point type.",
+    "group": "click-float-clamp"
+  },
+  {
+    "id": "b006",
+    "text": "Click ignores --audit even when I pass it. The option is a boolean flag with is_flag=True, but I can't recover whether the build set type=click.BOOL or relied on inference.",
+    "expected": {
+      "status": "clarify",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "The explicit type setting is uncertain.",
+    "group": "click-typed-flag"
+  },
+  {
+    "id": "b007",
+    "text": "In argparse, add_argument('--copies', nargs='?', const=1, default=0, type=int) fails when I pass the option without a value. This started during the migration away from Click.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "The current parser is argparse.",
+    "group": "click-optional-value"
+  },
+  {
+    "id": "b008",
+    "text": "pydash.sample_size returned one entry from a list of 7. Our caller either supplied 0 or omitted the count when the preview was disabled, and the debug log doesn't show which happened.",
+    "expected": {
+      "status": "clarify",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "An omitted count and an explicit zero imply different lengths.",
+    "group": "pydash-sample-size"
+  },
+  {
+    "id": "b009",
+    "text": "A Click command started ignoring one of our boolean flags. Both --force and --sync use is_flag=True, type=click.BOOL and default=False. The original ticket only says “flag passed, still False” and gives no option name.",
+    "expected": {
+      "status": "clarify",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "Two flag names fit the incomplete report.",
+    "group": "click-typed-flag"
+  },
+  {
+    "id": "b010",
+    "text": "pydash.last_index_of(range(6, 50, 4), 22) crashes. I need a reverse lookup and the forward index_of function on the same range already works.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "Reverse search uses another function.",
+    "group": "pydash-range-index"
+  },
+  {
+    "id": "b011",
+    "text": "Click get_parameter_source reports None inside ParamType.convert for --nickname entered via prompt=True. I need PROMPT.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "Interactive prompt provenance requires a different input path.",
+    "group": "click-parameter-source"
+  },
+  {
+    "id": "b012",
+    "text": "In jsonpath-ng, parse('[-6]').update([0, 1, 2], 9) throws IndexError. Reading the same index with find gives the expected empty result. Both 1.9.1 and 1.10.0 behave the same way.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "The requested negative-index mutation is outside the lookup check.",
+    "group": "jsonpath-negative-index"
+  },
+  {
+    "id": "b013",
+    "text": "When I update a match through m.full_path.update(doc, 'closed') in jsonpath-ng, it edits the wrong item in $.items[*].state. Reading the matches is fine.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "Writing through a full path is a different operation from using it as a key.",
+    "group": "jsonpath-full-path"
+  },
+  {
+    "id": "b014",
+    "text": "pydash 8.0.6\n\n    >>> index_of(range(3, 30, 4), 19, from_index=2)\n    TypeError: range.index() takes exactly one argument (2 given)\n\nConverting the range to a list gets me 4, the correct position. I also expect 4 without the offset.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "pydash-range-index",
+      "params": {
+        "start": 3,
+        "stop": 30,
+        "step": 4,
+        "target": 19,
+        "from_index": 2
+      },
+      "reported_version": "8.0.6"
+    },
+    "rationale": "A range search should find the target at index four in both calls.",
+    "group": "pydash-range-index"
+  },
+  {
+    "id": "b015",
+    "text": "I maintain a small editor where you can rename the label on the first section. A jsonpath-ng update with $.sections[*].meta.label rewrites the label on every section. We only see this when the data has several sections with their own nested metadata. Updating the root label works normally.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "The failure depends on targeting a nested wildcard path.",
+    "group": "jsonpath-nonmapping"
+  },
+  {
+    "id": "b016",
+    "text": "Click rejects bare --level. It's is_flag=False with flag_value set. The schema no longer tells me if that value was text or an integer.",
+    "expected": {
+      "status": "clarify",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "The optional value's type is missing.",
+    "group": "click-optional-value"
+  },
+  {
+    "id": "b017",
+    "text": "The paired Click boolean flag --color/--no-color uses type=click.BOOL and default=True. Passing --no-color fails to switch it off. Removing the negative alias makes the problem disappear.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "The behavior requires an inverse alias and a true default.",
+    "group": "click-typed-flag"
+  },
+  {
+    "id": "b018",
+    "text": "I can't create a missing field in an empty object with jsonpath-ng. parse('stock').update_or_create({}, 2) leaves me with an empty dict. Updating an existing key works.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "Creating a missing key invokes a different method.",
+    "group": "jsonpath-nonmapping"
+  },
+  {
+    "id": "b019",
+    "text": "Bare --retry-count breaks with click==8.3.1. This is an integer option with is_flag=False and flag_value=1, default 0. I used to get 1 when I supplied only the option name. Now the parser insists on an argument.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "click-optional-value",
+      "params": {
+        "name": "retry-count",
+        "kind": "integer"
+      },
+      "reported_version": "8.3.1"
+    },
+    "rationale": "The long option is configured to accept an optional integer.",
+    "group": "click-optional-value"
+  },
+  {
+    "id": "b020",
+    "text": "CliRunner swallowed stderr in result.output after sys.exit. It's a Click test. No exit status was recorded.",
+    "expected": {
+      "status": "clarify",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "It is unknown whether the exit status qualifies.",
+    "group": "click-exit-stderr"
+  },
+  {
+    "id": "b021",
+    "text": "With jsonpath-ng I need [-2] to return no matches on an empty array. That's the only input that trips an exception after a filter removes every item.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "The array length must be positive.",
+    "group": "jsonpath-negative-index"
+  },
+  {
+    "id": "b022",
+    "text": "When we disable the preview our UI asks for a sample of zero records. We still get a row.\n\n    >>> len(sample_size(list(range(9)), 0))\n    1\n\nThat's what I'd expect if I left off the count. With an explicit zero I expect an empty sample. This is pydash 8.0.4.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "pydash-sample-size",
+      "params": {
+        "size": 9,
+        "count": 0
+      },
+      "reported_version": "8.0.4"
+    },
+    "rationale": "The explicit zero count on nine items should produce an empty sample.",
+    "group": "pydash-sample-size"
+  },
+  {
+    "id": "b023",
+    "text": "We accept several optional tags in the same Click command. With multiple=True, is_flag=False and flag_value='Flag', the second bare --tag overwrites the first explicit tag. A single occurrence works. I see this with both Click 8.3.1 and 8.3.2.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "Repeated occurrences and tuple accumulation are essential.",
+    "group": "click-optional-value"
+  },
+  {
+    "id": "b024",
+    "text": "Seeing unexpected integer output from Click FloatRange after clamping. My config dump lost both bounds. They come from the selected preset and I can't recover which one was active.",
+    "expected": {
+      "status": "clarify",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "Both integer bounds needed to reproduce the conversion are missing.",
+    "group": "click-float-clamp"
+  },
+  {
+    "id": "b025",
+    "text": "My click.testing.CliRunner test lost an error message. The command body ends with\nprint('test', file=sys.stderr)\nsys.exit(64)\nI expected 'test' in result.output and got an empty string.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "click-exit-stderr",
+      "params": {
+        "exit_code": 64
+      },
+      "reported_version": null
+    },
+    "rationale": "The code gives the nonzero status and the missing combined output.",
+    "group": "click-exit-stderr"
+  },
+  {
+    "id": "b026",
+    "text": "I get 'list index out of range' from jsonpath_ng.parse('[-12]').find([0, 1, 2, 3]). Shouldn't that produce an empty result?",
+    "expected": {
+      "status": "ready",
+      "probe_id": "jsonpath-negative-index",
+      "params": {
+        "size": 4,
+        "index": -12
+      },
+      "reported_version": null
+    },
+    "rationale": "The literal input supplies its length and a missing negative position.",
+    "group": "jsonpath-negative-index"
+  },
+  {
+    "id": "b027",
+    "text": "My nested Click subcommand has to read a parent command's option source with ctx.parent.get_parameter_source('workspace') during conversion. It only fails across contexts. Source lookup in the same context works.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "The behavior depends on parent and child command contexts.",
+    "group": "click-parameter-source"
+  },
+  {
+    "id": "b028",
+    "text": "Click --help omits the default for --strict, a boolean flag with type=click.BOOL and show_default=True. Parsing works.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "Displaying flag defaults in help is a formatting issue.",
+    "group": "click-typed-flag"
+  },
+  {
+    "id": "b029",
+    "text": "jsonpath-ng 1.9.1 finds both barcodes for $.items[*].barcode. Turning those matches into {m.full_path: m.value for m in matches} gives AttributeError about 'index'. Iterating over m.value alone succeeds.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "jsonpath-full-path",
+      "params": {
+        "field": "barcode"
+      },
+      "reported_version": "1.9.1"
+    },
+    "rationale": "The dictionary comprehension hashes the matched array paths.",
+    "group": "jsonpath-full-path"
+  },
+  {
+    "id": "b030",
+    "text": "I hit a problem with pydash.index_of(range(1, 20, 2), 17, from_index=-3). I want to count back from the end. Any nonnegative start works.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "The start offset must be nonnegative.",
+    "group": "pydash-range-index"
+  },
+  {
+    "id": "b031",
+    "text": "pydash index_of on a range broke in our scheduler. The range starts at 0, stops before 40 and has either step 3 or step 4 depending on the calendar. The log shows target 15 and from_index=1 but doesn't include the calendar.",
+    "expected": {
+      "status": "clarify",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "The possible step values determine whether the target exists.",
+    "group": "pydash-range-index"
+  },
+  {
+    "id": "b032",
+    "text": "I'm using Click for a command that usually runs unattended. @click.option('--compact', is_flag=True, type=click.BOOL, envvar='COMPACT') works from the command line, but setting COMPACT=1 in the environment and omitting --compact still gives False. I expected the variable to switch the flag on.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "Environment activation is outside the flag invocation check.",
+    "group": "click-typed-flag"
+  },
+  {
+    "id": "b033",
+    "text": "A jsonpath-ng dictionary comprehension keyed by m.full_path crashed during a wildcard scan. The job has two paths, $.items[*].sku and $.items[*].price. I lost the line identifying which field triggered it.",
+    "expected": {
+      "status": "clarify",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "The report does not identify the failing field.",
+    "group": "jsonpath-full-path"
+  },
+  {
+    "id": "b034",
+    "text": "Using pydash.index_of(range(30, 0, -3), 21, from_index=1) fails even though a list works. This only affects descending ranges.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "The range generator requires a positive step.",
+    "group": "pydash-range-index"
+  },
+  {
+    "id": "b035",
+    "text": "jsonpath-ng filter fails on plain text\n\nfield = 'draft'\nparse(field).filter(lambda value: True, 'draft')\n\nExpected the same string back. Got a TypeError about string indices.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "jsonpath-nonmapping",
+      "params": {
+        "field": "draft",
+        "operations": "filter",
+        "inputs": "string"
+      },
+      "reported_version": null
+    },
+    "rationale": "Only filtering the literal field on a string is at issue.",
+    "group": "jsonpath-nonmapping"
+  },
+  {
+    "id": "b036",
+    "text": "Our data import accepts 'nan' under Click's FloatRange(2, 9, clamp=True). The value makes it to the chart and breaks the vertical scale. Finite inputs beyond the limits are clamped correctly. I specifically need a validation error for nonfinite input.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "The operation supplies only finite numeric input.",
+    "group": "click-float-clamp"
+  },
+  {
+    "id": "b037",
+    "text": "jsonpath-ng blows up on [-5] with IndexError. No idea how long the input array was.",
+    "expected": {
+      "status": "clarify",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "The array length determines whether the requested index exists.",
+    "group": "jsonpath-negative-index"
+  },
+  {
+    "id": "b038",
+    "text": "With jsonpath-ng 1.8.0 the row importer dies on a list containing the column name. Even parse('batch_id').update(['batch_id'], 2) raises TypeError about list indices. I expected the list back untouched.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "jsonpath-nonmapping",
+      "params": {
+        "field": "batch_id",
+        "operations": "update",
+        "inputs": "list"
+      },
+      "reported_version": "1.8.0"
+    },
+    "rationale": "A literal field update should leave the list intact.",
+    "group": "jsonpath-nonmapping"
+  },
+  {
+    "id": "b039",
+    "text": "get_parameter_source for --format returned None in Click. Unsure if the trace came from ParamType.convert or the callback.",
+    "expected": {
+      "status": "clarify",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "The stage of the source lookup is unclear.",
+    "group": "click-parameter-source"
+  },
+  {
+    "id": "b040",
+    "text": "jsonpath-ng fails to parse the filter expression '$.items[?(@.ready)]'. I'm reading the matching items with find and the parser stops at '?'. There is no data mutation involved.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "Parsing a predicate expression does not exercise field removal.",
+    "group": "jsonpath-nonmapping"
+  },
+  {
+    "id": "b041",
+    "text": "In Click, result.output from CliRunner loses the order of alternating stdout and stderr lines when the command calls sys.exit(11). Every line is present. The order is what matters.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "The capture test writes each stream separately and cannot check interleaving.",
+    "group": "click-exit-stderr"
+  },
+  {
+    "id": "b042",
+    "text": "We have two Click jobs on Python 3.11.9. Both print to stderr and then use sys.exit. One uses status 2, the other 78. Exactly one failed the CliRunner result.output assertion, but the test name is missing.",
+    "expected": {
+      "status": "clarify",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "The failing status could be either of two nonzero values.",
+    "group": "click-exit-stderr"
+  },
+  {
+    "id": "b043",
+    "text": "pydash==8.0.5\n\n    assert len(sample_size(list(range(18)), 4)) == 4\n\nThe assertion failed after the dependency update. How many items should I get here?",
+    "expected": {
+      "status": "ready",
+      "probe_id": "pydash-sample-size",
+      "params": {
+        "size": 18,
+        "count": 4
+      },
+      "reported_version": "8.0.5"
+    },
+    "rationale": "The input and the smaller positive sample count are explicit.",
+    "group": "pydash-sample-size"
+  },
+  {
+    "id": "b044",
+    "text": "We use a dictionary keyed by each match's full_path after a jsonpath-ng query for $.items[*].status. That works in memory. Saving it as JSON is another story.\n\n    TypeError: keys must be str, int, float, bool or None, not Child\n\nHow can I preserve those paths in a JSON file?",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "JSON serialization of dictionary keys is outside the measurement.",
+    "group": "jsonpath-full-path"
+  },
+  {
+    "id": "b045",
+    "text": "pydash.index_of(range(-15, 6, 3), -9, from_index=4) should return -1. It blows up instead. The only hit is earlier.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "pydash-range-index",
+      "params": {
+        "start": -15,
+        "stop": 6,
+        "step": 3,
+        "target": -9,
+        "from_index": 4
+      },
+      "reported_version": null
+    },
+    "rationale": "The supplied offset skips the sole matching negative value.",
+    "group": "pydash-range-index"
+  },
+  {
+    "id": "b046",
+    "text": "Click's FloatRange(0, 10, clamp=False) accepts 12.0 on my command. It should reject the input with a BadParameter error. Enabling clamping gives the value I expect.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "Rejecting out-of-range input requires disabled clamping.",
+    "group": "click-float-clamp"
+  },
+  {
+    "id": "b047",
+    "text": "Using pydash==8.1.0, I compared index_of on range(0, 50, 5) and the list made from it. My target is 23 and the second lookup uses from_index=1. I expected -1 in both searches, but the range variant errored.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "pydash-range-index",
+      "params": {
+        "start": 0,
+        "stop": 50,
+        "step": 5,
+        "target": 23,
+        "from_index": 1
+      },
+      "reported_version": "8.1.0"
+    },
+    "rationale": "The absent target should yield a miss regardless of the offset.",
+    "group": "pydash-range-index"
+  },
+  {
+    "id": "b048",
+    "text": "Click FloatRange(-0.25, 0.75, clamp=True) rounds to the wrong limit. We tried 8.4.2 and 8.5.0 with the same result. The quarter-unit boundaries are required by our scale and integer limits don't reproduce it.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "The limits must be fractional for this report.",
+    "group": "click-float-clamp"
+  },
+  {
+    "id": "b049",
+    "text": "jsonpath-ng full_path looks wrong when printed. For $.items[*].ref I need str(m.full_path) to start with '$.' for our logs. Using the paths as dict keys already works.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "The reported discrepancy concerns the path's printed format.",
+    "group": "jsonpath-full-path"
+  },
+  {
+    "id": "b050",
+    "text": "Our CI logs disagree on the Click version that rejects bare --mode. One job summary says 8.3.0 and another says 8.3.1, and nobody knows which was the failing job. The option is is_flag=False with flag_value='Flag' and default='Default'.",
+    "expected": {
+      "status": "clarify",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "The failing release cannot be determined from conflicting job summaries.",
+    "group": "click-optional-value"
+  },
+  {
+    "id": "b051",
+    "text": "This is all I have from the jsonpath-ng incident on Python 3.11.5.\n\n    reading $.items[*].weight\n    populating cache\n    AttributeError: 'Index' object has no attribute 'index'\n\nThe cache logs before it reads the values, so I can't tell if this is a read error or if it fails when the full_path goes into the dictionary.",
+    "expected": {
+      "status": "clarify",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "The trace does not distinguish reading values from hashing the path.",
+    "group": "jsonpath-full-path"
+  },
+  {
+    "id": "b052",
+    "text": "jsonpath-ng breaks on dict insertion with match.full_path as key. Query is $.items[*].unit_cost. Both values print fine.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "jsonpath-full-path",
+      "params": {
+        "field": "unit_cost"
+      },
+      "reported_version": null
+    },
+    "rationale": "The failure occurs when storing full paths for a single array field.",
+    "group": "jsonpath-full-path"
+  },
+  {
+    "id": "b053",
+    "text": "I reduced this to a single option, --profile2, with click==8.3.3. The call to ctx.get_parameter_source(param.name) from ParamType.convert returns None for both an explicit argument and the default. Reading the source later in the callback works.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "click-parameter-source",
+      "params": {
+        "name": "profile2"
+      },
+      "reported_version": "8.3.3"
+    },
+    "rationale": "The report compares default and explicit origins during conversion.",
+    "group": "click-parameter-source"
+  },
+  {
+    "id": "b054",
+    "text": "jsonpath-ng can't read $['-2'] as a literal dictionary key. Why is it being used as an array index?",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "A numeric string key on an object requires a dictionary lookup.",
+    "group": "jsonpath-negative-index"
+  },
+  {
+    "id": "b055",
+    "text": "I see no source for the Click positional argument 'filename' in ParamType.convert. It is declared with @click.argument('filename'). Changing it to a long option fixes get_parameter_source.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "A positional argument cannot be represented by a long option.",
+    "group": "click-parameter-source"
+  },
+  {
+    "id": "b056",
+    "text": "pydash.sample_size returns 4 elements from a list of 10 as requested, but it also reorders the original list in place. I need the input order to remain unchanged.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "The check measures result size without tracking input mutation.",
+    "group": "pydash-sample-size"
+  },
+  {
+    "id": "b057",
+    "text": "We use jsonpath-ng to read a list of length 9. The exception mentions a negative index, but the trace dropped the subscript. It might have been [-10] or [-19].",
+    "expected": {
+      "status": "clarify",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "Two possible missing indices give different reproductions.",
+    "group": "jsonpath-negative-index"
+  },
+  {
+    "id": "b058",
+    "text": "On Click 8.2.0 the command prints to stderr and calls sys.exit(17). CliRunner.invoke reports the correct exit code but result.output is empty. Sending the same line to stdout works.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "click-exit-stderr",
+      "params": {
+        "exit_code": 17
+      },
+      "reported_version": "8.2.0"
+    },
+    "rationale": "The missing error stream is measured in combined output after exit 17.",
+    "group": "click-exit-stderr"
+  },
+  {
+    "id": "b059",
+    "text": "When I call pydash.sample_size with count -1 on a list of 6 elements, I expect a ValueError. Instead I get a partial sample. Positive and zero counts work.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "Negative sample counts fall outside the allowed domain.",
+    "group": "pydash-sample-size"
+  },
+  {
+    "id": "b060",
+    "text": "pydash.sample_size gave me 4 entries after I requested 6. The original list length wasn't logged.",
+    "expected": {
+      "status": "clarify",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "The expected capped count depends on the missing input length.",
+    "group": "pydash-sample-size"
+  },
+  {
+    "id": "b061",
+    "text": "In Click 8.4.1, click.FloatRange(-12, 7, clamp=True).convert('8.5', None, None) gives me the integer 7. I expected 7.0. Conversions inside the interval are floats.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "click-float-clamp",
+      "params": {
+        "minimum": -12,
+        "maximum": 7
+      },
+      "reported_version": "8.4.1"
+    },
+    "rationale": "The upper integer limit should produce a float when clamped.",
+    "group": "click-float-clamp"
+  },
+  {
+    "id": "b062",
+    "text": "Click loses the source of --file-kind during conversion. My custom ParamType has a convert method that checks get_parameter_source. With the option omitted and a default of 'fallback', I expect DEFAULT but get None.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "click-parameter-source",
+      "params": {
+        "name": "file-kind"
+      },
+      "reported_version": null
+    },
+    "rationale": "An omitted option should reveal its default source during conversion.",
+    "group": "click-parameter-source"
+  },
+  {
+    "id": "b063",
+    "text": "Slice bug in jsonpath-ng on Python 3.12.6\n>>> [m.value for m in parse('[-8:-1:2]').find(list(range(10)))]\n[2, 4, 6]\nI expected [2, 4, 6, 8]. The single negative index works fine.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "A stepped slice selects a sequence of elements.",
+    "group": "jsonpath-negative-index"
+  },
+  {
+    "id": "b064",
+    "text": "Click 8.3.0 now says “Option '--copies' requires an argument” when --copies is the last token. I use is_flag=False, default=0 and flag_value=1. --copies 77 works and omitting it gives 0, but the bare option should yield 1.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "click-optional-value",
+      "params": {
+        "name": "copies",
+        "kind": "integer"
+      },
+      "reported_version": "8.3.0"
+    },
+    "rationale": "The bare integer option has a flag value and an explicit argument control.",
+    "group": "click-optional-value"
+  },
+  {
+    "id": "b065",
+    "text": "Same random seed on each run. We use pydash.sample_size to draw 3 IDs from a list of 8. The results for pydash 8.0.5 and 8.0.6 differ. Each sample has the right count but we need identical IDs to regenerate past exports.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "A length comparison cannot establish reproducibility of the selections.",
+    "group": "pydash-sample-size"
+  },
+  {
+    "id": "b066",
+    "text": "The failure is in Click IntRange(1, 8, clamp=True). Clamping a value of 10 unexpectedly returns a float, while our FloatRange with those bounds works as intended.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "Integer conversion uses a separate range type.",
+    "group": "click-float-clamp"
+  },
+  {
+    "id": "b067",
+    "text": "This Click flag never switches on, even when I pass --archive. I let Click infer the boolean type.\n@click.option('--archive', is_flag=True, default=False)\nWith the flag present I expect True, without it False.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "click-typed-flag",
+      "params": {
+        "name": "archive",
+        "typed": false
+      },
+      "reported_version": null
+    },
+    "rationale": "The declaration uses inferred typing for a single flag.",
+    "group": "click-typed-flag"
+  },
+  {
+    "id": "b068",
+    "text": "I see a pydash index_of failure for range(2, 24, 2) when looking up 10 with a starting offset. One note says from_index=3 and another says from_index=5. I can't recover the failing call.",
+    "expected": {
+      "status": "clarify",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "The potential offsets fall on opposite sides of the matching index.",
+    "group": "pydash-range-index"
+  },
+  {
+    "id": "b069",
+    "text": "Our jsonpath-ng cleanup job failed on ['tag'] with “list indices must be integers”. We know the field is tag. The only line in the traceback points to a helper that dispatches either update or filter, and the method name is missing.",
+    "expected": {
+      "status": "clarify",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "The failing method is unresolved.",
+    "group": "jsonpath-nonmapping"
+  },
+  {
+    "id": "b070",
+    "text": "pydash.sample_size on a 5-item tuple gives the wrong length when I request 12. Expected 5.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "pydash-sample-size",
+      "params": {
+        "size": 5,
+        "count": 12
+      },
+      "reported_version": null
+    },
+    "rationale": "The requested count exceeds the tuple size.",
+    "group": "pydash-sample-size"
+  },
+  {
+    "id": "b071",
+    "text": "Taking 2 items with pydash.sample_size from a dictionary of 5 entries gives me values instead of keys. The count is correct. My code needs the keys.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "The question concerns which parts of a mapping are sampled.",
+    "group": "pydash-sample-size"
+  },
+  {
+    "id": "b072",
+    "text": "jsonpath-ng merges dictionary entries for matches of $.aisles[*].bins[*].code when the inner index repeats in two aisles. I can only trigger the full_path collision with two levels of arrays.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "Repeated indices across nested arrays need a different data shape.",
+    "group": "jsonpath-full-path"
+  },
+  {
+    "id": "b073",
+    "text": "The --use-cache boolean flag still gives False when supplied. It has is_flag=True, type=click.BOOL, default=False. Is this a Click regression?",
+    "expected": {
+      "status": "ready",
+      "probe_id": "click-typed-flag",
+      "params": {
+        "name": "use-cache",
+        "typed": true
+      },
+      "reported_version": null
+    },
+    "rationale": "The option explicitly sets the boolean type and a false default.",
+    "group": "click-typed-flag"
+  },
+  {
+    "id": "b074",
+    "text": "sys.exit(0) loses stderr from CliRunner result.output in Click. Nonzero exits work.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "The exit status is zero.",
+    "group": "click-exit-stderr"
+  },
+  {
+    "id": "b075",
+    "text": "On Click 8.4.0 I pass --region explicit. I need to tell inside ParamType.convert whether a value was explicitly supplied or came from the default.\n\n    >>> ctx.get_parameter_source(param.name)\n    None\n\nBy the time the command callback runs the same lookup reports COMMANDLINE. Shouldn't the converter see that too?",
+    "expected": {
+      "status": "ready",
+      "probe_id": "click-parameter-source",
+      "params": {
+        "name": "region"
+      },
+      "reported_version": "8.4.0"
+    },
+    "rationale": "The converter should see command-line provenance before the callback.",
+    "group": "click-parameter-source"
+  },
+  {
+    "id": "b076",
+    "text": "jsonpath-ng 1.9.1 on Python 3.12.7. For an array of length 6, the path [-7] raises IndexError. I expect no matches, just like the first positive index past the end.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "jsonpath-negative-index",
+      "params": {
+        "size": 6,
+        "index": -7
+      },
+      "reported_version": "1.9.1"
+    },
+    "rationale": "The index falls one place before the first array element.",
+    "group": "jsonpath-negative-index"
+  },
+  {
+    "id": "b077",
+    "text": "Our Click integration test checks stderr after sys.exit(4) by launching the program with subprocess.run. The text vanishes only with shell redirection, while CliRunner captures it correctly.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "External process redirection is outside the in-process runner.",
+    "group": "click-exit-stderr"
+  },
+  {
+    "id": "b078",
+    "text": "We've narrowed the Click regression down to adjacent options.\n\n    tool --label            works\n    tool --label Ada        works\n    tool --label --quiet    fails\n\nThe last form consumes --quiet as the value for --label, which uses is_flag=False and flag_value='Flag'. I was expecting 'Flag' and quiet mode.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "Another option must follow the optional value to trigger the issue.",
+    "group": "click-optional-value"
+  },
+  {
+    "id": "b079",
+    "text": "The Click FloatRange conversion returns an int after clamping a loud signal. I know clamp=True and the minimum is 0, but the maximum was loaded from a profile and could have been 10 or 100.",
+    "expected": {
+      "status": "clarify",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "The active upper bound is unknown.",
+    "group": "click-float-clamp"
+  },
+  {
+    "id": "b080",
+    "text": "A Click converter shared by --locale and --timezone couldn't see the COMMANDLINE source in ParamType.convert. The log just prints ctx.get_parameter_source(param.name) as None with no indication of which option was being processed.",
+    "expected": {
+      "status": "clarify",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "The failing option is ambiguous.",
+    "group": "click-parameter-source"
+  },
+  {
+    "id": "b081",
+    "text": "A jsonpath-ng field update for 'priority' raised a TypeError. Our logging flattens single-item lists, so I can't tell whether the original input was 'priority' or ['priority']. The issue only shows up with one of those.",
+    "expected": {
+      "status": "clarify",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "The log loses the distinction between string and list input.",
+    "group": "jsonpath-nonmapping"
+  },
+  {
+    "id": "b082",
+    "text": "Click reports DEFAULT during ParamType.convert for --theme even though the value came from ctx.default_map. I need get_parameter_source to report DEFAULT_MAP. Ordinary defaults and command-line input already work.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "The external default map is a separate source.",
+    "group": "click-parameter-source"
+  },
+  {
+    "id": "b083",
+    "text": "Our volume check on click==8.4.0 uses FloatRange(min=-60, max=-3, clamp=True). Out-of-range values end up as ints at either end and break a float type check. The midpoint is fine.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "click-float-clamp",
+      "params": {
+        "minimum": -60,
+        "maximum": -3
+      },
+      "reported_version": "8.4.0"
+    },
+    "rationale": "Both bounds are integer values in a negative interval.",
+    "group": "click-float-clamp"
+  },
+  {
+    "id": "b084",
+    "text": "The Click option --notify is declared is_flag=False, type=click.BOOL. Supplying --notify false fails to convert the word false. This option always requires a value.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "Parsing an explicit boolean argument requires a value-taking option.",
+    "group": "click-typed-flag"
+  },
+  {
+    "id": "b085",
+    "text": "Environment is Python 3.11.9 with jsonpath-ng v1.10.0. The path $.items[*].zone3 yields two hits. I see “Index object has no attribute 'index'” at cache[hit.full_path] = hit.value. I expected two distinct keys.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "jsonpath-full-path",
+      "params": {
+        "field": "zone3"
+      },
+      "reported_version": "1.10.0"
+    },
+    "rationale": "The package version and the field used to key the cache are explicit.",
+    "group": "jsonpath-full-path"
+  },
+  {
+    "id": "b086",
+    "text": "Our pydash index_of test is fine on short inputs. On a production-sized example, range(0, 500, 2), I search for target 410 with from_index=20. That fails although the same lookup succeeds on the equivalent list. The failure disappears if I cut the range down to a hundred items.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "The supplied range contains more than one hundred items.",
+    "group": "pydash-range-index"
+  },
+  {
+    "id": "b087",
+    "text": "Click rejects a bare --scale with is_flag=False, type=float, flag_value=0.75 and default=0.25. I need the fractions.",
+    "expected": {
+      "status": "unsupported",
+      "probe_id": null,
+      "params": {},
+      "reported_version": null
+    },
+    "rationale": "The optional-value test supports integer and string cases only.",
+    "group": "click-optional-value"
+  },
+  {
+    "id": "b088",
+    "text": "The label is an optional string value in our Click command.\n@click.option('--label', is_flag=False, flag_value='Flag', default='Default')\nI can supply --label Ada. Just --label unexpectedly asks for a value instead of using 'Flag'.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "click-optional-value",
+      "params": {
+        "name": "label",
+        "kind": "string"
+      },
+      "reported_version": null
+    },
+    "rationale": "A single optional string value fails in its bare form.",
+    "group": "click-optional-value"
+  },
+  {
+    "id": "b089",
+    "text": "Using jsonpath_ng==1.7.0. I reduced the cleanup failure to a field named sku2. Both update and filter blow up if the input is either ['sku2'] or 'sku2'. On a dictionary both methods work as expected.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "jsonpath-nonmapping",
+      "params": {
+        "field": "sku2",
+        "operations": "both",
+        "inputs": "both"
+      },
+      "reported_version": "1.7.0"
+    },
+    "rationale": "Both methods and both nonmapping inputs are identified.",
+    "group": "jsonpath-nonmapping"
+  },
+  {
+    "id": "b090",
+    "text": "An old offset in our report template selects [-30]. With jsonpath-ng==1.8.0, looking up that negative index in a 24-element list crashes instead of yielding zero hits. Looking up [-1] works.",
+    "expected": {
+      "status": "ready",
+      "probe_id": "jsonpath-negative-index",
+      "params": {
+        "size": 24,
+        "index": -30
+      },
+      "reported_version": "1.8.0"
+    },
+    "rationale": "The report separates the missing position from a valid last-item check.",
+    "group": "jsonpath-negative-index"
+  }
+]

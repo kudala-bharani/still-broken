@@ -1,0 +1,447 @@
+{
+  "schema": 1,
+  "mode": "exploratory_version_files",
+  "backend": "macos",
+  "python": "3.12.14",
+  "policy": "fcb248574d03f9450ae8074da69449135070becc81cfe2c55851231a689ddea5",
+  "audit": "11eb005a02f2db621938d3a806b4618270c90042508b6236f2e8d20020494c13",
+  "counts": {
+    "assisted_stable": 7,
+    "changed_revisions": 1,
+    "eligible": 10,
+    "fresh_workers": 40,
+    "import": 20,
+    "inconsistent": 1,
+    "proposals": 62,
+    "reports": 149,
+    "revisions": 24,
+    "runtime": 2,
+    "stable_ok": 7,
+    "stable_with_prior_input_votes": 5,
+    "strict_stable": 26,
+    "unsupported": 13
+  },
+  "cases": {
+    "A13": {
+      "original": [
+        "dc6d1fc05d8a8b47b5eab7d519c761e760575a2ca4e0d7b9c446e6cdf9fd090e"
+      ],
+      "assisted": [
+        "3c649dc09ac920e51a36476de01e152f571b8e0003b10fabd0decd2b91df043b"
+      ],
+      "control": {
+        "receipt": "5f01f8b6726a13562acc365ad448c83af9bb3358e3254ee015e2083bb45cec40",
+        "statuses": [
+          "error",
+          "error"
+        ],
+        "readings": [
+          "import",
+          "import"
+        ]
+      },
+      "exploratory": {
+        "receipt": "f9b85662ff9981b9a3d559ac0640fe94c51768e4ab0f56087e6c3d9539a76810",
+        "statuses": [
+          "ok",
+          "ok"
+        ],
+        "readings": [
+          "582db5942a22be91b41a8230fc4cb377b0f6f6453b09c6f464992aa2202f7dbf",
+          "582db5942a22be91b41a8230fc4cb377b0f6f6453b09c6f464992aa2202f7dbf"
+        ]
+      }
+    },
+    "A15": {
+      "original": [
+        "dc6d1fc05d8a8b47b5eab7d519c761e760575a2ca4e0d7b9c446e6cdf9fd090e"
+      ],
+      "assisted": [
+        "3c649dc09ac920e51a36476de01e152f571b8e0003b10fabd0decd2b91df043b"
+      ],
+      "control": {
+        "receipt": "3eb8653150c84d1f31ad6aa700008b43895891096d0f7eb4102d0c78d18a47c5",
+        "statuses": [
+          "error",
+          "error"
+        ],
+        "readings": [
+          "import",
+          "import"
+        ]
+      },
+      "exploratory": {
+        "receipt": "c4a5269d5625d06b1dff33985c87dd59fc678add8a98c0e0e728c784883d3404",
+        "statuses": [
+          "ok",
+          "ok"
+        ],
+        "readings": [
+          "40593e67c7f67037372050695b5913f3019a1de3ff37d03bbbe1166c2eda26ab",
+          "40593e67c7f67037372050695b5913f3019a1de3ff37d03bbbe1166c2eda26ab"
+        ]
+      }
+    },
+    "A16": {
+      "original": [
+        "dc6d1fc05d8a8b47b5eab7d519c761e760575a2ca4e0d7b9c446e6cdf9fd090e"
+      ],
+      "assisted": [
+        "3c649dc09ac920e51a36476de01e152f571b8e0003b10fabd0decd2b91df043b"
+      ],
+      "control": {
+        "receipt": "806db6cd19047f65fd13f7ef1027b3c40860719104e3fb92b183b49bd7b6c8f7",
+        "statuses": [
+          "error",
+          "error"
+        ],
+        "readings": [
+          "import",
+          "import"
+        ]
+      },
+      "exploratory": {
+        "receipt": "402b3496d089f20869737f888cb13b7ee0f3aa8308e410cc52f38f9112c6f25b",
+        "statuses": [
+          "ok",
+          "ok"
+        ],
+        "readings": [
+          "a6e227886bac3623ce61abc8d25e91d5ffb81b17a8c006c1f8ef13958096c85a",
+          "a6e227886bac3623ce61abc8d25e91d5ffb81b17a8c006c1f8ef13958096c85a"
+        ]
+      }
+    },
+    "A17": {
+      "original": [
+        "dc6d1fc05d8a8b47b5eab7d519c761e760575a2ca4e0d7b9c446e6cdf9fd090e"
+      ],
+      "assisted": [
+        "3c649dc09ac920e51a36476de01e152f571b8e0003b10fabd0decd2b91df043b"
+      ],
+      "control": {
+        "receipt": "926c7adcb968fd3c80b4499f8d9efae4025391e302562a2a561678094371dc76",
+        "statuses": [
+          "error",
+          "error"
+        ],
+        "readings": [
+          "import",
+          "import"
+        ]
+      },
+      "exploratory": {
+        "receipt": "4b09741ba5a983b4341d3bcfa08c1375794089794cd29b55cae119e596b56a5d",
+        "statuses": [
+          "error",
+          "error"
+        ],
+        "readings": [
+          "runtime",
+          "runtime"
+        ]
+      }
+    },
+    "A18": {
+      "original": [
+        "dc6d1fc05d8a8b47b5eab7d519c761e760575a2ca4e0d7b9c446e6cdf9fd090e"
+      ],
+      "assisted": [
+        "3c649dc09ac920e51a36476de01e152f571b8e0003b10fabd0decd2b91df043b"
+      ],
+      "control": {
+        "receipt": "e09a43bf444913f7a8d872ccda60eb7821d8efe55247098d4083ff996d1b7a94",
+        "statuses": [
+          "error",
+          "error"
+        ],
+        "readings": [
+          "import",
+          "import"
+        ]
+      },
+      "exploratory": {
+        "receipt": "7545dc89a86e05983dfe46fdca9a584c37f2c704dff971f77b3aa83bf108ced5",
+        "statuses": [
+          "ok",
+          "ok"
+        ],
+        "readings": [
+          "bb7ec58fb183cd316570c260af79c9bdf43239742ac5a5a62916496809cc612c",
+          "bb7ec58fb183cd316570c260af79c9bdf43239742ac5a5a62916496809cc612c"
+        ]
+      }
+    },
+    "A20": {
+      "original": [
+        "dc6d1fc05d8a8b47b5eab7d519c761e760575a2ca4e0d7b9c446e6cdf9fd090e"
+      ],
+      "assisted": [
+        "3c649dc09ac920e51a36476de01e152f571b8e0003b10fabd0decd2b91df043b"
+      ],
+      "control": {
+        "receipt": "082f4c1fd19d29a8b12f0f5d34909a27b0bb9c7f61437d838903ccd921716593",
+        "statuses": [
+          "error",
+          "error"
+        ],
+        "readings": [
+          "import",
+          "import"
+        ]
+      },
+      "exploratory": {
+        "receipt": "f7694c3694ba30a3e11b8ab0a0382a8f45ff8088803c34369b645816f31f0895",
+        "statuses": [
+          "ok",
+          "ok"
+        ],
+        "readings": [
+          "8ee62fee28d0b58e226b2cb1b44cc097d6db4fbe0d1a5740ba1d74da3583d643",
+          "8ee62fee28d0b58e226b2cb1b44cc097d6db4fbe0d1a5740ba1d74da3583d643"
+        ]
+      }
+    },
+    "A21": {
+      "original": [
+        "dc6d1fc05d8a8b47b5eab7d519c761e760575a2ca4e0d7b9c446e6cdf9fd090e"
+      ],
+      "assisted": [
+        "3c649dc09ac920e51a36476de01e152f571b8e0003b10fabd0decd2b91df043b"
+      ],
+      "control": {
+        "receipt": "864d346a93762719d7deb80992d58a18ae09ffbf3e7634804784549d7866ebee",
+        "statuses": [
+          "error",
+          "error"
+        ],
+        "readings": [
+          "import",
+          "import"
+        ]
+      },
+      "exploratory": {
+        "receipt": "cb9e48bf1ec0a5742d9d5c4cf85b76b344decd7622ed15e41906bb78bb43b11f",
+        "statuses": [
+          "error",
+          "error"
+        ],
+        "readings": [
+          "runtime",
+          "runtime"
+        ]
+      }
+    },
+    "A22": {
+      "original": [
+        "dc6d1fc05d8a8b47b5eab7d519c761e760575a2ca4e0d7b9c446e6cdf9fd090e"
+      ],
+      "assisted": [
+        "3c649dc09ac920e51a36476de01e152f571b8e0003b10fabd0decd2b91df043b"
+      ],
+      "control": {
+        "receipt": "7bd505119d64b2a3e649a5b4d4dec04b6499d6fd2d2aa1f7b83fd232d546cf28",
+        "statuses": [
+          "error",
+          "error"
+        ],
+        "readings": [
+          "import",
+          "import"
+        ]
+      },
+      "exploratory": {
+        "receipt": "b952334adb3b1d78fd1241595a2c372e2d7c7d9a7164da516d94f84273459349",
+        "statuses": [
+          "ok",
+          "ok"
+        ],
+        "readings": [
+          "89c28134bdb05026c0989f8abbfb83c16d25fae757d09b82812fdc7dada4c8dd",
+          "89c28134bdb05026c0989f8abbfb83c16d25fae757d09b82812fdc7dada4c8dd"
+        ]
+      }
+    },
+    "A23": {
+      "original": [
+        "dc6d1fc05d8a8b47b5eab7d519c761e760575a2ca4e0d7b9c446e6cdf9fd090e"
+      ],
+      "assisted": [
+        "3c649dc09ac920e51a36476de01e152f571b8e0003b10fabd0decd2b91df043b"
+      ],
+      "control": {
+        "receipt": "efaf1f4718e9a3d231c0b525ab9ab290f0e8e1ca65272ff5b5823b1cbaf43324",
+        "statuses": [
+          "error",
+          "error"
+        ],
+        "readings": [
+          "import",
+          "import"
+        ]
+      },
+      "exploratory": {
+        "receipt": "5713f08c1f58d4f160e8cd4fb9c18314afe78d8a2bfa394ff3ff66925414ab1d",
+        "statuses": [
+          "ok",
+          "ok"
+        ],
+        "readings": [
+          "505091154462deaa6b472c47be113d8989652c7de36a841925443bc1d176f70b",
+          "505091154462deaa6b472c47be113d8989652c7de36a841925443bc1d176f70b"
+        ]
+      }
+    },
+    "A24": {
+      "original": [
+        "dc6d1fc05d8a8b47b5eab7d519c761e760575a2ca4e0d7b9c446e6cdf9fd090e"
+      ],
+      "assisted": [
+        "3c649dc09ac920e51a36476de01e152f571b8e0003b10fabd0decd2b91df043b"
+      ],
+      "control": {
+        "receipt": "2da14bc0ec65888d1352405dcf4e0c095881586870ddfcc4097d24b7d3fdca5f",
+        "statuses": [
+          "error",
+          "error"
+        ],
+        "readings": [
+          "import",
+          "import"
+        ]
+      },
+      "exploratory": {
+        "receipt": "6cc993312aabc92790369c7e3198277608df5bd13c40d21727ac284ea0a50f36",
+        "statuses": [
+          "error",
+          "error"
+        ],
+        "readings": [
+          "runtime",
+          "runtime"
+        ]
+      }
+    },
+    "C09": {
+      "original": [
+        "6f817bf5f94ed8ea12a4ed2025ce5cdcfa7747fda193393e866d0ae5401ffe7b",
+        "f07a248edd31f0cb78aeb6a56b37ab6047e9040be7e453c131cccd4294e32255"
+      ],
+      "assisted": [
+        null,
+        null
+      ]
+    },
+    "C10": {
+      "original": [
+        "d1cec2660f5d4d53fbbd859ea20e153eccd9ac0a8960d8902bf8d3085015fe7d",
+        "daf96b56e7fe5f23efd2e3f124c2275c0641667cef5c2c237ce7ffd032369bff"
+      ],
+      "assisted": [
+        null,
+        null
+      ]
+    },
+    "C11": {
+      "original": [
+        "58c05183d2cf29a5839da8541d0d8d201e00945fe14592d461240013dbaf4235",
+        "df8b7ca42339b13ad59573ae96550825d9ae5d43ecbcd0f67a63db33f1a9c96e"
+      ],
+      "assisted": [
+        null,
+        null
+      ]
+    },
+    "D04": {
+      "original": [
+        "20800402b06a03c4961a3743f4c421b3371edf757f2f28a38b5af577756c5737",
+        "fa79fa18312ae4d2f974f8f5859beb7cf5d0fa5d372adc12db321d8de568a1f2"
+      ],
+      "assisted": [
+        null,
+        null
+      ]
+    },
+    "D07": {
+      "original": [
+        "8d883ab72f59bf201b12db98cfea553cad5eb09aabe9d551190226ca83e092b2",
+        "46ef936d595f746a6e95e24a58d51c3c435ed60896ff7581cb7f4b880822203a"
+      ],
+      "assisted": [
+        null,
+        null
+      ]
+    },
+    "D11": {
+      "original": [
+        "698c3e7ed4807acc60f90e3ff6956cb62dd57f883a080a33558bee4e5867d5fe",
+        "bd7d9508de7a4ab6caef0977054227114d5f66e291fc23c7defef026b21c3bb7"
+      ],
+      "assisted": [
+        null,
+        null
+      ]
+    },
+    "D13": {
+      "original": [
+        "d648badf0405485b27b8fdf4427d53896680fd5c36183556f03e5d792c96bcaf",
+        "3142d9b9768d782e60e471e29fbeadae33cc5a974c7bd8a8676633b07b0788df"
+      ],
+      "assisted": [
+        null,
+        null
+      ]
+    },
+    "D18": {
+      "original": [
+        "9f52bb6c11db4ceacf4289c6ba0ff3526417f36d811e3791e5993d3e8661dd2c",
+        "f8fd413a7c404716f8d8f72be2877cdc82e39fa5eef6534d4bbd6beb4077fdf8"
+      ],
+      "assisted": [
+        null,
+        null
+      ]
+    },
+    "D19": {
+      "original": [
+        "cbb76d53161884ddb7582c21f401efaa0804978f79e9b478368e52292d61a621",
+        "9f52bb6c11db4ceacf4289c6ba0ff3526417f36d811e3791e5993d3e8661dd2c"
+      ],
+      "assisted": [
+        null,
+        null
+      ]
+    },
+    "E07": {
+      "original": [
+        "eb024e74c7d2d5e869bab2e62fd831c5173b7ec7806d08c5462272ca1d8f9623",
+        "bb88587c56b47cbab11493669efaa223965375342480718d8b17cf10209cfab3"
+      ],
+      "assisted": [
+        null,
+        null
+      ]
+    },
+    "E08": {
+      "original": [
+        "834a84be50ea643abcba3e53a4dc502bc9847df708e299073381d474bfa1f13c",
+        "b2fedc2adb5c8365c06855b0d11f69de232de1b3aa5dbf1668aeb6df48ad7cc7"
+      ],
+      "assisted": [
+        null,
+        null
+      ]
+    },
+    "E19": {
+      "original": [
+        "9131686d3fa89225a4d34fdd7c1eb5ea1a52b14b31a7fed32365c2edced38c95",
+        "771ec772f5b686e725848177c94fc566810e101465fb6b0a7c3ed7c34db01384"
+      ],
+      "assisted": [
+        null,
+        null
+      ]
+    }
+  },
+  "rows_sha256": "e9ec86723145cba20dfcb8298224a6b926e11d6de86f3ef414127805c983aa8b"
+}

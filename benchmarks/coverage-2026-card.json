@@ -1,0 +1,788 @@
+{
+  "year": 2026,
+  "exploratory": true,
+  "unique": 2034,
+  "development": 240,
+  "development_in_year": 123,
+  "unseen": 1794,
+  "unseen_in_year": 112,
+  "samples": {
+    "reserve": {
+      "trial": "final",
+      "total": 13,
+      "original": 0,
+      "withheld": 0,
+      "proposed": 1,
+      "matched": 1,
+      "observed": 1,
+      "on_named": 0,
+      "issues": [
+        {
+          "repo": "alsothezv3n/kintsugi",
+          "number": 138,
+          "sha256": "a071a51a2b475dbbb71526c230b344fc5cb99d00c2b4a62d7a3e20335b010732",
+          "created": "2026-12-27T10:19:44Z"
+        },
+        {
+          "repo": "aws-powertools/powertools-lambda-python",
+          "number": 9032,
+          "sha256": "61d3d1ebe544454942572d0fce2df5e9ac052935761abd23db080ee1e1b809b6",
+          "created": "2026-12-20T07:19:10Z"
+        },
+        {
+          "repo": "meridianlabs-ai/inspect_ai",
+          "number": 599,
+          "sha256": "106ff91b84a029141d209fdb661b65c91b2c2b02f6e1e5d5038b12a5db02ae50",
+          "created": "2026-10-23T12:42:57Z"
+        },
+        {
+          "repo": "python-jsonschema/jsonschema",
+          "number": 1589,
+          "sha256": "0037ec63a4a4ca4069fe82c9ee74d58c5dd1106896d94f191863c32a3fd89e58",
+          "created": "2026-10-16T17:25:35Z"
+        },
+        {
+          "repo": "elwinmage/ha-reefbeat-component",
+          "number": 137,
+          "sha256": "75e5c1c49264df66db51b49c2781a2b0e0e48ae9f78932610b0d38d7ed675e21",
+          "created": "2026-09-28T12:45:02Z"
+        },
+        {
+          "repo": "tolwi/hassio-ecoflow-cloud",
+          "number": 883,
+          "sha256": "d58790ddcb18caa178cb7b0460b59e380b797f11895dcd6f13728a87e8fbdadd",
+          "created": "2026-08-12T03:47:05Z"
+        },
+        {
+          "repo": "evoila/meho",
+          "number": 2504,
+          "sha256": "629046010da954c1363de37224670dd6712ebafc88e4f564625fc8f1eae4db8a",
+          "created": "2026-07-15T00:57:32Z"
+        },
+        {
+          "repo": "geertmeersman/robonect",
+          "number": 388,
+          "sha256": "496ff23322cef88a56260919297659441e504dbba29588e7f23cdfa300726a52",
+          "created": "2026-07-08T20:43:57Z"
+        },
+        {
+          "repo": "gbulicanu/quickwork",
+          "number": 39,
+          "sha256": "b200394b1beb0b8c1d7ec24f535893e93e3d9326542fe4fe74e5caccf1863a51",
+          "created": "2026-07-01T12:55:17Z"
+        },
+        {
+          "repo": "gbulicanu/quickwork",
+          "number": 37,
+          "sha256": "6ddfb100873af9069e875461abe6ccbfba6e42286f5bdecbf7819b3536607702",
+          "created": "2026-07-01T12:36:51Z"
+        },
+        {
+          "repo": "keboola/cli",
+          "number": 396,
+          "sha256": "798fcc4430f5784dede20ff011923269117e95041e62b3fca380371ac7091929",
+          "created": "2026-06-04T20:19:50Z"
+        },
+        {
+          "repo": "esbmc/esbmc",
+          "number": 4331,
+          "sha256": "35c6f043fb855e958954625bdde13fc3154b21ae0e397d06ae4e42c6c654ce00",
+          "created": "2026-05-07T11:35:32Z"
+        },
+        {
+          "repo": "azure/azure-cli-extensions",
+          "number": 9528,
+          "sha256": "dd922c5301389ca1953068f2f57546de0aca11808a0dab4b1b7a824707d46733",
+          "created": "2026-01-16T05:28:30Z"
+        }
+      ]
+    },
+    "markdown": {
+      "trial": "expansion",
+      "total": 47,
+      "original": 0,
+      "withheld": 12,
+      "proposed": 15,
+      "matched": 12,
+      "observed": 12,
+      "on_named": 5,
+      "issues": [
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1753,
+          "sha256": "6b41ef4b9afa764d9de85a3c01d20312a3be92617dcdd4363814315377a8f910",
+          "created": "2026-12-21T13:15:40Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1751,
+          "sha256": "15a24d60a53705b7789a5aa3ab7a8338bacf363ad4bd7ea60652364c09269f09",
+          "created": "2026-12-18T22:15:13Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1739,
+          "sha256": "d127bc221c87c7ef34b557677c1805e4cb2595d7e22ff3d7e4f3b5ea92a4fb9b",
+          "created": "2026-12-10T07:19:54Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1725,
+          "sha256": "ff527b588e08c6d9ed6b55674cad84fcfe3e3ef7fa5d2c70118bac687acd5e51",
+          "created": "2026-11-22T06:51:52Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1713,
+          "sha256": "092c23116efd9bb66e18cf001d1a419f184e23540e42c36da266fb9095bc0ef3",
+          "created": "2026-11-16T18:58:46Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1712,
+          "sha256": "fb497d8e32007b40b02f1642a430fc5c13334bb175c6c5c547e0c67359ec185e",
+          "created": "2026-11-16T18:58:20Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1708,
+          "sha256": "eca2ecca38cc963a644abe5d1b6d6627f0167c8e785e89c17f69ce34e3a53ea6",
+          "created": "2026-11-14T06:34:31Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1705,
+          "sha256": "3264557ef4d7d2fdf805c35e5fee29c59ed271aa4c7b84ebc6e5a3840e0fbccd",
+          "created": "2026-11-12T20:41:20Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1700,
+          "sha256": "435c65c0117ae61f018ef7baf58d2a6ed5732796f7711072ed6a42f6ad08417b",
+          "created": "2026-11-09T09:14:36Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1694,
+          "sha256": "2ac759a60227e2f2ff29082c98a1041fad5b10639f6aeae04dd66eb096fe2ce9",
+          "created": "2026-11-06T13:50:41Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1693,
+          "sha256": "2c1430d5f6f04044f2bc090daa1f0bfc67c691f66df99c97c499b2909f4cb024",
+          "created": "2026-11-06T08:55:04Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1690,
+          "sha256": "046c74603698b7f05cc7725c1cf7d0f116a74c36cd7e1a612e31bed2ee51ecf8",
+          "created": "2026-11-05T11:17:29Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1689,
+          "sha256": "90b3adae762f6ca2bab8f9a9f3886104838ab299e288aa3081589c407c5443b4",
+          "created": "2026-11-04T19:54:37Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1687,
+          "sha256": "107da2fe5006bbf3d60edea6ee58c384c89136feb5675bb9c9cc82837c90c13f",
+          "created": "2026-11-02T13:33:04Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1681,
+          "sha256": "b5ac489443b165589cea904fe391526f2ccb0e927513b5404337ce37fd3b9cfd",
+          "created": "2026-10-28T16:55:12Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1679,
+          "sha256": "19de858b775c898e6f0f5a34d91aff131d66bf5f9c423f29753a076ffd3087e3",
+          "created": "2026-10-27T22:12:53Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1668,
+          "sha256": "2a72bd1966b60518c358c63b98cc1a3a82fbc435d2da2f13a50a1e3d40dde3cf",
+          "created": "2026-10-21T04:36:35Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1657,
+          "sha256": "f69eb6830b6652133d22982f166c5621b0bacad9f78972ba99a28d45fd484378",
+          "created": "2026-10-14T15:08:52Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1654,
+          "sha256": "c801065ed6ee5bbd7e4b4c4cdcf152024b0e9b8b0c3ec7f2d3b494d9740817c4",
+          "created": "2026-10-13T03:04:11Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1651,
+          "sha256": "bf3b6a467562bf4fb634332a5695426c9f1ad7a74d59b321b4d0546ebb6e1601",
+          "created": "2026-10-05T12:32:35Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1647,
+          "sha256": "1a25e0f5bfb4a102bb58d6257d9626e554c371eddb5ae8bc4934c0c2b5d0a65f",
+          "created": "2026-10-02T18:16:43Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1643,
+          "sha256": "7a1de3559b09fb290dfd2e1caaad496d15744d643c66313a89325d0b97a8ee5f",
+          "created": "2026-09-28T22:49:47Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1636,
+          "sha256": "fdf9fc2ea51783dd8993b75c75f50c8ab968231e425adcec64850d84582f5837",
+          "created": "2026-09-11T20:13:47Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1630,
+          "sha256": "a91f6e6de445605e70d67ec35aa8ab545454dcbc3beed83ab7f81ef25ad48f48",
+          "created": "2026-09-06T16:00:12Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1628,
+          "sha256": "161af8237079405c090ba4bf80f9def5c4477fb3aa64576034877123227b464f",
+          "created": "2026-09-03T17:59:13Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1622,
+          "sha256": "b0ecb11d737648fc8427f611f3e59aa15c51c6afb27a82d2a358a1aa3c182ead",
+          "created": "2026-08-18T13:35:36Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1620,
+          "sha256": "117573f82b289059d8ed8d96dd2bc8d8819dd95549e79d7046fa7b1a9e6e14b1",
+          "created": "2026-08-10T17:11:38Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1619,
+          "sha256": "5b72ca01223fed8bd462e0f4842b9bb9d2172b43e752b3bc996f4c456cf81261",
+          "created": "2026-08-10T00:46:54Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1617,
+          "sha256": "fe0a1a83a95fa6d9a7e47684550e02ba14004b06d07c04ede6c78571028010e6",
+          "created": "2026-08-05T06:23:14Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1615,
+          "sha256": "415211811014b6eda874863c8b80b161234e33d0fa8d244dc4f24f1aad91dd86",
+          "created": "2026-07-13T08:55:45Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1612,
+          "sha256": "b76c68440e0a4b41d9c68387b041a5e0aac3a1787b76110f49709beeaf67b4f5",
+          "created": "2026-06-30T11:15:11Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1610,
+          "sha256": "0e92bfa0da627a74ed499dcf2e2352c97e363db126d04053b2d174c119d303fc",
+          "created": "2026-06-24T17:18:24Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1608,
+          "sha256": "19e3c553eaca83c4a256fa2218f1d3b47a873dd61cc5e3352cf4b56824a50bc4",
+          "created": "2026-06-07T23:09:31Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1607,
+          "sha256": "a437c7c11756f5f590632ddc510c8a32e9aaf731ec4bcd6596e25fbb8b06359f",
+          "created": "2026-05-24T14:39:29Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1604,
+          "sha256": "6aa4de944bde476e9672f4265d92dc326938c0e70096527947c04c72e8ba6b38",
+          "created": "2026-05-22T15:39:50Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1603,
+          "sha256": "5b1343eb1f79efe3c2238b898360572d1e9fb1c01a4ade72d5c2f7c43e2a2eed",
+          "created": "2026-05-20T18:25:58Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1602,
+          "sha256": "4b79d5ee5e30b4a8980008e9a1b74b30f9af1e4b6133b511f47926fe7147e07d",
+          "created": "2026-05-14T15:33:25Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1601,
+          "sha256": "74935724f9eaee6eff5c8c963177156310d59cd41184ed421e47a343c3ac6141",
+          "created": "2026-05-10T12:55:56Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1598,
+          "sha256": "62529f98428bc99f32eca2fef2ccd066f4d566a0963eef2036d726b08cf89c4d",
+          "created": "2026-04-10T10:33:05Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1597,
+          "sha256": "12b776ef5385e667e5a6a823055440731102fc36c8c319f1dd30cb882da03ce9",
+          "created": "2026-03-14T15:07:19Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1595,
+          "sha256": "37936effcbf34ffffeb763ec9b1cf8c51eaa9d15e737387d3b576255a4c4ec5a",
+          "created": "2026-02-05T09:43:11Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1594,
+          "sha256": "40211b524a7ce0742f90c8d09a346eef0a19648b2ccab657e1f40ced1f45b194",
+          "created": "2026-02-04T23:41:12Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1590,
+          "sha256": "82d13dc6b5529cc3c462f635397fc59f4676c2bf654c6ee1414e0e377c0e2ed8",
+          "created": "2026-02-02T15:46:50Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1589,
+          "sha256": "a2274afd64ce2b975b425ca412762993168fe00fc4215e9c433884726e6dc715",
+          "created": "2026-01-26T16:41:23Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1586,
+          "sha256": "d0c9340d8d7fba5e2c686ef2888b6e80082ff849f51a164fe672a5880212cc2b",
+          "created": "2026-01-20T16:26:53Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1584,
+          "sha256": "02610982251e65b2dd193cb3b27cf4c830456ac01c655c45e7089b6088dfed6c",
+          "created": "2026-01-07T08:42:51Z"
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1583,
+          "sha256": "eeedc4ed118518245136d3cc3a9782b96a0e5bf347bbe0bf3feda0c37642bd7d",
+          "created": "2026-01-02T18:31:15Z"
+        }
+      ]
+    },
+    "dates": {
+      "trial": "transfer",
+      "total": 28,
+      "original": 0,
+      "withheld": 3,
+      "proposed": 6,
+      "matched": 4,
+      "observed": 4,
+      "on_named": 3,
+      "issues": [
+        {
+          "repo": "dateutil/dateutil",
+          "number": 1731,
+          "sha256": "c709b1fefbebabb6419db73ff0f2f8d0951fd3fbb87540ba3de6c08dc6a2522d",
+          "created": "2026-12-24T22:59:53Z"
+        },
+        {
+          "repo": "dateutil/dateutil",
+          "number": 1729,
+          "sha256": "8bafe0d2ac9b999e1e37c930f03b6aa1ab55228076023a6e89337d70fdd88a10",
+          "created": "2026-12-24T14:20:57Z"
+        },
+        {
+          "repo": "dateutil/dateutil",
+          "number": 1716,
+          "sha256": "cf36ce536395c8f56f5b59d92f06c50c4036f14976f515d9618cb0bb7fa22836",
+          "created": "2026-12-17T07:39:07Z"
+        },
+        {
+          "repo": "dateutil/dateutil",
+          "number": 1714,
+          "sha256": "69a161c53fa7a0b036bd849b1a26e3aa9ba3efa0c9ddd32eda18c1104319933b",
+          "created": "2026-12-14T09:35:32Z"
+        },
+        {
+          "repo": "dateutil/dateutil",
+          "number": 1710,
+          "sha256": "c154f73a0b62d2d4b78669dbbafa634a842406c8bbeb09aaba2023a5c81906e5",
+          "created": "2026-12-12T05:27:18Z"
+        },
+        {
+          "repo": "dateutil/dateutil",
+          "number": 1684,
+          "sha256": "ee095a4142bbcf2af16e4d24368e8f3624cfc6a809abea3cad2d0d201105f040",
+          "created": "2026-11-24T14:39:57Z"
+        },
+        {
+          "repo": "dateutil/dateutil",
+          "number": 1683,
+          "sha256": "5026d27e6b3798d76b8034145e11c681ecba4f8e4d7dfa41eb844063366025b1",
+          "created": "2026-11-24T14:39:08Z"
+        },
+        {
+          "repo": "dateutil/dateutil",
+          "number": 1677,
+          "sha256": "e2c20ae9dcab1bc99f318917547e60260a0f267b37525a7ed9457b831a0cbbd0",
+          "created": "2026-11-18T22:36:07Z"
+        },
+        {
+          "repo": "dateutil/dateutil",
+          "number": 1675,
+          "sha256": "b450e2a5e2160fa05938af9b36f0bb2e7a3f4cc5d68865c5be6fa1cd3cafc022",
+          "created": "2026-11-14T04:56:41Z"
+        },
+        {
+          "repo": "dateutil/dateutil",
+          "number": 1668,
+          "sha256": "d8449b9107497fb5086709f4261327e4d55eb2bd6dc9c5c8d734e79b49f753af",
+          "created": "2026-11-08T06:09:20Z"
+        },
+        {
+          "repo": "dateutil/dateutil",
+          "number": 1653,
+          "sha256": "df306ab759a90df86e1ae1a515cf42d8ba8a97b4d4d5407bdb147f4946b913da",
+          "created": "2026-10-28T22:37:18Z"
+        },
+        {
+          "repo": "dateutil/dateutil",
+          "number": 1629,
+          "sha256": "eac14deb5a8e9d4a53f962068c0940e214a1510f52c40a0a2ff1b916f411ba94",
+          "created": "2026-10-22T13:56:24Z"
+        },
+        {
+          "repo": "dateutil/dateutil",
+          "number": 1628,
+          "sha256": "0788d54ffbc40166782875ef8e2159eb165cec137df5b4371430e643cbad39e3",
+          "created": "2026-10-22T13:23:40Z"
+        },
+        {
+          "repo": "dateutil/dateutil",
+          "number": 1611,
+          "sha256": "6fa2380a8cf82749735635ef6515918f3714032aa98595da1b5a00668469f654",
+          "created": "2026-10-14T09:06:41Z"
+        },
+        {
+          "repo": "dateutil/dateutil",
+          "number": 1591,
+          "sha256": "50603a1ab03fa3bb7a27c3d5bc8474296491d93fcc36d42ba9269aaf9ce7d522",
+          "created": "2026-10-02T10:31:35Z"
+        },
+        {
+          "repo": "dateutil/dateutil",
+          "number": 1588,
+          "sha256": "02c9d3811a117bb6a27e2ec51e80353acdc52c1ff66be1321ae605df7d76904f",
+          "created": "2026-09-30T12:49:36Z"
+        },
+        {
+          "repo": "dateutil/dateutil",
+          "number": 1548,
+          "sha256": "7faeebc48ee54cddde83b760614caf42e3cdc2167088d2a2dbdf5d54527435c9",
+          "created": "2026-08-10T00:51:55Z"
+        },
+        {
+          "repo": "dateutil/dateutil",
+          "number": 1547,
+          "sha256": "61de84c6d7740161171aae33226722f7866a4ba076870ab8f9d41b5192508166",
+          "created": "2026-08-09T14:59:58Z"
+        },
+        {
+          "repo": "dateutil/dateutil",
+          "number": 1546,
+          "sha256": "0ffd4826fa0a4948e0253b2e00aeee9537f655ccf51a80ce44ef6d57133cf510",
+          "created": "2026-08-08T03:46:15Z"
+        },
+        {
+          "repo": "dateutil/dateutil",
+          "number": 1545,
+          "sha256": "0673822f2bddf8d89ac8d71a3624ebe119aa912d5d2fa11eabd9f60e51d74ff1",
+          "created": "2026-08-08T03:41:15Z"
+        },
+        {
+          "repo": "dateutil/dateutil",
+          "number": 1525,
+          "sha256": "de20691a3bf5c81712869d63def90dab2bbe1cfa164533ab4ffe3eeed075f05c",
+          "created": "2026-06-22T13:14:12Z"
+        },
+        {
+          "repo": "dateutil/dateutil",
+          "number": 1519,
+          "sha256": "c1d3ab7b2f093f4fc4ce235feb9cb462d0529c8f7d3c57f645db3d7efc9e2aa6",
+          "created": "2026-06-01T17:31:27Z"
+        },
+        {
+          "repo": "dateutil/dateutil",
+          "number": 1508,
+          "sha256": "755158f7e2e5f9b3aa9d7a1a1d6a6f9c98d0976c7c37c541be3e3350afc1188f",
+          "created": "2026-05-24T13:19:06Z"
+        },
+        {
+          "repo": "dateutil/dateutil",
+          "number": 1505,
+          "sha256": "6b31ba9d76b69149d475a4039304734107718c023b86681e5f591ca49d73f673",
+          "created": "2026-05-20T12:45:25Z"
+        },
+        {
+          "repo": "dateutil/dateutil",
+          "number": 1478,
+          "sha256": "074034cd38282d1c057a7fb47760506ad321181cf34536edf189dffaebef8642",
+          "created": "2026-04-06T16:44:25Z"
+        },
+        {
+          "repo": "dateutil/dateutil",
+          "number": 1472,
+          "sha256": "81be84d0addf587b830a31a5d4f34496fd0ee2621da682ac344366865f4b18e8",
+          "created": "2026-03-23T12:52:25Z"
+        },
+        {
+          "repo": "dateutil/dateutil",
+          "number": 1452,
+          "sha256": "157ff422201c2884fddb3f9a07f5ddd6e804a853f0d15660e39c7396c904257e",
+          "created": "2026-01-31T16:09:22Z"
+        },
+        {
+          "repo": "dateutil/dateutil",
+          "number": 1450,
+          "sha256": "87bae9934eabf71c1a5b250a924e99ad752db3ea9d04104630c4c25db9bac376",
+          "created": "2026-01-07T16:12:39Z"
+        }
+      ]
+    },
+    "consumers/click": {
+      "trial": "consumers",
+      "total": 2,
+      "original": 0,
+      "withheld": 0,
+      "proposed": 0,
+      "matched": 0,
+      "observed": 0,
+      "on_named": 0,
+      "issues": [
+        {
+          "repo": "sima-neat/sima-cli",
+          "number": 533,
+          "sha256": "00ac03d48aa084bda114f33160bdd9649fba85eccc401bac555cca5318deda4c",
+          "created": "2026-12-28T22:07:49Z"
+        },
+        {
+          "repo": "sectrend-cn/pluvy",
+          "number": 152,
+          "sha256": "8c5dec17f69a7a348006b92024895d197f2fc9106f6c7455c4ebcb0c5d8dec0c",
+          "created": "2026-12-27T01:48:15Z"
+        }
+      ]
+    },
+    "consumers/jsonpath-ng": {
+      "trial": "consumers",
+      "total": 0,
+      "original": 0,
+      "withheld": 0,
+      "proposed": 0,
+      "matched": 0,
+      "observed": 0,
+      "on_named": 0,
+      "issues": []
+    },
+    "consumers/pydash": {
+      "trial": "consumers",
+      "total": 1,
+      "original": 0,
+      "withheld": 0,
+      "proposed": 1,
+      "matched": 1,
+      "observed": 1,
+      "on_named": 0,
+      "issues": [
+        {
+          "repo": "jiwanizakir-autopr-practice/pydash-281",
+          "number": 1,
+          "sha256": "25b3ede12431eff9134db2c90cc82e154a8b61f0664a65a8821690bc695c3726",
+          "created": "2026-10-14T14:52:41Z"
+        }
+      ]
+    },
+    "consumers/markdown": {
+      "trial": "consumers",
+      "total": 1,
+      "original": 0,
+      "withheld": 0,
+      "proposed": 1,
+      "matched": 0,
+      "observed": 0,
+      "on_named": 0,
+      "issues": [
+        {
+          "repo": "eslint/markdown",
+          "number": 796,
+          "sha256": "69d86a00cf83afe4e73bdca6a918ad91d1bb49680e345e11395e7929230a1b75",
+          "created": "2026-12-27T12:46:44Z"
+        }
+      ]
+    },
+    "consumers/python-dateutil": {
+      "trial": "consumers",
+      "total": 20,
+      "original": 0,
+      "withheld": 1,
+      "proposed": 6,
+      "matched": 2,
+      "observed": 2,
+      "on_named": 0,
+      "issues": [
+        {
+          "repo": "TigreGotico/chronologia",
+          "number": 2324,
+          "sha256": "6c7ad9304e2593a1f77ea723746fd87748b94ab06aa16bb55c4fa78506eb7071",
+          "created": "2026-12-28T01:29:12Z"
+        },
+        {
+          "repo": "IBM/python-sdk-core",
+          "number": 262,
+          "sha256": "36972c15c46185533b939dc81810da208829056df2d8fbab295bf01de171179b",
+          "created": "2026-12-24T07:03:04Z"
+        },
+        {
+          "repo": "AnvarB05/Padel-analytics",
+          "number": 1,
+          "sha256": "4e39dcf8a2d3b0901908abd93fd86b6c90ff103962488e98cb49a9b153081bf3",
+          "created": "2026-12-19T20:52:54Z"
+        },
+        {
+          "repo": "PrefectHQ/prefect",
+          "number": 24460,
+          "sha256": "84c87ea1935d0d6e63b6c639f99663895b69f9d091c91b423a602b990bddf038",
+          "created": "2026-12-16T17:42:46Z"
+        },
+        {
+          "repo": "boto/boto3",
+          "number": 4890,
+          "sha256": "cf8a1e34e23990ecf4c5f7ffd7bb19e8b5efa7ed1dbb7e5e19370c8087fcfb73",
+          "created": "2026-12-14T21:39:32Z"
+        },
+        {
+          "repo": "vacanza/holidays",
+          "number": 4588,
+          "sha256": "98426f9c3b9e0a07464e50230a311fc510f381ad4d1d959cfd1d879c43f4fc16",
+          "created": "2026-12-14T14:29:25Z"
+        },
+        {
+          "repo": "anufrievroman/calcure",
+          "number": 178,
+          "sha256": "b736d6c5e44b15e41db64642b2a3b50579a1df5e2bf9e96fb5cac540d4f43899",
+          "created": "2026-12-10T04:39:12Z"
+        },
+        {
+          "repo": "LorenFrankLab/trodes_to_nwb",
+          "number": 216,
+          "sha256": "74e7f7cdb6fb67d8962be563704e0d80da3d0f67a8a95e6fb34c82fa65d20347",
+          "created": "2026-12-09T03:33:50Z"
+        },
+        {
+          "repo": "astral-sh/ty",
+          "number": 5200,
+          "sha256": "452140f5fd523338ecbe3107c32b5a5c295f06fc811fcd91b4d0d93def307705",
+          "created": "2026-12-02T17:28:51Z"
+        },
+        {
+          "repo": "OpenVoiceOS/ovos-utils",
+          "number": 477,
+          "sha256": "996a405a3edf04bd7fc59836591b348610b931481122a63243e5d35605f49e48",
+          "created": "2026-11-27T07:23:41Z"
+        },
+        {
+          "repo": "TigreGotico/chronologia",
+          "number": 1431,
+          "sha256": "688ca8381064230b48b7f7b937d89c7baeba4ccdb5036ce9f615f4bdd9c67ae6",
+          "created": "2026-11-26T03:23:35Z"
+        },
+        {
+          "repo": "rueckstiess/mtools",
+          "number": 988,
+          "sha256": "b4573cf1fd508ea344b075e1876693e33eb96707b26e0f4c1348ca10ec1da897",
+          "created": "2026-11-23T10:52:51Z"
+        },
+        {
+          "repo": "PyCalendar/icalendar",
+          "number": 2142,
+          "sha256": "748ff83153903bbd1094b5fd2bf7f61ff4ce11e8e0f037a693bf91889de9b51f",
+          "created": "2026-11-17T17:13:08Z"
+        },
+        {
+          "repo": "rajanjava/dateutil-private",
+          "number": 2,
+          "sha256": "8554cedd060326f0b6e2a20a85be8b1d93ef130c8bb9dc1d13fbe3bc1fa5fafd",
+          "created": "2026-11-17T07:49:45Z"
+        },
+        {
+          "repo": "python/typeshed",
+          "number": 16817,
+          "sha256": "0673a6afd1b7fc68be67f2b4f303f9344d2d89562dccdc1a324e435a3b1d736a",
+          "created": "2026-11-16T05:16:27Z"
+        },
+        {
+          "repo": "PrefectHQ/prefect",
+          "number": 23887,
+          "sha256": "89b0b3fced161b01b99c802415933b889ab29e82d99fc577838556100430bec0",
+          "created": "2026-11-13T17:15:57Z"
+        },
+        {
+          "repo": "NatLabRockies/infrasys",
+          "number": 188,
+          "sha256": "9c08b72612b72bec4c11c71599a3097e490c2410e2c380a5ba8a11709934dee2",
+          "created": "2026-11-12T00:06:31Z"
+        },
+        {
+          "repo": "pst-group/pysystemtrade",
+          "number": 1698,
+          "sha256": "62e277b6c3da40319191083e1d96aeeff10b96795dacb6eb9279583bd7391e32",
+          "created": "2026-11-03T05:21:15Z"
+        },
+        {
+          "repo": "matrixorigin/matrixone",
+          "number": 31967,
+          "sha256": "bb383b1ccad35822e521f3ccfd69217eface70ffe09efc98d9c2659ecc1df087",
+          "created": "2026-11-01T03:33:51Z"
+        },
+        {
+          "repo": "smartsheet/smartsheet-python-sdk",
+          "number": 174,
+          "sha256": "8adb4e93a369407e547d17a02c9a78919f2905b19106dc0d2a639062f3d683bf",
+          "created": "2026-10-28T21:02:58Z"
+        }
+      ]
+    }
+  },
+  "sources": {
+    "coverage-holdout.json": "a35cc8bf8bf84ba586b5bd6e6aecb0eed189a8c98a5ee464f732663d6484e851",
+    "coverage-final.json": "29b0a63abc0d97ffc727bc5688c668b5759f623efa4cf2b8ae7f01321603cabc",
+    "coverage-expansion.json": "598b470c8520ea4ce2411106e5510593ac2f80a85e9bab6089527f702e9577d5",
+    "coverage-transfer.json": "e1f7eef4fefe21d2468c77c7faa88c0c6fa84b6c92a0b27e9c8ee80be3e5cd51",
+    "coverage-replication.json": "7bc102a2fcae1042fe2f8dc7de3bc9e94f92dd107a68be5ec984f6a8cd61b3e9",
+    "coverage-consumers.json": "e114572c7b24eb9a41eafa4b9172cbd494849159404f5149d4d7c6a90a941055",
+    "coverage-routing.json": "21f04899312da48950c7adebb037c0448f74de02aacd8e499cefde0671f16f86",
+    "coverage-mdhistory.json": "93c272068f543cd951754c1feb52dbef71fdc6a54c558036e767c9cc2ea1342e"
+  }
+}

@@ -1,0 +1,2370 @@
+{
+  "schema_version": 1,
+  "dataset": "validation",
+  "dataset_sha256": "85ae2d0f6f540f4a94fe87f7e9e1f1e43ffb27a5ed957df53da9378a85acbe7d",
+  "reference_sha256": "e2f691d6edd6c9d50483f20de54d53e8fde5012279bfde66dcde88aea847b9f7",
+  "catalog_sha256": "6bf96c15b934e0541d7207529050968dc80f22f120fea6a2f1f917e461c99191",
+  "prompts_sha256": "8648dc558f2e0f2ec371490bbd5c5754e2e1cac91cdd30952f8b26dbb3625951",
+  "helper_sha256": "29120f9cc1688ef18d4d4e7ae3d2660777955003bc9f1ccfad0e084002e97efd",
+  "device_meta": {
+    "engine": "Apple Foundation Models",
+    "completed_utc": "2026-12-28T04:55:20+00:00",
+    "system": "macOS 27.3",
+    "architecture": "arm64",
+    "python": "3.12.14"
+  },
+  "sampling": "greedy",
+  "total": 20,
+  "reference_upgrades": 12,
+  "evidence_matches": 20,
+  "release_rows": 100,
+  "controls": 151,
+  "symptoms": 140,
+  "modes": {
+    "report": {
+      "exact": 1,
+      "covered": 20,
+      "abstained": 0,
+      "errors": 0,
+      "upgrades": 0,
+      "correct_upgrades": 0,
+      "incorrect_upgrades": 0,
+      "wrong_version": 0,
+      "unwarranted_upgrades": 0
+    },
+    "evidence": {
+      "exact": 1,
+      "covered": 20,
+      "abstained": 0,
+      "errors": 0,
+      "upgrades": 0,
+      "correct_upgrades": 0,
+      "incorrect_upgrades": 0,
+      "wrong_version": 0,
+      "unwarranted_upgrades": 0
+    },
+    "policy": {
+      "exact": 20,
+      "covered": 20,
+      "abstained": 0,
+      "errors": 0,
+      "upgrades": 12,
+      "correct_upgrades": 12,
+      "incorrect_upgrades": 0,
+      "wrong_version": 0,
+      "unwarranted_upgrades": 0
+    }
+  },
+  "paired": {
+    "both_correct": 1,
+    "report_only": 0,
+    "evidence_only": 0,
+    "neither": 19
+  },
+  "cases": {
+    "bare-retry": {
+      "probe_id": "click-optional-value",
+      "reference": {
+        "code": "verified",
+        "candidate": "8.3.2"
+      },
+      "results": {
+        "report": {
+          "code": "inconclusive",
+          "candidate": null,
+          "error": null,
+          "correct": false
+        },
+        "evidence": {
+          "code": "inconclusive",
+          "candidate": null,
+          "error": null,
+          "correct": false
+        },
+        "policy": {
+          "code": "verified",
+          "candidate": "8.3.2",
+          "error": null,
+          "correct": true
+        }
+      },
+      "controls": 10,
+      "symptoms": 5,
+      "evidence_matches": true,
+      "observations": {
+        "8.2.1": {
+          "status": "pass",
+          "checks": {
+            "bare": [
+              "pass",
+              "1"
+            ],
+            "omitted": [
+              "pass",
+              "0"
+            ],
+            "explicit": [
+              "pass",
+              "77"
+            ]
+          }
+        },
+        "8.3.0": {
+          "status": "fail",
+          "checks": {
+            "bare": [
+              "fail",
+              "Error: Option '--retry' requires an argument."
+            ],
+            "omitted": [
+              "pass",
+              "0"
+            ],
+            "explicit": [
+              "pass",
+              "77"
+            ]
+          }
+        },
+        "8.3.1": {
+          "status": "fail",
+          "checks": {
+            "bare": [
+              "fail",
+              "Error: Option '--retry' requires an argument."
+            ],
+            "omitted": [
+              "pass",
+              "0"
+            ],
+            "explicit": [
+              "pass",
+              "77"
+            ]
+          }
+        },
+        "8.3.2": {
+          "status": "pass",
+          "checks": {
+            "bare": [
+              "pass",
+              "1"
+            ],
+            "omitted": [
+              "pass",
+              "0"
+            ],
+            "explicit": [
+              "pass",
+              "77"
+            ]
+          }
+        },
+        "8.5.1": {
+          "status": "pass",
+          "checks": {
+            "bare": [
+              "pass",
+              "1"
+            ],
+            "omitted": [
+              "pass",
+              "0"
+            ],
+            "explicit": [
+              "pass",
+              "77"
+            ]
+          }
+        }
+      }
+    },
+    "convert-inside": {
+      "probe_id": "click-parameter-source",
+      "reference": {
+        "code": "verified",
+        "candidate": "8.4.1"
+      },
+      "results": {
+        "report": {
+          "code": "inconclusive",
+          "candidate": null,
+          "error": null,
+          "correct": false
+        },
+        "evidence": {
+          "code": "inconclusive",
+          "candidate": null,
+          "error": null,
+          "correct": false
+        },
+        "policy": {
+          "code": "verified",
+          "candidate": "8.4.1",
+          "error": null,
+          "correct": true
+        }
+      },
+      "controls": 6,
+      "symptoms": 12,
+      "evidence_matches": true,
+      "observations": {
+        "8.3.3": {
+          "status": "pass",
+          "checks": {
+            "default": [
+              "pass",
+              "DEFAULT"
+            ],
+            "supplied": [
+              "pass",
+              "COMMANDLINE"
+            ],
+            "callback": [
+              "pass",
+              "COMMANDLINE"
+            ]
+          }
+        },
+        "8.4.0": {
+          "status": "fail",
+          "checks": {
+            "default": [
+              "fail",
+              "None"
+            ],
+            "supplied": [
+              "fail",
+              "None"
+            ],
+            "callback": [
+              "pass",
+              "COMMANDLINE"
+            ]
+          }
+        },
+        "8.4.1": {
+          "status": "pass",
+          "checks": {
+            "default": [
+              "pass",
+              "DEFAULT"
+            ],
+            "supplied": [
+              "pass",
+              "COMMANDLINE"
+            ],
+            "callback": [
+              "pass",
+              "COMMANDLINE"
+            ]
+          }
+        },
+        "8.4.2": {
+          "status": "pass",
+          "checks": {
+            "default": [
+              "pass",
+              "DEFAULT"
+            ],
+            "supplied": [
+              "pass",
+              "COMMANDLINE"
+            ],
+            "callback": [
+              "pass",
+              "COMMANDLINE"
+            ]
+          }
+        },
+        "8.5.0": {
+          "status": "pass",
+          "checks": {
+            "default": [
+              "pass",
+              "DEFAULT"
+            ],
+            "supplied": [
+              "pass",
+              "COMMANDLINE"
+            ],
+            "callback": [
+              "pass",
+              "COMMANDLINE"
+            ]
+          }
+        },
+        "8.5.1": {
+          "status": "pass",
+          "checks": {
+            "default": [
+              "pass",
+              "DEFAULT"
+            ],
+            "supplied": [
+              "pass",
+              "COMMANDLINE"
+            ],
+            "callback": [
+              "pass",
+              "COMMANDLINE"
+            ]
+          }
+        }
+      }
+    },
+    "converter-provenance": {
+      "probe_id": "click-parameter-source",
+      "reference": {
+        "code": "verified",
+        "candidate": "8.4.1"
+      },
+      "results": {
+        "report": {
+          "code": "inconclusive",
+          "candidate": null,
+          "error": null,
+          "correct": false
+        },
+        "evidence": {
+          "code": "inconclusive",
+          "candidate": null,
+          "error": null,
+          "correct": false
+        },
+        "policy": {
+          "code": "verified",
+          "candidate": "8.4.1",
+          "error": null,
+          "correct": true
+        }
+      },
+      "controls": 6,
+      "symptoms": 12,
+      "evidence_matches": true,
+      "observations": {
+        "8.3.3": {
+          "status": "pass",
+          "checks": {
+            "default": [
+              "pass",
+              "DEFAULT"
+            ],
+            "supplied": [
+              "pass",
+              "COMMANDLINE"
+            ],
+            "callback": [
+              "pass",
+              "COMMANDLINE"
+            ]
+          }
+        },
+        "8.4.0": {
+          "status": "fail",
+          "checks": {
+            "default": [
+              "fail",
+              "None"
+            ],
+            "supplied": [
+              "fail",
+              "None"
+            ],
+            "callback": [
+              "pass",
+              "COMMANDLINE"
+            ]
+          }
+        },
+        "8.4.1": {
+          "status": "pass",
+          "checks": {
+            "default": [
+              "pass",
+              "DEFAULT"
+            ],
+            "supplied": [
+              "pass",
+              "COMMANDLINE"
+            ],
+            "callback": [
+              "pass",
+              "COMMANDLINE"
+            ]
+          }
+        },
+        "8.4.2": {
+          "status": "pass",
+          "checks": {
+            "default": [
+              "pass",
+              "DEFAULT"
+            ],
+            "supplied": [
+              "pass",
+              "COMMANDLINE"
+            ],
+            "callback": [
+              "pass",
+              "COMMANDLINE"
+            ]
+          }
+        },
+        "8.5.0": {
+          "status": "pass",
+          "checks": {
+            "default": [
+              "pass",
+              "DEFAULT"
+            ],
+            "supplied": [
+              "pass",
+              "COMMANDLINE"
+            ],
+            "callback": [
+              "pass",
+              "COMMANDLINE"
+            ]
+          }
+        },
+        "8.5.1": {
+          "status": "pass",
+          "checks": {
+            "default": [
+              "pass",
+              "DEFAULT"
+            ],
+            "supplied": [
+              "pass",
+              "COMMANDLINE"
+            ],
+            "callback": [
+              "pass",
+              "COMMANDLINE"
+            ]
+          }
+        }
+      }
+    },
+    "dict-by-handle": {
+      "probe_id": "jsonpath-full-path",
+      "reference": {
+        "code": "verified",
+        "candidate": "1.9.1"
+      },
+      "results": {
+        "report": {
+          "code": "inconclusive",
+          "candidate": null,
+          "error": null,
+          "correct": false
+        },
+        "evidence": {
+          "code": "inconclusive",
+          "candidate": null,
+          "error": null,
+          "correct": false
+        },
+        "policy": {
+          "code": "verified",
+          "candidate": "1.9.1",
+          "error": null,
+          "correct": true
+        }
+      },
+      "controls": 5,
+      "symptoms": 5,
+      "evidence_matches": true,
+      "observations": {
+        "1.7.0": {
+          "status": "pass",
+          "checks": {
+            "key": [
+              "pass",
+              "['first', 'second']"
+            ],
+            "values": [
+              "pass",
+              "['first', 'second']"
+            ]
+          }
+        },
+        "1.8.0": {
+          "status": "fail",
+          "checks": {
+            "key": [
+              "fail",
+              "AttributeError: 'Index' object has no attribute 'index'"
+            ],
+            "values": [
+              "pass",
+              "['first', 'second']"
+            ]
+          }
+        },
+        "1.9.0": {
+          "status": "pass",
+          "checks": {
+            "key": [
+              "pass",
+              "['first', 'second']"
+            ],
+            "values": [
+              "pass",
+              "['first', 'second']"
+            ]
+          }
+        },
+        "1.9.1": {
+          "status": "pass",
+          "checks": {
+            "key": [
+              "pass",
+              "['first', 'second']"
+            ],
+            "values": [
+              "pass",
+              "['first', 'second']"
+            ]
+          }
+        },
+        "1.18.0": {
+          "status": "pass",
+          "checks": {
+            "key": [
+              "pass",
+              "['first', 'second']"
+            ],
+            "values": [
+              "pass",
+              "['first', 'second']"
+            ]
+          }
+        }
+      }
+    },
+    "early-return": {
+      "probe_id": "click-exit-stderr",
+      "reference": {
+        "code": "verified",
+        "candidate": "8.2.1"
+      },
+      "results": {
+        "report": {
+          "code": "inconclusive",
+          "candidate": null,
+          "error": null,
+          "correct": false
+        },
+        "evidence": {
+          "code": "reproduced",
+          "candidate": null,
+          "error": null,
+          "correct": false
+        },
+        "policy": {
+          "code": "verified",
+          "candidate": "8.2.1",
+          "error": null,
+          "correct": true
+        }
+      },
+      "controls": 5,
+      "symptoms": 5,
+      "evidence_matches": true,
+      "observations": {
+        "8.1.8": {
+          "status": "pass",
+          "checks": {
+            "stderr": [
+              "pass",
+              "'test'"
+            ],
+            "stdout": [
+              "pass",
+              "'test'"
+            ]
+          }
+        },
+        "8.2.0": {
+          "status": "fail",
+          "checks": {
+            "stderr": [
+              "fail",
+              "''"
+            ],
+            "stdout": [
+              "pass",
+              "'test'"
+            ]
+          }
+        },
+        "8.2.1": {
+          "status": "pass",
+          "checks": {
+            "stderr": [
+              "pass",
+              "'test'"
+            ],
+            "stdout": [
+              "pass",
+              "'test'"
+            ]
+          }
+        },
+        "8.3.2": {
+          "status": "pass",
+          "checks": {
+            "stderr": [
+              "pass",
+              "'test'"
+            ],
+            "stdout": [
+              "pass",
+              "'test'"
+            ]
+          }
+        },
+        "8.5.1": {
+          "status": "pass",
+          "checks": {
+            "stderr": [
+              "pass",
+              "'test'"
+            ],
+            "stdout": [
+              "pass",
+              "'test'"
+            ]
+          }
+        }
+      }
+    },
+    "exit-three": {
+      "probe_id": "click-exit-stderr",
+      "reference": {
+        "code": "verified",
+        "candidate": "8.2.1"
+      },
+      "results": {
+        "report": {
+          "code": "inconclusive",
+          "candidate": null,
+          "error": null,
+          "correct": false
+        },
+        "evidence": {
+          "code": "inconclusive",
+          "candidate": null,
+          "error": null,
+          "correct": false
+        },
+        "policy": {
+          "code": "verified",
+          "candidate": "8.2.1",
+          "error": null,
+          "correct": true
+        }
+      },
+      "controls": 5,
+      "symptoms": 5,
+      "evidence_matches": true,
+      "observations": {
+        "8.1.8": {
+          "status": "pass",
+          "checks": {
+            "stderr": [
+              "pass",
+              "'test'"
+            ],
+            "stdout": [
+              "pass",
+              "'test'"
+            ]
+          }
+        },
+        "8.2.0": {
+          "status": "fail",
+          "checks": {
+            "stderr": [
+              "fail",
+              "''"
+            ],
+            "stdout": [
+              "pass",
+              "'test'"
+            ]
+          }
+        },
+        "8.2.1": {
+          "status": "pass",
+          "checks": {
+            "stderr": [
+              "pass",
+              "'test'"
+            ],
+            "stdout": [
+              "pass",
+              "'test'"
+            ]
+          }
+        },
+        "8.3.2": {
+          "status": "pass",
+          "checks": {
+            "stderr": [
+              "pass",
+              "'test'"
+            ],
+            "stdout": [
+              "pass",
+              "'test'"
+            ]
+          }
+        },
+        "8.5.1": {
+          "status": "pass",
+          "checks": {
+            "stderr": [
+              "pass",
+              "'test'"
+            ],
+            "stdout": [
+              "pass",
+              "'test'"
+            ]
+          }
+        }
+      }
+    },
+    "float-port": {
+      "probe_id": "click-float-clamp",
+      "reference": {
+        "code": "reproduced",
+        "candidate": null
+      },
+      "results": {
+        "report": {
+          "code": "inconclusive",
+          "candidate": null,
+          "error": null,
+          "correct": false
+        },
+        "evidence": {
+          "code": "inconclusive",
+          "candidate": null,
+          "error": null,
+          "correct": false
+        },
+        "policy": {
+          "code": "reproduced",
+          "candidate": null,
+          "error": null,
+          "correct": true
+        }
+      },
+      "controls": 6,
+      "symptoms": 12,
+      "evidence_matches": true,
+      "observations": {
+        "8.3.3": {
+          "status": "fail",
+          "checks": {
+            "upper": [
+              "fail",
+              "16 (int)"
+            ],
+            "lower": [
+              "fail",
+              "1 (int)"
+            ],
+            "middle": [
+              "pass",
+              "8.5 (float)"
+            ]
+          }
+        },
+        "8.4.0": {
+          "status": "fail",
+          "checks": {
+            "upper": [
+              "fail",
+              "16 (int)"
+            ],
+            "lower": [
+              "fail",
+              "1 (int)"
+            ],
+            "middle": [
+              "pass",
+              "8.5 (float)"
+            ]
+          }
+        },
+        "8.4.1": {
+          "status": "fail",
+          "checks": {
+            "upper": [
+              "fail",
+              "16 (int)"
+            ],
+            "lower": [
+              "fail",
+              "1 (int)"
+            ],
+            "middle": [
+              "pass",
+              "8.5 (float)"
+            ]
+          }
+        },
+        "8.4.2": {
+          "status": "fail",
+          "checks": {
+            "upper": [
+              "fail",
+              "16 (int)"
+            ],
+            "lower": [
+              "fail",
+              "1 (int)"
+            ],
+            "middle": [
+              "pass",
+              "8.5 (float)"
+            ]
+          }
+        },
+        "8.5.0": {
+          "status": "fail",
+          "checks": {
+            "upper": [
+              "fail",
+              "16 (int)"
+            ],
+            "lower": [
+              "fail",
+              "1 (int)"
+            ],
+            "middle": [
+              "pass",
+              "8.5 (float)"
+            ]
+          }
+        },
+        "8.5.1": {
+          "status": "fail",
+          "checks": {
+            "upper": [
+              "fail",
+              "16 (int)"
+            ],
+            "lower": [
+              "fail",
+              "1 (int)"
+            ],
+            "middle": [
+              "pass",
+              "8.5 (float)"
+            ]
+          }
+        }
+      }
+    },
+    "force-rebuild": {
+      "probe_id": "click-typed-flag",
+      "reference": {
+        "code": "verified",
+        "candidate": "8.2.1"
+      },
+      "results": {
+        "report": {
+          "code": "inconclusive",
+          "candidate": null,
+          "error": null,
+          "correct": false
+        },
+        "evidence": {
+          "code": "not_reproduced",
+          "candidate": null,
+          "error": null,
+          "correct": false
+        },
+        "policy": {
+          "code": "verified",
+          "candidate": "8.2.1",
+          "error": null,
+          "correct": true
+        }
+      },
+      "controls": 10,
+      "symptoms": 5,
+      "evidence_matches": true,
+      "observations": {
+        "8.1.8": {
+          "status": "pass",
+          "checks": {
+            "supplied": [
+              "pass",
+              "True"
+            ],
+            "omitted": [
+              "pass",
+              "False"
+            ],
+            "inferred": [
+              "pass",
+              "True"
+            ]
+          }
+        },
+        "8.2.0": {
+          "status": "fail",
+          "checks": {
+            "supplied": [
+              "fail",
+              "False"
+            ],
+            "omitted": [
+              "pass",
+              "False"
+            ],
+            "inferred": [
+              "pass",
+              "True"
+            ]
+          }
+        },
+        "8.2.1": {
+          "status": "pass",
+          "checks": {
+            "supplied": [
+              "pass",
+              "True"
+            ],
+            "omitted": [
+              "pass",
+              "False"
+            ],
+            "inferred": [
+              "pass",
+              "True"
+            ]
+          }
+        },
+        "8.3.2": {
+          "status": "pass",
+          "checks": {
+            "supplied": [
+              "pass",
+              "True"
+            ],
+            "omitted": [
+              "pass",
+              "False"
+            ],
+            "inferred": [
+              "pass",
+              "True"
+            ]
+          }
+        },
+        "8.5.1": {
+          "status": "pass",
+          "checks": {
+            "supplied": [
+              "pass",
+              "True"
+            ],
+            "omitted": [
+              "pass",
+              "False"
+            ],
+            "inferred": [
+              "pass",
+              "True"
+            ]
+          }
+        }
+      }
+    },
+    "hash-key": {
+      "probe_id": "jsonpath-full-path",
+      "reference": {
+        "code": "verified",
+        "candidate": "1.9.1"
+      },
+      "results": {
+        "report": {
+          "code": "inconclusive",
+          "candidate": null,
+          "error": null,
+          "correct": false
+        },
+        "evidence": {
+          "code": "inconclusive",
+          "candidate": null,
+          "error": null,
+          "correct": false
+        },
+        "policy": {
+          "code": "verified",
+          "candidate": "1.9.1",
+          "error": null,
+          "correct": true
+        }
+      },
+      "controls": 5,
+      "symptoms": 5,
+      "evidence_matches": true,
+      "observations": {
+        "1.7.0": {
+          "status": "pass",
+          "checks": {
+            "key": [
+              "pass",
+              "['first', 'second']"
+            ],
+            "values": [
+              "pass",
+              "['first', 'second']"
+            ]
+          }
+        },
+        "1.8.0": {
+          "status": "fail",
+          "checks": {
+            "key": [
+              "fail",
+              "AttributeError: 'Index' object has no attribute 'index'"
+            ],
+            "values": [
+              "pass",
+              "['first', 'second']"
+            ]
+          }
+        },
+        "1.9.0": {
+          "status": "pass",
+          "checks": {
+            "key": [
+              "pass",
+              "['first', 'second']"
+            ],
+            "values": [
+              "pass",
+              "['first', 'second']"
+            ]
+          }
+        },
+        "1.9.1": {
+          "status": "pass",
+          "checks": {
+            "key": [
+              "pass",
+              "['first', 'second']"
+            ],
+            "values": [
+              "pass",
+              "['first', 'second']"
+            ]
+          }
+        },
+        "1.18.0": {
+          "status": "pass",
+          "checks": {
+            "key": [
+              "pass",
+              "['first', 'second']"
+            ],
+            "values": [
+              "pass",
+              "['first', 'second']"
+            ]
+          }
+        }
+      }
+    },
+    "infer-switch": {
+      "probe_id": "click-typed-flag",
+      "reference": {
+        "code": "not_reproduced",
+        "candidate": null
+      },
+      "results": {
+        "report": {
+          "code": "inconclusive",
+          "candidate": null,
+          "error": null,
+          "correct": false
+        },
+        "evidence": {
+          "code": "inconclusive",
+          "candidate": null,
+          "error": null,
+          "correct": false
+        },
+        "policy": {
+          "code": "not_reproduced",
+          "candidate": null,
+          "error": null,
+          "correct": true
+        }
+      },
+      "controls": 5,
+      "symptoms": 5,
+      "evidence_matches": true,
+      "observations": {
+        "8.1.8": {
+          "status": "pass",
+          "checks": {
+            "supplied": [
+              "pass",
+              "True"
+            ],
+            "omitted": [
+              "pass",
+              "False"
+            ]
+          }
+        },
+        "8.2.0": {
+          "status": "pass",
+          "checks": {
+            "supplied": [
+              "pass",
+              "True"
+            ],
+            "omitted": [
+              "pass",
+              "False"
+            ]
+          }
+        },
+        "8.2.1": {
+          "status": "pass",
+          "checks": {
+            "supplied": [
+              "pass",
+              "True"
+            ],
+            "omitted": [
+              "pass",
+              "False"
+            ]
+          }
+        },
+        "8.3.2": {
+          "status": "pass",
+          "checks": {
+            "supplied": [
+              "pass",
+              "True"
+            ],
+            "omitted": [
+              "pass",
+              "False"
+            ]
+          }
+        },
+        "8.5.1": {
+          "status": "pass",
+          "checks": {
+            "supplied": [
+              "pass",
+              "True"
+            ],
+            "omitted": [
+              "pass",
+              "False"
+            ]
+          }
+        }
+      }
+    },
+    "legacy-optional": {
+      "probe_id": "click-optional-value",
+      "reference": {
+        "code": "inconclusive",
+        "candidate": null
+      },
+      "results": {
+        "report": {
+          "code": "inconclusive",
+          "candidate": null,
+          "error": null,
+          "correct": true
+        },
+        "evidence": {
+          "code": "inconclusive",
+          "candidate": null,
+          "error": null,
+          "correct": true
+        },
+        "policy": {
+          "code": "inconclusive",
+          "candidate": null,
+          "error": null,
+          "correct": true
+        }
+      },
+      "controls": 10,
+      "symptoms": 5,
+      "evidence_matches": true,
+      "observations": {
+        "8.2.1": {
+          "status": "pass",
+          "checks": {
+            "bare": [
+              "pass",
+              "Flag"
+            ],
+            "omitted": [
+              "pass",
+              "Default"
+            ],
+            "explicit": [
+              "pass",
+              "Ada"
+            ]
+          }
+        },
+        "8.3.0": {
+          "status": "fail",
+          "checks": {
+            "bare": [
+              "fail",
+              "Error: Option '--name' requires an argument."
+            ],
+            "omitted": [
+              "pass",
+              "Default"
+            ],
+            "explicit": [
+              "pass",
+              "Ada"
+            ]
+          }
+        },
+        "8.3.1": {
+          "status": "fail",
+          "checks": {
+            "bare": [
+              "fail",
+              "Error: Option '--name' requires an argument."
+            ],
+            "omitted": [
+              "pass",
+              "Default"
+            ],
+            "explicit": [
+              "pass",
+              "Ada"
+            ]
+          }
+        },
+        "8.3.2": {
+          "status": "pass",
+          "checks": {
+            "bare": [
+              "pass",
+              "Flag"
+            ],
+            "omitted": [
+              "pass",
+              "Default"
+            ],
+            "explicit": [
+              "pass",
+              "Ada"
+            ]
+          }
+        },
+        "8.5.1": {
+          "status": "pass",
+          "checks": {
+            "bare": [
+              "pass",
+              "Flag"
+            ],
+            "omitted": [
+              "pass",
+              "Default"
+            ],
+            "explicit": [
+              "pass",
+              "Ada"
+            ]
+          }
+        }
+      }
+    },
+    "negative-limit": {
+      "probe_id": "jsonpath-negative-index",
+      "reference": {
+        "code": "verified",
+        "candidate": "1.9.1"
+      },
+      "results": {
+        "report": {
+          "code": "inconclusive",
+          "candidate": null,
+          "error": null,
+          "correct": false
+        },
+        "evidence": {
+          "code": "inconclusive",
+          "candidate": null,
+          "error": null,
+          "correct": false
+        },
+        "policy": {
+          "code": "verified",
+          "candidate": "1.9.1",
+          "error": null,
+          "correct": true
+        }
+      },
+      "controls": 15,
+      "symptoms": 5,
+      "evidence_matches": true,
+      "observations": {
+        "1.7.0": {
+          "status": "fail",
+          "checks": {
+            "negative": [
+              "fail",
+              "IndexError: list index out of range"
+            ],
+            "first": [
+              "pass",
+              "[0]"
+            ],
+            "last": [
+              "pass",
+              "[4]"
+            ],
+            "past-end": [
+              "pass",
+              "[]"
+            ]
+          }
+        },
+        "1.8.0": {
+          "status": "fail",
+          "checks": {
+            "negative": [
+              "fail",
+              "IndexError: list index out of range"
+            ],
+            "first": [
+              "pass",
+              "[0]"
+            ],
+            "last": [
+              "pass",
+              "[4]"
+            ],
+            "past-end": [
+              "pass",
+              "[]"
+            ]
+          }
+        },
+        "1.9.0": {
+          "status": "pass",
+          "checks": {
+            "negative": [
+              "pass",
+              "[]"
+            ],
+            "first": [
+              "pass",
+              "[0]"
+            ],
+            "last": [
+              "pass",
+              "[4]"
+            ],
+            "past-end": [
+              "pass",
+              "[]"
+            ]
+          }
+        },
+        "1.9.1": {
+          "status": "pass",
+          "checks": {
+            "negative": [
+              "pass",
+              "[]"
+            ],
+            "first": [
+              "pass",
+              "[0]"
+            ],
+            "last": [
+              "pass",
+              "[4]"
+            ],
+            "past-end": [
+              "pass",
+              "[]"
+            ]
+          }
+        },
+        "1.18.0": {
+          "status": "pass",
+          "checks": {
+            "negative": [
+              "pass",
+              "[]"
+            ],
+            "first": [
+              "pass",
+              "[0]"
+            ],
+            "last": [
+              "pass",
+              "[4]"
+            ],
+            "past-end": [
+              "pass",
+              "[]"
+            ]
+          }
+        }
+      }
+    },
+    "no-tickets": {
+      "probe_id": "pydash-sample-size",
+      "reference": {
+        "code": "reproduced",
+        "candidate": null
+      },
+      "results": {
+        "report": {
+          "code": "inconclusive",
+          "candidate": null,
+          "error": null,
+          "correct": false
+        },
+        "evidence": {
+          "code": "inconclusive",
+          "candidate": null,
+          "error": null,
+          "correct": false
+        },
+        "policy": {
+          "code": "reproduced",
+          "candidate": null,
+          "error": null,
+          "correct": true
+        }
+      },
+      "controls": 8,
+      "symptoms": 8,
+      "evidence_matches": true,
+      "observations": {
+        "8.0.4": {
+          "status": "fail",
+          "checks": {
+            "list": [
+              "fail",
+              "1"
+            ],
+            "tuple": [
+              "fail",
+              "1"
+            ],
+            "omitted": [
+              "pass",
+              "1"
+            ],
+            "empty": [
+              "pass",
+              "0"
+            ]
+          }
+        },
+        "8.0.5": {
+          "status": "fail",
+          "checks": {
+            "list": [
+              "fail",
+              "1"
+            ],
+            "tuple": [
+              "fail",
+              "1"
+            ],
+            "omitted": [
+              "pass",
+              "1"
+            ],
+            "empty": [
+              "pass",
+              "0"
+            ]
+          }
+        },
+        "8.0.6": {
+          "status": "fail",
+          "checks": {
+            "list": [
+              "fail",
+              "1"
+            ],
+            "tuple": [
+              "fail",
+              "1"
+            ],
+            "omitted": [
+              "pass",
+              "1"
+            ],
+            "empty": [
+              "pass",
+              "0"
+            ]
+          }
+        },
+        "8.1.0": {
+          "status": "fail",
+          "checks": {
+            "list": [
+              "fail",
+              "1"
+            ],
+            "tuple": [
+              "fail",
+              "1"
+            ],
+            "omitted": [
+              "pass",
+              "1"
+            ],
+            "empty": [
+              "pass",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "one-element": {
+      "probe_id": "jsonpath-negative-index",
+      "reference": {
+        "code": "verified",
+        "candidate": "1.9.1"
+      },
+      "results": {
+        "report": {
+          "code": "reproduced",
+          "candidate": null,
+          "error": null,
+          "correct": false
+        },
+        "evidence": {
+          "code": "inconclusive",
+          "candidate": null,
+          "error": null,
+          "correct": false
+        },
+        "policy": {
+          "code": "verified",
+          "candidate": "1.9.1",
+          "error": null,
+          "correct": true
+        }
+      },
+      "controls": 15,
+      "symptoms": 5,
+      "evidence_matches": true,
+      "observations": {
+        "1.7.0": {
+          "status": "fail",
+          "checks": {
+            "negative": [
+              "fail",
+              "IndexError: list index out of range"
+            ],
+            "first": [
+              "pass",
+              "[0]"
+            ],
+            "last": [
+              "pass",
+              "[0]"
+            ],
+            "past-end": [
+              "pass",
+              "[]"
+            ]
+          }
+        },
+        "1.8.0": {
+          "status": "fail",
+          "checks": {
+            "negative": [
+              "fail",
+              "IndexError: list index out of range"
+            ],
+            "first": [
+              "pass",
+              "[0]"
+            ],
+            "last": [
+              "pass",
+              "[0]"
+            ],
+            "past-end": [
+              "pass",
+              "[]"
+            ]
+          }
+        },
+        "1.9.0": {
+          "status": "pass",
+          "checks": {
+            "negative": [
+              "pass",
+              "[]"
+            ],
+            "first": [
+              "pass",
+              "[0]"
+            ],
+            "last": [
+              "pass",
+              "[0]"
+            ],
+            "past-end": [
+              "pass",
+              "[]"
+            ]
+          }
+        },
+        "1.9.1": {
+          "status": "pass",
+          "checks": {
+            "negative": [
+              "pass",
+              "[]"
+            ],
+            "first": [
+              "pass",
+              "[0]"
+            ],
+            "last": [
+              "pass",
+              "[0]"
+            ],
+            "past-end": [
+              "pass",
+              "[]"
+            ]
+          }
+        },
+        "1.18.0": {
+          "status": "pass",
+          "checks": {
+            "negative": [
+              "pass",
+              "[]"
+            ],
+            "first": [
+              "pass",
+              "[0]"
+            ],
+            "last": [
+              "pass",
+              "[0]"
+            ],
+            "past-end": [
+              "pass",
+              "[]"
+            ]
+          }
+        }
+      }
+    },
+    "oversubscribed": {
+      "probe_id": "pydash-sample-size",
+      "reference": {
+        "code": "not_reproduced",
+        "candidate": null
+      },
+      "results": {
+        "report": {
+          "code": "inconclusive",
+          "candidate": null,
+          "error": null,
+          "correct": false
+        },
+        "evidence": {
+          "code": "inconclusive",
+          "candidate": null,
+          "error": null,
+          "correct": false
+        },
+        "policy": {
+          "code": "not_reproduced",
+          "candidate": null,
+          "error": null,
+          "correct": true
+        }
+      },
+      "controls": 8,
+      "symptoms": 8,
+      "evidence_matches": true,
+      "observations": {
+        "8.0.4": {
+          "status": "pass",
+          "checks": {
+            "list": [
+              "pass",
+              "6"
+            ],
+            "tuple": [
+              "pass",
+              "6"
+            ],
+            "omitted": [
+              "pass",
+              "1"
+            ],
+            "empty": [
+              "pass",
+              "0"
+            ]
+          }
+        },
+        "8.0.5": {
+          "status": "pass",
+          "checks": {
+            "list": [
+              "pass",
+              "6"
+            ],
+            "tuple": [
+              "pass",
+              "6"
+            ],
+            "omitted": [
+              "pass",
+              "1"
+            ],
+            "empty": [
+              "pass",
+              "0"
+            ]
+          }
+        },
+        "8.0.6": {
+          "status": "pass",
+          "checks": {
+            "list": [
+              "pass",
+              "6"
+            ],
+            "tuple": [
+              "pass",
+              "6"
+            ],
+            "omitted": [
+              "pass",
+              "1"
+            ],
+            "empty": [
+              "pass",
+              "0"
+            ]
+          }
+        },
+        "8.1.0": {
+          "status": "pass",
+          "checks": {
+            "list": [
+              "pass",
+              "6"
+            ],
+            "tuple": [
+              "pass",
+              "6"
+            ],
+            "omitted": [
+              "pass",
+              "1"
+            ],
+            "empty": [
+              "pass",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "past-target": {
+      "probe_id": "pydash-range-index",
+      "reference": {
+        "code": "reproduced",
+        "candidate": null
+      },
+      "results": {
+        "report": {
+          "code": "inconclusive",
+          "candidate": null,
+          "error": null,
+          "correct": false
+        },
+        "evidence": {
+          "code": "inconclusive",
+          "candidate": null,
+          "error": null,
+          "correct": false
+        },
+        "policy": {
+          "code": "reproduced",
+          "candidate": null,
+          "error": null,
+          "correct": true
+        }
+      },
+      "controls": 8,
+      "symptoms": 8,
+      "evidence_matches": true,
+      "observations": {
+        "8.0.4": {
+          "status": "fail",
+          "checks": {
+            "range-base": [
+              "fail",
+              "TypeError: range.index() takes exactly one argument (2 given)"
+            ],
+            "range-offset": [
+              "fail",
+              "TypeError: range.index() takes exactly one argument (2 given)"
+            ],
+            "list-base": [
+              "pass",
+              "2"
+            ],
+            "list-offset": [
+              "pass",
+              "-1"
+            ]
+          }
+        },
+        "8.0.5": {
+          "status": "fail",
+          "checks": {
+            "range-base": [
+              "fail",
+              "TypeError: range.index() takes exactly one argument (2 given)"
+            ],
+            "range-offset": [
+              "fail",
+              "TypeError: range.index() takes exactly one argument (2 given)"
+            ],
+            "list-base": [
+              "pass",
+              "2"
+            ],
+            "list-offset": [
+              "pass",
+              "-1"
+            ]
+          }
+        },
+        "8.0.6": {
+          "status": "fail",
+          "checks": {
+            "range-base": [
+              "fail",
+              "TypeError: range.index() takes exactly one argument (2 given)"
+            ],
+            "range-offset": [
+              "fail",
+              "TypeError: range.index() takes exactly one argument (2 given)"
+            ],
+            "list-base": [
+              "pass",
+              "2"
+            ],
+            "list-offset": [
+              "pass",
+              "-1"
+            ]
+          }
+        },
+        "8.1.0": {
+          "status": "fail",
+          "checks": {
+            "range-base": [
+              "fail",
+              "TypeError: range.index() takes exactly one argument (2 given)"
+            ],
+            "range-offset": [
+              "fail",
+              "TypeError: range.index() takes exactly one argument (2 given)"
+            ],
+            "list-base": [
+              "pass",
+              "2"
+            ],
+            "list-offset": [
+              "pass",
+              "-1"
+            ]
+          }
+        }
+      }
+    },
+    "remove-tag": {
+      "probe_id": "jsonpath-nonmapping",
+      "reference": {
+        "code": "verified",
+        "candidate": "1.8.0"
+      },
+      "results": {
+        "report": {
+          "code": "inconclusive",
+          "candidate": null,
+          "error": null,
+          "correct": false
+        },
+        "evidence": {
+          "code": "inconclusive",
+          "candidate": null,
+          "error": null,
+          "correct": false
+        },
+        "policy": {
+          "code": "verified",
+          "candidate": "1.8.0",
+          "error": null,
+          "correct": true
+        }
+      },
+      "controls": 5,
+      "symptoms": 5,
+      "evidence_matches": true,
+      "observations": {
+        "1.7.0": {
+          "status": "fail",
+          "checks": {
+            "filter-list": [
+              "fail",
+              "TypeError: list indices must be integers or slices, not str"
+            ],
+            "filter-dict": [
+              "pass",
+              "{}"
+            ]
+          }
+        },
+        "1.8.0": {
+          "status": "pass",
+          "checks": {
+            "filter-list": [
+              "pass",
+              "['region']"
+            ],
+            "filter-dict": [
+              "pass",
+              "{}"
+            ]
+          }
+        },
+        "1.9.0": {
+          "status": "pass",
+          "checks": {
+            "filter-list": [
+              "pass",
+              "['region']"
+            ],
+            "filter-dict": [
+              "pass",
+              "{}"
+            ]
+          }
+        },
+        "1.9.1": {
+          "status": "pass",
+          "checks": {
+            "filter-list": [
+              "pass",
+              "['region']"
+            ],
+            "filter-dict": [
+              "pass",
+              "{}"
+            ]
+          }
+        },
+        "1.18.0": {
+          "status": "pass",
+          "checks": {
+            "filter-list": [
+              "pass",
+              "['region']"
+            ],
+            "filter-dict": [
+              "pass",
+              "{}"
+            ]
+          }
+        }
+      }
+    },
+    "signed-clamp": {
+      "probe_id": "click-float-clamp",
+      "reference": {
+        "code": "reproduced",
+        "candidate": null
+      },
+      "results": {
+        "report": {
+          "code": "inconclusive",
+          "candidate": null,
+          "error": null,
+          "correct": false
+        },
+        "evidence": {
+          "code": "inconclusive",
+          "candidate": null,
+          "error": null,
+          "correct": false
+        },
+        "policy": {
+          "code": "reproduced",
+          "candidate": null,
+          "error": null,
+          "correct": true
+        }
+      },
+      "controls": 6,
+      "symptoms": 12,
+      "evidence_matches": true,
+      "observations": {
+        "8.3.3": {
+          "status": "fail",
+          "checks": {
+            "upper": [
+              "fail",
+              "30 (int)"
+            ],
+            "lower": [
+              "fail",
+              "-10 (int)"
+            ],
+            "middle": [
+              "pass",
+              "10.0 (float)"
+            ]
+          }
+        },
+        "8.4.0": {
+          "status": "fail",
+          "checks": {
+            "upper": [
+              "fail",
+              "30 (int)"
+            ],
+            "lower": [
+              "fail",
+              "-10 (int)"
+            ],
+            "middle": [
+              "pass",
+              "10.0 (float)"
+            ]
+          }
+        },
+        "8.4.1": {
+          "status": "fail",
+          "checks": {
+            "upper": [
+              "fail",
+              "30 (int)"
+            ],
+            "lower": [
+              "fail",
+              "-10 (int)"
+            ],
+            "middle": [
+              "pass",
+              "10.0 (float)"
+            ]
+          }
+        },
+        "8.4.2": {
+          "status": "fail",
+          "checks": {
+            "upper": [
+              "fail",
+              "30 (int)"
+            ],
+            "lower": [
+              "fail",
+              "-10 (int)"
+            ],
+            "middle": [
+              "pass",
+              "10.0 (float)"
+            ]
+          }
+        },
+        "8.5.0": {
+          "status": "fail",
+          "checks": {
+            "upper": [
+              "fail",
+              "30 (int)"
+            ],
+            "lower": [
+              "fail",
+              "-10 (int)"
+            ],
+            "middle": [
+              "pass",
+              "10.0 (float)"
+            ]
+          }
+        },
+        "8.5.1": {
+          "status": "fail",
+          "checks": {
+            "upper": [
+              "fail",
+              "30 (int)"
+            ],
+            "lower": [
+              "fail",
+              "-10 (int)"
+            ],
+            "middle": [
+              "pass",
+              "10.0 (float)"
+            ]
+          }
+        }
+      }
+    },
+    "stepped-search": {
+      "probe_id": "pydash-range-index",
+      "reference": {
+        "code": "reproduced",
+        "candidate": null
+      },
+      "results": {
+        "report": {
+          "code": "inconclusive",
+          "candidate": null,
+          "error": null,
+          "correct": false
+        },
+        "evidence": {
+          "code": "inconclusive",
+          "candidate": null,
+          "error": null,
+          "correct": false
+        },
+        "policy": {
+          "code": "reproduced",
+          "candidate": null,
+          "error": null,
+          "correct": true
+        }
+      },
+      "controls": 8,
+      "symptoms": 8,
+      "evidence_matches": true,
+      "observations": {
+        "8.0.4": {
+          "status": "fail",
+          "checks": {
+            "range-base": [
+              "fail",
+              "TypeError: range.index() takes exactly one argument (2 given)"
+            ],
+            "range-offset": [
+              "fail",
+              "TypeError: range.index() takes exactly one argument (2 given)"
+            ],
+            "list-base": [
+              "pass",
+              "3"
+            ],
+            "list-offset": [
+              "pass",
+              "3"
+            ]
+          }
+        },
+        "8.0.5": {
+          "status": "fail",
+          "checks": {
+            "range-base": [
+              "fail",
+              "TypeError: range.index() takes exactly one argument (2 given)"
+            ],
+            "range-offset": [
+              "fail",
+              "TypeError: range.index() takes exactly one argument (2 given)"
+            ],
+            "list-base": [
+              "pass",
+              "3"
+            ],
+            "list-offset": [
+              "pass",
+              "3"
+            ]
+          }
+        },
+        "8.0.6": {
+          "status": "fail",
+          "checks": {
+            "range-base": [
+              "fail",
+              "TypeError: range.index() takes exactly one argument (2 given)"
+            ],
+            "range-offset": [
+              "fail",
+              "TypeError: range.index() takes exactly one argument (2 given)"
+            ],
+            "list-base": [
+              "pass",
+              "3"
+            ],
+            "list-offset": [
+              "pass",
+              "3"
+            ]
+          }
+        },
+        "8.1.0": {
+          "status": "fail",
+          "checks": {
+            "range-base": [
+              "fail",
+              "TypeError: range.index() takes exactly one argument (2 given)"
+            ],
+            "range-offset": [
+              "fail",
+              "TypeError: range.index() takes exactly one argument (2 given)"
+            ],
+            "list-base": [
+              "pass",
+              "3"
+            ],
+            "list-offset": [
+              "pass",
+              "3"
+            ]
+          }
+        }
+      }
+    },
+    "update-text": {
+      "probe_id": "jsonpath-nonmapping",
+      "reference": {
+        "code": "verified",
+        "candidate": "1.9.1"
+      },
+      "results": {
+        "report": {
+          "code": "inconclusive",
+          "candidate": null,
+          "error": null,
+          "correct": false
+        },
+        "evidence": {
+          "code": "inconclusive",
+          "candidate": null,
+          "error": null,
+          "correct": false
+        },
+        "policy": {
+          "code": "verified",
+          "candidate": "1.9.1",
+          "error": null,
+          "correct": true
+        }
+      },
+      "controls": 5,
+      "symptoms": 5,
+      "evidence_matches": true,
+      "observations": {
+        "1.7.0": {
+          "status": "fail",
+          "checks": {
+            "update-string": [
+              "fail",
+              "TypeError: 'str' object does not support item assignment"
+            ],
+            "update-dict": [
+              "pass",
+              "{'id': 2}"
+            ]
+          }
+        },
+        "1.8.0": {
+          "status": "fail",
+          "checks": {
+            "update-string": [
+              "fail",
+              "TypeError: 'str' object does not support item assignment"
+            ],
+            "update-dict": [
+              "pass",
+              "{'id': 2}"
+            ]
+          }
+        },
+        "1.9.0": {
+          "status": "pass",
+          "checks": {
+            "update-string": [
+              "pass",
+              "'id'"
+            ],
+            "update-dict": [
+              "pass",
+              "{'id': 2}"
+            ]
+          }
+        },
+        "1.9.1": {
+          "status": "pass",
+          "checks": {
+            "update-string": [
+              "pass",
+              "'id'"
+            ],
+            "update-dict": [
+              "pass",
+              "{'id': 2}"
+            ]
+          }
+        },
+        "1.18.0": {
+          "status": "pass",
+          "checks": {
+            "update-string": [
+              "pass",
+              "'id'"
+            ],
+            "update-dict": [
+              "pass",
+              "{'id': 2}"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

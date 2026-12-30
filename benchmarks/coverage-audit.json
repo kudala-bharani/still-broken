@@ -1,0 +1,2498 @@
+[
+  {
+    "group": "queue",
+    "repo": "pallets/click",
+    "number": 3847,
+    "blocker": "non_behavior",
+    "reason": "api_maintenance",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "pallets/click",
+    "number": 3846,
+    "blocker": "new_check_sufficient",
+    "reason": "boolean_number",
+    "family": "click_boolean_numeric",
+    "additional_families": [],
+    "review_notes": [
+      "title_rejection"
+    ]
+  },
+  {
+    "group": "queue",
+    "repo": "pallets/click",
+    "number": 3843,
+    "blocker": "new_check_sufficient",
+    "reason": "trailing_env_tokens",
+    "family": "click_multi_env",
+    "additional_families": [],
+    "review_notes": [
+      "title_rejection",
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "queue",
+    "repo": "pallets/click",
+    "number": 3841,
+    "blocker": "new_check_sufficient",
+    "reason": "count_default",
+    "family": "click_count_default",
+    "additional_families": [],
+    "review_notes": [
+      "title_rejection"
+    ]
+  },
+  {
+    "group": "queue",
+    "repo": "pallets/click",
+    "number": 3840,
+    "blocker": "environment_or_integration",
+    "reason": "windows_editor",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "pallets/click",
+    "number": 3838,
+    "blocker": "new_check_sufficient",
+    "reason": "retained_mutable_default",
+    "family": "click_invocation_defaults",
+    "additional_families": [],
+    "review_notes": [
+      "title_rejection",
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "queue",
+    "repo": "pallets/click",
+    "number": 3832,
+    "blocker": "out_of_scope",
+    "reason": "excluded"
+  },
+  {
+    "group": "queue",
+    "repo": "pallets/click",
+    "number": 3831,
+    "blocker": "non_behavior",
+    "reason": "ci_maintenance",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "pallets/click",
+    "number": 3824,
+    "blocker": "out_of_scope",
+    "reason": "excluded"
+  },
+  {
+    "group": "queue",
+    "repo": "pallets/click",
+    "number": 3822,
+    "blocker": "non_behavior",
+    "reason": "static_typing",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "pallets/click",
+    "number": 3788,
+    "blocker": "non_behavior",
+    "reason": "feature",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "pallets/click",
+    "number": 3786,
+    "blocker": "non_behavior",
+    "reason": "release",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "pallets/click",
+    "number": 3766,
+    "blocker": "non_behavior",
+    "reason": "docs",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "pallets/click",
+    "number": 3760,
+    "blocker": "new_check_sufficient",
+    "reason": "usage_optional_command",
+    "family": "click_help_usage",
+    "additional_families": [],
+    "review_notes": [
+      "title_rejection"
+    ]
+  },
+  {
+    "group": "queue",
+    "repo": "pallets/click",
+    "number": 3759,
+    "blocker": "different_behavior_incomplete",
+    "reason": "error_trigger_unspecified",
+    "family": null,
+    "additional_families": [],
+    "review_notes": [
+      "title_rejection"
+    ]
+  },
+  {
+    "group": "queue",
+    "repo": "pallets/click",
+    "number": 3756,
+    "blocker": "non_behavior",
+    "reason": "docs",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "pallets/click",
+    "number": 3732,
+    "blocker": "environment_or_integration",
+    "reason": "windows_pager",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "pallets/click",
+    "number": 3731,
+    "blocker": "environment_or_integration",
+    "reason": "windows_pager",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "pallets/click",
+    "number": 3718,
+    "blocker": "non_behavior",
+    "reason": "coverage_only",
+    "family": null,
+    "additional_families": [],
+    "review_notes": [
+      "title_rejection"
+    ]
+  },
+  {
+    "group": "queue",
+    "repo": "pallets/click",
+    "number": 3716,
+    "blocker": "non_behavior",
+    "reason": "coverage_only",
+    "family": null,
+    "additional_families": [],
+    "review_notes": [
+      "title_rejection"
+    ]
+  },
+  {
+    "group": "queue",
+    "repo": "pallets/click",
+    "number": 3702,
+    "blocker": "new_check_sufficient",
+    "reason": "confirm_default",
+    "family": "click_prompt_defaults",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "pallets/click",
+    "number": 3696,
+    "blocker": "non_behavior",
+    "reason": "api_maintenance",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "pallets/click",
+    "number": 3652,
+    "blocker": "non_behavior",
+    "reason": "feature",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "pallets/click",
+    "number": 3628,
+    "blocker": "non_behavior",
+    "reason": "feature",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "pallets/click",
+    "number": 3612,
+    "blocker": "non_behavior",
+    "reason": "release",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "pallets/click",
+    "number": 3502,
+    "blocker": "environment_or_integration",
+    "reason": "shell_completion",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "pallets/click",
+    "number": 3501,
+    "blocker": "different_behavior_incomplete",
+    "reason": "thread_interleaving_unspecified",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "pallets/click",
+    "number": 3497,
+    "blocker": "non_behavior",
+    "reason": "empty",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "pallets/click",
+    "number": 3489,
+    "blocker": "non_behavior",
+    "reason": "docs",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "pallets/click",
+    "number": 3481,
+    "blocker": "non_behavior",
+    "reason": "api_maintenance",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 153,
+    "blocker": "new_check_sufficient",
+    "reason": "null_comparison",
+    "family": "jsonpath_predicate_values",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 152,
+    "blocker": "non_behavior",
+    "reason": "static_typing",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 151,
+    "blocker": "new_check_sufficient",
+    "reason": "absent_member",
+    "family": "jsonpath_predicate_values",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 150,
+    "blocker": "environment_or_integration",
+    "reason": "query_engine_integration",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 144,
+    "blocker": "non_behavior",
+    "reason": "advice",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 141,
+    "blocker": "new_check_sufficient",
+    "reason": "base_filter_lexer",
+    "family": "jsonpath_predicate_syntax",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 140,
+    "blocker": "different_behavior_incomplete",
+    "reason": "approximate_expression",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 131,
+    "blocker": "non_behavior",
+    "reason": "maintenance_status",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 129,
+    "blocker": "new_check_sufficient",
+    "reason": "double_conjunction",
+    "family": "jsonpath_predicate_syntax",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 127,
+    "blocker": "new_check_sufficient",
+    "reason": "slash_key",
+    "family": "jsonpath_field_syntax",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 126,
+    "blocker": "environment_or_integration",
+    "reason": "resource_exhaustion",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 125,
+    "blocker": "non_behavior",
+    "reason": "dependencies",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 124,
+    "blocker": "new_check_sufficient",
+    "reason": "quoted_numeric_keys",
+    "family": "jsonpath_field_syntax",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 123,
+    "blocker": "new_check_sufficient",
+    "reason": "numeric_key",
+    "family": "jsonpath_field_syntax",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 121,
+    "blocker": "non_behavior",
+    "reason": "feature",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 120,
+    "blocker": "new_check_sufficient",
+    "reason": "recursive_filter",
+    "family": "jsonpath_recursive_find",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 117,
+    "blocker": "new_check_sufficient",
+    "reason": "key_projection",
+    "family": "jsonpath_field_syntax",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 116,
+    "blocker": "new_check_sufficient",
+    "reason": "predicate_dialect",
+    "family": "jsonpath_predicate_syntax",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 114,
+    "blocker": "non_behavior",
+    "reason": "release",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 113,
+    "blocker": "different_behavior_incomplete",
+    "reason": "parser_unspecified",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 111,
+    "blocker": "non_behavior",
+    "reason": "advice",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 108,
+    "blocker": "new_check_sufficient",
+    "reason": "list_root_creation",
+    "family": "jsonpath_update_create",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 107,
+    "blocker": "new_check_sufficient",
+    "reason": "space_key",
+    "family": "jsonpath_field_syntax",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 105,
+    "blocker": "new_check_sufficient",
+    "reason": "regex_case",
+    "family": "jsonpath_predicate_values",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 103,
+    "blocker": "environment_or_integration",
+    "reason": "installation",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 100,
+    "blocker": "non_behavior",
+    "reason": "docs",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 98,
+    "blocker": "new_check_sufficient",
+    "reason": "existing_auto_id",
+    "family": "jsonpath_auto_id",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 97,
+    "blocker": "new_check_sufficient",
+    "reason": "projection_shape",
+    "family": "jsonpath_projection",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 96,
+    "blocker": "new_check_sufficient",
+    "reason": "recursive_string_paths",
+    "family": "jsonpath_recursive_find",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 95,
+    "blocker": "non_behavior",
+    "reason": "feature",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "dgilland/pydash",
+    "number": 403,
+    "blocker": "non_behavior",
+    "reason": "static_typing",
+    "family": null,
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "queue",
+    "repo": "dgilland/pydash",
+    "number": 402,
+    "blocker": "environment_or_integration",
+    "reason": "concurrent_callback",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "dgilland/pydash",
+    "number": 401,
+    "blocker": "new_check_sufficient",
+    "reason": "integer_precision",
+    "family": "pydash_statistics",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "dgilland/pydash",
+    "number": 394,
+    "blocker": "new_check_sufficient",
+    "reason": "separator_order",
+    "family": "pydash_number_format",
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "queue",
+    "repo": "dgilland/pydash",
+    "number": 391,
+    "blocker": "non_behavior",
+    "reason": "static_typing",
+    "family": null,
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "queue",
+    "repo": "dgilland/pydash",
+    "number": 388,
+    "blocker": "non_behavior",
+    "reason": "static_typing",
+    "family": null,
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "queue",
+    "repo": "dgilland/pydash",
+    "number": 385,
+    "blocker": "non_behavior",
+    "reason": "static_typing",
+    "family": null,
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "queue",
+    "repo": "dgilland/pydash",
+    "number": 373,
+    "blocker": "non_behavior",
+    "reason": "static_typing",
+    "family": null,
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "queue",
+    "repo": "dgilland/pydash",
+    "number": 372,
+    "blocker": "new_check_sufficient",
+    "reason": "object_attributes",
+    "family": "pydash_clone",
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "queue",
+    "repo": "dgilland/pydash",
+    "number": 367,
+    "blocker": "new_check_sufficient",
+    "reason": "keyword_partial",
+    "family": "pydash_iteratees",
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "queue",
+    "repo": "dgilland/pydash",
+    "number": 366,
+    "blocker": "non_behavior",
+    "reason": "static_typing",
+    "family": null,
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "queue",
+    "repo": "dgilland/pydash",
+    "number": 362,
+    "blocker": "new_check_sufficient",
+    "reason": "multiline_flags",
+    "family": "pydash_regex",
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "queue",
+    "repo": "dgilland/pydash",
+    "number": 358,
+    "blocker": "new_check_sufficient",
+    "reason": "custom_removal",
+    "family": "pydash_comparisons",
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "queue",
+    "repo": "dgilland/pydash",
+    "number": 357,
+    "blocker": "new_check_sufficient",
+    "reason": "match_groups",
+    "family": "pydash_regex",
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "queue",
+    "repo": "dgilland/pydash",
+    "number": 353,
+    "blocker": "new_check_sufficient",
+    "reason": "single_bound",
+    "family": "pydash_random_bounds",
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "queue",
+    "repo": "dgilland/pydash",
+    "number": 352,
+    "blocker": "new_check_sufficient",
+    "reason": "false_callback",
+    "family": "pydash_callback_presence",
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "queue",
+    "repo": "dgilland/pydash",
+    "number": 349,
+    "blocker": "new_check_sufficient",
+    "reason": "trailing_digit",
+    "family": "pydash_prune",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "queue",
+    "repo": "dgilland/pydash",
+    "number": 345,
+    "blocker": "new_check_sufficient",
+    "reason": "omitted_iteratee",
+    "family": "pydash_zip",
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "queue",
+    "repo": "dgilland/pydash",
+    "number": 344,
+    "blocker": "new_check_sufficient",
+    "reason": "huge_chunk_size",
+    "family": "pydash_chunk",
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "queue",
+    "repo": "dgilland/pydash",
+    "number": 341,
+    "blocker": "new_check_sufficient",
+    "reason": "exception_absorbed",
+    "family": "pydash_comparisons",
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "queue",
+    "repo": "dgilland/pydash",
+    "number": 340,
+    "blocker": "new_check_sufficient",
+    "reason": "empty_fallback",
+    "family": "pydash_comparisons",
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "queue",
+    "repo": "dgilland/pydash",
+    "number": 336,
+    "blocker": "new_check_sufficient",
+    "reason": "dictionary_offset",
+    "family": "pydash_mapping_search",
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "queue",
+    "repo": "dgilland/pydash",
+    "number": 335,
+    "blocker": "new_check_sufficient",
+    "reason": "mapping_lookup",
+    "family": "pydash_mapping_order",
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "queue",
+    "repo": "dgilland/pydash",
+    "number": 323,
+    "blocker": "new_check_sufficient",
+    "reason": "mapping_order",
+    "family": "pydash_mapping_order",
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "queue",
+    "repo": "dgilland/pydash",
+    "number": 322,
+    "blocker": "new_check_sufficient",
+    "reason": "empty_boundary",
+    "family": "pydash_substring",
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "queue",
+    "repo": "dgilland/pydash",
+    "number": 316,
+    "blocker": "new_check_sufficient",
+    "reason": "false_comparator",
+    "family": "pydash_callback_presence",
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "queue",
+    "repo": "dgilland/pydash",
+    "number": 313,
+    "blocker": "new_check_sufficient",
+    "reason": "dotted_key_predicate",
+    "family": "pydash_literal_keys",
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "queue",
+    "repo": "dgilland/pydash",
+    "number": 312,
+    "blocker": "new_check_sufficient",
+    "reason": "dotted_key_selection",
+    "family": "pydash_literal_keys",
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "queue",
+    "repo": "dgilland/pydash",
+    "number": 309,
+    "blocker": "new_check_sufficient",
+    "reason": "mapping_direction",
+    "family": "pydash_mapping_order",
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "queue",
+    "repo": "dgilland/pydash",
+    "number": 308,
+    "blocker": "new_check_sufficient",
+    "reason": "replacement_boundary",
+    "family": "pydash_regex",
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "topic",
+    "repo": "dgilland/pydash",
+    "number": 2,
+    "blocker": "non_behavior",
+    "reason": "roadmap",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "dgilland/pydash",
+    "number": 66,
+    "blocker": "non_behavior",
+    "reason": "feature",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "dgilland/pydash",
+    "number": 165,
+    "blocker": "new_check_sufficient",
+    "reason": "protocol_attribute",
+    "family": "pydash_protocol",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "dgilland/pydash",
+    "number": 202,
+    "blocker": "non_behavior",
+    "reason": "static_typing",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "dgilland/pydash",
+    "number": 115,
+    "blocker": "environment_or_integration",
+    "reason": "timing",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "dgilland/pydash",
+    "number": 118,
+    "blocker": "environment_or_integration",
+    "reason": "performance_timing",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "baloise/gitopscli",
+    "number": 181,
+    "blocker": "non_behavior",
+    "reason": "feature",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 28,
+    "blocker": "new_check_sufficient",
+    "reason": "comma_indices",
+    "family": "jsonpath_multi_index",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 89,
+    "blocker": "new_check_sufficient",
+    "reason": "map_integer_index",
+    "family": "jsonpath_mapping_index",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 93,
+    "blocker": "new_check_sufficient",
+    "reason": "mixed_wildcard_index",
+    "family": "jsonpath_mapping_index",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "linkml/linkml",
+    "number": 2563,
+    "blocker": "environment_or_integration",
+    "reason": "installation",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 3,
+    "blocker": "new_check_sufficient",
+    "reason": "filter_placement",
+    "family": "jsonpath_predicate_syntax",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "netascode/nac-sanitizer",
+    "number": 137,
+    "blocker": "out_of_scope",
+    "reason": "excluded"
+  },
+  {
+    "group": "topic",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 8,
+    "blocker": "new_check_sufficient",
+    "reason": "base_filter_lexer",
+    "family": "jsonpath_predicate_syntax",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 38,
+    "blocker": "new_check_sufficient",
+    "reason": "numeric_key_roundtrip",
+    "family": "jsonpath_field_syntax",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "marqov-dev/marqov-capsule",
+    "number": 99,
+    "blocker": "environment_or_integration",
+    "reason": "application_validation",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "gfduszynski/cm-rgb",
+    "number": 23,
+    "blocker": "non_behavior",
+    "reason": "feature",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "fastapi/typer",
+    "number": 282,
+    "blocker": "environment_or_integration",
+    "reason": "clock_mock_integration",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "pallets/click",
+    "number": 2035,
+    "blocker": "new_check_sufficient",
+    "reason": "function_default_reconverted",
+    "family": "click_default_conversion",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "ansys/saf",
+    "number": 620,
+    "blocker": "non_behavior",
+    "reason": "refactor",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "pallets/click",
+    "number": 1951,
+    "blocker": "new_check_sufficient",
+    "reason": "paramtype_default_reconverted",
+    "family": "click_default_conversion",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "pallets/click",
+    "number": 1976,
+    "blocker": "new_check_sufficient",
+    "reason": "paramtype_default_reconverted",
+    "family": "click_default_conversion",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "pallets/click",
+    "number": 1980,
+    "blocker": "new_check_sufficient",
+    "reason": "paramtype_default_reconverted",
+    "family": "click_default_conversion",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "pallets/click",
+    "number": 2081,
+    "blocker": "new_check_sufficient",
+    "reason": "function_default_reconverted",
+    "family": "click_default_conversion",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "pallets/click",
+    "number": 2246,
+    "blocker": "new_check_sufficient",
+    "reason": "repeated_flag_default",
+    "family": "click_multiple_flags",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "KnpLabs/kitipy",
+    "number": 23,
+    "blocker": "non_behavior",
+    "reason": "feature",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "pallets/click",
+    "number": 1062,
+    "blocker": "new_check_sufficient",
+    "reason": "omitted_flag_none",
+    "family": "click_omitted_typed_flag",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "pallets/click",
+    "number": 1639,
+    "blocker": "environment_or_integration",
+    "reason": "shell_integration",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "ansys/pymapdl",
+    "number": 4298,
+    "blocker": "non_behavior",
+    "reason": "refactor",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "stavxyz/graftpunk",
+    "number": 70,
+    "blocker": "non_behavior",
+    "reason": "refactor",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "pallets/click",
+    "number": 1283,
+    "blocker": "non_behavior",
+    "reason": "advice",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "microsoft/pylance-release",
+    "number": 838,
+    "blocker": "non_behavior",
+    "reason": "static_typing",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "perrygeo/python-rasterstats",
+    "number": 254,
+    "blocker": "environment_or_integration",
+    "reason": "import_integration",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "Awakeniing/espacenet-cli",
+    "number": 2,
+    "blocker": "new_check_sufficient",
+    "reason": "bare_boolean_converted",
+    "family": "click_optional_boolean",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "pallets/click",
+    "number": 2001,
+    "blocker": "new_check_sufficient",
+    "reason": "multiple_bare_sentinel",
+    "family": "click_multiple_flags",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "phil65/clapshim",
+    "number": 18,
+    "blocker": "environment_or_integration",
+    "reason": "framework_bridge",
+    "family": null,
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "topic",
+    "repo": "DazzleTools/notepad-cleanup",
+    "number": 24,
+    "blocker": "new_check_sufficient",
+    "reason": "shared_destination_default",
+    "family": "click_feature_switches",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "pallets/click",
+    "number": 836,
+    "blocker": "non_behavior",
+    "reason": "feature",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "pallets/click",
+    "number": 1672,
+    "blocker": "new_check_sufficient",
+    "reason": "conflicting_switches",
+    "family": "click_feature_switches",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "pallets/click",
+    "number": 1682,
+    "blocker": "new_check_sufficient",
+    "reason": "switch_prompt_order",
+    "family": "click_feature_switches",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "pallets/click",
+    "number": 1688,
+    "blocker": "new_check_sufficient",
+    "reason": "shared_destination_type",
+    "family": "click_feature_switches",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "pallets/click",
+    "number": 1691,
+    "blocker": "non_behavior",
+    "reason": "advice",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "pallets/click",
+    "number": 2012,
+    "blocker": "new_check_sufficient",
+    "reason": "class_value_coerced",
+    "family": "click_feature_switches",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "pallets/click",
+    "number": 2351,
+    "blocker": "new_check_sufficient",
+    "reason": "boolean_switch_default",
+    "family": "click_feature_switches",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "Dallinger/Dallinger",
+    "number": 5094,
+    "blocker": "non_behavior",
+    "reason": "ci_maintenance",
+    "family": null,
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "topic",
+    "repo": "spinje/pflow",
+    "number": 426,
+    "blocker": "non_behavior",
+    "reason": "dependencies",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "pallets/click",
+    "number": 1457,
+    "blocker": "new_check_sufficient",
+    "reason": "bound_stdout",
+    "family": "click_stream_binding",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "MervinPraison/PraisonAI",
+    "number": 2820,
+    "blocker": "environment_or_integration",
+    "reason": "application_import",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "joshua-jingu-lee/ante",
+    "number": 2664,
+    "blocker": "non_behavior",
+    "reason": "refactor",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "qubitrenegade/clickwork",
+    "number": 17,
+    "blocker": "non_behavior",
+    "reason": "docs",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "joshua-jingu-lee/ante",
+    "number": 1539,
+    "blocker": "environment_or_integration",
+    "reason": "application_output",
+    "family": null,
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "topic",
+    "repo": "lfreleng-actions/lftools-uv",
+    "number": 908,
+    "blocker": "environment_or_integration",
+    "reason": "application_status",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "crewAIInc/crewAI",
+    "number": 11017,
+    "blocker": "environment_or_integration",
+    "reason": "application_output",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "pallets/click",
+    "number": 2136,
+    "blocker": "new_check_sufficient",
+    "reason": "mixed_stdout",
+    "family": "click_stream_separation",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "pallets/click",
+    "number": 2179,
+    "blocker": "new_check_sufficient",
+    "reason": "separate_stderr_unavailable",
+    "family": "click_stream_separation",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "microsasa/cli-tools",
+    "number": 454,
+    "blocker": "environment_or_integration",
+    "reason": "application_validation",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "mwcraig/bandaid",
+    "number": 58,
+    "blocker": "environment_or_integration",
+    "reason": "application_status",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "dgilland/pydash",
+    "number": 205,
+    "blocker": "non_behavior",
+    "reason": "feature",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 46,
+    "blocker": "new_check_sufficient",
+    "reason": "recursive_filter_position",
+    "family": "jsonpath_predicate_syntax",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "topic",
+    "repo": "gfduszynski/cm-rgb",
+    "number": 22,
+    "blocker": "non_behavior",
+    "reason": "feature",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "pallets/click",
+    "number": 3406,
+    "blocker": "non_behavior",
+    "reason": "api_maintenance",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "pallets/click",
+    "number": 3286,
+    "blocker": "non_behavior",
+    "reason": "unsolicited_review",
+    "family": null,
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "fieldtest",
+    "repo": "pallets/click",
+    "number": 3206,
+    "blocker": "non_behavior",
+    "reason": "docs",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "pallets/click",
+    "number": 3196,
+    "blocker": "non_behavior",
+    "reason": "empty",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "pallets/click",
+    "number": 3188,
+    "blocker": "non_behavior",
+    "reason": "feature",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "pallets/click",
+    "number": 3176,
+    "blocker": "non_behavior",
+    "reason": "feature",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "pallets/click",
+    "number": 3175,
+    "blocker": "non_behavior",
+    "reason": "docs",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "pallets/click",
+    "number": 3168,
+    "blocker": "non_behavior",
+    "reason": "static_typing",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "pallets/click",
+    "number": 3167,
+    "blocker": "non_behavior",
+    "reason": "feature",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "pallets/click",
+    "number": 3161,
+    "blocker": "non_behavior",
+    "reason": "ci_maintenance",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "pallets/click",
+    "number": 3157,
+    "blocker": "non_behavior",
+    "reason": "ci_maintenance",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "pallets/click",
+    "number": 3155,
+    "blocker": "non_behavior",
+    "reason": "docs",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "pallets/click",
+    "number": 3135,
+    "blocker": "non_behavior",
+    "reason": "feature",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "pallets/click",
+    "number": 3123,
+    "blocker": "non_behavior",
+    "reason": "feature",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "pallets/click",
+    "number": 3098,
+    "blocker": "non_behavior",
+    "reason": "docs",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "pallets/click",
+    "number": 3097,
+    "blocker": "non_behavior",
+    "reason": "feature",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "pallets/click",
+    "number": 3094,
+    "blocker": "non_behavior",
+    "reason": "docs",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "pallets/click",
+    "number": 3089,
+    "blocker": "non_behavior",
+    "reason": "feature",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "pallets/click",
+    "number": 3088,
+    "blocker": "non_behavior",
+    "reason": "docs",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "pallets/click",
+    "number": 3081,
+    "blocker": "non_behavior",
+    "reason": "ci_maintenance",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "pallets/click",
+    "number": 3077,
+    "blocker": "non_behavior",
+    "reason": "docs",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "pallets/click",
+    "number": 3076,
+    "blocker": "non_behavior",
+    "reason": "docs",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "pallets/click",
+    "number": 3038,
+    "blocker": "non_behavior",
+    "reason": "ci_maintenance",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "pallets/click",
+    "number": 3022,
+    "blocker": "non_behavior",
+    "reason": "feature",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "pallets/click",
+    "number": 3016,
+    "blocker": "non_behavior",
+    "reason": "feature",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "pallets/click",
+    "number": 2992,
+    "blocker": "non_behavior",
+    "reason": "feature",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "pallets/click",
+    "number": 2967,
+    "blocker": "non_behavior",
+    "reason": "docs",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "pallets/click",
+    "number": 2917,
+    "blocker": "non_behavior",
+    "reason": "coverage_only",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "pallets/click",
+    "number": 2910,
+    "blocker": "different_behavior_incomplete",
+    "reason": "command_definition_missing",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "pallets/click",
+    "number": 2905,
+    "blocker": "non_behavior",
+    "reason": "docs",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 94,
+    "blocker": "non_behavior",
+    "reason": "docs",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 92,
+    "blocker": "non_behavior",
+    "reason": "dependencies",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 91,
+    "blocker": "non_behavior",
+    "reason": "docs",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 90,
+    "blocker": "different_behavior_incomplete",
+    "reason": "conflicting_filters",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 87,
+    "blocker": "non_behavior",
+    "reason": "advice",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 86,
+    "blocker": "non_behavior",
+    "reason": "api_maintenance",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 85,
+    "blocker": "non_behavior",
+    "reason": "release",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 84,
+    "blocker": "non_behavior",
+    "reason": "feature",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 82,
+    "blocker": "non_behavior",
+    "reason": "feature",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "jsonpath-ng/jsonpath-ng",
+    "number": 79,
+    "blocker": "non_behavior",
+    "reason": "feature",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "dgilland/pydash",
+    "number": 291,
+    "blocker": "new_check_sufficient",
+    "reason": "decimal_rounding",
+    "family": "pydash_precision",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "dgilland/pydash",
+    "number": 289,
+    "blocker": "new_check_sufficient",
+    "reason": "sign_grouping",
+    "family": "pydash_number_format",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "dgilland/pydash",
+    "number": 249,
+    "blocker": "new_check_sufficient",
+    "reason": "dictionary_view",
+    "family": "pydash_to_list",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "dgilland/pydash",
+    "number": 242,
+    "blocker": "non_behavior",
+    "reason": "contributing",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "dgilland/pydash",
+    "number": 237,
+    "blocker": "new_check_sufficient",
+    "reason": "singleton_list_shape",
+    "family": "pydash_pick",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "dgilland/pydash",
+    "number": 236,
+    "blocker": "new_check_sufficient",
+    "reason": "method_arity",
+    "family": "pydash_iteratees",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "dgilland/pydash",
+    "number": 234,
+    "blocker": "non_behavior",
+    "reason": "feature",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "dgilland/pydash",
+    "number": 229,
+    "blocker": "different_behavior_incomplete",
+    "reason": "ambiguous_expected_merge",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "dgilland/pydash",
+    "number": 227,
+    "blocker": "environment_or_integration",
+    "reason": "ide_inspection",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "fieldtest",
+    "repo": "dgilland/pydash",
+    "number": 220,
+    "blocker": "non_behavior",
+    "reason": "feature",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "downstream",
+    "repo": "sul-dlss/rialto-airflow",
+    "number": 972,
+    "blocker": "new_check_sufficient",
+    "reason": "map_integer_index",
+    "family": "jsonpath_mapping_index",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "downstream",
+    "repo": "Catafal/seam",
+    "number": 223,
+    "blocker": "non_behavior",
+    "reason": "feature",
+    "family": null,
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "downstream",
+    "repo": "apache/arrow",
+    "number": 55161,
+    "blocker": "environment_or_integration",
+    "reason": "application_flag_wiring",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "downstream",
+    "repo": "joshua-jingu-lee/ante",
+    "number": 3252,
+    "blocker": "non_behavior",
+    "reason": "coverage_only",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "downstream",
+    "repo": "meridianlabs-ai/inspect_ai",
+    "number": 619,
+    "blocker": "new_check_sufficient",
+    "reason": "wildcard_node_type",
+    "family": "jsonpath_wildcard_node",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "downstream",
+    "repo": "oruscam/RIVeR",
+    "number": 262,
+    "blocker": "new_check_sufficient",
+    "reason": "inverted_default_flag",
+    "family": "click_negative_flag",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "downstream",
+    "repo": "jainal09/envdrift",
+    "number": 654,
+    "blocker": "environment_or_integration",
+    "reason": "application_output",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "downstream",
+    "repo": "microsoft/fabric-cicd",
+    "number": 1142,
+    "blocker": "new_check_sufficient",
+    "reason": "nested_find_mutation",
+    "family": "jsonpath_predicate_mutation",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "downstream",
+    "repo": "danielraffel/Shipyard",
+    "number": 198,
+    "blocker": "existing_check_incomplete",
+    "reason": "stderr_write_and_exit_unconfirmed",
+    "family": null,
+    "additional_families": [],
+    "review_notes": [],
+    "possible_probe_id": "click-exit-stderr"
+  },
+  {
+    "group": "downstream",
+    "repo": "getmoto/moto",
+    "number": 10078,
+    "blocker": "new_check_sufficient",
+    "reason": "double_conjunction",
+    "family": "jsonpath_predicate_syntax",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "downstream",
+    "repo": "OktoLabsAI/okto-neuron",
+    "number": 31,
+    "blocker": "new_check_sufficient",
+    "reason": "combined_output_interleaving",
+    "family": "click_stream_separation",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "downstream",
+    "repo": "crewAIInc/crewAI",
+    "number": 9456,
+    "blocker": "environment_or_integration",
+    "reason": "application_status",
+    "family": null,
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "downstream",
+    "repo": "datahelix-platform/mosaic",
+    "number": 70,
+    "blocker": "new_check_sufficient",
+    "reason": "separate_stderr_unavailable",
+    "family": "click_stream_separation",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "downstream",
+    "repo": "open-jarvis/OpenJarvis",
+    "number": 1115,
+    "blocker": "environment_or_integration",
+    "reason": "application_output",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "downstream",
+    "repo": "mick-gsk/drift",
+    "number": 506,
+    "blocker": "non_behavior",
+    "reason": "coverage_only",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "downstream",
+    "repo": "mshirel/song-history",
+    "number": 99,
+    "blocker": "environment_or_integration",
+    "reason": "application_exception",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "downstream",
+    "repo": "cloudbees-oss/smart-tests-cli",
+    "number": 1006,
+    "blocker": "new_check_sufficient",
+    "reason": "removed_mix_keyword",
+    "family": "click_runner_constructor",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "downstream",
+    "repo": "theselftaughtdev42/mysk",
+    "number": 126,
+    "blocker": "non_behavior",
+    "reason": "refactor",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "downstream",
+    "repo": "erseco/python-moodle",
+    "number": 42,
+    "blocker": "non_behavior",
+    "reason": "feature",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "downstream",
+    "repo": "ThayneStudio/orcest",
+    "number": 113,
+    "blocker": "non_behavior",
+    "reason": "coverage_only",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "downstream",
+    "repo": "ThayneStudio/orcest",
+    "number": 228,
+    "blocker": "new_check_sufficient",
+    "reason": "separate_stderr_unavailable",
+    "family": "click_stream_separation",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "downstream",
+    "repo": "Alberto-Codes/vramfit",
+    "number": 293,
+    "blocker": "non_behavior",
+    "reason": "coverage_only",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "downstream",
+    "repo": "Toblerity/Fiona",
+    "number": 414,
+    "blocker": "environment_or_integration",
+    "reason": "dataset_unavailable",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "downstream",
+    "repo": "abataloff/spool",
+    "number": 36,
+    "blocker": "non_behavior",
+    "reason": "coverage_only",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "downstream",
+    "repo": "mrsixw/breakfast",
+    "number": 233,
+    "blocker": "non_behavior",
+    "reason": "coverage_only",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "downstream",
+    "repo": "bridge2ai/data-sheets-schema",
+    "number": 1723,
+    "blocker": "environment_or_integration",
+    "reason": "application_processing",
+    "family": null,
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "downstream",
+    "repo": "BreachSAFE/qureddy",
+    "number": 16,
+    "blocker": "new_check_sufficient",
+    "reason": "separate_streams",
+    "family": "click_stream_separation",
+    "additional_families": [
+      "click_runner_constructor"
+    ],
+    "review_notes": []
+  },
+  {
+    "group": "downstream",
+    "repo": "mouadja02/dacli",
+    "number": 77,
+    "blocker": "environment_or_integration",
+    "reason": "application_output",
+    "family": null,
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "downstream",
+    "repo": "bridge2ai/data-sheets-schema",
+    "number": 1669,
+    "blocker": "environment_or_integration",
+    "reason": "application_processing",
+    "family": null,
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "downstream",
+    "repo": "kabukisensei/coop-sql-review",
+    "number": 27,
+    "blocker": "non_behavior",
+    "reason": "coverage_only",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "downstream",
+    "repo": "seandavi/scriptorium",
+    "number": 120,
+    "blocker": "new_check_sufficient",
+    "reason": "separate_stderr_unavailable",
+    "family": "click_stream_separation",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "downstream",
+    "repo": "phil65/t3client-rs",
+    "number": 18,
+    "blocker": "environment_or_integration",
+    "reason": "application_status",
+    "family": null,
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "downstream",
+    "repo": "nordscope-fi/Discord-stoat-ferry",
+    "number": 1435,
+    "blocker": "non_behavior",
+    "reason": "feature",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "downstream",
+    "repo": "phil65/t3client-rs",
+    "number": 33,
+    "blocker": "environment_or_integration",
+    "reason": "application_status",
+    "family": null,
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "downstream",
+    "repo": "getoptimum/optimum-keysync",
+    "number": 24,
+    "blocker": "environment_or_integration",
+    "reason": "application_exception",
+    "family": null,
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "downstream",
+    "repo": "phil65/t3client-rs",
+    "number": 15,
+    "blocker": "environment_or_integration",
+    "reason": "application_output",
+    "family": null,
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "downstream",
+    "repo": "ajanderson1/agent-toolkit-cli",
+    "number": 413,
+    "blocker": "non_behavior",
+    "reason": "feature",
+    "family": null,
+    "additional_families": [
+      "click_runner_constructor"
+    ],
+    "review_notes": []
+  },
+  {
+    "group": "downstream",
+    "repo": "agent-fox-dev/agent-fox-legacy",
+    "number": 818,
+    "blocker": "new_check_sufficient",
+    "reason": "removed_mix_keyword",
+    "family": "click_runner_constructor",
+    "additional_families": [],
+    "review_notes": []
+  },
+  {
+    "group": "downstream",
+    "repo": "natecostello/tide-predictor",
+    "number": 2,
+    "blocker": "non_behavior",
+    "reason": "coverage_only",
+    "family": null,
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  },
+  {
+    "group": "downstream",
+    "repo": "Q00/ouroboros",
+    "number": 2541,
+    "blocker": "environment_or_integration",
+    "reason": "application_recovery",
+    "family": null,
+    "additional_families": [],
+    "review_notes": [
+      "automation_reference"
+    ]
+  }
+]

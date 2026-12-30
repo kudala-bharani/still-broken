@@ -1,0 +1,161 @@
+{
+  "reports": 28,
+  "projects": 19,
+  "unique_proposals": 24,
+  "arms": {
+    "repo-v7": {
+      "proposed": 23,
+      "with_expectation": 18,
+      "both_accept_operation": 22,
+      "both_accept_test": 18,
+      "rejected_or_unclear": 0,
+      "stable": 12,
+      "measured_changes_to_expected": 12,
+      "success": 12,
+      "direct_or_exception": 7,
+      "success_by_scope": {
+        "value": 7,
+        "display": 4,
+        "property": 1
+      },
+      "success_ids": [
+        "H01",
+        "H02",
+        "H05",
+        "H06",
+        "H07",
+        "H09",
+        "H11",
+        "H12",
+        "H14",
+        "H22",
+        "H25",
+        "H28"
+      ],
+      "successful_projects": 10,
+      "verdicts": {
+        "changed_to_expected": 12,
+        "inconclusive": 11,
+        "abstain": 5
+      },
+      "status": {
+        "ok": 28
+      },
+      "median_ms": 2476.5,
+      "total_ms": 89851,
+      "turns": 43,
+      "input_tokens": 76464,
+      "output_tokens": 1636
+    },
+    "repo-v8": {
+      "proposed": 23,
+      "with_expectation": 18,
+      "both_accept_operation": 22,
+      "both_accept_test": 18,
+      "rejected_or_unclear": 0,
+      "stable": 12,
+      "measured_changes_to_expected": 12,
+      "success": 12,
+      "direct_or_exception": 7,
+      "success_by_scope": {
+        "value": 7,
+        "display": 4,
+        "property": 1
+      },
+      "success_ids": [
+        "H01",
+        "H02",
+        "H05",
+        "H06",
+        "H07",
+        "H09",
+        "H11",
+        "H12",
+        "H14",
+        "H22",
+        "H25",
+        "H28"
+      ],
+      "successful_projects": 10,
+      "verdicts": {
+        "changed_to_expected": 12,
+        "inconclusive": 11,
+        "abstain": 5
+      },
+      "status": {
+        "ok": 28
+      },
+      "median_ms": 2820.5,
+      "total_ms": 99620,
+      "turns": 43,
+      "input_tokens": 76464,
+      "output_tokens": 1636
+    },
+    "without-model": {
+      "proposed": 16,
+      "with_expectation": 13,
+      "both_accept_operation": 15,
+      "both_accept_test": 13,
+      "rejected_or_unclear": 0,
+      "stable": 10,
+      "measured_changes_to_expected": 9,
+      "success": 9,
+      "direct_or_exception": 6,
+      "success_by_scope": {
+        "value": 6,
+        "display": 2,
+        "property": 1
+      },
+      "success_ids": [
+        "H01",
+        "H02",
+        "H05",
+        "H09",
+        "H12",
+        "H14",
+        "H22",
+        "H25",
+        "H28"
+      ],
+      "successful_projects": 8,
+      "verdicts": {
+        "changed_to_expected": 9,
+        "abstain": 12,
+        "inconclusive": 6,
+        "different": 1
+      },
+      "status": {
+        "ok": 28
+      },
+      "median_ms": 533.0,
+      "total_ms": 16340,
+      "turns": 0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "paired": {
+    "repo-v7": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 28,
+      "gained": [],
+      "lost": [],
+      "sign_p": 1.0,
+      "delta_points": 0.0
+    },
+    "without-model": {
+      "wins": 3,
+      "losses": 0,
+      "ties": 25,
+      "gained": [
+        "H06",
+        "H07",
+        "H11"
+      ],
+      "lost": [],
+      "sign_p": 0.25,
+      "delta_points": 10.71
+    }
+  }
+}

@@ -1,0 +1,1048 @@
+[
+  {
+    "case": "J01",
+    "repo": "dpath-maintainers/dpath-python",
+    "number": 67,
+    "url": "https://github.com/dpath-maintainers/dpath-python/issues/67",
+    "created_at": "2018-03-21T14:11:11Z",
+    "sha256": "f770e8807577524e670e4b179d890e85afc4cabdfdbef3c2a0d058ab5b4d032d",
+    "skip": false,
+    "base": "fcd901504ed373b4f12b84e9f12625f3877d6cb3",
+    "merge": "1491b73e6fe4bf8bf2b0232c81740340eb6a7f87",
+    "pr": 108,
+    "runtime": [
+      "dpath/segments.py"
+    ],
+    "tests": [
+      "tests/test_util_search.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_util_search.py",
+        220
+      ],
+      [
+        "tests/test_util_search.py",
+        221
+      ],
+      [
+        "tests/test_util_search.py",
+        222
+      ],
+      [
+        "tests/test_util_search.py",
+        223
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_util_search.py",
+        205
+      ],
+      [
+        "tests/test_util_search.py",
+        206
+      ],
+      [
+        "tests/test_util_search.py",
+        217
+      ],
+      [
+        "tests/test_util_search.py",
+        219
+      ]
+    ],
+    "before_digest": "c137bf3a4ca3b0009447d1df533d6969f5a8c4189ebc947dafcb626d0d972dc3",
+    "after_digest": "ad6448abb2c04325268c9c602982e103c420d6761fadb1b2cbc8339bbd2dd7a6",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "J02",
+    "repo": "plotly/plotly.py",
+    "number": 5661,
+    "url": "https://github.com/plotly/plotly.py/issues/5661",
+    "created_at": "2026-07-16T08:51:16Z",
+    "sha256": "f35c07e4713914bd1ec449fc01a523de5888c307cf836af460cb01ee66f2e252",
+    "skip": false,
+    "base": "c67493d6517e6781b82a3c71d34deba7600ec0e3",
+    "merge": "e2a89c5d39405c317da3406a6cf3c1c4df514285",
+    "pr": 5662,
+    "runtime": [
+      "_plotly_utils/colors/__init__.py"
+    ],
+    "tests": [
+      "tests/test_plotly_utils/colors/test_color_conversions.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_plotly_utils/colors/test_color_conversions.py",
+        16
+      ],
+      [
+        "tests/test_plotly_utils/colors/test_color_conversions.py",
+        17
+      ],
+      [
+        "tests/test_plotly_utils/colors/test_color_conversions.py",
+        18
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_plotly_utils/colors/test_color_conversions.py",
+        15
+      ]
+    ],
+    "before_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+    "after_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+    "partial": [
+      true,
+      true
+    ]
+  },
+  {
+    "case": "J03",
+    "repo": "fonttools/fonttools",
+    "number": 3742,
+    "url": "https://github.com/fonttools/fonttools/issues/3742",
+    "created_at": "2025-01-17T17:00:34Z",
+    "sha256": "aeae71d205da7d01dc386b63113d8997914cb1180d21ffc45057a14920b0605c",
+    "skip": false,
+    "base": "8d3b9900976b6c77e33f899fc9e74e07dd09591a",
+    "merge": "e0022ded228abfb98fcba63cdfe23fc3f4b332a0",
+    "pr": 3743,
+    "runtime": [
+      "Lib/fontTools/misc/bezierTools.py"
+    ],
+    "tests": [
+      "Tests/misc/bezierTools_test.py"
+    ],
+    "assertions": [
+      [
+        "Tests/misc/bezierTools_test.py",
+        150
+      ]
+    ],
+    "context": [
+      [
+        "Tests/misc/bezierTools_test.py",
+        147
+      ],
+      [
+        "Tests/misc/bezierTools_test.py",
+        148
+      ],
+      [
+        "Tests/misc/bezierTools_test.py",
+        149
+      ]
+    ],
+    "before_digest": "7b58e0df80976f312cbd1a2335e0cd2c52e2dfcc94ddeb597025f45358d8139e",
+    "after_digest": "5e1c27fe2cbf1da781041072c130d6fcda82a4212efd6e1823eb01ae1b92ba4b",
+    "partial": [
+      true,
+      true
+    ]
+  },
+  {
+    "case": "J04",
+    "repo": "wolph/python-utils",
+    "number": 92,
+    "url": "https://github.com/wolph/python-utils/issues/92",
+    "created_at": "2026-12-04T20:20:24Z",
+    "sha256": "4b0cc1dfb60c658108f613ac3a3590edf20844e4da103ee4f3fea0b0d784a9ec",
+    "skip": false,
+    "base": "9138e3cf11ff2416763e56e2ebed06f4bfa84571",
+    "merge": "37135dd2892173d7daffd206e6fad0c679135bee",
+    "pr": 93,
+    "runtime": [
+      "python_utils/formatters.py"
+    ],
+    "tests": [
+      "_python_utils_tests/test_formatters.py"
+    ],
+    "assertions": [
+      [
+        "_python_utils_tests/test_formatters.py",
+        396
+      ]
+    ],
+    "context": [
+      [
+        "_python_utils_tests/test_formatters.py",
+        379
+      ],
+      [
+        "_python_utils_tests/test_formatters.py",
+        382
+      ],
+      [
+        "_python_utils_tests/test_formatters.py",
+        383
+      ],
+      [
+        "_python_utils_tests/test_formatters.py",
+        384
+      ],
+      [
+        "_python_utils_tests/test_formatters.py",
+        392
+      ]
+    ],
+    "before_digest": "be7337da2875aefd9ead4c17637fa7ff2f541c5c13365a6eefa2409d08a41260",
+    "after_digest": "4aff7f3936e64ad665a9bc9b33f2ef868e833623ccaa314ff1407b328fbd02ed",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "J05",
+    "repo": "pydot/pydot",
+    "number": 479,
+    "url": "https://github.com/pydot/pydot/issues/479",
+    "created_at": "2025-05-15T11:24:13Z",
+    "sha256": "b995de91ed185911929a70d0c4af39b51713217264ad702d5f0dd8e992dc5808",
+    "skip": false,
+    "base": "89ba7d3a671c7b0aa0afecfcc827d5bc6e68d899",
+    "merge": "3a062bb2282fd6a6d17b0be27235d72f3f4ad7a3",
+    "pr": 480,
+    "runtime": [
+      "src/pydot/dot_parser.py"
+    ],
+    "tests": [
+      "test/test_parser.py"
+    ],
+    "assertions": [
+      [
+        "test/test_parser.py",
+        67
+      ],
+      [
+        "test/test_parser.py",
+        68
+      ]
+    ],
+    "context": [
+      [
+        "test/test_parser.py",
+        62
+      ],
+      [
+        "test/test_parser.py",
+        63
+      ],
+      [
+        "test/test_parser.py",
+        66
+      ]
+    ],
+    "before_digest": "357f87db8482ed15e6ad2b865ea0e5dd753f5cf6dce9714f74d2beb4551bf0d9",
+    "after_digest": "b7ae97df9247b6033fc699a1d91505ef038f0ddcbe337109f5fa9eded2bca0a8",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "J06",
+    "repo": "tobymao/sqlglot",
+    "number": 8953,
+    "url": "https://github.com/tobymao/sqlglot/issues/8953",
+    "created_at": "2026-11-09T15:43:43Z",
+    "sha256": "f610c88850bd2fb012f7bb80bac514fdcd71d9af19d1e57432eefed7be2f39d7",
+    "skip": false,
+    "base": "774063800ff49f08a2f3ce459427e717878a66b6",
+    "merge": "0c1b5ee65056ffd90b68705f469b8d36fc459b13",
+    "pr": 8973,
+    "runtime": [
+      "sqlglot/expressions/core.py",
+      "sqlglot/generator.py",
+      "sqlglot/parser.py"
+    ],
+    "tests": [
+      "tests/dialects/test_dialect.py",
+      "tests/dialects/test_mysql.py"
+    ],
+    "assertions": [
+      [
+        "tests/dialects/test_dialect.py",
+        108
+      ]
+    ],
+    "context": [
+      [
+        "tests/dialects/test_mysql.py",
+        2119
+      ],
+      [
+        "tests/dialects/test_mysql.py",
+        2120
+      ],
+      [
+        "tests/dialects/test_mysql.py",
+        2121
+      ],
+      [
+        "tests/dialects/test_mysql.py",
+        2124
+      ],
+      [
+        "tests/dialects/test_mysql.py",
+        2126
+      ],
+      [
+        "tests/dialects/test_mysql.py",
+        2130
+      ],
+      [
+        "tests/dialects/test_dialect.py",
+        75
+      ],
+      [
+        "tests/dialects/test_dialect.py",
+        102
+      ],
+      [
+        "tests/dialects/test_dialect.py",
+        109
+      ]
+    ],
+    "before_digest": "e662f5f65d903755c4589436da4b16a0451761988154c06bbf1c45df469e2ecc",
+    "after_digest": "24263ba61e9b2f75c26f8b0880fc29328edb4bae30a30f541878b01298c6c24a",
+    "partial": [
+      true,
+      true
+    ]
+  },
+  {
+    "case": "J07",
+    "repo": "tobymao/sqlglot",
+    "number": 8968,
+    "url": "https://github.com/tobymao/sqlglot/issues/8968",
+    "created_at": "2026-11-10T02:34:50Z",
+    "sha256": "41502c2ed379ea0c2f5d129795d063f12a20ea967ba8782bb94ab9eed1f3d6d2",
+    "skip": false,
+    "base": "20b1a60c46cd96c08772c4147d0f68bff46667ee",
+    "merge": "69220135b19802256402fde01bd34f35034db69d",
+    "pr": 8969,
+    "runtime": [
+      "sqlglot/generators/postgres.py"
+    ],
+    "tests": [
+      "tests/dialects/test_dialect.py",
+      "tests/dialects/test_postgres.py"
+    ],
+    "assertions": [
+      [
+        "tests/dialects/test_dialect.py",
+        92
+      ]
+    ],
+    "context": [
+      [
+        "tests/dialects/test_postgres.py",
+        12
+      ],
+      [
+        "tests/dialects/test_postgres.py",
+        14
+      ],
+      [
+        "tests/dialects/test_postgres.py",
+        26
+      ],
+      [
+        "tests/dialects/test_dialect.py",
+        75
+      ],
+      [
+        "tests/dialects/test_dialect.py",
+        90
+      ],
+      [
+        "tests/dialects/test_dialect.py",
+        93
+      ],
+      [
+        "tests/dialects/test_dialect.py",
+        99
+      ]
+    ],
+    "before_digest": "ebb02b3b5739f0537c119861a9c7eb50159faca02b1735bee4bb754250ed1605",
+    "after_digest": "04021b1a0c597fcd96f3b36f292a1fd7d12495abfa120ee219bf7218f398cf34",
+    "partial": [
+      true,
+      true
+    ]
+  },
+  {
+    "case": "J08",
+    "repo": "numpy/numpydoc",
+    "number": 428,
+    "url": "https://github.com/numpy/numpydoc/issues/428",
+    "created_at": "2022-09-14T08:31:28Z",
+    "sha256": "2d9386432320e6ff9125ad1d62c6225ee201c3f56d8f65ba63ce4b1a09400c61",
+    "skip": false,
+    "base": "4ef89d4da0d494a5b7f6ecf1bd613599e50336bf",
+    "merge": "b138ea7758532a8b6950c4404570ab367c3919f4",
+    "pr": 429,
+    "runtime": [
+      "numpydoc/docscrape.py"
+    ],
+    "tests": [
+      "numpydoc/tests/test_docscrape.py"
+    ],
+    "assertions": [
+      [
+        "numpydoc/tests/test_docscrape.py",
+        994
+      ],
+      [
+        "numpydoc/tests/test_docscrape.py",
+        995
+      ]
+    ],
+    "context": [
+      [
+        "numpydoc/tests/test_docscrape.py",
+        983
+      ],
+      [
+        "numpydoc/tests/test_docscrape.py",
+        986
+      ],
+      [
+        "numpydoc/tests/test_docscrape.py",
+        990
+      ],
+      [
+        "numpydoc/tests/test_docscrape.py",
+        993
+      ]
+    ],
+    "before_digest": "d6eb9f4d41457b7ed2a8d66c06b01fbe74e8d674789f94c720536eaad4d8198e",
+    "after_digest": "2cb171d5cb734e6bd2c2dbae64bd45e9cd9ac7ca19b95af6dd6f7ed29b170bb5",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "J09",
+    "repo": "numpy/numpydoc",
+    "number": 72,
+    "url": "https://github.com/numpy/numpydoc/issues/72",
+    "created_at": "2016-11-06T23:06:29Z",
+    "sha256": "799f26cc554116b9ba8be81ea5fb16f9ebe79e6b24512702aef5a9925d4dd427",
+    "skip": false,
+    "base": "8f1ac50a7267e9e1ee66141fd71561c2ca2dc713",
+    "merge": "af6690a0e7c226953aeae174c7b47dd95144c257",
+    "pr": 175,
+    "runtime": [
+      "numpydoc/docscrape.py"
+    ],
+    "tests": [
+      "numpydoc/tests/test_docscrape.py"
+    ],
+    "assertions": [
+      [
+        "numpydoc/tests/test_docscrape.py",
+        214
+      ],
+      [
+        "numpydoc/tests/test_docscrape.py",
+        215
+      ],
+      [
+        "numpydoc/tests/test_docscrape.py",
+        220
+      ],
+      [
+        "numpydoc/tests/test_docscrape.py",
+        221
+      ]
+    ],
+    "context": [
+      [
+        "numpydoc/tests/test_docscrape.py",
+        205
+      ],
+      [
+        "numpydoc/tests/test_docscrape.py",
+        213
+      ],
+      [
+        "numpydoc/tests/test_docscrape.py",
+        219
+      ]
+    ],
+    "before_digest": "909710032f6c0e30fef91656d771330bea34d7a4b2df888c01a719c77a85a789",
+    "after_digest": "afe0893e23b5e927058e9fbbe01b92bcbda8b7c0665a9c767ceccc95dc16c457",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "J10",
+    "repo": "macbre/sql-metadata",
+    "number": 371,
+    "url": "https://github.com/macbre/sql-metadata/issues/371",
+    "created_at": "2023-02-14T06:56:20Z",
+    "sha256": "1e33389c67b1d04fe84db270371517bd0ce9d006385f6e288b7a51090c97ce0d",
+    "skip": false,
+    "base": "1c20ba1785c6ecff89f703eeab9e11361c368b15",
+    "merge": "431829b0675fdc458bdf60a8fd103a3a046341bf",
+    "pr": 388,
+    "runtime": [
+      "sql_metadata/parser.py"
+    ],
+    "tests": [
+      "test/test_getting_tables.py"
+    ],
+    "assertions": [
+      [
+        "test/test_getting_tables.py",
+        664
+      ]
+    ],
+    "context": [
+      [
+        "test/test_getting_tables.py",
+        663
+      ],
+      [
+        "test/test_getting_tables.py",
+        665
+      ],
+      [
+        "test/test_getting_tables.py",
+        666
+      ],
+      [
+        "test/test_getting_tables.py",
+        667
+      ],
+      [
+        "test/test_getting_tables.py",
+        668
+      ]
+    ],
+    "before_digest": "07d855347b4c8ff2c4429b75c7a1be5ee1725faf3199a6102927197204ae7a67",
+    "after_digest": "04676105d139f23381e8169f61df6ebae7cbe8c463170f76908560f9182ce150",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "J11",
+    "repo": "macbre/sql-metadata",
+    "number": 382,
+    "url": "https://github.com/macbre/sql-metadata/issues/382",
+    "created_at": "2023-04-17T02:09:58Z",
+    "sha256": "6a30cebb3c886c35eda94936c274054153d82e052cadba13e66c81a9d5bb37ea",
+    "skip": false,
+    "base": "e5cc1c9c9345daa6977c0c4971a1164ad1d8aa5f",
+    "merge": "1c20ba1785c6ecff89f703eeab9e11361c368b15",
+    "pr": 387,
+    "runtime": [
+      "sql_metadata/parser.py"
+    ],
+    "tests": [
+      "test/test_limit_and_offset.py"
+    ],
+    "assertions": [
+      [
+        "test/test_limit_and_offset.py",
+        52
+      ]
+    ],
+    "context": [
+      [
+        "test/test_limit_and_offset.py",
+        50
+      ],
+      [
+        "test/test_limit_and_offset.py",
+        53
+      ],
+      [
+        "test/test_limit_and_offset.py",
+        54
+      ]
+    ],
+    "before_digest": "8853aa1895c71ba796d27c484beb88289d9f3e105c434f165ede94cace86b274",
+    "after_digest": "07d855347b4c8ff2c4429b75c7a1be5ee1725faf3199a6102927197204ae7a67",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "J12",
+    "repo": "pythainlp/pythainlp",
+    "number": 1502,
+    "url": "https://github.com/PyThaiNLP/pythainlp/issues/1502",
+    "created_at": "2026-09-16T06:55:15Z",
+    "sha256": "ad031fcbc78cad26abcd56b46d7369a41bfeb5f51d528798bf0041d04a6167b0",
+    "skip": false,
+    "base": "b72ccfe0e4ee81047c31ce945384a43cbb6d39df",
+    "merge": "bab3b439f73a58e4480b359b8e8c5f18a3a49e0c",
+    "pr": 1503,
+    "runtime": [
+      "pythainlp/util/wordtonum.py"
+    ],
+    "tests": [
+      "tests/core/test_util.py"
+    ],
+    "assertions": [
+      [
+        "tests/core/test_util.py",
+        293
+      ],
+      [
+        "tests/core/test_util.py",
+        296
+      ],
+      [
+        "tests/core/test_util.py",
+        299
+      ]
+    ],
+    "context": [
+      [
+        "tests/core/test_util.py",
+        290
+      ],
+      [
+        "tests/core/test_util.py",
+        294
+      ],
+      [
+        "tests/core/test_util.py",
+        297
+      ]
+    ],
+    "before_digest": "6cc16e19979d3f3c3fb309544e0f9875ce8cf3f3d3efc3f40d6fc243f44ddef2",
+    "after_digest": "b0b1642819cb2d2d092a34a5c8debf4780ea961d0979a1a71e639add544b1201",
+    "partial": [
+      true,
+      true
+    ]
+  },
+  {
+    "case": "J13",
+    "repo": "pythainlp/pythainlp",
+    "number": 1460,
+    "url": "https://github.com/PyThaiNLP/pythainlp/issues/1460",
+    "created_at": "2026-07-26T08:17:42Z",
+    "sha256": "efd7346f5ad29525ea4500b5bceef069409cba12ac730cfda3b5ce9306090917",
+    "skip": false,
+    "base": "56f3fd270e0e782dc49f4ee2b1924102e90b7378",
+    "merge": "8bac02f702029df86520982ae586c8109f98cc0b",
+    "pr": 1461,
+    "runtime": [
+      "pythainlp/util/numtoword.py"
+    ],
+    "tests": [
+      "tests/core/test_util.py"
+    ],
+    "assertions": [
+      [
+        "tests/core/test_util.py",
+        211
+      ],
+      [
+        "tests/core/test_util.py",
+        196
+      ]
+    ],
+    "context": [
+      [
+        "tests/core/test_util.py",
+        193
+      ],
+      [
+        "tests/core/test_util.py",
+        195
+      ]
+    ],
+    "before_digest": "2535bdec0704614fe81a92e30d50de98ce4ee167b7cdcaf436d13465b717bc36",
+    "after_digest": "8e27b5fc1becafafb3645256a66931ce43e349823b8b802f152ffeb02c2d86c6",
+    "partial": [
+      true,
+      true
+    ]
+  },
+  {
+    "case": "J14",
+    "repo": "nltk/nltk",
+    "number": 2848,
+    "url": "https://github.com/nltk/nltk/issues/2848",
+    "created_at": "2021-10-07T11:32:41Z",
+    "sha256": "1e4e0bdcc1bf895052e2ed27a58c89ef84bd27e2c1cea5670d1780725b54f74d",
+    "skip": false,
+    "base": "00a5d803c234466ce0f46265c4774b03a3317192",
+    "merge": "ad3c84c792453a44f2d195e5263e72b315774478",
+    "pr": 2849,
+    "runtime": [
+      "nltk/metrics/distance.py"
+    ],
+    "tests": [
+      "nltk/test/unit/test_distance.py"
+    ],
+    "assertions": [
+      [
+        "nltk/test/unit/test_distance.py",
+        129
+      ]
+    ],
+    "context": [
+      [
+        "nltk/test/unit/test_distance.py",
+        100
+      ],
+      [
+        "nltk/test/unit/test_distance.py",
+        101
+      ],
+      [
+        "nltk/test/unit/test_distance.py",
+        105
+      ],
+      [
+        "nltk/test/unit/test_distance.py",
+        120
+      ],
+      [
+        "nltk/test/unit/test_distance.py",
+        122
+      ],
+      [
+        "nltk/test/unit/test_distance.py",
+        123
+      ],
+      [
+        "nltk/test/unit/test_distance.py",
+        127
+      ]
+    ],
+    "before_digest": "67281fc96d07f80376202e3cb4807142e2c5d3cc0ef9eeca920af3a1832fcd79",
+    "after_digest": "1981cb016e94ff5fa8b3bc9367c2495096eb0a40970696048ffaf14261e3f4eb",
+    "partial": [
+      true,
+      true
+    ]
+  },
+  {
+    "case": "J15",
+    "repo": "petl-developers/petl",
+    "number": 781,
+    "url": "https://github.com/petl-developers/petl/issues/781",
+    "created_at": "2026-11-05T04:21:20Z",
+    "sha256": "11d60c0d542b9ad62e0b25983ff382d52dc9b321e51bfcfa3e88b4dcbc0b0679",
+    "skip": false,
+    "base": "dbd168fd7b84b9b73f4f50a37d4081181365508c",
+    "merge": "1098769f13a18fb1990c2ce7555ecda0825873ea",
+    "pr": 782,
+    "runtime": [
+      "petl/transform/unpacks.py"
+    ],
+    "tests": [
+      "petl/test/helpers.py",
+      "petl/test/transform/test_unpacks.py"
+    ],
+    "assertions": [
+      [
+        "petl/test/helpers.py",
+        13
+      ]
+    ],
+    "context": [
+      [
+        "petl/test/transform/test_unpacks.py",
+        73
+      ],
+      [
+        "petl/test/transform/test_unpacks.py",
+        74
+      ],
+      [
+        "petl/test/transform/test_unpacks.py",
+        75
+      ],
+      [
+        "petl/test/transform/test_unpacks.py",
+        79
+      ],
+      [
+        "petl/test/transform/test_unpacks.py",
+        80
+      ],
+      [
+        "petl/test/helpers.py",
+        23
+      ],
+      [
+        "petl/test/helpers.py",
+        36
+      ],
+      [
+        "petl/test/helpers.py",
+        49
+      ],
+      [
+        "petl/test/helpers.py",
+        56
+      ]
+    ],
+    "before_digest": "b75b8542d2a5aeadf56e6300b60c19bb364f627952ed27e806dea3d98121248b",
+    "after_digest": "f684016fddc3a38aec8e6aaedb98014d077645de19fd9ff714c30914f0422cba",
+    "partial": [
+      true,
+      true
+    ]
+  },
+  {
+    "case": "J16",
+    "repo": "petl-developers/petl",
+    "number": 779,
+    "url": "https://github.com/petl-developers/petl/issues/779",
+    "created_at": "2026-11-04T08:11:39Z",
+    "sha256": "baf285350779305cdb9b41183a9792ab346c1b547f00a8f5b9c9fa54b3532773",
+    "skip": false,
+    "base": "b7e92ad408fca7400f0153bd329d2563d1d0555b",
+    "merge": "dbd168fd7b84b9b73f4f50a37d4081181365508c",
+    "pr": 780,
+    "runtime": [
+      "petl/transform/regex.py"
+    ],
+    "tests": [
+      "petl/test/helpers.py",
+      "petl/test/transform/test_regex.py"
+    ],
+    "assertions": [
+      [
+        "petl/test/helpers.py",
+        13
+      ]
+    ],
+    "context": [
+      [
+        "petl/test/transform/test_regex.py",
+        355
+      ],
+      [
+        "petl/test/transform/test_regex.py",
+        356
+      ],
+      [
+        "petl/test/transform/test_regex.py",
+        357
+      ],
+      [
+        "petl/test/transform/test_regex.py",
+        359
+      ],
+      [
+        "petl/test/helpers.py",
+        23
+      ],
+      [
+        "petl/test/helpers.py",
+        36
+      ],
+      [
+        "petl/test/helpers.py",
+        49
+      ],
+      [
+        "petl/test/helpers.py",
+        56
+      ]
+    ],
+    "before_digest": "7b59420d6d8a14655838cbc71c31a61419503034936f18695c1579ce2c6a37e4",
+    "after_digest": "b75b8542d2a5aeadf56e6300b60c19bb364f627952ed27e806dea3d98121248b",
+    "partial": [
+      true,
+      true
+    ]
+  },
+  {
+    "case": "J17",
+    "repo": "bokeh/bokeh",
+    "number": 15842,
+    "url": "https://github.com/bokeh/bokeh/issues/15842",
+    "created_at": "2026-11-24T20:19:47Z",
+    "sha256": "62a0ee0fc541026159161cd9bc9ae79fafb06cf14c962a90467d655f49ee92b7",
+    "skip": false,
+    "base": "9ee0151af65770642a1dac87e04f2c77f6181380",
+    "merge": "21911d756139229dccba95dac8a3c4ca6a427e96",
+    "pr": 15843,
+    "runtime": [
+      "src/bokeh/util/strings.py"
+    ],
+    "tests": [
+      "tests/unit/bokeh/util/test_strings.py"
+    ],
+    "assertions": [
+      [
+        "tests/unit/bokeh/util/test_strings.py",
+        112
+      ]
+    ],
+    "context": [
+      [
+        "tests/unit/bokeh/util/test_strings.py",
+        111
+      ]
+    ],
+    "before_digest": "39cafe01f6d9a340d2bc570d0a2ed46ae1d55d4a925bf7c8c313f0e6242461e6",
+    "after_digest": "4a8b5b713817c483fcc7b01d4226f270d4c071572cde8e29705c74d8698afd22",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "J18",
+    "repo": "more-itertools/more-itertools",
+    "number": 410,
+    "url": "https://github.com/more-itertools/more-itertools/issues/410",
+    "created_at": "2020-03-28T00:07:38Z",
+    "sha256": "5a70d5a18f1e38fa08e89a3daeeb2debd5cb4799230ee98a3c4a3c05acd845ba",
+    "skip": false,
+    "base": "d6e773411087fa494991d7a8ad81e6a9ad5ddd56",
+    "merge": "c0465331cbc0d882cd7dce5c0bd19aaf46dfb968",
+    "pr": 411,
+    "runtime": [
+      "more_itertools/more.py"
+    ],
+    "tests": [
+      "tests/test_more.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_more.py",
+        551
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_more.py",
+        542
+      ],
+      [
+        "tests/test_more.py",
+        548
+      ],
+      [
+        "tests/test_more.py",
+        549
+      ],
+      [
+        "tests/test_more.py",
+        550
+      ]
+    ],
+    "before_digest": "aa6691ff29b4d3a5cac70b854289eee490cc857728b5d7ecb93682c7e300b48a",
+    "after_digest": "05f808d04f10b5f9c29f3a2c4b9755fd3bd66f7d431d259de15a2e2e28490178",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "J19",
+    "repo": "kayak/pypika",
+    "number": 389,
+    "url": "https://github.com/kayak/pypika/issues/389",
+    "created_at": "2020-03-26T14:09:47Z",
+    "sha256": "19d848e1a92d4f4727109597d7ea4f9211a3e991edb202b595dbbc3d87aae0d1",
+    "skip": false,
+    "base": "1dcb28b240c689cf5a72f783fd72e10cbc0fcfdd",
+    "merge": "6dc03ae780362c1a4036805fc991dee13e7b98f4",
+    "pr": 391,
+    "runtime": [
+      "pypika/terms.py"
+    ],
+    "tests": [
+      "pypika/tests/test_date_math.py"
+    ],
+    "assertions": [
+      [
+        "pypika/tests/test_date_math.py",
+        56
+      ]
+    ],
+    "context": [
+      [
+        "pypika/tests/test_date_math.py",
+        53
+      ],
+      [
+        "pypika/tests/test_date_math.py",
+        54
+      ]
+    ],
+    "before_digest": "e61725680bfb691e746360ba7ed3250ec2440b32e90d06c55bbeb072fb87254f",
+    "after_digest": "b46e1604065ec7c34ece06cb11727d0bcb6c4d3eec66de7bb3e7edb8102c0ba3",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "J20",
+    "repo": "kayak/pypika",
+    "number": 152,
+    "url": "https://github.com/kayak/pypika/issues/152",
+    "created_at": "2018-08-15T07:17:02Z",
+    "sha256": "9b3b3ab04a8e968169d1ffd15170b1931fc4544ba1e2ee283943d87a0ed0eb6c",
+    "skip": false,
+    "base": "413f6a37b64ebd58b33f4f2f8101d52857031d68",
+    "merge": "0bb931c1176cf851cea2b2081a50a6d1dd258064",
+    "pr": 183,
+    "runtime": [
+      "pypika/terms.py"
+    ],
+    "tests": [
+      "pypika/tests/test_date_math.py"
+    ],
+    "assertions": [
+      [
+        "pypika/tests/test_date_math.py",
+        147
+      ],
+      [
+        "pypika/tests/test_date_math.py",
+        152
+      ]
+    ],
+    "context": [
+      [
+        "pypika/tests/test_date_math.py",
+        143
+      ],
+      [
+        "pypika/tests/test_date_math.py",
+        145
+      ],
+      [
+        "pypika/tests/test_date_math.py",
+        150
+      ]
+    ],
+    "before_digest": "fec6697e3958a5f637180f943b5897f80db616580d77f7a487c6ab66a55c4bd3",
+    "after_digest": "da160f2bad005da36a605c934ad5a63e517416a62a6a8a7f7a324595e2627a4d",
+    "partial": [
+      false,
+      false
+    ]
+  }
+]

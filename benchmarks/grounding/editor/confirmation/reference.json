@@ -1,0 +1,500 @@
+[
+  {
+    "id": "cx-001",
+    "positives": [],
+    "notes": "The required amount is for one missing profile. Guessing the text from the required amount would assume the conversion rule."
+  },
+  {
+    "id": "cx-002",
+    "positives": [
+      [
+        "loom.encode(b'\\r\\n')",
+        "b'\\r\\n'"
+      ]
+    ],
+    "notes": "The required bytes object has a carriage return followed by a line feed."
+  },
+  {
+    "id": "cx-003",
+    "positives": [],
+    "notes": "The only proposed expectation was withdrawn. The observation cannot supply a replacement."
+  },
+  {
+    "id": "cx-004",
+    "positives": [],
+    "notes": "The slice replacement happened before construction. The expected aisle cannot recover the actual list returned by the scan."
+  },
+  {
+    "id": "cx-005",
+    "positives": [
+      [
+        "str(loom.encode([1, None])).splitlines()",
+        "['[1,null]']"
+      ],
+      [
+        "str(loom.encode([1, None]))",
+        "'[1,null]'"
+      ]
+    ],
+    "notes": "Both the exact string form and the printed line are required. The raw return type is unconstrained."
+  },
+  {
+    "id": "cx-006",
+    "positives": [],
+    "notes": "The error is observed somewhere in the worker. There is no request for either the operation or the error to be reproduced."
+  },
+  {
+    "id": "cx-007",
+    "positives": [
+      [
+        "loom.Box(b'\\xfe\\x10').read()",
+        "b'\\xfe\\x10'"
+      ]
+    ],
+    "notes": "The reporter specifies both bytes on a fresh read before the viewer is involved."
+  },
+  {
+    "id": "cx-008",
+    "positives": [],
+    "notes": "The proposed input was retracted. The logging format cannot distinguish a real newline from two literal characters."
+  },
+  {
+    "id": "cx-009",
+    "positives": [
+      [
+        "loom.Box(value=True).read()",
+        "True"
+      ],
+      [
+        "loom.Box(value=True).read() is True",
+        "True"
+      ],
+      [
+        "loom.Box(value=True).read() is not True",
+        "False"
+      ]
+    ],
+    "notes": "The boolean outcome and the two complementary identity predicates encode the same requirement. Numeric one would be wrong."
+  },
+  {
+    "id": "cx-010",
+    "positives": [
+      [
+        "loom.convert('−2,50', mode='money')",
+        "-2.5"
+      ]
+    ],
+    "notes": "The desired float is the left operand. The input uses the Unicode minus sign and a decimal comma."
+  },
+  {
+    "id": "cx-011",
+    "positives": [
+      [
+        "loom.Box((9, 2)).read()",
+        "(9, 2)"
+      ]
+    ],
+    "notes": "The literal condition selects the second fresh box. The expected tuple is given only for that read."
+  },
+  {
+    "id": "cx-012",
+    "positives": [
+      [
+        "loom.items([32, 7, 16])[0]",
+        "32"
+      ]
+    ],
+    "notes": "Only the first element is constrained. Ordering or length of the rest is unspecified."
+  },
+  {
+    "id": "cx-013",
+    "positives": [],
+    "notes": "The identity result describes the current implementation. The intended treatment is unsettled."
+  },
+  {
+    "id": "cx-014",
+    "positives": [
+      [
+        "list(loom.items((None, 6, 8), limit=2))",
+        "[None, 6]"
+      ],
+      [
+        "tuple(loom.items((None, 6, 8), limit=2))",
+        "(None, 6)"
+      ]
+    ],
+    "notes": "Materializing the sequence as a list or tuple checks the same two values. The original return type is free."
+  },
+  {
+    "id": "cx-015",
+    "positives": [
+      [
+        "loom.convert('09:75', 'clock')",
+        "raises ValueError"
+      ]
+    ],
+    "notes": "The expected class is given in prose. The traceback demonstrates a different current class."
+  },
+  {
+    "id": "cx-016",
+    "positives": [
+      [
+        "loom.Box('sealed:72').read()",
+        "raises PermissionError"
+      ]
+    ],
+    "notes": "Only the read is inside the exception check. The intended class is explicit."
+  },
+  {
+    "id": "cx-017",
+    "positives": [
+      [
+        "loom.items(['map', 'pin'], True)",
+        "raises TypeError"
+      ]
+    ],
+    "notes": "The invalid positional argument is a boolean. The requested failure class is explicit."
+  },
+  {
+    "id": "cx-018",
+    "positives": [],
+    "notes": "The two displays are observations and the required spacing is explicitly undecided."
+  },
+  {
+    "id": "cx-019",
+    "positives": [],
+    "notes": "The argument aliases the updated dictionary. Its revision after synchronization is unknown."
+  },
+  {
+    "id": "cx-020",
+    "positives": [
+      [
+        "loom.items(limit=2, value='Δλπ')",
+        "('Δ', 'λ')"
+      ]
+    ],
+    "notes": "The exact keyword call is shown and the expected result is a tuple of characters."
+  },
+  {
+    "id": "cx-021",
+    "positives": [],
+    "notes": "The expected code belongs to a depot-specific reassignment. No field of the box result has a prescribed value."
+  },
+  {
+    "id": "cx-022",
+    "positives": [],
+    "notes": "Observed acceptance and a possible error are alternatives in an open question."
+  },
+  {
+    "id": "cx-023",
+    "positives": [
+      [
+        "loom.Box(['E4']).read()",
+        "['E4']"
+      ]
+    ],
+    "notes": "Rebinding cursor leaves the saved list untouched. The assertion is on the original box."
+  },
+  {
+    "id": "cx-024",
+    "positives": [],
+    "notes": "Only the packed record has a required width. It gives no fixed width for the encoded icon."
+  },
+  {
+    "id": "cx-025",
+    "positives": [
+      [
+        "loom.encode('x y')",
+        "b'x+y'"
+      ],
+      [
+        "loom.encode('x+y')",
+        "b'x%2By'"
+      ]
+    ],
+    "notes": "Each of the two inputs has its own explicit required byte string."
+  },
+  {
+    "id": "cx-026",
+    "positives": [
+      [
+        "loom.render({'key': ''})",
+        "raises KeyError"
+      ]
+    ],
+    "notes": "The required exception is tied to the call with an empty key. The question mark is the observed fallback."
+  },
+  {
+    "id": "cx-027",
+    "positives": [],
+    "notes": "The observed error is of uncertain origin and the reporter is asking about support."
+  },
+  {
+    "id": "cx-028",
+    "positives": [],
+    "notes": "The requirement is specific to a used and possibly refilled tile. Its playback history is unavailable."
+  },
+  {
+    "id": "cx-029",
+    "positives": [],
+    "notes": "The table compares two installations without choosing a required label."
+  },
+  {
+    "id": "cx-030",
+    "positives": [
+      [
+        "loom.items((), limit=None) is not None",
+        "True"
+      ],
+      [
+        "loom.items((), limit=None) is None",
+        "False"
+      ]
+    ],
+    "notes": "The requirement excludes the None singleton and leaves all other return details open."
+  },
+  {
+    "id": "cx-031",
+    "positives": [],
+    "notes": "The only concrete bytes returned are the observation. The writer and encoder responsibilities remain undecided."
+  },
+  {
+    "id": "cx-032",
+    "positives": [
+      [
+        "loom.convert('D7', mode='zone')",
+        "41"
+      ]
+    ],
+    "notes": "The correction explicitly supersedes 14. The observed zone is 17."
+  },
+  {
+    "id": "cx-033",
+    "positives": [
+      [
+        "loom.render(value=53)",
+        "'0053'"
+      ],
+      [
+        "str(loom.render(value=53))",
+        "'0053'"
+      ],
+      [
+        "str(loom.render(value=53)).splitlines()",
+        "['0053']"
+      ]
+    ],
+    "notes": "The report fixes both the returned string and its one-line display. Either observation is expressly required."
+  },
+  {
+    "id": "cx-034",
+    "positives": [
+      [
+        "loom.convert(mode='depth', value='--')",
+        "None"
+      ],
+      [
+        "loom.convert(mode='depth', value='--') is None",
+        "True"
+      ],
+      [
+        "loom.convert(mode='depth', value='--') is not None",
+        "False"
+      ]
+    ],
+    "notes": "The named arguments and assertion require None. Either complementary identity predicate tests the same singleton."
+  },
+  {
+    "id": "cx-035",
+    "positives": [],
+    "notes": "The actual argument is the unknown result of evaluating a comparison. The expected string cannot be substituted for that input."
+  },
+  {
+    "id": "cx-036",
+    "positives": [],
+    "notes": "The False line reports the outcome of an experiment. No requirement on the returned value or its identity was selected."
+  },
+  {
+    "id": "cx-037",
+    "positives": [],
+    "notes": "The target belongs to one replay. Its chosen receiver cannot be inferred from the target coordinate."
+  },
+  {
+    "id": "cx-038",
+    "positives": [
+      [
+        "loom.convert('-8', 'ledger')",
+        "-8"
+      ]
+    ],
+    "notes": "The fixed false branch supplies the signed text. The intended result is the integer minus eight."
+  },
+  {
+    "id": "cx-039",
+    "positives": [],
+    "notes": "The required number is the result of an account-dependent settlement. The contract for the intermediate value is open."
+  },
+  {
+    "id": "cx-040",
+    "positives": [],
+    "notes": "The shell and printer are evidence of current behavior only. No return value or display has been requested."
+  },
+  {
+    "id": "cx-041",
+    "positives": [
+      [
+        "loom.render(r'B\\nC')",
+        "r'B\\nC'"
+      ]
+    ],
+    "notes": "The corrected test uses a literal backslash followed by n for both the input and the returned string."
+  },
+  {
+    "id": "cx-042",
+    "positives": [],
+    "notes": "The handler and the traceback are observations. The reporter asks which behavior is promised."
+  },
+  {
+    "id": "cx-043",
+    "positives": [],
+    "notes": "The known literal call is explicitly excluded from the reported failure. The actual widget input cannot be recovered."
+  },
+  {
+    "id": "cx-044",
+    "positives": [
+      [
+        "loom.render(False)",
+        "'offline'"
+      ]
+    ],
+    "notes": "The expected column gives the exact string returned for a boolean argument."
+  },
+  {
+    "id": "cx-045",
+    "positives": [
+      [
+        "loom.Box({'lane': '02', 'kg': 5}).read()['lane']",
+        "'02'"
+      ]
+    ],
+    "notes": "The assertion constrains a single field. It gives no complete expected mapping."
+  },
+  {
+    "id": "cx-046",
+    "positives": [],
+    "notes": "The transcript documents two current values. The reporter is undecided even about whether the keys should differ."
+  },
+  {
+    "id": "cx-047",
+    "positives": [],
+    "notes": "The override replaces the known default and is unavailable. Inferring a limit from the desired page would assume which component failed."
+  },
+  {
+    "id": "cx-048",
+    "positives": [],
+    "notes": "The two contradictory instructions are equally current. One raises and one returns, so no common returned value or display is implied."
+  },
+  {
+    "id": "cx-049",
+    "positives": [],
+    "notes": "An observed route through a conditional gives no desired truth value for the identity test."
+  },
+  {
+    "id": "cx-050",
+    "positives": [
+      [
+        "loom.encode({'rev': 1})",
+        "b'R1'"
+      ]
+    ],
+    "notes": "The shallow copy holds an immutable integer. Editing the other dictionary leaves the encoded argument at revision one."
+  },
+  {
+    "id": "cx-051",
+    "positives": [
+      [
+        "str(loom.render(('06:20', '', '06:45'))).splitlines()",
+        "['06:20', '', '06:45']"
+      ]
+    ],
+    "notes": "The requirement concerns displayed lines including the empty middle one. Platform line endings and the raw return type are left open."
+  },
+  {
+    "id": "cx-052",
+    "positives": [
+      [
+        "len(loom.encode('🍇'))",
+        "4"
+      ]
+    ],
+    "notes": "The only requested property is the encoded length. No particular byte sequence is specified."
+  },
+  {
+    "id": "cx-053",
+    "positives": [
+      [
+        "loom.render('p < 3')",
+        "'p &lt; 3'"
+      ]
+    ],
+    "notes": "The comparison inside the input is literal text. The full escaped string is given."
+  },
+  {
+    "id": "cx-054",
+    "positives": [],
+    "notes": "The materialized sequence is observed. The reporter is asking how to interpret it."
+  },
+  {
+    "id": "cx-055",
+    "positives": [],
+    "notes": "Both displays are reported observations. Neither is identified as the desired one."
+  },
+  {
+    "id": "cx-056",
+    "positives": [],
+    "notes": "The priority function can change both the entries and their order. Its first ticket does not determine a direct result."
+  },
+  {
+    "id": "cx-057",
+    "positives": [
+      [
+        "loom.items([4, 12, 19], limit=1)",
+        "[4]"
+      ]
+    ],
+    "notes": "The last assignment sets the actual keyword argument to one and the expected sample is a one-element list."
+  },
+  {
+    "id": "cx-058",
+    "positives": [
+      [
+        "loom.convert('pending', 'consent') is not False",
+        "True"
+      ],
+      [
+        "loom.convert('pending', 'consent') is False",
+        "False"
+      ]
+    ],
+    "notes": "The requirement excludes exactly the False singleton. Both complementary identity predicates express it. No particular positive return value is required."
+  },
+  {
+    "id": "cx-059",
+    "positives": [
+      [
+        "loom.encode({'allow': {'tea', 'coffee'}})",
+        "raises TypeError"
+      ],
+      [
+        "loom.encode({'allow': {'coffee', 'tea'}})",
+        "raises TypeError"
+      ]
+    ],
+    "notes": "The nested set is unordered. Both spellings represent the same rejected input."
+  },
+  {
+    "id": "cx-060",
+    "positives": [],
+    "notes": "The identity comparison is an observed probe. The issue leaves the desired result and responsibility open."
+  }
+]

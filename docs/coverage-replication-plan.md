@@ -1,0 +1,17 @@
+# Replication on three older queues
+
+The [fourth comparison](../benchmarks/coverage-transfer.json) matched just 3 of 150 fresh Click reports, identical to the previous reader. It matched 15 of 120 Python-Markdown reports, two fewer than before, and matched 15 of 120 dateutil reports. The code behind those results and the grades are sealed. The fourth sample now joins the other eight development groups. Further changes will target general recognition of command declarations and testimony about observable Click behavior, preservation of literal Markdown documents and more faithful measurement of valid calendar operations and domain exceptions.
+
+## Selection before implementation
+
+Use [the fourth comparison's selection rules](coverage-transfer-plan.md), the [original cutoff and screening](coverage-plan.md) of 2026-12-28 22:10:51 UTC, and the [complete exclusion set](../benchmarks/coverage-transfer-exclusions.json). Only unmodified primary titles and bodies from public GitHub issues qualify. Include both states, all topics and all languages. Exclude pull requests, previously screened identities and normalized title/body digests, then deduplicate across this study in the order below. Unused and unreviewed search hits remain eligible. Keep every screened issue in its own denominator, including issues withheld from measurement. Retain shortfalls if a queue is exhausted. Record all selection criteria and ordered input hashes before running the locked application. Keep these samples and independent triage judgments hidden from developers until the implementation is frozen.
+
+1. **Click**, the primary test. Take up to 20 further remaining reports from each year 2023 through 2014, inclusive. Use descending UTC creation time and descending issue number per year. Leave shortfalls in their year. This tests generality on a prior blind spot, including reports that contain no examples.
+2. **Python-Markdown**. The next 120 eligible reports in descending UTC creation order, breaking ties by descending issue number.
+3. **python-dateutil**. The next 120 eligible reports with the same ordering.
+
+## Paired outcomes
+
+Freeze checking code, reviewed operation definitions and sample hashes before predictions. On each new issue compare the original curated route, the fourth reader and the updated reader. Score only the first proposed example. The [same rubric](coverage-review.md) requires two independent exact grades before seeing any outcomes and at least two measured releases. A symptom counts only on the intersection of independently identified versions. Record wrong checks, disagreements, unmeasured release attempts, variation, attribution, losses and upgrade actions. Reuse a prior judgment only when the report, check, inputs and results match. Retain separate first-pass and development results. A human-assisted edit, alternate proposal, search suggestion or follow-up question cannot count as a match.
+
+Keep the ten percentage point goal against curated tests on **each** new sample separately, plus a positive paired change on Click compared to the fourth reader. No pooled rate, no exclusion of failed or ineligible proposals, no dropping an unfavorable comparison. Scores refer to selected older reports and AI reviewers. The new reader cannot advise an upgrade. Record the previous readers' own failures on older samples unchanged, even if a later version handles them.

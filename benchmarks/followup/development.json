@@ -1,0 +1,236 @@
+{
+  "scope": "Selected after unblinding. A mechanical replay audit only. No prospective score or new review.",
+  "planner": "repo-v4",
+  "policy": "12f8dc7fcd1897c7485d60cfccdbb935b001e419937cc5d3cd14f7cec9804cfc",
+  "verified_fail_pass": 11,
+  "rows": [
+    {
+      "case": "D08",
+      "issue": "https://github.com/python-validators/validators/issues/373",
+      "report": "b008d6b00b9a6d2169107c8ffbc45dc5358e50803894f4deffe83549b9669b38",
+      "before": "17d5e8ce735ba91104088f3436f79c4386916635b19f9d8dacb51d7c7dd04437",
+      "after": "e3eba6a98399b6cde04f93128bbc5ef5504ddd8fdd8abb1629c7e8bbd4b54ae8",
+      "route": "model",
+      "outcome": "changed_to_expected",
+      "attempts": 6,
+      "replays": [
+        "fail",
+        "pass"
+      ],
+      "operation": "84952d23c7efb9b14cc023a275f9ca2522a2e9514bf74d18a939a7467158aad4",
+      "prediction": "fe18ba61f2e336e3a5d92a0418236ee90bf0e254346e3f3c169ae5c9d8f5524e",
+      "test": "6db712706a1fa0b743617fdd1a29f860c18a8c4053a460736bd0255ddf031491",
+      "receipt": "ed83405d3911dcdac08517576b880717804f5f718c780c1da455900821f51959"
+    },
+    {
+      "case": "D09",
+      "issue": "https://github.com/scrapy/w3lib/issues/346",
+      "report": "2bab73b796ed26743a7413cf53fc6129b36a6e877a98e489630dd6146c6018ca",
+      "before": "03412e8955f8736420f15a70fbd7c7f2535d17a335e3b7c401158ee507c64aab",
+      "after": "0613479a20c26e08dc6e66604d15f2c9d07d5b3bc578ba876c7acc6c21af4290",
+      "route": "model",
+      "outcome": "changed_to_expected",
+      "attempts": 6,
+      "replays": [
+        "fail",
+        "pass"
+      ],
+      "operation": "1932741ea7a06e519da0f8d6e0e7f015a542f4a7dfe95998c427c5ba61788d01",
+      "prediction": "8cbc42db3dbd6494520c300ab1352e4078d80adddbf71d85b9d89d6b470e3026",
+      "test": "6f20be2056b2682b76152a710ac020a3b86bc12f1fc59ed001c1219b5dcda720",
+      "receipt": "1c41bc1e776df4093e1ca99c0dfd5c7bdba1fc160d5e5ec5efd60323028af766"
+    },
+    {
+      "case": "D14",
+      "issue": "https://github.com/carpedm20/emoji/issues/184",
+      "report": "f82d90159a8ac9415702f607f27bd3209b33b68cd91e8ae66c08a85de91b2c73",
+      "before": "4033ab0ab562b94e1b4b31a6317efa3c85f85a3ec68ea63dbc0140b475289c27",
+      "after": "4157542a1fb80209dafdf439a41fb1b17c23abbe9e2c9f20a10f476384f1757b",
+      "route": "model",
+      "outcome": "changed_to_expected",
+      "attempts": 6,
+      "replays": [
+        "fail",
+        "pass"
+      ],
+      "operation": "a982b62327e240cb6fdc25b4a5e73dc25504cde5e2baf4ac8b6f2fde1e3e0c76",
+      "prediction": "4073b8d660c99042a6233ae82f646dc399a005c7b8adb1e413f6857faf01d721",
+      "test": "e8d242c806fa8ae2aecdaadc268ba4cf2e41e875971367181a0fd420f95698d3",
+      "receipt": "f3e19ff1415da1471b9329cd487fd607d2f6dd5d738c5192052cebf08419fdf8"
+    },
+    {
+      "case": "D20",
+      "issue": "https://github.com/pallets/markupsafe/issues/417",
+      "report": "577b10ededebc7bdf129888e7b98b224b6c9a363b75440dd43a3f91351ac25e1",
+      "before": "093eb0f496b63d7ac9c7ac96d7846b7a1d31b351eb2d4cf216baf1e8fcb9e208",
+      "after": "918c110e7a9d6abee99532df13d0b40ede3daf72dcbf1b30cb26197b2e529e87",
+      "route": "literal",
+      "outcome": "changed_to_expected",
+      "attempts": 6,
+      "replays": [
+        "fail",
+        "pass"
+      ],
+      "operation": "6e3a21bac4278e32a2278820db7ae8097272ffbc18b101d657687e03db4ee157",
+      "prediction": "515979cacd514fbad598711d605abebb9ed5cf534d97379710ffc18c80406320",
+      "test": "e0ecd46e71c37c10635b2fe4a56c6cecb6828fd089fc329eb12921cdd8b59ba9",
+      "receipt": "5b3879673dabc44da22972d95cf68c32da28b7b6f99ed893474af2c8bb337572"
+    },
+    {
+      "case": "E01",
+      "issue": "https://github.com/more-itertools/more-itertools/issues/1275",
+      "report": "6f208f16614a116798b3adebabcd6ddc2fd11fa23fc99121d0b0091efa03cd88",
+      "before": "294e024a9f6503e4f95cee79f4e77b150d0ae6a63f3e21ff1084c153c37a32b3",
+      "after": "a0949a929414e880ea1b3e266d9796941b04608d1659a24710ae175743b706d1",
+      "route": "literal",
+      "outcome": "changed_to_expected",
+      "attempts": 6,
+      "replays": [
+        "fail",
+        "pass"
+      ],
+      "operation": "5b03911e18de38005042e461ef414e4cebb394c9676fab3a7e416b55ec60b7c2",
+      "prediction": "fe18ba61f2e336e3a5d92a0418236ee90bf0e254346e3f3c169ae5c9d8f5524e",
+      "test": "8e312926c43ce9499c8eb950e1814408a5c88886d83d56a5ab0e3731eab55ff5",
+      "receipt": "6c57a0d384abc511f313c62f5d84535629508819b10a0c758fd659a4bb8b1592"
+    },
+    {
+      "case": "E03",
+      "issue": "https://github.com/more-itertools/more-itertools/issues/1277",
+      "report": "926451e063b45f88db769fc75e13c01f50ec419df00f6dd64908a6e290180176",
+      "before": "74e434ce898ee048886eeec57db64d52a902b83108d1d919af4c44e9274e78d8",
+      "after": "2a71e4f937e3d0c3c03b0b3ef2db983a4b35c2c3a4fc24d66868e3843d167d0c",
+      "route": "model",
+      "outcome": "abstained",
+      "attempts": 0,
+      "replays": [],
+      "operation": null,
+      "prediction": null,
+      "test": null,
+      "receipt": null
+    },
+    {
+      "case": "E04",
+      "issue": "https://github.com/python-semver/python-semver/issues/484",
+      "report": "abde72eea8386fb98767b48abfd16ef437b9fd11011b6ebcfa269446c1170d4f",
+      "before": "ad4dd31d5c59cf965efeaff434c48d2fdbfe9239fad174e7c7df7ed308866f9e",
+      "after": "d1d151743d9600a0ff62b66812df9ffe3e839ed2abd882bc70a354ab0c196605",
+      "route": "model",
+      "outcome": "changed_to_expected",
+      "attempts": 6,
+      "replays": [
+        "fail",
+        "pass"
+      ],
+      "operation": "bb8245f15c1c69d360ee634aa6af5a5089cbe8059b64e7d2c6f1c3edbe94b497",
+      "prediction": "fe18ba61f2e336e3a5d92a0418236ee90bf0e254346e3f3c169ae5c9d8f5524e",
+      "test": "e868f14197a984a93ca86b15c873fd422f974b673ff4f3c0c8d0994907edcb61",
+      "receipt": "3efbdac947e2936dacb6334d75217c89000024f9c8d05ec2aed2d72514b2c91a"
+    },
+    {
+      "case": "E11",
+      "issue": "https://github.com/marshmallow-code/marshmallow/issues/2869",
+      "report": "5c9f2056004739a2ecda3f6ba66a30622114f057df1778565b9a9ab3b4244e41",
+      "before": "d1c6e5b1f654be4cccb7427ea34b4152805ce70bdfa37b09f730797db7a78063",
+      "after": "20ef4cc8fce452ae6cfd006267fd4ba51b237896c85fdde4738f07837619a9c2",
+      "route": "model",
+      "outcome": "changed_to_expected",
+      "attempts": 6,
+      "replays": [
+        "fail",
+        "pass"
+      ],
+      "operation": "4bc32c458cb05197336fda5ab94166094e222c798d579353a3dfb143ffe1e747",
+      "prediction": "6a99b00318f69d9b7cab2f05da8b0de03bd595992691ae933f9117b894cc9bb7",
+      "test": "c63f6b700651aab6193fb2058749cf792bad81c193817e91a5258b6b00cb0689",
+      "receipt": "1412fc40346ca5d9ea4159153cbc9adac93bab8e68d54b656d3c41a09a1a098c"
+    },
+    {
+      "case": "F02",
+      "issue": "https://github.com/python-poetry/tomlkit/issues/737",
+      "report": "eb3d542cfffad6cfc87c50493e230f94169113d290499861a853b316dd9e9630",
+      "before": "1c7d1907b240458ae5b44a36b5cfdd3b3d03c58133c4c78eb385ff5be0c07a6c",
+      "after": "bafa350b037fbaa63acb29079015ec1441b08dbf206ffddfb97b4be94f8425b4",
+      "route": "model",
+      "outcome": "changed_to_expected",
+      "attempts": 6,
+      "replays": [
+        "fail",
+        "pass"
+      ],
+      "operation": "b4fddd99b26a5704b69fc57052eede21c051057ad1e3f923d951250d2a6c432a",
+      "prediction": "a69999deb35444fa2324f39fe49efab5c0f8618e74cdda1d5764d8f2cf8a0f6f",
+      "test": "6201d8797ee866514123cffd728ddabdec42e5a0c62c1a56a5127f691f9bd9b2",
+      "receipt": "9be6fc450afc5027b0f9d199baae5cbafb767dde77922c1f728521dec0a70a82"
+    },
+    {
+      "case": "F03",
+      "issue": "https://github.com/arrow-py/arrow/issues/996",
+      "report": "4fa6ed0f842e68b8f3e0ea1413b4e20c6283d8c4f456aa79627be0b5d6f671da",
+      "before": "f29d5e3ebc2e158b0f77ffc4cf0dee99c11b2601642ea8db5154d7479dbd907f",
+      "after": "9bdd0b033d62eceb0a73f8194e08195f264c69c82d244e09ab37b36e274551a1",
+      "route": "model",
+      "outcome": "inconclusive",
+      "attempts": 4,
+      "replays": [],
+      "operation": "1ea822970179d2a34a452729bb0ff84cd1bdd21f9f154b092db5eb3b4408b73c",
+      "prediction": null,
+      "test": null,
+      "receipt": "0a8a2b2d4d7338d1b05ee7fc1582c50acb4d1a37caec7d4d6c3da9e9731aaf01"
+    },
+    {
+      "case": "F21",
+      "issue": "https://github.com/tobymao/sqlglot/issues/9683",
+      "report": "9e525260bd30f814fa9aa6402607a21a75a2b3e05db6ca6bdfa93e233e445060",
+      "before": "fd8e3434168190c6db4a6c183fd083697603adc5f26e6151e0218eca9a2360fd",
+      "after": "9b6f8b66c87ee548579ad2b429b1d8163f34e69c5534985cb44492794be6f5a4",
+      "route": "model",
+      "outcome": "changed_to_expected",
+      "attempts": 6,
+      "replays": [
+        "fail",
+        "pass"
+      ],
+      "operation": "56e9f4ce247ea4725b4fcbc2be3dea4c21211ae639e21024f5d6209786480eb6",
+      "prediction": "3360e939f4b62007cee29410b289e38a902354d0a6788ddd9bc5415338430f48",
+      "test": "5f44fd97b9f3f3408ecc7b5ee967c0675ac1c50af42fd8781ea5bf8c250b9a38",
+      "receipt": "88c7d3b5c2845de1c5a4db0d6272d440924daddb9a70bc82c40de3533c8e5790"
+    },
+    {
+      "case": "F22",
+      "issue": "https://github.com/tobymao/sqlglot/issues/9675",
+      "report": "5df84960ed7bcdab58049e30b5e2e0f4c196212738863a39c88ade3fa3a3cb4e",
+      "before": "79b7a8d092b49816b4b57d6fcfe80a43c18fd5bcba92b1fe366cc7dadce44686",
+      "after": "fd8e3434168190c6db4a6c183fd083697603adc5f26e6151e0218eca9a2360fd",
+      "route": "model",
+      "outcome": "changed_to_expected",
+      "attempts": 6,
+      "replays": [
+        "fail",
+        "pass"
+      ],
+      "operation": "73e03a2c4fd25ea49f24409eb35c9e5b618cb208397bdc35dadd80e5178d7845",
+      "prediction": "83eaf19b33329a69a791dc7da20c12459ce23bb6ee4bf7132d0bd610dd474b7d",
+      "test": "dd0f2b0e9820644a9527246fea69247bd24c5f20baf11688715e8811baad4e60",
+      "receipt": "b7d6e09e686f1cf713c926174b48e923cdfc53837364545b51853fc4f50aa04d"
+    },
+    {
+      "case": "F31",
+      "issue": "https://github.com/uiri/toml/issues/308",
+      "report": "43f8ba99fcf36a8200149ca277520c511fa35c2d92d8f9c1d93c2920e5e68549",
+      "before": "00754e527a65b930a9496eaf93bab6d9c58c9f0a10c19659694b53b2ecb093f6",
+      "after": "940e62024888e8ce1c006024b430067eb456b5d7099ecc8cf36108c4a0c5cf4f",
+      "route": "model",
+      "outcome": "changed_to_expected",
+      "attempts": 6,
+      "replays": [
+        "fail",
+        "pass"
+      ],
+      "operation": "1ee99f2b06eb79dd64cabe204ce3b755b127c446981d7c4806c2b2a28780f0a1",
+      "prediction": "65cba411d536a8340eaff4b63b7d65a923a4386dc2f34259e05bb802590af3ae",
+      "test": "b5f5d2242ab4be7e34ca97a69429b80a4872498f8e616715715cfa4f483499f9",
+      "receipt": "138d83e5d28fb42a79469d14c9a5ee11244d9dd01cfa5ac706d73efc93346710"
+    }
+  ]
+}

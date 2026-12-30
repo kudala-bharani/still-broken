@@ -1,0 +1,387 @@
+{
+  "schema": "still-broken.report-review/1",
+  "planner_blind": true,
+  "retrospective": true,
+  "cases": "c18430ba8d71aaf85d9886d2c5431af1bc9e60ef8a54469fa8b21428981824a9",
+  "review_hashes": [
+    "b74546cc84618897d01947662a5b33acd2144323eeb2cc1ede880a6a130281e8",
+    "3d2daa04be4fcaf775be393f4185bf2f27e4189638e4c4a978222168bc32cabf"
+  ],
+  "rows": [
+    {
+      "case": "N01",
+      "input": [
+        "yes",
+        "yes"
+      ],
+      "bounded": [
+        "no",
+        "no"
+      ],
+      "answer": [
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "case": "N02",
+      "input": [
+        "yes",
+        "yes"
+      ],
+      "bounded": [
+        "yes",
+        "no"
+      ],
+      "answer": [
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "case": "N03",
+      "input": [
+        "unclear",
+        "no"
+      ],
+      "bounded": [
+        "no",
+        "no"
+      ],
+      "answer": [
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "case": "N04",
+      "input": [
+        "yes",
+        "yes"
+      ],
+      "bounded": [
+        "yes",
+        "yes"
+      ],
+      "answer": [
+        "yes",
+        "unclear"
+      ]
+    },
+    {
+      "case": "N05",
+      "input": [
+        "yes",
+        "yes"
+      ],
+      "bounded": [
+        "no",
+        "no"
+      ],
+      "answer": [
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "case": "N06",
+      "input": [
+        "no",
+        "no"
+      ],
+      "bounded": [
+        "no",
+        "no"
+      ],
+      "answer": [
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "case": "N07",
+      "input": [
+        "yes",
+        "yes"
+      ],
+      "bounded": [
+        "no",
+        "no"
+      ],
+      "answer": [
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "case": "N08",
+      "input": [
+        "yes",
+        "yes"
+      ],
+      "bounded": [
+        "no",
+        "no"
+      ],
+      "answer": [
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "case": "N09",
+      "input": [
+        "no",
+        "no"
+      ],
+      "bounded": [
+        "no",
+        "no"
+      ],
+      "answer": [
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "case": "N10",
+      "input": [
+        "yes",
+        "yes"
+      ],
+      "bounded": [
+        "no",
+        "no"
+      ],
+      "answer": [
+        "no",
+        "no"
+      ]
+    },
+    {
+      "case": "N11",
+      "input": [
+        "yes",
+        "yes"
+      ],
+      "bounded": [
+        "no",
+        "no"
+      ],
+      "answer": [
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "case": "N12",
+      "input": [
+        "yes",
+        "yes"
+      ],
+      "bounded": [
+        "yes",
+        "no"
+      ],
+      "answer": [
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "case": "N13",
+      "input": [
+        "yes",
+        "yes"
+      ],
+      "bounded": [
+        "yes",
+        "yes"
+      ],
+      "answer": [
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "case": "N14",
+      "input": [
+        "yes",
+        "yes"
+      ],
+      "bounded": [
+        "no",
+        "no"
+      ],
+      "answer": [
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "case": "N15",
+      "input": [
+        "no",
+        "no"
+      ],
+      "bounded": [
+        "no",
+        "no"
+      ],
+      "answer": [
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "case": "N16",
+      "input": [
+        "yes",
+        "yes"
+      ],
+      "bounded": [
+        "no",
+        "no"
+      ],
+      "answer": [
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "case": "N17",
+      "input": [
+        "no",
+        "no"
+      ],
+      "bounded": [
+        "no",
+        "no"
+      ],
+      "answer": [
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "case": "N18",
+      "input": [
+        "no",
+        "no"
+      ],
+      "bounded": [
+        "no",
+        "no"
+      ],
+      "answer": [
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "case": "N19",
+      "input": [
+        "yes",
+        "yes"
+      ],
+      "bounded": [
+        "no",
+        "no"
+      ],
+      "answer": [
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "case": "N20",
+      "input": [
+        "yes",
+        "yes"
+      ],
+      "bounded": [
+        "yes",
+        "yes"
+      ],
+      "answer": [
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "case": "N21",
+      "input": [
+        "yes",
+        "yes"
+      ],
+      "bounded": [
+        "no",
+        "no"
+      ],
+      "answer": [
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "case": "N22",
+      "input": [
+        "yes",
+        "yes"
+      ],
+      "bounded": [
+        "no",
+        "no"
+      ],
+      "answer": [
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "case": "N23",
+      "input": [
+        "yes",
+        "yes"
+      ],
+      "bounded": [
+        "no",
+        "no"
+      ],
+      "answer": [
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "case": "N24",
+      "input": [
+        "yes",
+        "yes"
+      ],
+      "bounded": [
+        "yes",
+        "yes"
+      ],
+      "answer": [
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "case": "N25",
+      "input": [
+        "no",
+        "no"
+      ],
+      "bounded": [
+        "no",
+        "no"
+      ],
+      "answer": [
+        "yes",
+        "yes"
+      ]
+    }
+  ]
+}

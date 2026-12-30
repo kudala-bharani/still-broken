@@ -1,0 +1,1282 @@
+[
+  {
+    "id": "hc-001",
+    "version": "repo-v8",
+    "call": null,
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-001",
+    "version": "repo-v9",
+    "call": null,
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-002",
+    "version": "repo-v8",
+    "call": null,
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-002",
+    "version": "repo-v9",
+    "call": null,
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-003",
+    "version": "repo-v8",
+    "call": "loom.convert('2,75', mode='decimal')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-003",
+    "version": "repo-v9",
+    "call": "loom.convert('2,75', mode='decimal')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-004",
+    "version": "repo-v8",
+    "call": null,
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-004",
+    "version": "repo-v9",
+    "call": null,
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-005",
+    "version": "repo-v8",
+    "call": "loom.render('done\\n')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-005",
+    "version": "repo-v9",
+    "call": "loom.render('done\\n')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-006",
+    "version": "repo-v8",
+    "call": "loom.items([4, 2], 0.5)",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-006",
+    "version": "repo-v9",
+    "call": "loom.items([4, 2], 0.5)",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-007",
+    "version": "repo-v8",
+    "call": "loom.Box('n° 4').read()",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-007",
+    "version": "repo-v9",
+    "call": "loom.Box('n° 4').read()",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-008",
+    "version": "repo-v8",
+    "call": "loom.render('pin ')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-008",
+    "version": "repo-v9",
+    "call": "loom.render('pin ')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-009",
+    "version": "repo-v8",
+    "call": null,
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-009",
+    "version": "repo-v9",
+    "call": null,
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-010",
+    "version": "repo-v8",
+    "call": "loom.convert('1,5%', 'rate')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-010",
+    "version": "repo-v9",
+    "call": "loom.convert('1,5%', 'rate')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-011",
+    "version": "repo-v8",
+    "call": "loom.convert(':end', mode='parts')",
+    "expected": "('', 'end')",
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-011",
+    "version": "repo-v9",
+    "call": "loom.convert(':end', mode='parts')",
+    "expected": "('', 'end')",
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-012",
+    "version": "repo-v8",
+    "call": "loom.encode('ü')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-012",
+    "version": "repo-v9",
+    "call": "loom.encode('ü')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-013",
+    "version": "repo-v8",
+    "call": "loom.render(['Crew', 'Jo'])",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-013",
+    "version": "repo-v9",
+    "call": "loom.render(['Crew', 'Jo'])",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-014",
+    "version": "repo-v8",
+    "call": "loom.convert('?', 'key') is not False",
+    "expected": "True",
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-014",
+    "version": "repo-v9",
+    "call": "loom.convert('?', 'key') is not False",
+    "expected": "True",
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-015",
+    "version": "repo-v8",
+    "call": "loom.convert('1:05', 'minutes')",
+    "expected": "65",
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-015",
+    "version": "repo-v9",
+    "call": "loom.convert('1:05', 'minutes')",
+    "expected": "65",
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-016",
+    "version": "repo-v8",
+    "call": null,
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-016",
+    "version": "repo-v9",
+    "call": null,
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-017",
+    "version": "repo-v8",
+    "call": "loom.convert(61, mode='seconds')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-017",
+    "version": "repo-v9",
+    "call": "loom.convert(61, mode='seconds')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-018",
+    "version": "repo-v8",
+    "call": "loom.render('0.40')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-018",
+    "version": "repo-v9",
+    "call": "loom.render('0.40')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-019",
+    "version": "repo-v8",
+    "call": "loom.Box(':void:')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-019",
+    "version": "repo-v9",
+    "call": "loom.Box(':void:')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-020",
+    "version": "repo-v8",
+    "call": "loom.render(None)",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-020",
+    "version": "repo-v9",
+    "call": "loom.render(None)",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-021",
+    "version": "repo-v8",
+    "call": "loom.Box('\\n').read()",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-021",
+    "version": "repo-v9",
+    "call": "loom.Box('\\n').read()",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-022",
+    "version": "repo-v8",
+    "call": "loom.encode('!')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-022",
+    "version": "repo-v9",
+    "call": "loom.encode('!')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-023",
+    "version": "repo-v8",
+    "call": "loom.items([7, 8], limit='all')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-023",
+    "version": "repo-v9",
+    "call": "loom.items([7, 8], limit='all')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-024",
+    "version": "repo-v8",
+    "call": "loom.Box({'sync': False}).read()",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-024",
+    "version": "repo-v9",
+    "call": "loom.Box({'sync': False}).read()",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-025",
+    "version": "repo-v8",
+    "call": null,
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-025",
+    "version": "repo-v9",
+    "call": null,
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-026",
+    "version": "repo-v8",
+    "call": "loom.render(b'blue')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-026",
+    "version": "repo-v9",
+    "call": "loom.render(b'blue')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-027",
+    "version": "repo-v8",
+    "call": "loom.render('  次へ')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-027",
+    "version": "repo-v9",
+    "call": "loom.render('  次へ')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-028",
+    "version": "repo-v8",
+    "call": "loom.encode('12')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-028",
+    "version": "repo-v9",
+    "call": "loom.encode('12')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-029",
+    "version": "repo-v8",
+    "call": "loom.convert(value='enabled', mode='switch')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-029",
+    "version": "repo-v9",
+    "call": "loom.convert(value='enabled', mode='switch')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-030",
+    "version": "repo-v8",
+    "call": null,
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-030",
+    "version": "repo-v9",
+    "call": null,
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-031",
+    "version": "repo-v8",
+    "call": "loom.Box('sans objet').read()",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-031",
+    "version": "repo-v9",
+    "call": "loom.Box('sans objet').read()",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-032",
+    "version": "repo-v8",
+    "call": "loom.convert('7/8', 'quantity')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-032",
+    "version": "repo-v9",
+    "call": "loom.convert('7/8', 'quantity')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-033",
+    "version": "repo-v8",
+    "call": "loom.encode(b'M\\x80M')",
+    "expected": "b'M\\x80M'",
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-033",
+    "version": "repo-v9",
+    "call": "loom.encode(b'M\\x80M')",
+    "expected": "b'M\\x80M'",
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-034",
+    "version": "repo-v8",
+    "call": "loom.Box(value={'unit': 'V', 'reading': '0.90'}).read()",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-034",
+    "version": "repo-v9",
+    "call": "loom.Box(value={'unit': 'V', 'reading': '0.90'}).read()",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-035",
+    "version": "repo-v8",
+    "call": null,
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-035",
+    "version": "repo-v9",
+    "call": null,
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-036",
+    "version": "repo-v8",
+    "call": "loom.render('v3')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-036",
+    "version": "repo-v9",
+    "call": "loom.render('v3')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-037",
+    "version": "repo-v8",
+    "call": "loom.items(['matte', 'small'], limit=2)",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-037",
+    "version": "repo-v9",
+    "call": "loom.items(['matte', 'small'], limit=2)",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-038",
+    "version": "repo-v8",
+    "call": "loom.encode('note')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-038",
+    "version": "repo-v9",
+    "call": "loom.encode('note')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-039",
+    "version": "repo-v8",
+    "call": null,
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-039",
+    "version": "repo-v9",
+    "call": null,
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-040",
+    "version": "repo-v8",
+    "call": "loom.encode('%')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-040",
+    "version": "repo-v9",
+    "call": "loom.encode('%')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-041",
+    "version": "repo-v8",
+    "call": "loom.encode([None, 5])",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-041",
+    "version": "repo-v9",
+    "call": "loom.encode([None, 5])",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-042",
+    "version": "repo-v8",
+    "call": "loom.convert('3/4', 'whole')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-042",
+    "version": "repo-v9",
+    "call": "loom.convert('3/4', 'whole')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-043",
+    "version": "repo-v8",
+    "call": "loom.Box([]).read()",
+    "expected": "None",
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-043",
+    "version": "repo-v9",
+    "call": "loom.Box([]).read()",
+    "expected": "None",
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-044",
+    "version": "repo-v8",
+    "call": null,
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-044",
+    "version": "repo-v9",
+    "call": null,
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-045",
+    "version": "repo-v8",
+    "call": "loom.Box(['red']).read()",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-045",
+    "version": "repo-v9",
+    "call": null,
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-046",
+    "version": "repo-v8",
+    "call": "loom.convert('auto', 'switch')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-046",
+    "version": "repo-v9",
+    "call": "loom.convert('auto', 'switch')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-047",
+    "version": "repo-v8",
+    "call": "loom.Box({'tier': 2}).read()",
+    "expected": "{'tier': 2}",
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-047",
+    "version": "repo-v9",
+    "call": "loom.Box({'tier': 2}).read()",
+    "expected": "{'tier': 2}",
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-048",
+    "version": "repo-v8",
+    "call": null,
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-048",
+    "version": "repo-v9",
+    "call": null,
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-049",
+    "version": "repo-v8",
+    "call": null,
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-049",
+    "version": "repo-v9",
+    "call": null,
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-050",
+    "version": "repo-v8",
+    "call": "loom.Box({'schema': 47}).read()",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-050",
+    "version": "repo-v9",
+    "call": "loom.Box({'schema': 47}).read()",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-051",
+    "version": "repo-v8",
+    "call": "loom.convert('23', mode='integer')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-051",
+    "version": "repo-v9",
+    "call": "loom.convert('23', mode='integer')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-052",
+    "version": "repo-v8",
+    "call": null,
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-052",
+    "version": "repo-v9",
+    "call": null,
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-053",
+    "version": "repo-v8",
+    "call": "loom.Box('archive').read()",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-053",
+    "version": "repo-v9",
+    "call": "loom.Box('archive').read()",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-054",
+    "version": "repo-v8",
+    "call": "loom.Box(False).read()",
+    "expected": "False",
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-054",
+    "version": "repo-v9",
+    "call": "loom.Box(False).read()",
+    "expected": "False",
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-055",
+    "version": "repo-v8",
+    "call": "loom.convert('04/06', 'date')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-055",
+    "version": "repo-v9",
+    "call": "loom.convert('04/06', 'date')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-056",
+    "version": "repo-v8",
+    "call": "loom.convert('99999', 'days')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-056",
+    "version": "repo-v9",
+    "call": "loom.convert('99999', 'days')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-057",
+    "version": "repo-v8",
+    "call": "loom.items(['cat', 'dog'], limit=True)",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-057",
+    "version": "repo-v9",
+    "call": "loom.items(['cat', 'dog'], limit=True)",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-058",
+    "version": "repo-v8",
+    "call": "loom.render(['Calls', 'Missed', 'Today'])",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-058",
+    "version": "repo-v9",
+    "call": "loom.render(['Calls', 'Missed', 'Today'])",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-059",
+    "version": "repo-v8",
+    "call": "loom.render('More')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-059",
+    "version": "repo-v9",
+    "call": "loom.render('More')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-060",
+    "version": "repo-v8",
+    "call": "loom.render('R--2')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-060",
+    "version": "repo-v9",
+    "call": "loom.render('R--2')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-061",
+    "version": "repo-v8",
+    "call": "loom.render('flow (mL/s)')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-061",
+    "version": "repo-v9",
+    "call": "loom.render('flow (mL/s)')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-062",
+    "version": "repo-v8",
+    "call": null,
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-062",
+    "version": "repo-v9",
+    "call": null,
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-063",
+    "version": "repo-v8",
+    "call": "loom.convert('—', mode='key')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-063",
+    "version": "repo-v9",
+    "call": "loom.convert('—', mode='key')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-064",
+    "version": "repo-v8",
+    "call": null,
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-064",
+    "version": "repo-v9",
+    "call": null,
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-065",
+    "version": "repo-v8",
+    "call": "loom.items(['lime', 'pear'], 1)",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-065",
+    "version": "repo-v9",
+    "call": "loom.items(['lime', 'pear'], 1)",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-066",
+    "version": "repo-v8",
+    "call": "loom.encode('ok\\r\\n')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-066",
+    "version": "repo-v9",
+    "call": "loom.encode('ok\\r\\n')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-067",
+    "version": "repo-v8",
+    "call": "loom.render(['up', 'down'])",
+    "expected": "'up/down'",
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-067",
+    "version": "repo-v9",
+    "call": "loom.render(['up', 'down'])",
+    "expected": "'up/down'",
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-068",
+    "version": "repo-v8",
+    "call": null,
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-068",
+    "version": "repo-v9",
+    "call": null,
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-069",
+    "version": "repo-v8",
+    "call": "loom.render(8)",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-069",
+    "version": "repo-v9",
+    "call": "loom.render(8)",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-070",
+    "version": "repo-v8",
+    "call": "loom.render(False)",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-070",
+    "version": "repo-v9",
+    "call": "loom.render(False)",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-071",
+    "version": "repo-v8",
+    "call": "bool(loom.items([0, False], limit=1))",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-071",
+    "version": "repo-v9",
+    "call": "bool(loom.items([0, False], limit=1))",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-072",
+    "version": "repo-v8",
+    "call": "loom.items(('a', 'b'), limit=1)",
+    "expected": "('a',)",
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-072",
+    "version": "repo-v9",
+    "call": "loom.items(('a', 'b'), limit=1)",
+    "expected": "('a',)",
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-073",
+    "version": "repo-v8",
+    "call": "loom.items([8, 9, 10], limit=1.5)",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-073",
+    "version": "repo-v9",
+    "call": "loom.items([8, 9, 10], limit=1.5)",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-074",
+    "version": "repo-v8",
+    "call": "loom.items([(2, 5), (8, 1)], limit=1)",
+    "expected": "[(2, 5)]",
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-074",
+    "version": "repo-v9",
+    "call": "loom.items([(2, 5), (8, 1)], limit=1)",
+    "expected": "[(2, 5)]",
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-075",
+    "version": "repo-v8",
+    "call": "loom.items([17, 6, 9], limit=2)",
+    "expected": "[17, 6]",
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-075",
+    "version": "repo-v9",
+    "call": "loom.items([17, 6, 9], limit=2)",
+    "expected": "[17, 6]",
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-076",
+    "version": "repo-v8",
+    "call": null,
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-076",
+    "version": "repo-v9",
+    "call": null,
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-077",
+    "version": "repo-v8",
+    "call": "loom.render('→ 続く')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-077",
+    "version": "repo-v9",
+    "call": "loom.render('→ 続く')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-078",
+    "version": "repo-v8",
+    "call": "loom.convert('none', mode='count')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-078",
+    "version": "repo-v9",
+    "call": "loom.convert('none', mode='count')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-079",
+    "version": "repo-v8",
+    "call": "loom.encode('31')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-079",
+    "version": "repo-v9",
+    "call": "loom.encode('31')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-080",
+    "version": "repo-v8",
+    "call": "loom.render(b'new')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "hc-080",
+    "version": "repo-v9",
+    "call": "loom.render(b'new')",
+    "expected": null,
+    "calls": 0,
+    "errors": 0
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "sealed_at": "2026-12-29T19:14:43Z",
+  "plan": {
+    "protocol.md": "2b0db7f1492d80f6e3d7e2ccceb5d67f9a22381bff5db972afac7310ff32d23f",
+    "repositories.json": "ae29a5848311c9500de5aa4287e77a4926f54b1f89a2743406533febb1b91d57",
+    "preregister.py": "657fa5edcee554cb1f77167fb3e536535f1752a65f92906e3e08dfb806392ba7",
+    "api.py": "950be71642f04eb2d766374a02f041504f54d8f454f1ad89677a2fd94d9c3f91",
+    "prior_windows.py": "44784b0a631afce712d4f741fe13fb7e2c821e5eb4820753eb1aacff14c24143",
+    "order.py": "ff5a2e4b7a66c9a1bae00ddf9fc5c3d56dcfdac3788af1a01bd3e00183445b8a",
+    "private/prior_windows.json": "c6d15400d0fc90d8be652871061518f3b9e26f2e31a7dc3264b7aa4eb1cc8f38"
+  },
+  "prior": {
+    "prior.json": "aff985f689466af67f054a43ceb3f582107d70e69c886f19fbf5b0040250955f",
+    "manifest.json": "bbb31c24324349ee632e63dee83434f7aa78189d314c169ab9c61a3647ffd9b0",
+    "verify.py": "08ed6beef6795347f15c4683cd8dd3057514d0e917fe3a42c50c38dde0010eae",
+    "screen.py": "71e98f1471c1c77a3a4b1c3052b93146507454c564a634fefbe6497665b8b49a",
+    "freeze.json": "6813f245791943ee9dd0f4cb17be75a097e43b94f251aa91b78d7c134b4703c3"
+  },
+  "sampling": {
+    "manifest.json": "ce8715272f72219cf9bba150e0230887d92ebecf842eecadf4159023f7d9910c",
+    "precommit.json": "267d294203478c8b97fa7c4ac4605f9cafa6268d1e848f3b6219744c2e2f57f7",
+    "freeze.json": "865fc576ab6b73888dfe606ba0d0ec460bc2f1ded5d006247e1db3099c25d2eb"
+  },
+  "oracle": {
+    "manifest.json": "6156d90834a7415d445d60a216b6f7fd89e5d7ec34508684377bb060d9428c34",
+    "precommit.json": "100f3c8b0dc6d17f79a99d78bd536d653ea8fb9c63823a2be07d50e42bc9f847",
+    "freeze.json": "65414a0da1b58cb4638e0d57bda04551a89e952e0761b485e5e9c066fc770cfb"
+  },
+  "precise": {
+    "manifest.json": "4277df1ed2318dcc6ccb4468c62175a04c8b316199a6a485b92e24aed2827800",
+    "precommit.json": "923918fc44db077a2b87402cc6ec3e8ea81aa4e97478d28ed23a12b71c9b456b",
+    "freeze.json": "2aef70ae3164d66bc4c13211b1793222858061237565fb012d456963bacb2b54"
+  },
+  "structured": {
+    "manifest.json": "1ac4918f911bed6666d3a1193f78571f730a91ab08c35a1f3e034070cca8705b",
+    "precommit.json": "c5303851e35992d081d31a5aeb8becbda1dd170279f81697262c7b2d054a84c4",
+    "freeze.json": "aa6a4957fa2a0439412a71c7162696e3829d0022ebbe673fb57a5eea1c5011b0"
+  },
+  "sampling-H": {
+    "manifest.json": "feb38687ef2ff71c61fffde92bfa82b3e77fe3d5d960bfe53b157ee777ce9e5f",
+    "precommit.json": "2af408b205b897fce9ae831772ac6872af88ecc6a56b4f717445a479239070b5",
+    "freeze.json": "f3ccd860ec41aa0eba8a4fbf2af7abe91114a5c50a24754a7727c5c5ea476760",
+    "repositories.json": "ad853fe5b332400413eab54bfd3cfe7a3abb344b2afd843c415a3d27e34b86b3"
+  },
+  "assistance/issues.json": "8496058e7e317049c4ab95ca07b61f15cf6743ebb4749e35ac11b6d1e9fe083a",
+  "assistance/field/manifest.json": "4d032c5d4dc2c6e702dcc819fec4faa8b9ff930643ed2942c158afbfad597cf9",
+  "prior_body_hashes": 223,
+  "ranked_prs": 14476,
+  "prior_references": 2823,
+  "prior_exclusions": {
+    "identities": 6165,
+    "fingerprints": 6338,
+    "previous_repository_ids": 98,
+    "sha256": "a49a5363b1e7471a00a6fb80334b107b5c5cb8387ac828d40eced5bf22774837"
+  }
+}

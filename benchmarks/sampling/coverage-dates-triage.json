@@ -1,0 +1,602 @@
+[
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1731,
+    "category": "integration"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1729,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1716,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1714,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1710,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1684,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1683,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1677,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1675,
+    "category": "integration"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1668,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1653,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1629,
+    "category": "other"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1628,
+    "category": "other"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1611,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1591,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1588,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1548,
+    "category": "other"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1547,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1546,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1545,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1525,
+    "category": "withheld"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1519,
+    "category": "other"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1508,
+    "category": "withheld"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1505,
+    "category": "other"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1478,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1472,
+    "category": "integration"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1452,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1450,
+    "category": "withheld"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1448,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1447,
+    "category": "missing"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1446,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1442,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1441,
+    "category": "withheld"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1440,
+    "category": "integration"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1438,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1437,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1436,
+    "category": "integration"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1433,
+    "category": "integration"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1432,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1430,
+    "category": "integration"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1428,
+    "category": "withheld"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1425,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1421,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1419,
+    "category": "integration"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1415,
+    "category": "integration"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1414,
+    "category": "other"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1413,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1411,
+    "category": "other"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1410,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1409,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1405,
+    "category": "other"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1404,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1402,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1401,
+    "category": "integration"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1400,
+    "category": "other"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1399,
+    "category": "other"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1398,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1397,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1395,
+    "category": "other"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1394,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1393,
+    "category": "withheld"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1391,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1390,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1387,
+    "category": "integration"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1385,
+    "category": "other"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1383,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1382,
+    "category": "other"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1379,
+    "category": "integration"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1372,
+    "category": "integration"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1371,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1370,
+    "category": "other"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1369,
+    "category": "other"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1368,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1367,
+    "category": "other"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1366,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1365,
+    "category": "other"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1364,
+    "category": "other"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1362,
+    "category": "other"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1361,
+    "category": "other"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1360,
+    "category": "withheld"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1359,
+    "category": "withheld"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1358,
+    "category": "withheld"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1357,
+    "category": "integration"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1356,
+    "category": "integration"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1355,
+    "category": "integration"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1354,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1353,
+    "category": "integration"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1352,
+    "category": "other"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1351,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1348,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1347,
+    "category": "other"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1344,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1341,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1340,
+    "category": "missing"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1339,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1338,
+    "category": "other"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1334,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1333,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1328,
+    "category": "withheld"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1327,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1325,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1323,
+    "category": "missing"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1321,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1320,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1318,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1316,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1314,
+    "category": "other"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1313,
+    "category": "withheld"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1312,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1311,
+    "category": "other"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1307,
+    "category": "other"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1306,
+    "category": "other"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1305,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1301,
+    "category": "other"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1299,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1298,
+    "category": "other"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1297,
+    "category": "other"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1291,
+    "category": "other"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1289,
+    "category": "testable"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1288,
+    "category": "testable"
+  }
+]

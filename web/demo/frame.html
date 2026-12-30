@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Still Broken? · Walkthrough</title>
+    <style>
+      @font-face {
+        font-family: Geist;
+        font-weight: 100 900;
+        src: url('FONT_DATA') format('woff2');
+      }
+      @font-face {
+        font-family: Mono;
+        font-weight: 100 900;
+        src: url('MONO_DATA') format('woff2');
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font:
+          16px/1.4 Geist,
+          sans-serif;
+        background: #141421;
+        color: #fff;
+        overflow: hidden;
+      }
+      main {
+        position: relative;
+        width: 1536px;
+        height: 864px;
+        overflow: hidden;
+        background:
+          radial-gradient(ellipse at 60% 118%, #49409b55, transparent 72%),
+          radial-gradient(ellipse at 12% -15%, #3b34725e, transparent 62%), #141421;
+      }
+      main:after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background-image: radial-gradient(#b5acff 0.75px, transparent 0.9px);
+        background-size: 18px 18px;
+        opacity: 0.15;
+        mask-image: linear-gradient(105deg, transparent 5%, #fff 50%);
+      }
+      aside {
+        position: absolute;
+        inset: 55px auto 51px 46px;
+        width: 308px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        z-index: 1;
+      }
+      header {
+        font-size: 28px;
+        font-weight: 630;
+        letter-spacing: -0.045em;
+        display: flex;
+        align-items: center;
+      }
+      header img {
+        width: 42px;
+        height: 42px;
+        margin-right: 12px;
+      }
+      header span {
+        color: #b6acff;
+      }
+      article {
+        transform-origin: left center;
+        width: 100%;
+        padding: 12px 3px 28px 0;
+      }
+      .category {
+        font: 550 13px/1.5 Mono;
+        color: #b9aefe;
+        text-transform: uppercase;
+        letter-spacing: 0.105em;
+        display: flex;
+        gap: 13px;
+        align-items: center;
+      }
+      .category::before {
+        content: '';
+        display: block;
+        width: 27px;
+        height: 2px;
+        background: #a090fc;
+      }
+      h1 {
+        font-weight: 595;
+        letter-spacing: -0.043em;
+        font-size: 40px;
+        line-height: 1.12;
+        margin: 22px 0 20px;
+        text-wrap: balance;
+        overflow-wrap: break-word;
+      }
+      p {
+        font-weight: 395;
+        font-size: 20px;
+        color: #dbd9ed;
+        line-height: 1.49;
+        margin: 0;
+        max-width: 294px;
+        text-wrap: pretty;
+      }
+      section {
+        position: absolute;
+        top: 37px;
+        right: 36px;
+        z-index: 2;
+        width: 1110px;
+        height: 790px;
+        border-radius: 17px;
+        box-shadow:
+          0 0 0 1px #ffffff36,
+          0 26px 65px #08071766;
+        overflow: hidden;
+        background: #fff;
+      }
+      section img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+      }
+      .steps {
+        display: flex;
+        gap: 5px;
+        margin-top: 24px;
+        max-width: 280px;
+      }
+      .steps span {
+        flex: 1;
+        background: #ffffff2b;
+        height: 4px;
+        border-radius: 3px;
+      }
+      .steps span.past {
+        background: #a598fd;
+      }
+      .steps span.now {
+        background: white;
+      }
+      footer {
+        color: #eeedff;
+        letter-spacing: -0.01em;
+        font-weight: 560;
+        font-size: 16px;
+      }
+      footer small {
+        color: #b7b5d5;
+        display: block;
+        font-size: 14px;
+        font-weight: 420;
+        margin-top: 4px;
+      }
+      .cursor {
+        position: absolute;
+        z-index: 5;
+        left: 0;
+        top: 0;
+        filter: drop-shadow(1px 2px 2px #0006);
+      }
+      .pulse {
+        position: absolute;
+        z-index: 4;
+        width: 50px;
+        height: 50px;
+        opacity: 0;
+        border: 2px solid #725fec;
+        border-radius: 100%;
+        background: #846ff82e;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <aside>
+        <header><img src="MARK_DATA" alt="" />Still Broken<span>?</span></header>
+        <article>
+          <div class="category"></div>
+          <h1></h1>
+          <p></p>
+        </article>
+        <footer>
+          Bharani Kudala<small>AI Product Engineer</small>
+          <div class="steps"></div>
+        </footer>
+      </aside>
+      <section><img id="screen" alt="Live product capture" /></section>
+      <svg
+        class="cursor"
+        width="28"
+        height="33"
+        viewBox="0 0 28 33"
+        fill="#171822"
+        stroke="#fff"
+        stroke-width="1.8"
+        stroke-linejoin="round"
+      >
+        <path d="m2 2 2 24 6.4-6.1 5.1 10.3 4.9-2.5-5-10.1 9.4-.7z" />
+      </svg>
+      <div class="pulse"></div>
+    </main>
+  </body>
+</html>

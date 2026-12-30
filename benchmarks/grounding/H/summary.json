@@ -1,0 +1,132 @@
+{
+  "reports": 28,
+  "projects": 19,
+  "unique_proposals": 20,
+  "arms": {
+    "repo-v4": {
+      "proposed": 18,
+      "with_expectation": 2,
+      "both_accept_operation": 17,
+      "both_accept_test": 2,
+      "rejected_or_unclear": 0,
+      "stable": 6,
+      "measured_changes_to_expected": 2,
+      "success": 2,
+      "direct_or_exception": 2,
+      "success_by_scope": {
+        "value": 2
+      },
+      "success_ids": [
+        "H25",
+        "H28"
+      ],
+      "successful_projects": 2,
+      "verdicts": {
+        "different": 4,
+        "inconclusive": 12,
+        "abstain": 10,
+        "changed_to_expected": 2
+      },
+      "status": {
+        "ok": 28
+      },
+      "median_ms": 1893.5,
+      "total_ms": 77419,
+      "turns": 38,
+      "input_tokens": 72815,
+      "output_tokens": 1626
+    },
+    "repo-v5": {
+      "proposed": 18,
+      "with_expectation": 4,
+      "both_accept_operation": 17,
+      "both_accept_test": 3,
+      "rejected_or_unclear": 1,
+      "stable": 7,
+      "measured_changes_to_expected": 3,
+      "success": 3,
+      "direct_or_exception": 2,
+      "success_by_scope": {
+        "display": 1,
+        "value": 2
+      },
+      "success_ids": [
+        "H06",
+        "H25",
+        "H28"
+      ],
+      "successful_projects": 3,
+      "verdicts": {
+        "different": 4,
+        "inconclusive": 11,
+        "abstain": 10,
+        "changed_to_expected": 3
+      },
+      "status": {
+        "ok": 28
+      },
+      "median_ms": 1848.0,
+      "total_ms": 77887,
+      "turns": 38,
+      "input_tokens": 72815,
+      "output_tokens": 1626
+    },
+    "without-model": {
+      "proposed": 11,
+      "with_expectation": 4,
+      "both_accept_operation": 10,
+      "both_accept_test": 3,
+      "rejected_or_unclear": 1,
+      "stable": 5,
+      "measured_changes_to_expected": 3,
+      "success": 3,
+      "direct_or_exception": 2,
+      "success_by_scope": {
+        "display": 1,
+        "value": 2
+      },
+      "success_ids": [
+        "H06",
+        "H25",
+        "H28"
+      ],
+      "successful_projects": 3,
+      "verdicts": {
+        "different": 2,
+        "abstain": 17,
+        "inconclusive": 6,
+        "changed_to_expected": 3
+      },
+      "status": {
+        "ok": 28
+      },
+      "median_ms": 233.5,
+      "total_ms": 6860,
+      "turns": 0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "paired": {
+    "repo-v4": {
+      "wins": 1,
+      "losses": 0,
+      "ties": 27,
+      "gained": [
+        "H06"
+      ],
+      "lost": [],
+      "sign_p": 1.0,
+      "delta_points": 3.57
+    },
+    "without-model": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 28,
+      "gained": [],
+      "lost": [],
+      "sign_p": 1.0,
+      "delta_points": 0.0
+    }
+  }
+}

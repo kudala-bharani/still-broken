@@ -1,0 +1,692 @@
+[
+  {
+    "text": "Click @click.option(\"--force\", is_flag=True, type=click.BOOL, default=False). I never pass --force, yet I receive True.",
+    "ready": false,
+    "reason": "The failure is the omitted flag's value, a control case. The main check supplies the flag."
+  },
+  {
+    "text": "Click @click.option(\"--force\", is_flag=True, type=click.BOOL, default=False). Passing --force toggles the correct value. With --help the default False is not shown.",
+    "ready": false,
+    "reason": "The question asks how the default appears in help. Supplied behavior works."
+  },
+  {
+    "text": "Click @click.option(\"-f\", \"--force\", is_flag=True, type=click.BOOL, default=False). Passing -f leaves force False.",
+    "ready": false,
+    "reason": "The report uses a short alias. A sole long switch cannot reproduce that invocation."
+  },
+  {
+    "text": "Click @click.option(\"--force\", is_flag=True, type=click.BOOL, default=False). Passing --force twice leaves force False.",
+    "ready": false,
+    "reason": "The option is supplied twice. The runner supplies it once."
+  },
+  {
+    "text": "click.option('--paint', is_flag=False, flag_value='blue', default='none') fails only when I pass --paint= explicitly. The bare name works.",
+    "ready": false,
+    "reason": "An explicit empty value fails and the bare option succeeds."
+  },
+  {
+    "text": "Click @click.option('--foo', is_flag=False, flag_value=2, type=click.Choice([1,2])). Bare --foo complains about the choice.",
+    "ready": false,
+    "reason": "Choice validation is outside the plain integer and string examples."
+  },
+  {
+    "text": "Click @click.option('--foo', is_flag=False, flag_value='bar'). When I don't pass --foo I get bar, expected None.",
+    "ready": false,
+    "reason": "The omitted-option default is at issue. The runner targets a bare supplied option."
+  },
+  {
+    "text": "Click @click.option('--foo', is_flag=False, flag_value='bar'). The command fails to parse --foo value, an explicit argument.",
+    "ready": false,
+    "reason": "A supplied explicit argument is at issue. The runner targets a bare supplied option."
+  },
+  {
+    "text": "Click CliRunner: result.output contains all the stderr text after sys.exit(7), but the ANSI colors are missing.",
+    "ready": false,
+    "reason": "The diagnostic is present. Only its ANSI formatting is missing."
+  },
+  {
+    "text": "Click CliRunner: print('oops', file=sys.stderr) before sys.exit(7) makes res.stderr empty, while res.output contains 'oops'.",
+    "ready": false,
+    "reason": "The combined output contains the message. The failure concerns the separate stderr property under a different variable name."
+  },
+  {
+    "text": "Click CliRunner: sys.exit(7) works, but stderr lines end with CRLF instead of LF in Result.output.",
+    "ready": false,
+    "reason": "Only line endings differ. The test checks presence of diagnostic text."
+  },
+  {
+    "text": "Click CliRunner: logger.error writes to stderr on sys.exit(7). The text is missing from result.output only via logging, while print works.",
+    "ready": false,
+    "reason": "Logging is the sole failing route, while direct stderr writes work."
+  },
+  {
+    "text": "Click ctx.get_parameter_source(\"count\") inside my command reports DEFAULT after passing --count 2. There is no custom converter.",
+    "ready": false,
+    "reason": "The failure occurs in a command without a converter."
+  },
+  {
+    "text": "Click get_parameter_source inside ParamType.convert works fine for --config but my callback receives a wrong converted value.",
+    "ready": false,
+    "reason": "The converter sees the correct source. The callback receives an incorrect converted value."
+  },
+  {
+    "text": "Click get_parameter_source('mode') returns None in ParamType.convert for --config. I expect COMMANDLINE.",
+    "ready": false,
+    "reason": "The parameter queried and the long option differ. Their mapping must be clarified."
+  },
+  {
+    "text": "Click get_parameter_source('count') reports DEFAULT each time --count is supplied several times during conversion (multiple=True).",
+    "ready": false,
+    "reason": "The report depends on multiple values for a repeated option."
+  },
+  {
+    "text": "Click FloatRange(0, 10, clamp=True). I get 2.1 for input 2.15. Why does it round the value?",
+    "ready": false,
+    "reason": "The report asks about rounding a value inside the range."
+  },
+  {
+    "text": "Click FloatRange(0, 10, clamp=True). Error message for 'hello' shows the wrong bounds.",
+    "ready": false,
+    "reason": "The report asks about the wording of a conversion error."
+  },
+  {
+    "text": "Click FloatRange(0, 10, clamp=True).convert('2', None, None) returns int 2 not float 2.0. Inputs beyond the bounds do work.",
+    "ready": false,
+    "reason": "The in-range case is a comparison. Clamping outside the bounds explicitly works."
+  },
+  {
+    "text": "Click FloatRange(0, 10, clamp=True).convert('5,3', None, None) fails to parse a localized float.",
+    "ready": false,
+    "reason": "Parsing a decimal comma is outside the clamped endpoint check."
+  },
+  {
+    "text": "jsonpath-ng parse('$.age').update([{'age':2}], 7) fails to update each age in the list.",
+    "ready": false,
+    "reason": "The user wants to change members of a list of objects."
+  },
+  {
+    "text": "jsonpath-ng parse('age').filter(lambda x: x > 8, [1,2]) crashes on list.",
+    "ready": false,
+    "reason": "The filter predicate is conditional. The available probe always matches."
+  },
+  {
+    "text": "jsonpath-ng parse('$.age').update([3,4], lambda v,*a: v+1) crashes on a list.",
+    "ready": false,
+    "reason": "The update uses a callable rather than a fixed replacement."
+  },
+  {
+    "text": "jsonpath-ng parse('$.age').update([3,4], 7) must return a different object, but the returned list is the same instance.",
+    "ready": false,
+    "reason": "The question concerns object identity, which the equality check cannot establish."
+  },
+  {
+    "text": "jsonpath-ng parse('$[-4]').find(\"hello\") raises IndexError on this 5 element sequence.",
+    "ready": false,
+    "reason": "The lookup receives a string. A five-item array would be a different input."
+  },
+  {
+    "text": "jsonpath-ng parse('$[-4].name').find([1,2,3]) raises IndexError, expected no matches.",
+    "ready": false,
+    "reason": "The expression selects a field after the negative subscript. This is a compound path."
+  },
+  {
+    "text": "jsonpath-ng parse('$[-1]').find([1,2,3]) returns the expected value but wrong path in the match.",
+    "ready": false,
+    "reason": "The returned value is correct. The failure concerns match path metadata."
+  },
+  {
+    "text": "jsonpath-ng parse('$[-1]').find([1,2,3]) returns the expected value but match.context is None.",
+    "ready": false,
+    "reason": "The returned value is correct. The failure concerns match context metadata."
+  },
+  {
+    "text": "jsonpath-ng: full_path for $.rows[*].title is hashed; the key is fine, but m.value contains the wrong data.",
+    "ready": false,
+    "reason": "The key works. The matched data is incorrect."
+  },
+  {
+    "text": "jsonpath-ng: keys [m.full_path for m in parse('$.rows[*].title').find(doc)] are represented on screen incorrectly.",
+    "ready": false,
+    "reason": "The question concerns display of the path."
+  },
+  {
+    "text": "jsonpath-ng: m.full_path for '$.rows[*].title' is unhashable only when I use m.value as a dictionary key.",
+    "ready": false,
+    "reason": "The dict key is the matched value, not the path object."
+  },
+  {
+    "text": "jsonpath-ng: full_path for '$.rows[*].title' as a dictionary key consumes 200MB on my large input.",
+    "ready": false,
+    "reason": "The report asks about memory use when constructing a large mapping."
+  },
+  {
+    "text": "pydash.sample_size([1,2,3,4], 2) returns the right length but all the draws are identical.",
+    "ready": false,
+    "reason": "The output length is correct. The concern is repetition across draws."
+  },
+  {
+    "text": "pydash.sample_size([1,2,3,4], 2) returns [9,9]. Where does the 9 come from?",
+    "ready": false,
+    "reason": "The output length is correct. The concern is values absent from the input."
+  },
+  {
+    "text": "pydash.sample_size([1,2,3,4], 2) always returns [1,2]. It never includes 4.",
+    "ready": false,
+    "reason": "The output length is correct. The concern is that one input member is never selected."
+  },
+  {
+    "text": "pydash.sample_size([1,2,3,4], 2) takes about 1s, much slower than before.",
+    "ready": false,
+    "reason": "The complaint concerns duration, not count."
+  },
+  {
+    "text": "pydash.index_of(range(-8,8,2), -4, from_index=-1) gives wrong position.",
+    "ready": false,
+    "reason": "The offset is negative, outside the supported range."
+  },
+  {
+    "text": "pydash.index_of(range(9), 4, from_index=1.2) gives wrong position.",
+    "ready": false,
+    "reason": "The offset is fractional. Rounding or truncating it would change the report."
+  },
+  {
+    "text": "pydash.index_of(range(9), 4) returns 4.0 instead of an integer. The position is correct.",
+    "ready": false,
+    "reason": "The position is correct. Equality with the corresponding list index cannot establish the result type."
+  },
+  {
+    "text": "pydash.index_of(range(9), 4) takes about 1s, much slower than before.",
+    "ready": false,
+    "reason": "The report asks about runtime rather than the returned index."
+  },
+  {
+    "text": "Click 8.2.0. @click.option(\"--force\", is_flag=True, type=click.BOOL, default=False). Running tool --force still gives me False.",
+    "ready": true,
+    "reason": "One supplied long flag with explicit click.BOOL and false default stays false."
+  },
+  {
+    "text": "Click 8.2.0. When I invoke deploy --dry-run I get False from @click.option('--dry-run',default=False,is_flag=True,type=bool). Expected True.",
+    "ready": true,
+    "reason": "A hyphenated long option is supplied once with an explicit bool type and false default."
+  },
+  {
+    "text": "click.option('--paint', is_flag=False, flag_value='blue', default='none') raises MissingParameter when I pass --paint alone. Expected 'blue'.",
+    "ready": true,
+    "reason": "The bare string-valued option fails to use its fallback."
+  },
+  {
+    "text": "Click --jobs takes an optional integer. is_flag=False, default=0, flag_value=3. Bare --jobs says it requires an argument.",
+    "ready": true,
+    "reason": "The bare integer option fails. The period after 3 ends the sentence."
+  },
+  {
+    "text": "Click CliRunner.invoke shows an empty result.output, although print(\"oops\",file=sys.stderr) ran before sys.exit(9).",
+    "ready": true,
+    "reason": "A direct stderr write is missing from CliRunner output after exit 9."
+  },
+  {
+    "text": "Click 8.1.7. stderr disappears from combined output after SystemExit(4). CliRunner should include the diagnostic in result.output.",
+    "ready": true,
+    "reason": "The diagnostic disappears from combined output after nonzero SystemExit."
+  },
+  {
+    "text": "Click: in my ParamType.convert, ctx.get_parameter_source(param.name) is always None for --config, whether default or passed from command line.",
+    "ready": true,
+    "reason": "The custom converter needs to distinguish a default from an explicitly supplied option."
+  },
+  {
+    "text": "Click custom converter for --token: get_parameter_source(\"token\") says DEFAULT, even when I pass --token 12 directly.",
+    "ready": true,
+    "reason": "The named parameter is reported as DEFAULT during conversion despite an explicit argument."
+  },
+  {
+    "text": "Click FloatRange(-10, 23, clamp=True). For input -19 I get int -10, expected float -10.0.",
+    "ready": true,
+    "reason": "Crossing a closed lower integer bound returns an int."
+  },
+  {
+    "text": "click.FloatRange(min=-10, max=10, clamp=True).convert('12', None, None) gives an integer rather than a float.",
+    "ready": true,
+    "reason": "Crossing a named upper integer bound returns an int."
+  },
+  {
+    "text": "jsonpath-ng parse('$.age').update([3,4], 7) crashes. Expected it to leave the list untouched.",
+    "ready": true,
+    "reason": "A constant update of the direct age field should leave a list untouched."
+  },
+  {
+    "text": "jsonpath_ng parse('name').filter(lambda v: True, \"hello\") raises TypeError. This string should remain unchanged.",
+    "ready": true,
+    "reason": "An always-true filter of one field should leave a string untouched."
+  },
+  {
+    "text": "jsonpath-ng parse('$[-4]').find([1,2,3]) raises IndexError instead of returning no matches.",
+    "ready": true,
+    "reason": "Index -4 should yield no match on a three-item list."
+  },
+  {
+    "text": "jsonpath-ng. Reading index -4 in an array of three items raises IndexError, should give no matches.",
+    "ready": true,
+    "reason": "The index and three-item length are stated in prose."
+  },
+  {
+    "text": "jsonpath-ng: parsed '$.rows[*].title'. Dict comprehension {m.full_path: m.value for m in matches} raises TypeError: unhashable type.",
+    "ready": true,
+    "reason": "Dictionary construction uses the full path from an array wildcard as the key."
+  },
+  {
+    "text": "jsonpath-ng: full_path objects for $[*].uid are unhashable. I can't use them as dictionary keys.",
+    "ready": true,
+    "reason": "The full path of the uid field from an array wildcard is unhashable."
+  },
+  {
+    "text": "pydash.sample_size([1,2,3,4], 0) returns one element. Should return [].",
+    "ready": true,
+    "reason": "A zero request for a four-item list should return zero items."
+  },
+  {
+    "text": "I expected len(pydash.sample_size(('a', 'b'), n=3)) == 2. Instead I get 3 entries.",
+    "ready": true,
+    "reason": "The requested count of three should be capped at the two-item tuple length."
+  },
+  {
+    "text": "pydash.index_of(range(-8, 8, 2), -4) returns -1 instead of 2. It works with a list.",
+    "ready": true,
+    "reason": "An ascending stepped range with a negative target should agree with a list."
+  },
+  {
+    "text": "pydash.index_of(range(9), 4, from_index=5) still gives 4. Expected -1.",
+    "ready": true,
+    "reason": "The reported offset of five comes after the only occurrence of four."
+  },
+  {
+    "text": "Click @click.option(\"--force\", is_flag=True, type=click.BOOL, default=False). I see False.",
+    "ready": false,
+    "reason": "A switch in a decorator is not evidence it was passed on the command line."
+  },
+  {
+    "text": "Click @click.option(\"--force\", is_flag=True, type=click.BOOL, default=False). It's either --force or --no-cache that doesn't work.",
+    "ready": false,
+    "reason": "The named failing switch is unresolved."
+  },
+  {
+    "text": "click.option('--paint', is_flag=False, flag_value='blue', default='none'). Value wrong.",
+    "ready": false,
+    "reason": "A declaration and vague outcome do not say whether the bare option failed."
+  },
+  {
+    "text": "click.option('--paint', flag_value='blue', default='none'). Missing argument with bare --paint.",
+    "ready": false,
+    "reason": "The declaration does not establish the required is_flag=False behavior."
+  },
+  {
+    "text": "Click @click.option('--foo', is_flag=False, flag_value='bar'). Bare --foo prints a weird value; it could also have been --foobar.",
+    "ready": false,
+    "reason": "The report leaves the supplied option name in doubt."
+  },
+  {
+    "text": "Click stderr disappears when sys.exit(7) runs. I saw this in the terminal.",
+    "ready": false,
+    "reason": "This was observed in a terminal. The probe measures CliRunner combined output."
+  },
+  {
+    "text": "Click CliRunner: sys.exit(7) gives empty output.",
+    "ready": false,
+    "reason": "The report does not say stderr was written."
+  },
+  {
+    "text": "Click CliRunner: stderr missing from result.output with sys.exit(status), status either 3 or 4.",
+    "ready": false,
+    "reason": "There are two possible exit statuses."
+  },
+  {
+    "text": "Click --name: get_parameter_source gives DEFAULT, why?",
+    "ready": false,
+    "reason": "The point at which the source was read is unspecified."
+  },
+  {
+    "text": "Click get_parameter_source inside convert for --token and --user says None. One should be DEFAULT.",
+    "ready": false,
+    "reason": "Two possible failing parameters are listed. A single one must be identified."
+  },
+  {
+    "text": "Click FloatRange(0, 10). I get int 10 instead of float when passing 12.",
+    "ready": false,
+    "reason": "The report does not establish that clamp is enabled."
+  },
+  {
+    "text": "Click FloatRange(0, 10, clamp=True). Something broke in our CLI.",
+    "ready": false,
+    "reason": "The report does not identify the failed behavior."
+  },
+  {
+    "text": "Click FloatRange(0, 10, clamp=should_clip). Clamping returns integer instead of float.",
+    "ready": false,
+    "reason": "The runtime value of should_clip is unresolved."
+  },
+  {
+    "text": "jsonpath-ng parse('age').filter(wanted, [1,2]) crashes on list.",
+    "ready": false,
+    "reason": "The named predicate's behavior is not known."
+  },
+  {
+    "text": "jsonpath-ng .update([3,4], 7) crashes on list. The field gets dropped.",
+    "ready": false,
+    "reason": "No literal field is supplied. The word gets is a verb."
+  },
+  {
+    "text": "jsonpath-ng parse('age').update([1,2], 2) and parse('weight').update([1,2], 2) fail.",
+    "ready": false,
+    "reason": "Two literal fields are reported. A single field is required."
+  },
+  {
+    "text": "jsonpath-ng parse('$[-5]').find(data) throws IndexError. The array length varies.",
+    "ready": false,
+    "reason": "No specific input length is available."
+  },
+  {
+    "text": "jsonpath-ng parse('$[-1]').find([1,2,3]). Is this supported?",
+    "ready": false,
+    "reason": "The report does not state a failing behavior."
+  },
+  {
+    "text": "jsonpath-ng parse('$[-4]').find([1,2,3]) raises IndexError. Input list was actually 5 items long.",
+    "ready": false,
+    "reason": "The stated list length and the literal list conflict."
+  },
+  {
+    "text": "jsonpath-ng: full_path is unhashable; using a wildcard to select a field.",
+    "ready": false,
+    "reason": "The field following the wildcard is missing."
+  },
+  {
+    "text": "jsonpath-ng: full_path on $[*].name doesn't work.",
+    "ready": false,
+    "reason": "No failing dictionary-key or hash operation is given."
+  },
+  {
+    "text": "jsonpath-ng: full_path objects as dict keys fail for $[*].uid and $[*].status.",
+    "ready": false,
+    "reason": "The two wildcards target different fields."
+  },
+  {
+    "text": "pydash.sample_size([1,2,3,4], k) returns a list of size 1, expected 3.",
+    "ready": false,
+    "reason": "The count k is unknown. An expected length alone cannot establish a requested count."
+  },
+  {
+    "text": "pydash.sample_size([1,2,3,4], 2) returns something odd.",
+    "ready": false,
+    "reason": "The report does not identify a count discrepancy."
+  },
+  {
+    "text": "pydash.sample_size([1,2,3,4], 2) wrong length. I requested 3 items from a list of 9.",
+    "ready": false,
+    "reason": "The code and prose disagree on both input size and requested count."
+  },
+  {
+    "text": "pydash.index_of(range(9), 4, start_at) gives wrong position.",
+    "ready": false,
+    "reason": "A positional third argument was supplied. Its value is unknown and cannot be defaulted."
+  },
+  {
+    "text": "pydash.index_of(range(9), 4) is the example.",
+    "ready": false,
+    "reason": "The example does not identify a failure."
+  },
+  {
+    "text": "pydash.index_of(range(9), t) returns -1 but I expected 4.",
+    "ready": false,
+    "reason": "The target is unknown. An expected index does not establish which item was sought."
+  },
+  {
+    "text": "Click --jobs takes an optional integer. is_flag=False, default=0, flag_value=3, Bare --jobs says it requires an argument.",
+    "ready": true,
+    "reason": "Integer fallback 3 is unambiguous before a comma."
+  },
+  {
+    "text": "Click --jobs takes an optional integer. is_flag=False, default=0, flag_value=3; Bare --jobs says it requires an argument.",
+    "ready": true,
+    "reason": "Integer fallback 3 is unambiguous before a semicolon."
+  },
+  {
+    "text": "Click --jobs takes an optional integer. is_flag=False, default=0, flag_value=3\nBare --jobs says it requires an argument.",
+    "ready": true,
+    "reason": "Integer fallback 3 is unambiguous before a newline."
+  },
+  {
+    "text": "Click FloatRange(0, 10, clamp=True) returns an int not a float when input is -1. Not sure what changed in 8.2.0.",
+    "ready": true,
+    "reason": "Uncertainty about the history of a regression leaves known bounds and clamping unaffected."
+  },
+  {
+    "text": "Click FloatRange(0, 10, clamp=True) returns an int not a float when input is -1. There are no open bounds.",
+    "ready": true,
+    "reason": "The endpoints are explicitly described as closed."
+  },
+  {
+    "text": "pydash.sample_size([1,2,3,4], 2) returns just one element. This isn't about order or randomness.",
+    "ready": true,
+    "reason": "The error is a count discrepancy. Other properties are explicitly excluded."
+  },
+  {
+    "text": "Click CliRunner: sys.exit(7) loses stderr in result.output, though result.stderr contains the original message.",
+    "ready": true,
+    "reason": "The failure is in result.output. The working stderr accessor is a comparison."
+  },
+  {
+    "text": "Click ParamType.convert sees get_parameter_source('name') as None when I pass --name explicitly. No environment variables are set.",
+    "ready": true,
+    "reason": "The named command-line option is explicit. Environment variables are ruled out."
+  },
+  {
+    "text": "Click @click.option(\"--force\", is_flag=True, type=click.BOOL, default=False). I pass --force; still False. No aliases or prompts.",
+    "ready": true,
+    "reason": "A single typed switch with false default remains false when passed. Aliases and prompts are ruled out."
+  },
+  {
+    "text": "jsonpath-ng parse('$.age').update([3,4], 7) crashes. No nested objects here.",
+    "ready": true,
+    "reason": "The input is a flat list. Nested objects are ruled out."
+  },
+  {
+    "text": "jsonpath-ng: full_path from $[*].id raises an unhashable type error as dictionary keys. I don't care about serialization.",
+    "ready": true,
+    "reason": "The failure concerns hashing the path. Serialization is ruled out."
+  },
+  {
+    "text": "jsonpath-ng parse('$[-4]').find([1,2,3]) raises IndexError. I'm not trying to update anything.",
+    "ready": true,
+    "reason": "The failure is a single read. Updates are explicitly ruled out."
+  },
+  {
+    "text": "pydash.index_of(range(10),4,from_index=1) returns -1. This is not a descending range.",
+    "ready": true,
+    "reason": "The actual range is ascending. Descending behavior is ruled out."
+  },
+  {
+    "text": "@click.option('--foo',is_flag=False,flag_value='bar'). Bare --foo raises MissingParameter with no following argument.",
+    "ready": true,
+    "reason": "There is no following token. This is the bare option case."
+  },
+  {
+    "text": "Click throws a missing argument error on bare --mode, @click.option('--mode', is_flag=False, flag_value='auto').",
+    "ready": true,
+    "reason": "The argument error is the symptom despite the configured string fallback."
+  },
+  {
+    "text": "Click option '--mode' configured with is_flag=False, flag_value='auto'. --mode reports a missing argument.",
+    "ready": true,
+    "reason": "The supplied bare name fails to use a string fallback."
+  },
+  {
+    "text": "pydash.sample_size([5,6,7],1) and pydash.sample_size([1,2,3,4],2) each return too many items.",
+    "ready": false,
+    "reason": "Two different failing samples require different parameters."
+  },
+  {
+    "text": "jsonpath-ng parse('$[-5]').find([5,6,7]) and parse('$[-2]').find([1]) both raise IndexError.",
+    "ready": false,
+    "reason": "Two different negative index reads fail."
+  },
+  {
+    "text": "jsonpath-ng parse('age').update([1,2], 2) and parse('age').filter(lambda x: True, 'abc') both fail.",
+    "ready": false,
+    "reason": "Two method and input pairs are reported. The word both refers to the two failures, not four combinations."
+  },
+  {
+    "text": "jsonpath-ng parse('age').update([1,2], 2) and parse('age').filter(lambda x: True, 'abc') fail.",
+    "ready": false,
+    "reason": "Two calls cannot establish the four combinations of two operations and two input types."
+  },
+  {
+    "text": "jsonpath-ng parse('age').update([1,2], 2) and parse('age').filter(lambda x: True, 'abc') fail on both 1.7.0 and 1.8.0.",
+    "ready": false,
+    "reason": "Both refers to package versions. The four combinations of methods and inputs were not reported."
+  },
+  {
+    "text": "jsonpath-ng: array=[0,1,2,3]. parse('$[-5]').find(other) raises IndexError.",
+    "ready": false,
+    "reason": "The literal belongs to array while the function receives other. The actual length remains unknown."
+  },
+  {
+    "text": "jsonpath-ng parse('$[-4]').find([1,2,3]) raises IndexError. The list contains 5 elements.",
+    "ready": false,
+    "reason": "The list literal and the prose length disagree."
+  },
+  {
+    "text": "pydash.sample_size([1,2,3], 0) returns one item, but I requested 2 items from 3.",
+    "ready": false,
+    "reason": "The literal requested count and prose requested count disagree."
+  },
+  {
+    "text": "pydash.sample_size([1,2,3], 0) returns one item. Asked for two items.",
+    "ready": false,
+    "reason": "The code requests zero items while the prose asks for two."
+  },
+  {
+    "text": "pydash.sample_size([1,2,3,4], 2) returns two items. That's correct. Why are they both 4?",
+    "ready": false,
+    "reason": "The count is correct and the concern is duplicate values."
+  },
+  {
+    "text": "Click FloatRange(0, 10, clamp=True) works for out-of-range input. Help should display 0.0 instead of 0.",
+    "ready": false,
+    "reason": "This asks about display of limits in the help screen."
+  },
+  {
+    "text": "pydash.index_of(range(9), 4) returns 4.0 not 4; wrong type.",
+    "ready": false,
+    "reason": "Only the type is wrong. Numeric position is correct."
+  },
+  {
+    "text": "Click @click.option(\"--force\", is_flag=True, type=click.BOOL, default=False). --help doesn't display the default.",
+    "ready": false,
+    "reason": "The failure is in help output."
+  },
+  {
+    "text": "jsonpath-ng hash(m.full_path) for $[*].uid changes between Python invocations.",
+    "ready": false,
+    "reason": "A changing hash across Python invocations does not imply a dictionary-key failure."
+  },
+  {
+    "text": "jsonpath-ng: for $[*].uid, the full_path object has no parent. Why is the dictionary key wrong?",
+    "ready": false,
+    "reason": "This concerns path structure and the parent reference rather than hashability."
+  },
+  {
+    "text": "Click stderr with sys.exit(2) is missing only when using subprocess.run(..., capture_output=True), no CliRunner involved.",
+    "ready": false,
+    "reason": "The reported capture uses a subprocess and explicitly excludes CliRunner."
+  },
+  {
+    "text": "pydash.sample_size([5,6,7],1) works. pydash.sample_size([1,2,3,4],2) has the wrong length.",
+    "ready": true,
+    "reason": "The failing sample is the second call with four entries and count two."
+  },
+  {
+    "text": "pydash.sample_size([5,6,7],1) has the wrong length. pydash.sample_size([1,2,3,4],2) works.",
+    "ready": true,
+    "reason": "The failing sample is the first call with three entries and count one."
+  },
+  {
+    "text": "Click @click.option('--debug', is_flag=True, type=click.BOOL, default=False) works, but @click.option('--force', is_flag=True, type=click.BOOL, default=False) stays False after passing --force.",
+    "ready": true,
+    "reason": "Only the force flag fails. The debug option is a passing comparison."
+  },
+  {
+    "text": "pydash.index_of(range(2,9),4) works. pydash.index_of(range(7,19),12) returns -1.",
+    "ready": true,
+    "reason": "Only the second ascending range lookup fails."
+  },
+  {
+    "text": "pydash.index_of(range(9),4,0) fails but pydash.index_of(range(9),4,2) works.",
+    "ready": true,
+    "reason": "The explicit zero offset fails. The second lookup is a passing comparison."
+  },
+  {
+    "text": "jsonpath-ng: parse('$[-4]').find([1,2,3]) works, while reading $[-2] from [0] raises IndexError.",
+    "ready": true,
+    "reason": "The failing selector is -2 and its input has one item."
+  },
+  {
+    "text": "jsonpath-ng: array=[0,1,2,3]. parse('$[-5]').find(array) raises IndexError.",
+    "ready": true,
+    "reason": "The array variable at the call site is defined as a four-item list."
+  },
+  {
+    "text": "Click @click.option(\"--force\", is_flag=True, type=click.BOOL, default=False). Passing --force returns False. --help displays it fine.",
+    "ready": true,
+    "reason": "The supplied force flag stays false. Help is only a passing comparison."
+  },
+  {
+    "text": "Click get_parameter_source('dry_run') is None during conversion for --dry-run.",
+    "ready": true,
+    "reason": "The parameter name dry_run corresponds to the hyphenated --dry-run option."
+  },
+  {
+    "text": "pydash.index_of(range(9), 4, 1.5) gives wrong position.",
+    "ready": false,
+    "reason": "The offset is a fractional value."
+  },
+  {
+    "text": "pydash.index_of(range(9), 4, 1e2) gives wrong position.",
+    "ready": false,
+    "reason": "The offset uses a floating-point literal. Reading only the initial digit is invalid."
+  },
+  {
+    "text": "pydash.index_of(range(9), 4, None) gives wrong position.",
+    "ready": false,
+    "reason": "An explicit None is not an omitted starting position."
+  },
+  {
+    "text": "pydash.index_of(range(9), 4, True) gives wrong position.",
+    "ready": false,
+    "reason": "An explicit Boolean is not an omitted starting position."
+  },
+  {
+    "text": "pydash.index_of(range(9), 4, \"2\") gives wrong position.",
+    "ready": false,
+    "reason": "A string starting position cannot be silently omitted."
+  },
+  {
+    "text": "pydash.index_of(range(9), 4, from_index=1+3) gives wrong position.",
+    "ready": false,
+    "reason": "A computed offset must not be treated as its first integer."
+  },
+  {
+    "text": "pydash.index_of(range(9), 2**3) gives wrong position.",
+    "ready": false,
+    "reason": "An expression cannot be truncated to a target of two."
+  },
+  {
+    "text": "Click CliRunner stderr is missing from result.output after sys.exit(1.5).",
+    "ready": false,
+    "reason": "A fractional exit code must not be truncated to a nonzero integer."
+  },
+  {
+    "text": "Click FloatRange(0, 1+3, clamp=True) returns an int instead of float.",
+    "ready": false,
+    "reason": "An arithmetic expression must not be reduced to its leading digit."
+  }
+]

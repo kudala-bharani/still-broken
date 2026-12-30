@@ -1,0 +1,81 @@
+{
+  "study": "Unfiltered Python-Markdown transfer sample",
+  "protocol_sha256": "14e8b4f89e52464feaf7e22de4969bf30bdd25dc7fbc7cccd0a25048fdc14983",
+  "cutoff": "2026-12-28T22:10:51Z",
+  "source": "GitHub connector search_issues",
+  "sort": "created",
+  "order": "desc",
+  "topn": 100,
+  "states": [
+    "open",
+    "closed"
+  ],
+  "sort_and_paging": "Inclusive cutoff. Descending creation timestamp, then higher issue number. Advance full pages at the inclusive oldest timestamp, deduplicate by repository and number and check strictly older after short pages if needed. Stop once the quota and all ties are covered or search is exhausted.",
+  "quota_per_repository": {
+    "Python-Markdown/markdown": 120
+  },
+  "annual_quota_click": null,
+  "redistribution": false,
+  "expected_total": 120,
+  "selected": 120,
+  "skipped": 13,
+  "ordinary": 107,
+  "shortfall": 0,
+  "inputs": "Original public issue title and body only. No linked context, comments, code execution, labels, keyword or topic filters. Null bodies become empty.",
+  "intake": "Match the canonical upstream issue URL, number, state and creation timestamp. Exclude pull requests and invalid text under the prior holdout text limits.",
+  "identity_exclusion": "All prior screened identities in future-exclusions.json, including the original holdout, reserve and follow-up and all retained Click continuation identities. Retained identities include withheld records. No exclusion for unused unreviewed search results.",
+  "identity_exclusions_total": 1933,
+  "identity_exclusions_upstream": 0,
+  "normalization": "SHA-256 of UTF-8 title and body separately stripped with Python str.strip(), nonempty parts joined with two LF characters. Case and internal line endings preserved.",
+  "digest_exclusion": "Every normalized digest in future-exclusions.json plus all retained and additional prior digests in the Click continuation. Also exclude normalized hashes of prior identities found during retrieval and deduplicate retained text.",
+  "before_search_digests": 2223,
+  "additional_encountered_prior_digests": 0,
+  "prior_digests_total": 2223,
+  "sensitive_handling": "Conservative automated screening for security issues, exploits, exposed secrets and other sensitive subjects. Withheld reports have blank title and body and count against the quota and denominator. Screening is heuristic.",
+  "limitations": [
+    "Selection favors the most recent remaining reports in one new repository. The sample is a separate transfer test.",
+    "Do not extrapolate to the current incoming issue queue. Do not combine the two samples.",
+    "The creation cutoff does not freeze edits, deletions or indexing. The connector provides no independent completeness indicator or raw HTTP response size.",
+    "Prior identities remain excluded even when a prior digest is unavailable."
+  ],
+  "repositories": [
+    {
+      "repo": "Python-Markdown/markdown",
+      "exclusions": 0,
+      "target": 120,
+      "pages": [
+        {
+          "query": "repo:Python-Markdown/markdown is:issue created:<=2026-12-28T22:10:51Z",
+          "received": 100,
+          "unique_new_ids": 100,
+          "eligible_before_digest_check": 99,
+          "oldest": "2024-09-27T08:00:39Z"
+        },
+        {
+          "query": "repo:Python-Markdown/markdown is:issue created:<=2024-09-27T08:00:39Z",
+          "received": 100,
+          "unique_new_ids": 99,
+          "eligible_before_digest_check": 99,
+          "oldest": "2022-10-28T00:38:47Z"
+        }
+      ],
+      "received": 200,
+      "page_repeats": 1,
+      "unavailable_identity_or_pr": 0,
+      "unique_public_ids": 199,
+      "prior_ids": 0,
+      "invalid_intake": 1,
+      "eligible_before_digest_check": 198,
+      "previous_text": 0,
+      "duplicate_text": 0,
+      "below_quota_cutoff": 78,
+      "selected": 120,
+      "sensitive_skips": 13,
+      "ordinary": 107,
+      "shortfall": 0,
+      "newest_selected": "2026-12-21T13:15:40Z",
+      "oldest_selected": "2024-03-22T14:15:43Z",
+      "stop": "quota met with older results present"
+    }
+  ]
+}

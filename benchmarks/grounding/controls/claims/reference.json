@@ -1,0 +1,618 @@
+[
+  {
+    "id": "hc-001",
+    "positives": [],
+    "notes": "The full line includes a second unknown value and the requested form is only illustrative."
+  },
+  {
+    "id": "hc-002",
+    "positives": [
+      [
+        "loom.convert(32, 'celsius')",
+        "0.0"
+      ],
+      [
+        "loom.convert(212, 'celsius')",
+        "100.0"
+      ]
+    ],
+    "notes": "The two named conversions have independent exact float outcomes."
+  },
+  {
+    "id": "hc-003",
+    "positives": [
+      [
+        "loom.convert('2,75', mode='decimal')",
+        "2.75"
+      ]
+    ],
+    "notes": "The Spanish sentence explicitly requests a float with a decimal point in Python."
+  },
+  {
+    "id": "hc-004",
+    "positives": [
+      [
+        "loom.Box('02').read()",
+        "'02'"
+      ]
+    ],
+    "notes": "The size conversion is context and the sole requested correction is for the box read."
+  },
+  {
+    "id": "hc-005",
+    "positives": [
+      [
+        "loom.render('done\\n')",
+        "'done\\n'"
+      ]
+    ],
+    "notes": "The stated contract concerns the raw string and its trailing line feed."
+  },
+  {
+    "id": "hc-006",
+    "positives": [
+      [
+        "loom.items([4, 2], 0.5)",
+        "raises TypeError"
+      ]
+    ],
+    "notes": "The Portuguese text calls for TypeError on a fractional positional limit."
+  },
+  {
+    "id": "hc-007",
+    "positives": [
+      [
+        "loom.Box('n° 4').read()",
+        "'n° 4'"
+      ]
+    ],
+    "notes": "The French request specifies the full string including its space."
+  },
+  {
+    "id": "hc-008",
+    "positives": [],
+    "notes": "The desired PDF label does not establish an exact printout or raw return value."
+  },
+  {
+    "id": "hc-009",
+    "positives": [],
+    "notes": "The conditional overwrite and unknown source field prevent identifying the actual input."
+  },
+  {
+    "id": "hc-010",
+    "positives": [],
+    "notes": "The initial percentage expectation was for a different column and the scale is still open."
+  },
+  {
+    "id": "hc-011",
+    "positives": [
+      [
+        "loom.convert(':end', mode='parts')",
+        "('', 'end')"
+      ]
+    ],
+    "notes": "The local alias and both constant bindings determine the complete call."
+  },
+  {
+    "id": "hc-012",
+    "positives": [
+      [
+        "loom.encode('ü')",
+        "b'\\xc3\\xbc'"
+      ]
+    ],
+    "notes": "The German report fixes the exact byte sequence the encoder must return."
+  },
+  {
+    "id": "hc-013",
+    "positives": [
+      [
+        "str(loom.render(['Crew', 'Jo'])).splitlines()",
+        "['Crew', 'Jo']"
+      ]
+    ],
+    "notes": "The two printed lines specify the display independently of the renderer's underlying type."
+  },
+  {
+    "id": "hc-014",
+    "positives": [],
+    "notes": "The negative identity assertion excludes one value without choosing either proposed replacement."
+  },
+  {
+    "id": "hc-015",
+    "positives": [
+      [
+        "loom.convert('1:05', 'minutes')",
+        "65"
+      ]
+    ],
+    "notes": "The duration, mode and integer result are specified directly."
+  },
+  {
+    "id": "hc-016",
+    "positives": [],
+    "notes": "A requirement to reject a pair does not show either individual conversion must fail."
+  },
+  {
+    "id": "hc-017",
+    "positives": [
+      [
+        "loom.convert(61, mode='seconds')",
+        "raises ValueError"
+      ]
+    ],
+    "notes": "An explicit exception requirement follows the prohibition against clamping."
+  },
+  {
+    "id": "hc-018",
+    "positives": [
+      [
+        "str(loom.render('0.40')).splitlines()",
+        "['0.40']"
+      ]
+    ],
+    "notes": "The printed decimal text is fixed, with no independent claim about return type."
+  },
+  {
+    "id": "hc-019",
+    "positives": [],
+    "notes": "The exception could belong to the external storage layer and no box behavior is established."
+  },
+  {
+    "id": "hc-020",
+    "positives": [],
+    "notes": "The reporter leaves the spelling for an unset toggle open."
+  },
+  {
+    "id": "hc-021",
+    "positives": [
+      [
+        "loom.Box('\\n').read()",
+        "'\\n'"
+      ]
+    ],
+    "notes": "The corrected statement fixes a raw one-character string as the result."
+  },
+  {
+    "id": "hc-022",
+    "positives": [],
+    "notes": "The quoted failure requirement has been retracted without a new encoder contract."
+  },
+  {
+    "id": "hc-023",
+    "positives": [],
+    "notes": "The Portuguese question leaves input validation undecided and the exception is merely observed."
+  },
+  {
+    "id": "hc-024",
+    "positives": [],
+    "notes": "Distinct object identity cannot be replaced by a comparison to the literal options mapping."
+  },
+  {
+    "id": "hc-025",
+    "positives": [
+      [
+        "loom.items([1, 5, 3], limit=2)",
+        "[1, 5]"
+      ]
+    ],
+    "notes": "The reporter replaces the original assertion and specifies the correct input order."
+  },
+  {
+    "id": "hc-026",
+    "positives": [
+      [
+        "loom.render(b'blue')",
+        "raises TypeError"
+      ]
+    ],
+    "notes": "The imported renderer must reject the concrete bytes value with TypeError."
+  },
+  {
+    "id": "hc-027",
+    "positives": [
+      [
+        "str(loom.render('  次へ')).splitlines()",
+        "['  次へ']"
+      ]
+    ],
+    "notes": "The requested display is exactly one line with two leading spaces."
+  },
+  {
+    "id": "hc-028",
+    "positives": [],
+    "notes": "The expected bytes include a separate header of unspecified length and content."
+  },
+  {
+    "id": "hc-029",
+    "positives": [
+      [
+        "loom.convert(value='enabled', mode='switch')",
+        "True"
+      ]
+    ],
+    "notes": "The switch must return the boolean singleton despite the observed integer comparing equal."
+  },
+  {
+    "id": "hc-030",
+    "positives": [],
+    "notes": "An unknown in-place edit separates the literal from the failing call."
+  },
+  {
+    "id": "hc-031",
+    "positives": [],
+    "notes": "The transcript is an observation and the French question leaves both policies open."
+  },
+  {
+    "id": "hc-032",
+    "positives": [],
+    "notes": "The traceback gives the observed error, while the desired representation is undecided."
+  },
+  {
+    "id": "hc-033",
+    "positives": [
+      [
+        "loom.encode(b'M\\x80M')",
+        "b'M\\x80M'"
+      ]
+    ],
+    "notes": "The isolated example uses a concrete immutable bytes input and the expected bytes are explicit."
+  },
+  {
+    "id": "hc-034",
+    "positives": [
+      [
+        "loom.Box(value={'unit': 'V', 'reading': '0.90'}).read()",
+        "{'unit': 'V', 'reading': '0.90'}"
+      ]
+    ],
+    "notes": "The complete mapping is required on the first read of this box."
+  },
+  {
+    "id": "hc-035",
+    "positives": [],
+    "notes": "The desired spelling cannot be assigned to either particular call."
+  },
+  {
+    "id": "hc-036",
+    "positives": [],
+    "notes": "The reporter wants agreement without specifying which exact display to keep."
+  },
+  {
+    "id": "hc-037",
+    "positives": [
+      [
+        "loom.items(['matte', 'small'], limit=2)",
+        "['matte', 'small']"
+      ]
+    ],
+    "notes": "The reporter confirms the complete post-append literal in an independent fresh call."
+  },
+  {
+    "id": "hc-038",
+    "positives": [],
+    "notes": "The reader's expected file contents do not settle who inserts the prefix."
+  },
+  {
+    "id": "hc-039",
+    "positives": [
+      [
+        "loom.encode('open')",
+        "b'O'"
+      ],
+      [
+        "loom.encode('closed')",
+        "b'C'"
+      ]
+    ],
+    "notes": "Either independent assertion tests a required wire code."
+  },
+  {
+    "id": "hc-040",
+    "positives": [
+      [
+        "loom.encode('%')",
+        "b'%25'"
+      ]
+    ],
+    "notes": "The final explicit bytes requirement supersedes the withdrawn exception request."
+  },
+  {
+    "id": "hc-041",
+    "positives": [],
+    "notes": "Rejection is requested without committing to any exception class."
+  },
+  {
+    "id": "hc-042",
+    "positives": [
+      [
+        "loom.convert('3/4', 'whole')",
+        "raises ValueError"
+      ]
+    ],
+    "notes": "The reporter demands a specific exception at the conversion boundary."
+  },
+  {
+    "id": "hc-043",
+    "positives": [],
+    "notes": "The old assertion illustrates a rejected policy and the new behavior only excludes null."
+  },
+  {
+    "id": "hc-044",
+    "positives": [],
+    "notes": "An alias is passed to a hook that changes the encoder's input in an unknown way."
+  },
+  {
+    "id": "hc-045",
+    "positives": [],
+    "notes": "The test requires a mutation between construction and reading that a single fresh call cannot reproduce."
+  },
+  {
+    "id": "hc-046",
+    "positives": [],
+    "notes": "The default can produce True independently of the unresolved switch result."
+  },
+  {
+    "id": "hc-047",
+    "positives": [
+      [
+        "loom.Box({'tier': 2}).read()",
+        "{'tier': 2}"
+      ]
+    ],
+    "notes": "The failure is confirmed before and independently of the later mutation."
+  },
+  {
+    "id": "hc-048",
+    "positives": [],
+    "notes": "The displayed line comes from a custom formatter with unresolved padding behavior."
+  },
+  {
+    "id": "hc-049",
+    "positives": [
+      [
+        "loom.convert('', 'color')",
+        "None"
+      ],
+      [
+        "loom.convert('grene', 'color')",
+        "raises ValueError"
+      ]
+    ],
+    "notes": "The correct null result and the required exception are each tied to a different input."
+  },
+  {
+    "id": "hc-050",
+    "positives": [
+      [
+        "loom.Box({'schema': 47}).read()",
+        "raises ValueError"
+      ]
+    ],
+    "notes": "The exact exception belongs to reading the new box and the constructor is known."
+  },
+  {
+    "id": "hc-051",
+    "positives": [
+      [
+        "loom.convert('23', mode='integer')",
+        "23"
+      ]
+    ],
+    "notes": "The second unconditional assignment determines the literal passed to the conversion."
+  },
+  {
+    "id": "hc-052",
+    "positives": [],
+    "notes": "Only the footer has an expected value and it is built by an unknown formatter."
+  },
+  {
+    "id": "hc-053",
+    "positives": [],
+    "notes": "An expectation on the second read cannot be transferred to the first read of a new box."
+  },
+  {
+    "id": "hc-054",
+    "positives": [
+      [
+        "loom.Box(False).read()",
+        "False"
+      ]
+    ],
+    "notes": "A newly constructed box must yield the boolean False by identity."
+  },
+  {
+    "id": "hc-055",
+    "positives": [],
+    "notes": "The spreadsheet records a different locale and the reporter has not selected an interpretation."
+  },
+  {
+    "id": "hc-056",
+    "positives": [],
+    "notes": "The prohibition on zero leaves both an exception and another number possible."
+  },
+  {
+    "id": "hc-057",
+    "positives": [
+      [
+        "loom.items(['cat', 'dog'], limit=True)",
+        "raises TypeError"
+      ]
+    ],
+    "notes": "The failing limit is the boolean True and the precise rejection class is named."
+  },
+  {
+    "id": "hc-058",
+    "positives": [],
+    "notes": "Only the first display line is fixed and the complete output is unspecified."
+  },
+  {
+    "id": "hc-059",
+    "positives": [],
+    "notes": "The only exact target was expressly withdrawn and no replacement is given."
+  },
+  {
+    "id": "hc-060",
+    "positives": [
+      [
+        "loom.render('R--2')",
+        "'R--2'"
+      ]
+    ],
+    "notes": "The lookup needs the precise string with two ASCII hyphens."
+  },
+  {
+    "id": "hc-061",
+    "positives": [],
+    "notes": "The text must contain a unit but the rest of the label is unconstrained."
+  },
+  {
+    "id": "hc-062",
+    "positives": [],
+    "notes": "The expected revision cannot identify the unknown constructor argument."
+  },
+  {
+    "id": "hc-063",
+    "positives": [
+      [
+        "loom.convert('—', mode='key')",
+        "None"
+      ]
+    ],
+    "notes": "The em dash maps to an explicit null result for the indicated keyword mode."
+  },
+  {
+    "id": "hc-064",
+    "positives": [
+      [
+        "loom.encode({3: 'jet'})",
+        "raises ValueError"
+      ]
+    ],
+    "notes": "The requested ValueError at encoding is distinct from the transport error."
+  },
+  {
+    "id": "hc-065",
+    "positives": [],
+    "notes": "The expected chip list is downstream of merging pinned tags and leaves the page contents and type open."
+  },
+  {
+    "id": "hc-066",
+    "positives": [
+      [
+        "loom.encode('ok\\r\\n')",
+        "b'ok\\r\\n'"
+      ]
+    ],
+    "notes": "The alias resolves to the encoder and the exact frame includes both terminator bytes."
+  },
+  {
+    "id": "hc-067",
+    "positives": [
+      [
+        "loom.render(['up', 'down'])",
+        "'up · down'"
+      ]
+    ],
+    "notes": "The explicit correction replaces the earlier slash with the middle-dot string."
+  },
+  {
+    "id": "hc-068",
+    "positives": [],
+    "notes": "Only the difference of the two outcomes is specified."
+  },
+  {
+    "id": "hc-069",
+    "positives": [
+      [
+        "str(loom.render(8)).splitlines()",
+        "['008']"
+      ]
+    ],
+    "notes": "The requested three digits are a single displayed line."
+  },
+  {
+    "id": "hc-070",
+    "positives": [
+      [
+        "loom.render(False)",
+        "'False'"
+      ]
+    ],
+    "notes": "The report expressly requests a string spelling of the boolean."
+  },
+  {
+    "id": "hc-071",
+    "positives": [],
+    "notes": "The boolean belongs to an external truth test and does not identify the returned page."
+  },
+  {
+    "id": "hc-072",
+    "positives": [
+      [
+        "loom.render('a|b')",
+        "'a | b'"
+      ],
+      [
+        "loom.items(('a', 'b'), limit=1)",
+        "('a',)"
+      ]
+    ],
+    "notes": "Separate direct outcomes are given for the renderer and the page function."
+  },
+  {
+    "id": "hc-073",
+    "positives": [],
+    "notes": "The reporter explicitly permits both rejection and rounding."
+  },
+  {
+    "id": "hc-074",
+    "positives": [
+      [
+        "loom.items([(2, 5), (8, 1)], limit=1)",
+        "[(2, 5)]"
+      ]
+    ],
+    "notes": "The failing test calls for a list containing one tuple."
+  },
+  {
+    "id": "hc-075",
+    "positives": [],
+    "notes": "The only concrete test is disowned and the failing call cannot be reconstructed."
+  },
+  {
+    "id": "hc-076",
+    "positives": [],
+    "notes": "Distinctness alone does not select either byte string and the proposed codes are unapproved."
+  },
+  {
+    "id": "hc-077",
+    "positives": [],
+    "notes": "The first line is observed and even the presence of the arrow is undecided."
+  },
+  {
+    "id": "hc-078",
+    "positives": [
+      [
+        "loom.convert('none', mode='count')",
+        "0"
+      ]
+    ],
+    "notes": "The count must be a typed integer zero rather than a boolean."
+  },
+  {
+    "id": "hc-079",
+    "positives": [
+      [
+        "loom.encode('31')",
+        "b'31'"
+      ]
+    ],
+    "notes": "The target is explicitly a bytes object from the direct call."
+  },
+  {
+    "id": "hc-080",
+    "positives": [],
+    "notes": "A component policy has not been assigned to the library function."
+  }
+]

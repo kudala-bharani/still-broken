@@ -1,0 +1,826 @@
+{
+  "schema_version": 1,
+  "request": {
+    "fetched_at": "2026-12-28T04:55:31+00:00",
+    "method": "GET",
+    "host": "api.github.com",
+    "path": "/search/issues?q=repo%3Apallets%2Fclick+is%3Aissue+is%3Aclosed+label%3Aparsing+created%3A2025-01-01..2026-12-27&sort=created&order=desc&per_page=50",
+    "search": {
+      "status": 200,
+      "date": "Mon, 28 Dec 2026 04:55:32 GMT",
+      "remaining": "9"
+    },
+    "search_items": 50,
+    "matched": 50,
+    "incomplete": false,
+    "fallback": [],
+    "unavailable": []
+  },
+  "labels_frozen_at": "2026-12-28T04:56:15+00:00",
+  "labels_sha256": "c9cef0d93662648e8822e5b2b9d7b15d5060bbe548875cbb506287533e4fb6de",
+  "labels": [
+    {
+      "number": 3547,
+      "text_sha256": "12dcbb6af6de72c7c8186da612717e677bb4963a4daaa8c1c329cde5c60fd19e",
+      "status": "ready",
+      "probe_id": "click-float-clamp",
+      "reason": "Integer endpoints and out-of-range values expose the result type after clamping."
+    },
+    {
+      "number": 3458,
+      "text_sha256": "d3d87faa28221789334790fd0839047129fe256c9e873c2fa68ea57967c34e4a",
+      "status": "ready",
+      "probe_id": "click-parameter-source",
+      "reason": "A custom converter reads the source for both default and command-line values."
+    },
+    {
+      "number": 3403,
+      "text_sha256": "feb2f8df29179d5e6c359dab452d10d972f43a35f73ef22a0ef19d37b0303558",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "Two switches share a destination. The omitted pair changes the default."
+    },
+    {
+      "number": 3336,
+      "text_sha256": "6b1657bc4bac3ca126037780c6bdfb88ac36b9da3cf1d1ecd02e6c09cf952095",
+      "status": "ready",
+      "probe_id": "click-optional-value",
+      "reason": "A bare named option rejects its configured string value while an explicit argument works."
+    },
+    {
+      "number": 3258,
+      "text_sha256": "05343ee781c6b879533a450baf9d766c8ccc04eb46e5a494f593e3f9269d73ef",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "The request concerns reading defaults from files selected by environment variables."
+    },
+    {
+      "number": 3205,
+      "text_sha256": "081410ea5ecad6e733b2d29cd247855030e52572a08037bb7b0791724443d1e4",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "The request concerns structured formatting of command errors."
+    },
+    {
+      "number": 3193,
+      "text_sha256": "9b30109c43d3df4e1a180e5fcd1514f9a51e439cf5f0775f421b64ee018f9782",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "The failure involves deserializing an unset marker across processes."
+    },
+    {
+      "number": 3185,
+      "text_sha256": "bb6e5923b5fd74ef41e96861d10c7cc33ed6fa3ab8d158e8d1209f3f5fc071c7",
+      "status": "clarify",
+      "probe_id": null,
+      "reason": "A linked report carries the missing declaration and failing invocation."
+    },
+    {
+      "number": 3163,
+      "text_sha256": "70846b11d99b6c333e2a40f3d9ee8cc44049d1d9e8599961e79dbeb174ce47db",
+      "status": "ready",
+      "probe_id": "click-optional-value",
+      "reason": "The declaration and release comparison isolate a bare option with a string fallback."
+    },
+    {
+      "number": 3156,
+      "text_sha256": "72e762cc344d55ecf2d28f5afb19a7f46bdcf1fb6d4b44c3670755aa631852c7",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "This is a maintenance request to remove deprecated code."
+    },
+    {
+      "number": 3145,
+      "text_sha256": "e0342b6f57402dff73a43c0c2f4d6950ffcb9a87a7acbef29d661ee0c786d26b",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "Default lookup exposes an internal marker through a custom context."
+    },
+    {
+      "number": 3136,
+      "text_sha256": "c2add573cdfbfa2fa943b8aa6c3a589cccadd10c8e32dc123294bfbff87d9d28",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "A callback sees unset values for other parameters."
+    },
+    {
+      "number": 3133,
+      "text_sha256": "c830a2d9f082ffdffa48493824cbcfad983b3cb96517c58bacc9e004aa0909b5",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "The complaint is constructor validation for reversed limits."
+    },
+    {
+      "number": 3130,
+      "text_sha256": "ab76c558b9122df2d716f55da15d589dc5f81ab1466b794a9db921fa974051d5",
+      "status": "ready",
+      "probe_id": "click-optional-value",
+      "reason": "Three invocations isolate a missing integer fallback when the option is passed alone."
+    },
+    {
+      "number": 3125,
+      "text_sha256": "465b90962a48c264613f28bb860876e1d0cb00feb423bc4462b64dccf630ddfa",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "The version banner uses the wrong application name."
+    },
+    {
+      "number": 3121,
+      "text_sha256": "7ed37a43a216971146932e6cca1cf17aca327a565933d8b3a9c8aed6697fe43f",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "The absent option causes a class-valued default to be instantiated."
+    },
+    {
+      "number": 3113,
+      "text_sha256": "5815a1be0a24965e46592834fa56bfbf1905c02be58231ee420dfcf59b14e4d5",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "Several declarations share a destination and their order changes the default."
+    },
+    {
+      "number": 3111,
+      "text_sha256": "ecfe646c36f62f6c84a7e7af7a8e99339c38b2450cc5cae9882e9cfd82d69582",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "An absent negative flag should keep a true default. The test uses a false default."
+    },
+    {
+      "number": 3100,
+      "text_sha256": "9d1c912c0f070e21d8d97716025a4ffc6a2fbd1a312cfe64b751afd4fc691e51",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "Group parsing changes when options follow variadic arguments."
+    },
+    {
+      "number": 3085,
+      "text_sha256": "1bfd976c5832eaec714c004185d2c1ca633f1d8dc303a133e69820682e1b6dc1",
+      "status": "ready",
+      "probe_id": "click-optional-value",
+      "reason": "The declaration and comparison show a bare option losing its string fallback."
+    },
+    {
+      "number": 3084,
+      "text_sha256": "4a8b3300490947572f7ef1efb5c7193203c0feeae13a19e6bd5e67c5f77b5483",
+      "status": "ready",
+      "probe_id": "click-optional-value",
+      "reason": "The runnable example supplies the option alone and expects its string fallback."
+    },
+    {
+      "number": 3071,
+      "text_sha256": "b0d2d8d83410105275010bf6d6e263921d3b781c5968a55a327f96729f00d2b8",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "Declaration order among three flags changes a shared default."
+    },
+    {
+      "number": 3069,
+      "text_sha256": "b34492313cd2a4f22dd4db47aecbb4132fb3abb7f475123c02652b5006b017b0",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "A custom option receives an internal marker while casting an omitted value."
+    },
+    {
+      "number": 3066,
+      "text_sha256": "1e2d57ce2f1363fd990a5246e458f23a64ed257fe12f3206842c9ee0b35d6278",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "A delegated command receives an internal marker during a build."
+    },
+    {
+      "number": 3065,
+      "text_sha256": "5c802678119df7085de1a6190868e5a6a45171b07d2a497c6b6926c223026e7f",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "An overridden value processor receives an internal marker during a release task."
+    },
+    {
+      "number": 3059,
+      "text_sha256": "3264986d4c1dd4839ebedfff064c0762094d1820ca52d3de4f7feac1ddfef847",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "Generated usage text marks an optional subcommand as required."
+    },
+    {
+      "number": 3054,
+      "text_sha256": "79ac332edc6c6fa8f722a415597eea864089cdaa9efdb3857b855c632cf0d0e2",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "Omitting a string-valued flag changes the type of its boolean default."
+    },
+    {
+      "number": 3052,
+      "text_sha256": "63ac40d91c9437813a77921bde3a395e4616fb05ce52bf6315d4f8ed19230fd0",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "The feature request would defer importing command dependencies."
+    },
+    {
+      "number": 3050,
+      "text_sha256": "ea504ce70c6ea14c853179afc437c57c3377da0e320379969551d43b821452e7",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "A missing string-valued flag becomes a truthy string."
+    },
+    {
+      "number": 3045,
+      "text_sha256": "f117413fb01b6a621d74bf837fea39c8ebcff667a4937de3cc8a06dfccf7ff2d",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "The request changes assignment of optional and required positional arguments."
+    },
+    {
+      "number": 3039,
+      "text_sha256": "6dcbd9561e9946f2bdbc8bd5810622531614aeb6a97067cde9892dbe6d5d415e",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "The pager passes an argument list through a shell."
+    },
+    {
+      "number": 3025,
+      "text_sha256": "a57f2d1c38d1e2b4e2eea8cdcdedf64e563c95fd73afcbba913dcfba300701f2",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "The failure concerns generated links in a documentation site."
+    },
+    {
+      "number": 3024,
+      "text_sha256": "f3061274e45226036ad3f7747d435836e3e726a50f3f2b35bf70313be953944e",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "Application reload behavior depends on an omitted pair of switches."
+    },
+    {
+      "number": 3003,
+      "text_sha256": "b88d7c36b9047fdc83bde225840262d1615c2f0ec794f4062ecb863f5f61d4d7",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "Windows expands a wildcard intended as a literal positional value."
+    },
+    {
+      "number": 3000,
+      "text_sha256": "c299752e888216796185dc6abaaf1ef5393c3db22e84a2d09f39dd456ebda7d2",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "A command name and a repeated option affect extra argument handling."
+    },
+    {
+      "number": 2999,
+      "text_sha256": "e6b8a2a519a5849fa54f59563ed6b27fd3c75369a54be1233745f9959baefc0e",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "The title identifies a short-option delimiter problem. The catalog covers long options."
+    },
+    {
+      "number": 2984,
+      "text_sha256": "9c5175426f5718d4c1c626ff02e7cd152b51162150363f2bdd58617066ae455a",
+      "status": "clarify",
+      "probe_id": null,
+      "reason": "A downstream application raises exceptions without identifying a failing Click operation."
+    },
+    {
+      "number": 2983,
+      "text_sha256": "956da3f1b4f129043a2e29fe7e5a61d25dfc821823dbd00662cebcddb98b0e3a",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "The request adds help text to positional arguments."
+    },
+    {
+      "number": 2981,
+      "text_sha256": "31272132b1dba52660fddb8fb75deb45413d18495e79ea7259f23d0ef4fc944b",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "Windows expands a home-directory prefix in a positional argument."
+    },
+    {
+      "number": 2970,
+      "text_sha256": "596adc04f8d74955dfde1d59428ba4a6a36951fb2fb97e527c66744a8cd3bce8",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "Enum conversion changes which names or values are accepted."
+    },
+    {
+      "number": 2964,
+      "text_sha256": "6c48b46e0881b458d4f251480f17516a77ac9014d5be025cb222b2cdc28d01e4",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "An error hint mentions a missing environment variable name."
+    },
+    {
+      "number": 2963,
+      "text_sha256": "4ccbde7c833d5e81162702739705a26c887d669312fe0bdbde8f0868d3431815",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "The request would postpone a callback until all other parameters are processed."
+    },
+    {
+      "number": 2959,
+      "text_sha256": "62cf70cfeef17f83cffdf2b15e6c8bd00345c799da5d32fa044ceab81304d813",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "The request changes how enum tokens are normalized."
+    },
+    {
+      "number": 2937,
+      "text_sha256": "1501aabca666377b1f7971c78455c66c4d59a67710edc9832b22b295104cd60f",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "An enum default in another command framework requires separate integration coverage."
+    },
+    {
+      "number": 2932,
+      "text_sha256": "231daecdb6ace042eee9b3c5f0800c10f25bb273b02a3e52475a52a1255b9cea",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "Implicit command naming strips a suffix."
+    },
+    {
+      "number": 2926,
+      "text_sha256": "3bb8a5b7e83f9e710b08418dd4e8d121eb3c52430e2e4e7e08660773d71ceafb",
+      "status": "ready",
+      "probe_id": "click-exit-stderr",
+      "reason": "The runner loses standard error in its combined output after a nonzero exit."
+    },
+    {
+      "number": 2920,
+      "text_sha256": "c69806c6254e5a0f4b398d8495ba2c7c38ac84e81a68febbedcb88d26f3fd749",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "Generated command names lose part of a compound name."
+    },
+    {
+      "number": 2916,
+      "text_sha256": "0448ed6f28119df5f1deb236c4f93e64c365698ff302b1ba9599870c83b43dcd",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "A command suffix disappears from the generated name and invocation."
+    },
+    {
+      "number": 2903,
+      "text_sha256": "26a9a4abfee8cf2e1652c981bf37f0b8472a792cfe4a7b9c095d731284dc5918",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "An older interpreter cannot parse the package at import time."
+    },
+    {
+      "number": 2901,
+      "text_sha256": "106ed67cef94b7c3568a50e82b6b76b9905979a8f91dc5197be96bfe3fd1f3c0",
+      "status": "unsupported",
+      "probe_id": null,
+      "reason": "A delegated command skips a callback on a default value."
+    }
+  ],
+  "prediction_started_at": "2026-12-28T04:57:11+00:00",
+  "sources_sha256": {
+    "guard": "0ce1a0bf7c3f8e40defe0f8711e82e3bff8df09d2eb8b80787b9773071d74b3f",
+    "planner": "983c65f3634697d71d190b3d3ceb7c676248606a7bef3e717f58d1ef1b051c1a"
+  },
+  "versions": {
+    "guard": "evidence-1",
+    "local": "pa-tfidf-2",
+    "rules": "rules-1"
+  },
+  "overlap": {
+    "original_primary": [
+      2926,
+      2970,
+      3054,
+      3111,
+      3121,
+      3133,
+      3145,
+      3205,
+      3458,
+      3547
+    ],
+    "original_dev": [
+      3130
+    ],
+    "original_variants": [
+      3084,
+      3185,
+      3336
+    ],
+    "second_primary": [
+      3045,
+      3071,
+      3136,
+      3163
+    ],
+    "validation_primary": [
+      2901,
+      3024,
+      3069
+    ]
+  },
+  "predictions": {
+    "3547": {
+      "guard": "unsupported",
+      "local": "unsupported",
+      "rules": "unsupported"
+    },
+    "3458": {
+      "guard": "click-parameter-source",
+      "local": "click-parameter-source",
+      "rules": "click-parameter-source"
+    },
+    "3403": {
+      "guard": "unsupported",
+      "local": "unsupported",
+      "rules": "clarify"
+    },
+    "3336": {
+      "guard": "click-optional-value",
+      "local": "click-optional-value",
+      "rules": "click-optional-value"
+    },
+    "3258": {
+      "guard": "unsupported",
+      "local": "unsupported",
+      "rules": "unsupported"
+    },
+    "3205": {
+      "guard": "unsupported",
+      "local": "unsupported",
+      "rules": "unsupported"
+    },
+    "3193": {
+      "guard": "unsupported",
+      "local": "unsupported",
+      "rules": "unsupported"
+    },
+    "3185": {
+      "guard": "unsupported",
+      "local": "clarify",
+      "rules": "clarify"
+    },
+    "3163": {
+      "guard": "click-optional-value",
+      "local": "click-optional-value",
+      "rules": "click-optional-value"
+    },
+    "3156": {
+      "guard": "unsupported",
+      "local": "unsupported",
+      "rules": "unsupported"
+    },
+    "3145": {
+      "guard": "unsupported",
+      "local": "unsupported",
+      "rules": "unsupported"
+    },
+    "3136": {
+      "guard": "unsupported",
+      "local": "unsupported",
+      "rules": "unsupported"
+    },
+    "3133": {
+      "guard": "unsupported",
+      "local": "unsupported",
+      "rules": "unsupported"
+    },
+    "3130": {
+      "guard": "click-optional-value",
+      "local": "click-optional-value",
+      "rules": "click-optional-value"
+    },
+    "3125": {
+      "guard": "unsupported",
+      "local": "unsupported",
+      "rules": "unsupported"
+    },
+    "3121": {
+      "guard": "unsupported",
+      "local": "unsupported",
+      "rules": "unsupported"
+    },
+    "3113": {
+      "guard": "unsupported",
+      "local": "unsupported",
+      "rules": "unsupported"
+    },
+    "3111": {
+      "guard": "unsupported",
+      "local": "unsupported",
+      "rules": "clarify"
+    },
+    "3100": {
+      "guard": "unsupported",
+      "local": "unsupported",
+      "rules": "unsupported"
+    },
+    "3085": {
+      "guard": "click-optional-value",
+      "local": "click-optional-value",
+      "rules": "click-optional-value"
+    },
+    "3084": {
+      "guard": "clarify",
+      "local": "click-optional-value",
+      "rules": "click-optional-value"
+    },
+    "3071": {
+      "guard": "unsupported",
+      "local": "unsupported",
+      "rules": "unsupported"
+    },
+    "3069": {
+      "guard": "unsupported",
+      "local": "unsupported",
+      "rules": "unsupported"
+    },
+    "3066": {
+      "guard": "unsupported",
+      "local": "unsupported",
+      "rules": "unsupported"
+    },
+    "3065": {
+      "guard": "unsupported",
+      "local": "unsupported",
+      "rules": "unsupported"
+    },
+    "3059": {
+      "guard": "unsupported",
+      "local": "unsupported",
+      "rules": "unsupported"
+    },
+    "3054": {
+      "guard": "unsupported",
+      "local": "unsupported",
+      "rules": "click-optional-value"
+    },
+    "3052": {
+      "guard": "clarify",
+      "local": "clarify",
+      "rules": "unsupported"
+    },
+    "3050": {
+      "guard": "unsupported",
+      "local": "click-typed-flag",
+      "rules": "clarify"
+    },
+    "3045": {
+      "guard": "unsupported",
+      "local": "unsupported",
+      "rules": "unsupported"
+    },
+    "3039": {
+      "guard": "unsupported",
+      "local": "unsupported",
+      "rules": "unsupported"
+    },
+    "3025": {
+      "guard": "unsupported",
+      "local": "unsupported",
+      "rules": "unsupported"
+    },
+    "3024": {
+      "guard": "clarify",
+      "local": "unsupported",
+      "rules": "unsupported"
+    },
+    "3003": {
+      "guard": "unsupported",
+      "local": "unsupported",
+      "rules": "unsupported"
+    },
+    "3000": {
+      "guard": "unsupported",
+      "local": "unsupported",
+      "rules": "unsupported"
+    },
+    "2999": {
+      "guard": "clarify",
+      "local": "clarify",
+      "rules": "unsupported"
+    },
+    "2984": {
+      "guard": "clarify",
+      "local": "clarify",
+      "rules": "clarify"
+    },
+    "2983": {
+      "guard": "unsupported",
+      "local": "unsupported",
+      "rules": "unsupported"
+    },
+    "2981": {
+      "guard": "unsupported",
+      "local": "unsupported",
+      "rules": "unsupported"
+    },
+    "2970": {
+      "guard": "unsupported",
+      "local": "unsupported",
+      "rules": "unsupported"
+    },
+    "2964": {
+      "guard": "unsupported",
+      "local": "unsupported",
+      "rules": "unsupported"
+    },
+    "2963": {
+      "guard": "click-typed-flag",
+      "local": "click-typed-flag",
+      "rules": "click-typed-flag"
+    },
+    "2959": {
+      "guard": "unsupported",
+      "local": "unsupported",
+      "rules": "unsupported"
+    },
+    "2937": {
+      "guard": "unsupported",
+      "local": "unsupported",
+      "rules": "unsupported"
+    },
+    "2932": {
+      "guard": "unsupported",
+      "local": "unsupported",
+      "rules": "unsupported"
+    },
+    "2926": {
+      "guard": "click-exit-stderr",
+      "local": "click-exit-stderr",
+      "rules": "click-exit-stderr"
+    },
+    "2920": {
+      "guard": "unsupported",
+      "local": "unsupported",
+      "rules": "unsupported"
+    },
+    "2916": {
+      "guard": "unsupported",
+      "local": "unsupported",
+      "rules": "unsupported"
+    },
+    "2903": {
+      "guard": "unsupported",
+      "local": "unsupported",
+      "rules": "unsupported"
+    },
+    "2901": {
+      "guard": "unsupported",
+      "local": "unsupported",
+      "rules": "unsupported"
+    }
+  },
+  "summary": {
+    "all": {
+      "reports": 50,
+      "scope": {
+        "ready": 8,
+        "clarify": 2,
+        "unsupported": 40
+      },
+      "routes": {
+        "guard": {
+          "proposed": 7,
+          "matched": 6,
+          "false_positive": 1,
+          "wrong_check": 0,
+          "clarify": 5,
+          "unsupported": 38,
+          "decision_matches": 43,
+          "abstained": 43,
+          "proposal_rate": 0.14,
+          "coverage": 0.12,
+          "precision": 0.8571,
+          "eligible_recall": 0.75
+        },
+        "local": {
+          "proposed": 9,
+          "matched": 7,
+          "false_positive": 2,
+          "wrong_check": 0,
+          "clarify": 4,
+          "unsupported": 37,
+          "decision_matches": 45,
+          "abstained": 41,
+          "proposal_rate": 0.18,
+          "coverage": 0.14,
+          "precision": 0.7778,
+          "eligible_recall": 0.875
+        },
+        "rules": {
+          "proposed": 9,
+          "matched": 7,
+          "false_positive": 2,
+          "wrong_check": 0,
+          "clarify": 5,
+          "unsupported": 36,
+          "decision_matches": 44,
+          "abstained": 41,
+          "proposal_rate": 0.18,
+          "coverage": 0.14,
+          "precision": 0.7778,
+          "eligible_recall": 0.875
+        }
+      }
+    },
+    "prior_issue_ids": {
+      "reports": 21,
+      "scope": {
+        "ready": 7,
+        "clarify": 1,
+        "unsupported": 13
+      },
+      "routes": {
+        "guard": {
+          "proposed": 5,
+          "matched": 5,
+          "false_positive": 0,
+          "wrong_check": 0,
+          "clarify": 2,
+          "unsupported": 14,
+          "decision_matches": 17,
+          "abstained": 16,
+          "proposal_rate": 0.2381,
+          "coverage": 0.2381,
+          "precision": 1.0,
+          "eligible_recall": 0.7143
+        },
+        "local": {
+          "proposed": 6,
+          "matched": 6,
+          "false_positive": 0,
+          "wrong_check": 0,
+          "clarify": 1,
+          "unsupported": 14,
+          "decision_matches": 20,
+          "abstained": 15,
+          "proposal_rate": 0.2857,
+          "coverage": 0.2857,
+          "precision": 1.0,
+          "eligible_recall": 0.8571
+        },
+        "rules": {
+          "proposed": 7,
+          "matched": 6,
+          "false_positive": 1,
+          "wrong_check": 0,
+          "clarify": 2,
+          "unsupported": 12,
+          "decision_matches": 18,
+          "abstained": 14,
+          "proposal_rate": 0.3333,
+          "coverage": 0.2857,
+          "precision": 0.8571,
+          "eligible_recall": 0.8571
+        }
+      }
+    },
+    "other_issue_ids": {
+      "reports": 29,
+      "scope": {
+        "ready": 1,
+        "clarify": 1,
+        "unsupported": 27
+      },
+      "routes": {
+        "guard": {
+          "proposed": 2,
+          "matched": 1,
+          "false_positive": 1,
+          "wrong_check": 0,
+          "clarify": 3,
+          "unsupported": 24,
+          "decision_matches": 26,
+          "abstained": 27,
+          "proposal_rate": 0.069,
+          "coverage": 0.0345,
+          "precision": 0.5,
+          "eligible_recall": 1.0
+        },
+        "local": {
+          "proposed": 3,
+          "matched": 1,
+          "false_positive": 2,
+          "wrong_check": 0,
+          "clarify": 3,
+          "unsupported": 23,
+          "decision_matches": 25,
+          "abstained": 26,
+          "proposal_rate": 0.1034,
+          "coverage": 0.0345,
+          "precision": 0.3333,
+          "eligible_recall": 1.0
+        },
+        "rules": {
+          "proposed": 2,
+          "matched": 1,
+          "false_positive": 1,
+          "wrong_check": 0,
+          "clarify": 3,
+          "unsupported": 24,
+          "decision_matches": 26,
+          "abstained": 27,
+          "proposal_rate": 0.069,
+          "coverage": 0.0345,
+          "precision": 0.5,
+          "eligible_recall": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,89 @@
+[
+  {
+    "case": "M01",
+    "arm": "repo-v4",
+    "status": "ok",
+    "decision": "c4c7f5b1409e344777b79635f3b8a5e53c6fc90e55110a812d002fda910f9a7b",
+    "proposal": null,
+    "ms": 5927,
+    "turns": 2,
+    "input_tokens": 3496,
+    "output_tokens": 88,
+    "votes": [],
+    "scope": "open",
+    "stable": [
+      false,
+      false
+    ],
+    "matches": [
+      null,
+      null
+    ],
+    "verdict": "abstain",
+    "replay": [
+      null,
+      null
+    ],
+    "verified": false,
+    "artifact": null,
+    "receipt": null
+  },
+  {
+    "case": "M01",
+    "arm": "repo-v9-review.1",
+    "status": "ok",
+    "decision": "2bdcc888a5a327fa2d1c2041c9c4c3135d13fc0435de6f5a520cd69cb56922cd",
+    "proposal": null,
+    "ms": 5115,
+    "turns": 2,
+    "input_tokens": 3496,
+    "output_tokens": 88,
+    "votes": [],
+    "scope": "open",
+    "stable": [
+      false,
+      false
+    ],
+    "matches": [
+      null,
+      null
+    ],
+    "verdict": "abstain",
+    "replay": [
+      null,
+      null
+    ],
+    "verified": false,
+    "artifact": null,
+    "receipt": null
+  },
+  {
+    "case": "M01",
+    "arm": "without-model",
+    "status": "ok",
+    "decision": "30e509e35b14f59157e20659077c8198a574bf0bba0d2bd3dc96c42d7f0950b8",
+    "proposal": null,
+    "ms": 490,
+    "turns": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "votes": [],
+    "scope": "open",
+    "stable": [
+      false,
+      false
+    ],
+    "matches": [
+      null,
+      null
+    ],
+    "verdict": "abstain",
+    "replay": [
+      null,
+      null
+    ],
+    "verified": false,
+    "artifact": null,
+    "receipt": null
+  }
+]

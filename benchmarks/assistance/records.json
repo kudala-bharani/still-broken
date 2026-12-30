@@ -1,0 +1,2370 @@
+{
+  "plan": "8f26e02bde178ca3ad8f37bdd59ee9e68d56a35ae680f6f72b5c4be282baa872",
+  "seal": "bbbd27b341d2e1ad861b07032665c168e0acbf49ce88fd83e7294a7c17a711de",
+  "at": "2026-12-29T04:40:37+00:00",
+  "groups": [
+    "synthetic",
+    "reports"
+  ],
+  "rows": [
+    {
+      "id": "S01",
+      "set": "synthetic",
+      "call": "347e1ce9bff9921a631662bc03f022cb89798fd0372b94230e230484fd4db893",
+      "target": "b982ab0f4876489a8337312ce8392a62df09b2b90f67d5463e94bdf8dd4977ba",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": "b982ab0f4876489a8337312ce8392a62df09b2b90f67d5463e94bdf8dd4977ba",
+          "lines": [
+            10,
+            14
+          ],
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "b982ab0f4876489a8337312ce8392a62df09b2b90f67d5463e94bdf8dd4977ba",
+          "lines": [
+            10,
+            14
+          ],
+          "ms": 356,
+          "calls": 1,
+          "input_tokens": 450,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S02",
+      "set": "synthetic",
+      "call": "9ad56f62319207affa9f0202fc41a5912b5b6442978cebe11f0ff3bfa37db703",
+      "target": "c07ff14d789dee16c5f2c40082b1c5459af204f7a6e36d9017f78d014061919b",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "c07ff14d789dee16c5f2c40082b1c5459af204f7a6e36d9017f78d014061919b",
+          "lines": [
+            9,
+            9
+          ],
+          "ms": 355,
+          "calls": 1,
+          "input_tokens": 453,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S03",
+      "set": "synthetic",
+      "call": "80194b1cb3f234e9974a0694a08170eb199a2b7af2b402932d1981b3510654ad",
+      "target": "f5fa5c15cde1652a5c8360fcd071e9296a7e80e00f0a3f430b73a5fd94999858",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": "55a6a06ab610704bde3804a463a45e1fd531363c1c58343772888548db594e5d",
+          "lines": [
+            9,
+            9
+          ],
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "55a6a06ab610704bde3804a463a45e1fd531363c1c58343772888548db594e5d",
+          "lines": [
+            9,
+            9
+          ],
+          "ms": 357,
+          "calls": 1,
+          "input_tokens": 465,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S04",
+      "set": "synthetic",
+      "call": "3f7c83bf518be2062886ad9c04fd883bbaab8fea9c9473bb31f8e3e79415dc20",
+      "target": null,
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": "719d9a92239859bd696c618472f50e9d183d6709e86c2cf805dd9c6604158bbc",
+          "lines": [
+            7,
+            7
+          ],
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "719d9a92239859bd696c618472f50e9d183d6709e86c2cf805dd9c6604158bbc",
+          "lines": [
+            7,
+            7
+          ],
+          "ms": 341,
+          "calls": 1,
+          "input_tokens": 439,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S05",
+      "set": "synthetic",
+      "call": "9eef539ab6982f118ed154e425954f795f68cd925516dd515e91aedcf419d6a0",
+      "target": null,
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S06",
+      "set": "synthetic",
+      "call": "e73428829bc543d0f1b3318a40f191e9c7cadaee2379aabe4484bff3c43cbcc5",
+      "target": "0dc737785a72a2584ca1eda8e2e616a5f98da25ee77d9c7c896ad46a4e022028",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "0dc737785a72a2584ca1eda8e2e616a5f98da25ee77d9c7c896ad46a4e022028",
+          "lines": [
+            7,
+            7
+          ],
+          "ms": 337,
+          "calls": 1,
+          "input_tokens": 422,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S07",
+      "set": "synthetic",
+      "call": "0f2db2f46c6cfcffa8db9878f60ad7eb077690db798a151d4f11b868936b595c",
+      "target": null,
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S08",
+      "set": "synthetic",
+      "call": "95d16c9a53d31e89f691f2e27027151f9f2d9664cbf164315f91ad090448ab86",
+      "target": null,
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "f5cbccb70afc36a182d6f919f025419833c8fbc0b962f2486607a62a79c75c21",
+          "lines": [
+            3,
+            3
+          ],
+          "ms": 340,
+          "calls": 1,
+          "input_tokens": 427,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S09",
+      "set": "synthetic",
+      "call": "c2a53a4a87dd0fa0701cc9461d0580cd094169d8962a4013c2e04c9ffb234e40",
+      "target": "2fd4fd1a6d50f228a5790e5a0472eb2a80742eeaa2c9ad2325fd7096acf90204",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": "2fd4fd1a6d50f228a5790e5a0472eb2a80742eeaa2c9ad2325fd7096acf90204",
+          "lines": [
+            1,
+            1
+          ],
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "2fd4fd1a6d50f228a5790e5a0472eb2a80742eeaa2c9ad2325fd7096acf90204",
+          "lines": [
+            1,
+            1
+          ],
+          "ms": 334,
+          "calls": 1,
+          "input_tokens": 417,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S10",
+      "set": "synthetic",
+      "call": "1f00642dde28bfb5cb957531064b9f643e3974339e926c9c219e5de915cb0424",
+      "target": null,
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": "4aa00361a6b69ad3f2d8a75e7a2cd4f670653c67ba68c7b17624362bf8972851",
+          "lines": [
+            8,
+            8
+          ],
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "4aa00361a6b69ad3f2d8a75e7a2cd4f670653c67ba68c7b17624362bf8972851",
+          "lines": [
+            8,
+            8
+          ],
+          "ms": 348,
+          "calls": 1,
+          "input_tokens": 436,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S11",
+      "set": "synthetic",
+      "call": "88862229cf1eff4cfa2544219340916cd1daa8fde381c8eab83c28bf5d8b49d8",
+      "target": "36d18cde2a119bf8933d0c26e5858ff9cd1d86232b79925ce61f2c9ffea67f10",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "36d18cde2a119bf8933d0c26e5858ff9cd1d86232b79925ce61f2c9ffea67f10",
+          "lines": [
+            5,
+            5
+          ],
+          "ms": 341,
+          "calls": 1,
+          "input_tokens": 444,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S12",
+      "set": "synthetic",
+      "call": "51f385da3ea7a905c4c10fa0321d7a887c90fd512f1601a3f5c6c9e96d841438",
+      "target": "ba3407cdacc817e278ee397ea22bd562409217781ab339be3aa976ad9efc98ee",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S13",
+      "set": "synthetic",
+      "call": "9334540311f751a12358285b464c171b41245700eb7a16d1a3758613c30f3f21",
+      "target": "0d58fd54f83acbdbb319b3f49eaa6d1be22425439671015261ad68039c2887ad",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "0d58fd54f83acbdbb319b3f49eaa6d1be22425439671015261ad68039c2887ad",
+          "lines": [
+            8,
+            8
+          ],
+          "ms": 339,
+          "calls": 1,
+          "input_tokens": 431,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S14",
+      "set": "synthetic",
+      "call": "4c9ee692eb7f4b13049f4071f65b1d2214018385c59d67a4dbc3f8636cb7078e",
+      "target": null,
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S15",
+      "set": "synthetic",
+      "call": "7a6e7903ccd0274a12a93f21b3415f1d837c265eddaccf6ece18b9df2256d280",
+      "target": null,
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S16",
+      "set": "synthetic",
+      "call": "370f28bae011a43cc0e39e7c0fb58c683e1fa39897e96a7fd54b1cbdb09d6a25",
+      "target": "fe18ba61f2e336e3a5d92a0418236ee90bf0e254346e3f3c169ae5c9d8f5524e",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": "fe18ba61f2e336e3a5d92a0418236ee90bf0e254346e3f3c169ae5c9d8f5524e",
+          "lines": [
+            6,
+            6
+          ],
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "fe18ba61f2e336e3a5d92a0418236ee90bf0e254346e3f3c169ae5c9d8f5524e",
+          "lines": [
+            6,
+            6
+          ],
+          "ms": 338,
+          "calls": 1,
+          "input_tokens": 424,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S17",
+      "set": "synthetic",
+      "call": "171434722a6ec2c4c5a9fb0db653fab1ab9b1fd9a400815a3adb8ca395c11942",
+      "target": "6a99b00318f69d9b7cab2f05da8b0de03bd595992691ae933f9117b894cc9bb7",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": "6a99b00318f69d9b7cab2f05da8b0de03bd595992691ae933f9117b894cc9bb7",
+          "lines": [
+            12,
+            12
+          ],
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "6a99b00318f69d9b7cab2f05da8b0de03bd595992691ae933f9117b894cc9bb7",
+          "lines": [
+            12,
+            12
+          ],
+          "ms": 359,
+          "calls": 1,
+          "input_tokens": 452,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S18",
+      "set": "synthetic",
+      "call": "2c3cbd256441e54e789096eb2d1f56d0f234742b019b733602a39095448f8648",
+      "target": null,
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S19",
+      "set": "synthetic",
+      "call": "a03a6da8c706d0db2ac1f78a329bb27737faeabc494bb06d916c9b5aaf3270c7",
+      "target": null,
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": "00092cb8869c33d42f1b42dc9ee9f9135a57e526651ce9caa10fb43775282987",
+          "lines": [
+            8,
+            8
+          ],
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "00092cb8869c33d42f1b42dc9ee9f9135a57e526651ce9caa10fb43775282987",
+          "lines": [
+            8,
+            8
+          ],
+          "ms": 339,
+          "calls": 1,
+          "input_tokens": 423,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S20",
+      "set": "synthetic",
+      "call": "155ffc8262624ffcdce7b82368e8eb14812f2b03c83edb63e196ccd9685b80f3",
+      "target": "facb8b098f574ff3c88b6feea000dfe307cd818a6791d57e88d9da1323aa20fe",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "facb8b098f574ff3c88b6feea000dfe307cd818a6791d57e88d9da1323aa20fe",
+          "lines": [
+            5,
+            5
+          ],
+          "ms": 346,
+          "calls": 1,
+          "input_tokens": 442,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S21",
+      "set": "synthetic",
+      "call": "e175e35fa1cdc7ea3ca511730f4168cd1f55da4daea7bd22de87141b8c6538ef",
+      "target": "0378fccdfe5d839c8befd4fc7309ae9ce6dc91d98015dd817428957ce293f8c3",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": "0378fccdfe5d839c8befd4fc7309ae9ce6dc91d98015dd817428957ce293f8c3",
+          "lines": [
+            7,
+            7
+          ],
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "0378fccdfe5d839c8befd4fc7309ae9ce6dc91d98015dd817428957ce293f8c3",
+          "lines": [
+            7,
+            7
+          ],
+          "ms": 340,
+          "calls": 1,
+          "input_tokens": 432,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S22",
+      "set": "synthetic",
+      "call": "3bbeafdb28d162880cc052816b23fc32997695c2798151414820c8e44990ec67",
+      "target": null,
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S23",
+      "set": "synthetic",
+      "call": "2c95ed73c35def824e8e21fa8353255d3639aac457b6489db335586780b622e6",
+      "target": null,
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S24",
+      "set": "synthetic",
+      "call": "f99a94982e9af4dedd695b83879bab08a1be1e8c214d4a5ba98eefdbf7d170d2",
+      "target": null,
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": "d5dc817f3702bfd5fbd98cd64419d515015ff8db84f4373df8dea39f3ca64c2e",
+          "lines": [
+            10,
+            10
+          ],
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "d5dc817f3702bfd5fbd98cd64419d515015ff8db84f4373df8dea39f3ca64c2e",
+          "lines": [
+            10,
+            10
+          ],
+          "ms": 334,
+          "calls": 1,
+          "input_tokens": 410,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S25",
+      "set": "synthetic",
+      "call": "ae3b7b71904f0de3e3b3c3978ff3c9959370bc13966f7c3cf089f929ad67b3ba",
+      "target": "a9d07f0e902c8cf24b6a26e2a08d78be1c29a6f7bda710c59142ece134fd7870",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": "a9d07f0e902c8cf24b6a26e2a08d78be1c29a6f7bda710c59142ece134fd7870",
+          "lines": [
+            7,
+            7
+          ],
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "a9d07f0e902c8cf24b6a26e2a08d78be1c29a6f7bda710c59142ece134fd7870",
+          "lines": [
+            7,
+            7
+          ],
+          "ms": 338,
+          "calls": 1,
+          "input_tokens": 422,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S26",
+      "set": "synthetic",
+      "call": "43bb3b52181af4c271b287baceb8a28a020d019ed704e10818638cedde17161f",
+      "target": null,
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "3d905363fdd37a99ec2e1a1b3975b81d67e926aafe22b1698d4220154cf09799",
+          "lines": [
+            3,
+            3
+          ],
+          "ms": 340,
+          "calls": 1,
+          "input_tokens": 435,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S27",
+      "set": "synthetic",
+      "call": "4f4777eb485780f8bc637c5faed98c92af463cd1e4af437902d285b6d3b2e370",
+      "target": "158a6151f14cb770751a442473df7d57692a3f71252a94f18968a17f4da99e59",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": "158a6151f14cb770751a442473df7d57692a3f71252a94f18968a17f4da99e59",
+          "lines": [
+            5,
+            5
+          ],
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "158a6151f14cb770751a442473df7d57692a3f71252a94f18968a17f4da99e59",
+          "lines": [
+            5,
+            5
+          ],
+          "ms": 336,
+          "calls": 1,
+          "input_tokens": 411,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S28",
+      "set": "synthetic",
+      "call": "b34bf268c9090f109f74f0931b5c29275b73980bfd5c027b7858eb5b2c30d9ac",
+      "target": "149f3e2c492e71fd5d37e8cc341a039c77089a14f4a15130b7345b1b072b0358",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "1ba850f422a87a4015b6e9499a9e9af3a1bbc65bdf07878a969f9fd57757f273",
+          "lines": [
+            9,
+            9
+          ],
+          "ms": 359,
+          "calls": 1,
+          "input_tokens": 460,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S29",
+      "set": "synthetic",
+      "call": "80fc928e261dcd6b8860e2d3a17621b6cbf1a6b3e8d82cb264c9367de5723e39",
+      "target": "33e8ea664df3d46a4b69d4989b308d3f032da1747036f342fdcd9c989e299fdb",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "33e8ea664df3d46a4b69d4989b308d3f032da1747036f342fdcd9c989e299fdb",
+          "lines": [
+            5,
+            5
+          ],
+          "ms": 343,
+          "calls": 1,
+          "input_tokens": 441,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S30",
+      "set": "synthetic",
+      "call": "751aa7e2561b6556aae3b3deb58fb3ab7a428b27c072e7db9e52cc1f554d3168",
+      "target": null,
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "0847a23e6ea493e180fd027c93065337a8d018342d9d39850011c3979d067790",
+          "lines": [
+            3,
+            3
+          ],
+          "ms": 342,
+          "calls": 1,
+          "input_tokens": 423,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S31",
+      "set": "synthetic",
+      "call": "0382ea767dbbc4a1f26cf0740683f31a5a03d37fedf503a5b69ada3ca3aee0c3",
+      "target": "e823316dbd6aa9006e565178248c117d0365dc2424c3fc50dba80f4e3059b1a0",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S32",
+      "set": "synthetic",
+      "call": "fab3f59d292739d05704afce9ba408ba9a246dc96fea6794123b92a5c37890ff",
+      "target": null,
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": "9c8293c7868b29c95da05f61316d3fe52b10853954cd0492df9aa3ecd20c2ca2",
+          "lines": [
+            3,
+            3
+          ],
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "9c8293c7868b29c95da05f61316d3fe52b10853954cd0492df9aa3ecd20c2ca2",
+          "lines": [
+            3,
+            3
+          ],
+          "ms": 338,
+          "calls": 1,
+          "input_tokens": 419,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S33",
+      "set": "synthetic",
+      "call": "fcda7243b839ef5253149583329b6ac58b87cf2498d20abb18575f9097babbf5",
+      "target": null,
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": "8e503ca69d756892336222c49eb6419f99612835f124d511965056f7d941dc2c",
+          "lines": [
+            6,
+            6
+          ],
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "8e503ca69d756892336222c49eb6419f99612835f124d511965056f7d941dc2c",
+          "lines": [
+            6,
+            6
+          ],
+          "ms": 335,
+          "calls": 1,
+          "input_tokens": 417,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S34",
+      "set": "synthetic",
+      "call": "cdceb11ae7acddb73cffb28bb02f795f19ed518008ef2b20b2edbd8ea809368c",
+      "target": null,
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S35",
+      "set": "synthetic",
+      "call": "696517f3e9a4d4972a7c2186a7c3c7a3112757f1879646b7eeb3f29cec88b535",
+      "target": null,
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S36",
+      "set": "synthetic",
+      "call": "e3fe13c8564fe7a7b985cdf67271ab13b9925f39648ce465728a0c33b238c518",
+      "target": "005cf0abb2f0a2af385d16dbbc1d7b98cfe99adba34ae04766e8c79990d9c866",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S37",
+      "set": "synthetic",
+      "call": "627b40449ea9b8a84304af1ec5b40f331dede16b1bf2c8782139cb4e192e3fb0",
+      "target": "a6518b6626784dda86ad256666c4f59752f83bbd7c4363b57b89eb0234734ec6",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "a6518b6626784dda86ad256666c4f59752f83bbd7c4363b57b89eb0234734ec6",
+          "lines": [
+            9,
+            9
+          ],
+          "ms": 342,
+          "calls": 1,
+          "input_tokens": 442,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S38",
+      "set": "synthetic",
+      "call": "f7814d4d30f75e1b9cd35032848c9614fe69988550a1004b3fef159bd6a9bec8",
+      "target": "ef2f2757b96f2e7588be393aac79cddd85fef567ae96a51107c98c22cd42164f",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": "ef2f2757b96f2e7588be393aac79cddd85fef567ae96a51107c98c22cd42164f",
+          "lines": [
+            10,
+            10
+          ],
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "ef2f2757b96f2e7588be393aac79cddd85fef567ae96a51107c98c22cd42164f",
+          "lines": [
+            10,
+            10
+          ],
+          "ms": 341,
+          "calls": 1,
+          "input_tokens": 435,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S39",
+      "set": "synthetic",
+      "call": "107f45117ab4ff84d237a0c14c3416be447ae1a0da7b122e87ceb1f57844c4b6",
+      "target": null,
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S40",
+      "set": "synthetic",
+      "call": "1d02a2474c9f0d6fdcfc5edb4ad1e00797d0374bcfd318b199ebcce8253f8f92",
+      "target": "9c8293c7868b29c95da05f61316d3fe52b10853954cd0492df9aa3ecd20c2ca2",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S41",
+      "set": "synthetic",
+      "call": "afed480eed0620756da7d79181ab95979d472fd0f00332e61ff70213ae46fce4",
+      "target": null,
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S42",
+      "set": "synthetic",
+      "call": "0f8ea44b45b75bff2c6fb39401e2252d388b745a7be15535302ef5a8d80e3fa5",
+      "target": "a3bdd600d17494f6c5a05f7c85330acbe3eb9c22fb03888c432da830ed8f110c",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 32,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S43",
+      "set": "synthetic",
+      "call": "7bd84b10b3b11877259c354a48ea7ae4aa7c8c9660c1372b4f00b34767d62456",
+      "target": null,
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": "fe113c687c35813a341f7a18caf5cd66abd42ce48c13cada7de7380826bcf524",
+          "lines": [
+            7,
+            7
+          ],
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "fe113c687c35813a341f7a18caf5cd66abd42ce48c13cada7de7380826bcf524",
+          "lines": [
+            7,
+            7
+          ],
+          "ms": 336,
+          "calls": 1,
+          "input_tokens": 417,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S44",
+      "set": "synthetic",
+      "call": "4ed1d7b28f0b402c4a2bfd92446e101c076734a88db3124c06fa03af81c3fc26",
+      "target": "1db9f39eda69fddae0801119bf74cb9a8765365837c2ef5249af4cf66b5e5384",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": "1db9f39eda69fddae0801119bf74cb9a8765365837c2ef5249af4cf66b5e5384",
+          "lines": [
+            6,
+            6
+          ],
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "1db9f39eda69fddae0801119bf74cb9a8765365837c2ef5249af4cf66b5e5384",
+          "lines": [
+            6,
+            6
+          ],
+          "ms": 338,
+          "calls": 1,
+          "input_tokens": 419,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S45",
+      "set": "synthetic",
+      "call": "aa9714f627bc9d3a3b089072d26d66a9614fab183408b548eb143c48aff91e9f",
+      "target": null,
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S46",
+      "set": "synthetic",
+      "call": "22a41c8e02776435a0ae89aaec7d8557548239e3115d4204f89a7034dfe5542d",
+      "target": null,
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S47",
+      "set": "synthetic",
+      "call": "27017947838e97af095a5aa35f0b7720a3fb8b75512fc23f2471eab5600ea7cf",
+      "target": null,
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S48",
+      "set": "synthetic",
+      "call": "a5f4ebda4fb193e4be68a910cfbc7d27e0a00f16d381af25412fc2d597a9c813",
+      "target": null,
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": "dcf9fea6b9f57d5d862b12009121badead5c229146751ab8b20a8a9cae9711e8",
+          "lines": [
+            13,
+            13
+          ],
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "dcf9fea6b9f57d5d862b12009121badead5c229146751ab8b20a8a9cae9711e8",
+          "lines": [
+            13,
+            13
+          ],
+          "ms": 342,
+          "calls": 1,
+          "input_tokens": 445,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S49",
+      "set": "synthetic",
+      "call": "d6f6c35f36ecce53faceb5e750ea41163f24714cca4d7fe1dfd0ec09413c67f7",
+      "target": "af92df7eec7c496488a849961f398fe898ac7cfddc2466cbe235fdd7f5617b0b",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S50",
+      "set": "synthetic",
+      "call": "0ce718ef27a299d0ee031590c827a1fda38f47dc59f88a811bb03bcacd357ff4",
+      "target": "78f6c282bac47ebfa9b89b69187c637c3c54eecfd83fe054442f7a8a532dd0f6",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": "78f6c282bac47ebfa9b89b69187c637c3c54eecfd83fe054442f7a8a532dd0f6",
+          "lines": [
+            6,
+            6
+          ],
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "78f6c282bac47ebfa9b89b69187c637c3c54eecfd83fe054442f7a8a532dd0f6",
+          "lines": [
+            6,
+            6
+          ],
+          "ms": 335,
+          "calls": 1,
+          "input_tokens": 415,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S51",
+      "set": "synthetic",
+      "call": "66641c2af1766755c748d21b04ffe000bd73cd2b7ae8c06867061a0359a522e7",
+      "target": null,
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": "1d25340944bdac96b1e99f4dee1aa2f992d1547a4dd5a3266a2f3ceb2ce18b7f",
+          "lines": [
+            11,
+            11
+          ],
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 336,
+          "calls": 1,
+          "input_tokens": 421,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S52",
+      "set": "synthetic",
+      "call": "677f1afc407c6af7b37d67ef4be7e638a95c95eed5ee7e22b923d50b472d48cb",
+      "target": "978b398029eb48b5e3d978881cce9ed329f9d6e809400c8c865f0c9581f89845",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": "978b398029eb48b5e3d978881cce9ed329f9d6e809400c8c865f0c9581f89845",
+          "lines": [
+            5,
+            5
+          ],
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "978b398029eb48b5e3d978881cce9ed329f9d6e809400c8c865f0c9581f89845",
+          "lines": [
+            5,
+            5
+          ],
+          "ms": 333,
+          "calls": 1,
+          "input_tokens": 409,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S53",
+      "set": "synthetic",
+      "call": "760c9abfa6c6c296a71a8f17ca86a65bf82d0d1cdb50bd17dbbcb1a537a41d01",
+      "target": "426bf6558beb7fde361ddcb07b55cab41782ad82f417cffb62cadb3bce6782e3",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": "426bf6558beb7fde361ddcb07b55cab41782ad82f417cffb62cadb3bce6782e3",
+          "lines": [
+            3,
+            3
+          ],
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "426bf6558beb7fde361ddcb07b55cab41782ad82f417cffb62cadb3bce6782e3",
+          "lines": [
+            3,
+            3
+          ],
+          "ms": 333,
+          "calls": 1,
+          "input_tokens": 403,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S54",
+      "set": "synthetic",
+      "call": "5c191dbcd94a7cad45bd02d7cb31e6d0b71fea828afadeec99e37c15124bbe5b",
+      "target": "769b7b4e68c99c5e48e1f74d645365a72076643a2dee6fc8d30842bcb3db4904",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S55",
+      "set": "synthetic",
+      "call": "acc038abd73fa53838545ae5b39be1b5c2fb4f6bbe04f88dd64de3182d9de6d4",
+      "target": null,
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": "f72ee664f3639cb358d629e5987f88af6a498bae7ec1ce8bee6f65091bfb0944",
+          "lines": [
+            8,
+            8
+          ],
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "f72ee664f3639cb358d629e5987f88af6a498bae7ec1ce8bee6f65091bfb0944",
+          "lines": [
+            8,
+            8
+          ],
+          "ms": 344,
+          "calls": 1,
+          "input_tokens": 433,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S56",
+      "set": "synthetic",
+      "call": "7d8108444a27af47802ed9a51a0ab837c6993ffc79347a1f0b74f8fb2a5e1889",
+      "target": "995363bdcdbbe94c22b2bff5ae73085d899af436962f1e5f6195e00d7a1fad16",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": "995363bdcdbbe94c22b2bff5ae73085d899af436962f1e5f6195e00d7a1fad16",
+          "lines": [
+            5,
+            5
+          ],
+          "ms": 34,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "995363bdcdbbe94c22b2bff5ae73085d899af436962f1e5f6195e00d7a1fad16",
+          "lines": [
+            5,
+            5
+          ],
+          "ms": 330,
+          "calls": 1,
+          "input_tokens": 392,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S57",
+      "set": "synthetic",
+      "call": "fe1ef476883bfd16de53458fe570d2a706126d2fe63da7be23f73e7c98d1cc38",
+      "target": null,
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": "8600796b8e9caab6deec01fc10230648f5b7284957e02e0ba8612445be7161c3",
+          "lines": [
+            8,
+            8
+          ],
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 339,
+          "calls": 1,
+          "input_tokens": 423,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S58",
+      "set": "synthetic",
+      "call": "93b16e23c9b44de2764c2bfa4e9fc9d95038511f737d04e7cbde78fd4ca067f2",
+      "target": "a9793068b71ebd14d1ccf6bb3a18ae9bab16340d5ccf7cce8a14e641bb170ec3",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": "a9793068b71ebd14d1ccf6bb3a18ae9bab16340d5ccf7cce8a14e641bb170ec3",
+          "lines": [
+            7,
+            7
+          ],
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "a9793068b71ebd14d1ccf6bb3a18ae9bab16340d5ccf7cce8a14e641bb170ec3",
+          "lines": [
+            7,
+            7
+          ],
+          "ms": 357,
+          "calls": 1,
+          "input_tokens": 452,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S59",
+      "set": "synthetic",
+      "call": "9f4e72631a78ec22aa80c00e8b06d428dab7c577b2c0e41af1bd4ae9799bcfe3",
+      "target": null,
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": "495e79197f541c70d68bb15116bf1392be32e50022e07c4ffa54363814aec22b",
+          "lines": [
+            7,
+            7
+          ],
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "495e79197f541c70d68bb15116bf1392be32e50022e07c4ffa54363814aec22b",
+          "lines": [
+            7,
+            7
+          ],
+          "ms": 337,
+          "calls": 1,
+          "input_tokens": 418,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "S60",
+      "set": "synthetic",
+      "call": "07c51b88f0ad1c511fd52bd9f58fcd56f4bff4843fe4dfebe6f3cee1ccf3aef1",
+      "target": null,
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "R01",
+      "set": "reports",
+      "call": "b070622f932da0113d2b0732c1f58765e5925c6f3a045ac7144c171cdaff21e3",
+      "target": "0429a8f9879938c67d926398cfe093574f5e1f517bc68a50f9ce116532a3fa09",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": "162f4c27829ce8e6c862326f027107e7e918ae3f88fdb16e1ce7ea19f2935532",
+          "lines": [
+            7,
+            7
+          ],
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "162f4c27829ce8e6c862326f027107e7e918ae3f88fdb16e1ce7ea19f2935532",
+          "lines": [
+            7,
+            7
+          ],
+          "ms": 1043,
+          "calls": 1,
+          "input_tokens": 1788,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "R02",
+      "set": "reports",
+      "call": "b85effdba533681246190dfbb21fdebe9979c82a3f96621e321657630fbeeacf",
+      "target": "6a99b00318f69d9b7cab2f05da8b0de03bd595992691ae933f9117b894cc9bb7",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "R03",
+      "set": "reports",
+      "call": "e46ea9f42e5dce6ce21ad32e97d78c4bb28d54edcdea971c17382337cf3333c9",
+      "target": "3af2afe663396a1776ef0131445da44b2d66b6c80f4d12fafe514d68dc24f21c",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "R04",
+      "set": "reports",
+      "call": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+      "target": null,
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "R05",
+      "set": "reports",
+      "call": "d5abb5a5a9124d499e2f8aec290089d6854ad01fa0307d9968e35794ff94e708",
+      "target": "7fb6cc6f4e17d03ed9c81fc89ab521341b6aad8127749eab00bb61ecfd7dddc6",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "R06",
+      "set": "reports",
+      "call": "d25b68b5e98a169d58411ded4a8164b7b647e38827e515f32049c671dd9c52ba",
+      "target": "f529828979b5fc3a62c6ab3e2c0dc8d275b5e2005c51ee01102d8e1e6e1f351d",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "R07",
+      "set": "reports",
+      "call": "2b48bd632b00149d78ca67ad6d29d055f9743ab2e6470fab3861af871d18e925",
+      "target": "7ec544aafa80b83bb2305d44ef6129b674a12e2eac1be388fad3f7cdbdcccc66",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": "7ec544aafa80b83bb2305d44ef6129b674a12e2eac1be388fad3f7cdbdcccc66",
+          "lines": [
+            6,
+            6
+          ],
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "7ec544aafa80b83bb2305d44ef6129b674a12e2eac1be388fad3f7cdbdcccc66",
+          "lines": [
+            6,
+            6
+          ],
+          "ms": 385,
+          "calls": 1,
+          "input_tokens": 520,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "R08",
+      "set": "reports",
+      "call": "e08fa091fc3e7bb4e1d351323dd59c0551757564ff271817edb1729ba54c52db",
+      "target": "9e72e1b57ce115ed5da45f32b040ce6f8a55137d015f0c125abdc53597f2af42",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "R09",
+      "set": "reports",
+      "call": "cb8772d7c16c990986d379235cbe2b1b26373dcf9204a19d54ffc26424034fcf",
+      "target": "a37eb62dec2bfc9d698e77a00893cab3cb3aee769b4df4f4a68658518a7f77c1",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "R10",
+      "set": "reports",
+      "call": "9c81082825594407e4701083eb5a10f2f5cddd33252d088d03d05559b1e8a494",
+      "target": "131b7ed3c5ddbff0ba8bd4535255ef18ecc7c62479145752d5d7e1ce7cb4b331",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": "131b7ed3c5ddbff0ba8bd4535255ef18ecc7c62479145752d5d7e1ce7cb4b331",
+          "lines": [
+            10,
+            10
+          ],
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "131b7ed3c5ddbff0ba8bd4535255ef18ecc7c62479145752d5d7e1ce7cb4b331",
+          "lines": [
+            10,
+            10
+          ],
+          "ms": 473,
+          "calls": 1,
+          "input_tokens": 732,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "R11",
+      "set": "reports",
+      "call": "990c5878e36cbe0a62b50be85cfa30934ce07629892bc69471ab1efe7fa7c404",
+      "target": "7557bfc0461c67b7c1e4cb1143be86a2050fc9487eb2f63b98f75294bbb46360",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": "7557bfc0461c67b7c1e4cb1143be86a2050fc9487eb2f63b98f75294bbb46360",
+          "lines": [
+            15,
+            15
+          ],
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "7557bfc0461c67b7c1e4cb1143be86a2050fc9487eb2f63b98f75294bbb46360",
+          "lines": [
+            15,
+            15
+          ],
+          "ms": 585,
+          "calls": 1,
+          "input_tokens": 965,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "R12",
+      "set": "reports",
+      "call": "d4e9d3368fa949e36ea1a5679c015ac5be1895f2aa78aad69a3cc04814454d48",
+      "target": "c27a891a7e62eec115d896ccc350375cab2cbc67284a18255f5d790ebb58c6ed",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 30,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "R13",
+      "set": "reports",
+      "call": "ca9fadb84e37b3844eb0aef2a3269971b46e9e5719a21c1431d49f73651d4da1",
+      "target": "92bb05fb5a215b8b2c92836a8f4ea5de6100b21a5e71eccd62ecac003ffa78d9",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "R14",
+      "set": "reports",
+      "call": "4cf13ff829b0172ebf16a6c39861a6c31d5cac43dc74af90f2012e114eb6b9e0",
+      "target": "fe18ba61f2e336e3a5d92a0418236ee90bf0e254346e3f3c169ae5c9d8f5524e",
+      "resolved": true,
+      "arms": {
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    }
+  ]
+}

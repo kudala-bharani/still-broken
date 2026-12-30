@@ -1,0 +1,106 @@
+{
+  "python-dateutil": {
+    "2.7.0": {
+      "filename": "python_dateutil-2.7.0-py2.py3-none-any.whl",
+      "size": 207210,
+      "sha256": "07009062406cffd554a9b4135cd2ff167c9bf6b7aac61fe946c93e69fad1bbd8",
+      "url": "https://files.pythonhosted.org/packages/bc/c5/3449988d33baca4e9619f49a14e28026399b0a8c32817e28b503923a04ab/python_dateutil-2.7.0-py2.py3-none-any.whl",
+      "published_at": "2018-03-11T23:34:17.867960Z",
+      "requires_python": ">=2.7, !=3.0.*, !=3.1.*, !=3.2.*",
+      "yanked": false,
+      "yanked_reason": null
+    },
+    "2.7.5": {
+      "filename": "python_dateutil-2.7.5-py2.py3-none-any.whl",
+      "size": 225696,
+      "sha256": "063df5763652e21de43de7d9e00ccf239f953a832941e37be541614732cdfc93",
+      "url": "https://files.pythonhosted.org/packages/74/68/d87d9b36af36f44254a8d512cbfc48369103a3b9e474be9bdfe536abfc45/python_dateutil-2.7.5-py2.py3-none-any.whl",
+      "published_at": "2018-10-27T18:14:34.218008Z",
+      "requires_python": ">=2.7, !=3.0.*, !=3.1.*, !=3.2.*",
+      "yanked": false,
+      "yanked_reason": null
+    },
+    "2.8.0": {
+      "filename": "python_dateutil-2.8.0-py2.py3-none-any.whl",
+      "size": 226803,
+      "sha256": "7e6584c74aeed623791615e26efd690f29817a27c73085b78e4bad02493df2fb",
+      "url": "https://files.pythonhosted.org/packages/41/17/c62faccbfbd163c7f57f3844689e3a78bae1f403648a6afb1d0866d87fbb/python_dateutil-2.8.0-py2.py3-none-any.whl",
+      "published_at": "2019-02-05T14:12:35.322871Z",
+      "requires_python": ">=2.7, !=3.0.*, !=3.1.*, !=3.2.*",
+      "yanked": false,
+      "yanked_reason": null
+    },
+    "2.8.1": {
+      "filename": "python_dateutil-2.8.1-py2.py3-none-any.whl",
+      "size": 227183,
+      "sha256": "75bb3f31ea686f1197762692a9ee6a7550b59fc6ca3a1f4b5d7e32fb98e2da2a",
+      "url": "https://files.pythonhosted.org/packages/d4/70/d60450c3dd48ef87586924207ae8907090de0b306af2bce5d134d78615cb/python_dateutil-2.8.1-py2.py3-none-any.whl",
+      "published_at": "2019-11-03T05:42:01.643152Z",
+      "requires_python": "!=3.0.*,!=3.1.*,!=3.2.*,>=2.7",
+      "yanked": false,
+      "yanked_reason": null
+    },
+    "2.8.2": {
+      "filename": "python_dateutil-2.8.2-py2.py3-none-any.whl",
+      "size": 247702,
+      "sha256": "961d03dc3453ebbc59dbdea9e4e11c5651520a876d0f4db161e8674aae935da9",
+      "url": "https://files.pythonhosted.org/packages/36/7a/87837f39d0296e723bb9b62bbb257d0355c7f6128853c78955f57342a56d/python_dateutil-2.8.2-py2.py3-none-any.whl",
+      "published_at": "2021-07-14T08:19:18.161589Z",
+      "requires_python": "!=3.0.*,!=3.1.*,!=3.2.*,>=2.7",
+      "yanked": false,
+      "yanked_reason": null
+    },
+    "2.9.0": {
+      "filename": "python_dateutil-2.9.0-py2.py3-none-any.whl",
+      "size": 230495,
+      "sha256": "cbf2f1da5e6083ac2fbfd4da39a25f34312230110440f424a14c7558bb85d82e",
+      "url": "https://files.pythonhosted.org/packages/13/7f/98d6f9ca8b731506c85785bbb8806c01f5966a4df6d68c0d1cf3b16967e1/python_dateutil-2.9.0-py2.py3-none-any.whl",
+      "published_at": "2024-03-01T03:52:51.479771Z",
+      "requires_python": "!=3.0.*,!=3.1.*,!=3.2.*,>=2.7",
+      "yanked": false,
+      "yanked_reason": null
+    },
+    "2.9.0.post0": {
+      "filename": "python_dateutil-2.9.0.post0-py2.py3-none-any.whl",
+      "size": 229892,
+      "sha256": "a8b2bc7bffae282281c8140a97d3aa9c14da0b136dfe83f850eea9a5f7470427",
+      "url": "https://files.pythonhosted.org/packages/ec/57/56b9bcc3c9c6a792fcbaf139543cee77261f3651ca9da0c93f5c1221264b/python_dateutil-2.9.0.post0-py2.py3-none-any.whl",
+      "published_at": "2024-03-01T18:36:18.570437Z",
+      "requires_python": "!=3.0.*,!=3.1.*,!=3.2.*,>=2.7",
+      "yanked": false,
+      "yanked_reason": null
+    },
+    "3.0.0": {
+      "filename": "python_dateutil-3.0.0-py2.py3-none-any.whl",
+      "size": 94659,
+      "sha256": "3c79630202e4152c6add678446984236efe4f57e84d8e892aab0637bab82e9fd",
+      "url": "https://files.pythonhosted.org/packages/5a/17/cebee01d1c0c1441174cf0456ddc91b280d79acb65340c05e41d77866ee8/python_dateutil-3.0.0-py2.py3-none-any.whl",
+      "published_at": "2026-10-21T23:41:43.431814Z",
+      "requires_python": "!=3.0.*,!=3.1.*,!=3.2.*,>=2.7",
+      "yanked": false,
+      "yanked_reason": null
+    },
+    "4.0.0": {
+      "filename": "python_dateutil-4.0.0-py3-none-any.whl",
+      "size": 92853,
+      "sha256": "a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c",
+      "url": "https://files.pythonhosted.org/packages/2f/a9/52b89563d154433d79b51ed1eb4842bf7334cb2696891a7fe135618853d7/python_dateutil-4.0.0-py3-none-any.whl",
+      "published_at": "2026-11-01T07:02:40.797470Z",
+      "requires_python": ">=3.11",
+      "yanked": false,
+      "yanked_reason": null
+    }
+  },
+  "tzdata": {
+    "2026.6": {
+      "filename": "tzdata-2026.6-py2.py3-none-any.whl",
+      "size": 348210,
+      "sha256": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec",
+      "url": "https://files.pythonhosted.org/packages/0a/66/9a06c2227fedfd4919f0eaaa8b94377d9730882a7e4f95823c9a331ab5e1/tzdata-2026.6-py2.py3-none-any.whl",
+      "published_at": "2026-10-28T09:57:07.276552Z",
+      "requires_python": ">=2",
+      "yanked": false,
+      "yanked_reason": null
+    }
+  }
+}

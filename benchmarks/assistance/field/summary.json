@@ -1,0 +1,66 @@
+{
+  "ledger": "d7cbd7490622d9edda87751edd8fbf82f349bb847633088c7c2c7aac0808c1f2",
+  "n": 28,
+  "resolved": 26,
+  "positive": 6,
+  "unrepresentable": 0,
+  "totals": {
+    "original": {
+      "exact": 1,
+      "wrong_value": 2,
+      "missed": 3,
+      "blank": 11,
+      "overreach": 9,
+      "unresolved": 2,
+      "offered": 12,
+      "unverified": 0,
+      "calls": 14,
+      "input_tokens": 13908,
+      "output_tokens": 84,
+      "errors": 0,
+      "rejections": 0
+    },
+    "rules": {
+      "exact": 0,
+      "wrong_value": 0,
+      "missed": 6,
+      "blank": 16,
+      "overreach": 4,
+      "unresolved": 2,
+      "offered": 4,
+      "unverified": 0,
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "errors": 0,
+      "rejections": 0
+    },
+    "local": {
+      "exact": 1,
+      "wrong_value": 3,
+      "missed": 2,
+      "blank": 10,
+      "overreach": 10,
+      "unresolved": 2,
+      "offered": 14,
+      "unverified": 0,
+      "calls": 16,
+      "input_tokens": 17879,
+      "output_tokens": 96,
+      "errors": 0,
+      "rejections": 0
+    }
+  },
+  "paired": {
+    "original": {
+      "win": 0,
+      "tie": 25,
+      "loss": 1
+    },
+    "rules": {
+      "win": 2,
+      "tie": 17,
+      "loss": 7
+    }
+  }
+}

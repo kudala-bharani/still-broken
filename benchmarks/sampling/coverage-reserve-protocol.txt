@@ -1,0 +1,14 @@
+Independent example-enriched reserve, 2026-12-28
+Freeze before searching the reserve. Separate from the ordinary holdout. Do not pool these samples or replace any primary cases.
+
+Use GitHub connector search_issues only. Search both states in creation-descending order, requesting 100 results at a time. Use these fixed queries with created:<=2026-12-28T22:10:51Z and the same qualifier at each inclusive oldest timestamp. On a short page, verify exhaustion with created:<oldest. Exclude repeated issue identities and stop at quota after covering time ties or at exhaustion. Do not change search terms.
+
+1. repo:pallets/click is:issue in:body "click.command" (60)
+2. repo:dgilland/pydash is:issue in:body "pydash" (40)
+3. is:public is:issue -repo:jsonpath-ng/jsonpath-ng in:body "jsonpath_ng" "parse" (40)
+
+Require the original body to contain every quoted literal, case insensitive. Validate the public issue repository, number, URL and creation timestamp. The third group may use any public repository except jsonpath-ng/jsonpath-ng. Assign each issue to the first matching group with remaining quota in declared order. Within groups select newest first, larger issue number next, then ascending repository full name for equal date and number. No redistribution across groups.
+
+Use the frozen ordinary holdout eligibility criteria, including all previous identity and text digest exclusions plus every retained ordinary holdout identity and digest. Use SHA-256 of UTF-8 title and body, stripped separately as Python str.strip(), omitting blanks and joining by two line feeds. Exclude matching normalized hashes of prior reports, previously retained reserve records and excluded identities encountered during reserve retrieval. Retain sensitive subjects in the quota but save only identity, creation date, normalized digest and skip flag with empty title and body. Preserve original title and body for ordinary inputs, with null body converted to empty. Reject only nonmatching searches or identity, PRs, unavailable public reports, invalid intake, duplicates or exclusions.
+
+No case-specific selection, independent judgment, diagnostic calls, account changes, issue execution, comments, links or external writes. Record aggregate counts, search limitations and unavoidable shortfalls. Freeze file digests before review.

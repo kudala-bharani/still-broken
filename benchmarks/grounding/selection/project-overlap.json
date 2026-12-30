@@ -1,0 +1,15 @@
+{
+  "sealed_at": "2026-12-29T23:11:44.171827+00:00",
+  "protocol": "e4251b3ea20288579cf850083a8c14befbf144b424a19964f9f92684a491f2d9",
+  "reference": {
+    "selection/G/manifest.json": "1ac4918f911bed6666d3a1193f78571f730a91ab08c35a1f3e034070cca8705b",
+    "selection/H/manifest.json": "feb38687ef2ff71c61fffde92bfa82b3e77fe3d5d960bfe53b157ee777ce9e5f",
+    "selection/I/manifest.json": "e4b1af87f82dffd26d451fd8f020512f6087c0d29fcab40650460e63eb4e976a",
+    "selection/J/manifest.json": "06c7af27edd905f82dca2309a27cb65871e36f2c40a4e643d50f6f9e335604cc"
+  },
+  "readers": {
+    "Kapp": "f476acfa8e6cba0379292bcc75b83c7c469f04f88fd311fa2638f25f4f194d66",
+    "Lapp": "c3abe4ec742ba62cb41e15b2d35b31a23050e01a2341c0239f55583d9ea6b7bd",
+    "M": "cb68cb01607ecd52ea64b3fcbe88eb2d4a26d5ff9907d00c1bd4d4b6ad69bc72"
+  }
+}

@@ -1,0 +1,709 @@
+diff --git a/stillbroken/planner/__init__.py b/stillbroken/planner/__init__.py
+--- a/stillbroken/planner/__init__.py
++++ b/stillbroken/planner/__init__.py
+@@ -10,9 +10,8 @@
+ import time
+ 
+ from . import _policy, _provider
+-from ._examples import ABSTENTIONS, EXAMPLES, MISSING
++from ._examples import EXAMPLES, OTHER
+ from ._extract import NeedsDetail, OutOfScope, extract
+-from ._focus import focus
+ from ._ranker import MODEL_VERSION, model as local_model
+ from ._versions import PACKAGES, package_name, version_from_text
+ 
+@@ -41,7 +40,7 @@
+              "description": "Sends the issue to a configured endpoint for structured routing."},
+         ],
+         "local": {"examples": sum(map(len, EXAMPLES.values())),
+-                  "classes": len(EXAMPLES) - len(ABSTENTIONS), "version": MODEL_VERSION}
++                  "classes": len(EXAMPLES) - 1, "version": MODEL_VERSION}
+     }
+ 
+ 
+@@ -92,8 +91,11 @@
+         return finish("clarify", "The model did not return a valid, grounded choice.",
+                       "Can you verify the declaration or use the local model?", "provider_invalid")
+ 
+-    def unknown(*, vague=False) -> dict:
+-        if not _policy.requires_more(report.active, vague=vague):
++    def unknown() -> dict:
++        if _policy.out_of_scope(text) or not (
++            hint or re.search(r"\b(?:click|jsonpath(?:[-_]ng)?|pydash|flag|option|"
++                              r"clirunner|jsonpath_ng|switch)\b", text, re.I)
++        ):
+             return finish("unsupported", "The report does not match a supported check.")
+         return finish("clarify", "The report does not identify a single supported behavior.",
+                       "Which API call or option failed, and what did you expect instead?")
+@@ -112,11 +114,6 @@
+     if _policy.injection(text):
+         return finish("clarify", "The report contains directions to the model.",
+                       "Can you provide only the symptoms and a minimal example?")
+-    report = focus(text)
+-    if _policy.unrelated(report.active):
+-        return finish("unsupported", "The report describes a different library or operation.")
+-    if report.swapped_roles():
+-        return finish("unsupported", "The reported failure is a comparison case in this probe.")
+ 
+     inferred = [p for p, pattern in PACKAGES.items() if re.search(pattern, text, re.I)]
+     if not hint and len(inferred) == 1:
+@@ -166,12 +163,12 @@
+         if not isinstance(probe, str) or probe not in probes:
+             return invalid()
+         # Do not trust a self-reported probability. Report local agreement separately.
+-        fit = next((m for m in local_model().rank(report.active) if m.probe_id == probe), None)
++        fit = next((m for m in local_model().rank(text) if m.probe_id == probe), None)
+         result["confidence"] = _strength(fit.score) if fit else 0.0
+         result["signals"] = [{"name": "Choice", "value": "Grounded in report"},
+                              {"name": "Local match", "value": f'{result["confidence"]:.2f}'}]
+     elif mode == "rules":
+-        hits = _policy.rules(report.active, set(probes))
++        hits = _policy.rules(text, set(probes))
+         if len(hits) > 1:
+             alternatives([(key, 1.0) for key, _ in hits])
+             return finish("clarify", "Multiple API signatures matched.",
+@@ -179,11 +176,11 @@
+         if not hits:
+             return unknown()
+         probe, excerpt = hits[0]
+-        add_evidence(report.quote(excerpt, text))
++        add_evidence(excerpt)
+         result["confidence"] = 1.0
+         result["signals"] = [{"name": "Rule", "value": "Explicit signature"}]
+     else:
+-        ranked = local_model().rank(report.active)
++        ranked = local_model().rank(text)
+         viable = [m for m in ranked if m.probe_id in probes]
+         if not viable:
+             return unknown()
+@@ -195,44 +192,33 @@
+             {"name": "Nearest example", "value": f"{first.nearest:.2f} cosine"},
+         ]
+         alternatives([(m.probe_id, _strength(m.score)) for m in viable[1:] if m.score >= .20])
+-        if ranked[0].probe_id in ABSTENTIONS:
+-            return unknown(vague=ranked[0].probe_id == MISSING)
+-        if ranked[0].probe_id != probe and ranked[0].score >= .4:
++        if ranked[0].probe_id not in (OTHER, probe) and ranked[0].score >= .4:
+             return finish("unsupported", "The reported behavior belongs to another package or check.")
+-        if first.score < .28:
++        if ranked[0].probe_id == OTHER or first.score < .28:
+             return unknown()
+         add_evidence(first.excerpt)
+         if (len(viable) > 1 and viable[1].score >= .28
+-                and (first.score - viable[1].score < .10 or viable[1].score >= .48)):
+-            rival = viable[1]
+-            concern = _policy.concern(rival.probe_id, report.active)
+-            # An explicit second API can be a separate issue even when its
+-            # reproduction would need more detail. Ask which one to check.
+-            if (not concern or (concern[0] == "clarify" and rival.score >= .48
+-                                and _policy.rules(report.active, {rival.probe_id}))):
+-                alternatives([(m.probe_id, _strength(m.score)) for m in viable if m.score >= .28])
+-                return finish("clarify", "The report could describe two different checks.",
+-                              "Which of the suggested behaviors should be tested first?")
+-
+-    if report.controls:
+-        result["signals"].append({"name": "Working comparisons", "value": str(len(report.controls))})
+-    problem = _policy.concern(probe, report.active)
++                and (first.score - viable[1].score < .10 or viable[1].score >= .48)
++                and _policy.concern(viable[1].probe_id, text) is None):
++            alternatives([(m.probe_id, _strength(m.score)) for m in viable if m.score >= .28])
++            return finish("clarify", "The report could describe two different checks.",
++                          "Which of the suggested behaviors should be tested first?")
++
++    problem = _policy.concern(probe, text)
+     if problem:
+         status, detail = problem
+-        if status == "unsupported" or _policy.out_of_scope(report.active):
++        if status == "unsupported" or _policy.out_of_scope(text):
+             return finish("unsupported", detail if status == "unsupported" else
+                           "The report does not match a supported check.")
+         return finish("clarify", "A key condition is missing from the report.", detail)
+     try:
+-        fields = extract(probe, report.active)
++        fields = extract(probe, text)
+     except NeedsDetail as exc:
+         return finish("clarify", "The check needs a concrete input.", str(exc))
+     except OutOfScope as exc:
+         return finish("unsupported", str(exc))
+-    fields.sources = {k: report.quote(v, text) for k, v in fields.sources.items()}
+     chosen = probes[probe]
+-    if hint != chosen["package"]:
+-        version(chosen["package"])
++    version(chosen["package"])
+     result.update(probe_id=probe, package=chosen["package"], params=fields.values,
+                   defaults_used=[k for k in fields.values if k not in fields.sources],
+                   parameter_sources=fields.sources)
+diff --git a/stillbroken/planner/_examples.py b/stillbroken/planner/_examples.py
+--- a/stillbroken/planner/_examples.py
++++ b/stillbroken/planner/_examples.py
+@@ -5,8 +5,6 @@
+ """
+ 
+ OTHER = "_other"
+-MISSING = "_missing"
+-ABSTENTIONS = frozenset({OTHER, MISSING})
+ EXAMPLES: dict[str, tuple[str, ...]] = {
+     "jsonpath-nonmapping": (
+         "Calling parse('fruit').update(['fruit'], 9) gives a list indices error.",
+@@ -29,8 +27,6 @@
+         "Named keys can't be updated or removed from a plain list.",
+         "JSONPath update and filter don't check if the input is a mapping.",
+         "I can find a nonexistent field but attempting to update it on a string fails.",
+-        "Path updates on plain strings give a TypeError.",
+-        "filter is trying to treat the array like an object with named fields.",
+     ),
+     "jsonpath-negative-index": (
+         "JSONPath find throws IndexError for an out-of-bounds negative array index.",
+@@ -49,8 +45,6 @@
+         "jsonpath_ng Index(-7).find fails on two elements",
+         "One item in the list, path [-2] raises list index out of range.",
+         "What happens to json path when I access an index below -len?",
+-        "Reading a negative position past the front of an array throws.",
+-        "JSONPath returns list index out of range for a negative selector.",
+     ),
+     "jsonpath-full-path": (
+         "I can't use a JSONPath full_path as a dictionary key.",
+@@ -69,8 +63,6 @@
+         "Keying results on their complete path raises a hash error.",
+         "d[result.full_path] = result.value fails in Python",
+         "full_path and hashability of JSONPath matches",
+-        "The full path cannot be a dict key because hashing fails.",
+-        "TypeError while hashing the path on a JSONPath result",
+     ),
+     "click-typed-flag": (
+         "After upgrading, my boolean option always evaluates to False.",
+@@ -95,8 +87,6 @@
+         "An inferred bool flag ignores the command line.",
+         "Even when the switch is present it stays disabled.",
+         "A Boolean flag fails to activate and stays off.",
+-        "Booleans don't switch to true when I explicitly pass the flag.",
+-        "Click: --save is always false even though I supplied it.",
+     ),
+     "click-optional-value": (
+         "Click requires an argument on an option with an optional value.",
+@@ -119,8 +109,6 @@
+         "Option --level needs a value even though the value is optional.",
+         "Click cannot use the optional value pattern.",
+         "The option alone should select a constant, not report missing input.",
+-        "Optional argument handling regressed for --level without a value.",
+-        "A flag on its own should mean the flag value but it's requesting input now.",
+     ),
+     "click-float-clamp": (
+         "When clamped to an integer bound a Click FloatRange returns int instead of float.",
+@@ -139,8 +127,6 @@
+         "Click clamps an input to 1 instead of 1.0.",
+         "FloatRange clamping returns a mixture of ints and floats.",
+         "Expect float but see int on a clamped CLI option",
+-        "The edges of a Click float range are not floats if I clamp.",
+-        "FloatRange returns the wrong data type when the input exceeds a bound.",
+     ),
+     "click-exit-stderr": (
+         "CliRunner.invoke drops stderr from result.output on nonzero exit.",
+@@ -159,8 +145,6 @@
+         "Click echoes to err and exits, but runner.output is empty.",
+         "When I call sys.exit inside a test the error output isn't collected.",
+         "Error output is not flushed by the Click test runner on exit.",
+-        "CliRunner: err stream missing if a command quits with an error status.",
+-        "SystemExit raised right after stderr makes output disappear.",
+     ),
+     "click-parameter-source": (
+         "Calling ctx.get_parameter_source inside convert returns None.",
+@@ -179,8 +163,6 @@
+         "Custom converters see no argument source for an explicitly supplied value.",
+         "ParamType.convert sees None instead of ParameterSource.DEFAULT",
+         "get_parameter_source returns nothing when asked inside a custom converter.",
+-        "For a custom parameter type I need the value source inside convert.",
+-        "I lost the parameter origin during option conversion.",
+     ),
+     "pydash-sample-size": (
+         "A zero-size sample returns an item instead of an empty list.",
+@@ -201,8 +183,6 @@
+         "Passing a count of 0 to sample size gets me one element.",
+         "Why is it picking a random entry when I requested none?",
+         "Drawing no items still returns one member of the input collection.",
+-        "Calling sample_size with count equal to zero generates an unexpected entry.",
+-        "An empty selection from sample_size still picks one result.",
+     ),
+     "pydash-range-index": (
+         "pydash.index_of on range objects isn't consistent with lists.",
+@@ -221,8 +201,6 @@
+         "index_of on range object should skip values before the given index.",
+         "Wrong index reported when searching in an integer range",
+         "index_of fails for range iterables.",
+-        "Can't get the right position for an item inside a built-in Python range.",
+-        "Searching for the index of a value in a stepped sequence returns a wrong result.",
+     ),
+     OTHER: (
+         "The Click installation doesn't work on my shell.",
+@@ -261,75 +239,5 @@
+         "A string value is missing when I read this file.",
+         "How can we add type hints to this function?",
+         "A local update crashes and the list of changes isn't shown.",
+-        "Click --help displays a flag more than once.",
+-        "Help page shows the wrong default for a boolean option.",
+-        "Changing the width of my terminal hides the end of the help description.",
+-        "Click groups ignore custom command names when I override them.",
+-        "My Click application hangs when prompting for user input.",
+-        "click.Choice doesn't allow me to customize how each option is printed.",
+-        "The glob expansion on Windows changes my parameter value.",
+-        "Context doesn't pass a command option to a nested group.",
+-        "Pressing a tab in my terminal displays completion suggestions in the wrong order.",
+-        "When I supply two conflicting options the parser picks the wrong default.",
+-        "The program lists option flags in a different order in the usage message.",
+-        "The --count switch should tell me how often the user supplied it.",
+-        "Can you document how to run the example from a subdirectory?",
+-        "The shell does not accept the syntax given in the command reference.",
+-        "The Click tool doesn't set its locale for Unicode help output.",
+-        "The installation process fails because of conflicting dependencies.",
+-        "Passing a directory to the path validation function gives an unexpected error.",
+-        "Pydash group_by loses the order of dictionary keys.",
+-        "My nested dictionary gets modified while calling merge.",
+-        "Sorting a Python list via sort_by makes a copy.",
+-        "I need a new option which only displays user configuration.",
+-        "JSONPath cannot match a regular expression in a filter expression.",
+-        "The selector matches fields more than once after recursive descent.",
+-        "Applying find to a nested object returns duplicates.",
+-        "Dictionary wildcard order in JSONPath queries is inconsistent.",
+-        "JSONPath returns a malformed expression for the full path as text.",
+-        "Escaped quotes in JSON keys cause a syntax error.",
+-        "Matching object fields by prefix inside a filter expression",
+-        "How can I append elements to a list using a JSONPath update?",
+-        "I want to remove a nested wildcard node from an object.",
+-        "The build fails to resolve a binary for the requested platform.",
+-        "I want to add a completion plugin for the next release.",
+-    ),
+-    MISSING: (
+-        "Still broken for me.",
+-        "Something is wrong since I updated.",
+-        "I'm also seeing the failure described earlier.",
+-        "That is the error I encountered too.",
+-        "Has anyone investigated this yet?",
+-        "The new behavior is frustrating and I am stuck.",
+-        "I got the same problem today.",
+-        "This fails now, though it used to be fine.",
+-        "Looks like the issue has come back.",
+-        "I can reproduce, no code to share.",
+-        "I need more information about this error.",
+-        "This isn't working right, any suggestions?",
+-        "Is there already a fix for that?",
+-        "A regression in the package",
+-        "Some behavior is different after I updated the library.",
+-        "The same exception happens on my machine.",
+-        "I will provide an example later.",
+-        "After installing a new release my tests fail.",
+-        "Everything was fine until the upgrade.",
+-        "Try the earlier example, it fails for me now.",
+-        "Any solution? I'm hitting it too.",
+-        "TypeError with no further information.",
+-        "Running locally gives me a strange result",
+-        "I can't tell whether the bug is fixed.",
+-        "One of my tests is failing again.",
+-        "See the issue linked above.",
+-        "Here is another report of that crash.",
+-        "The latest release changed the result unexpectedly.",
+-        "It doesn't do what I expect with this input.",
+-        "Can you help track down an exception?",
+-        "Something odd happens with my CLI options.",
+-        "One of the flags stopped working on my machine.",
+-        "An error using the new build",
+-        "No details available right now.",
+-        "Which release has the fix?",
+-        "I am experiencing unexpected behavior when invoking the program.",
+     ),
+ }
+diff --git a/stillbroken/planner/_extract.py b/stillbroken/planner/_extract.py
+--- a/stillbroken/planner/_extract.py
++++ b/stillbroken/planner/_extract.py
+@@ -56,10 +56,9 @@
+     r"""\s*(?:-?\d+(?:\.\d+)?|True|False|None|'[^'\\\n]{0,50}'|"[^"\\\n]{0,50}")\s*(,|$)"""
+ )
+ _NUMBERS = "zero one two three four five six seven eight nine ten".split()
+-_QUANTITY = r"(\d{1,9}|" + "|".join(_NUMBERS) + ")"
+-
+-
+-def _size(fields: Fields, text: str, prefix: str, *, count_items: bool = False) -> None:
++
++
++def _size(fields: Fields, text: str, prefix: str) -> None:
+     values = _find(prefix + r"\s*[\[(]([^\n\]\)]{0,500})[\])]", text)
+     if values:
+         contents, count, start = values[1].strip(), 0, 0
+@@ -72,23 +71,14 @@
+         else:
+             fields.put("size", count, values)
+             return
+-    number = _find(
+-        r"\b(?:length|(?:list|tuple|array|collection|input) size)(?:\s+of)?\b"
+-        r"\s*(?:[=:]\s*)?" + _QUANTITY + r"\b", text)
++    number = _find(r"\b(?:length|(?:list|tuple|array|collection|input) size)(?:\s+of)?\b\s*(?:[=:]\s*)?(\d{1,9})\b", text)
+     if not number:
+         number = _find(
+-            r"\b" + _QUANTITY + r"[- ](?:element|item|entry|value|number)[- ]"
+-            r"(?:list|array|tuple|input|collection)\b", text)
++            r"\b(\d{1,9}|zero|one|two|three|four|five|six|seven|eight|nine|ten)"
++            r"[- ](?:element|item|entry|value|number)[- ](?:list|array|tuple|input|collection)\b",
++            text)
+     if not number:
+-        number = _find(
+-            r"\b(?:from|list of|array of|tuple of|input of|collection of)\s+"
+-            + _QUANTITY + r"\b(?!\.\d)", text)
+-    if not number and count_items:
+-        # In a sample-size report an item count can refer to the requested
+-        # sample instead of the collection, so use this form only for indexing.
+-        number = _find(
+-            r"(?<![.\w-])" + _QUANTITY + r"\s+(?:elements?|items?|entries|entry|values?)\b",
+-            text)
++        number = _find(r"\b(?:from|list of|array of|tuple of|input of|collection of)\s+(\d{1,9})\b", text)
+     if number:
+         n = number[1].lower()
+         fields.put("size", int(n) if n.isdigit() else _NUMBERS.index(n), number)
+@@ -97,11 +87,9 @@
+ def _jsonpath(fields: Fields, probe: str, text: str) -> None:
+     if probe == "jsonpath-negative-index":
+         index = _find(r"(?:\[\s*|\b(?:index|indexerror|offset|position)\b\s*(?:[:=(]\s*)?)(-\d{1,9})\b", text)
+-        if not index:
+-            index = _find(r"(?<![.\w-])(-\d{1,9})\s+(?:array |list )?(?:index|offset|position)\b", text)
+         if index:
+             fields.put("index", int(index[1]), index)
+-        _size(fields, text, r"\.find\(", count_items=True)
++        _size(fields, text, r"\.find\(")
+         if "size" in fields.values and "index" not in fields.values:
+             # Preserve the out-of-range condition if size alone is specified.
+             fields.put("index", -fields.values["size"] - 1, fields.sources["size"])
+@@ -202,9 +190,7 @@
+         elif typed := _find(r"(?:typed|explicit(?:ly)?(?: set)? (?:type|bool))", text):
+             fields.put("typed", True, typed)
+     elif probe == "click-optional-value":
+-        value = _find(
+-            r"""flag_value\s*(?:=|:|\b(?:of|is)\b(?=\s*[-\d"']))\s*("[^"\n]*"|'[^'\n]*'|[\w.-]+)""",
+-            declaration or text)
++        value = _find(r"""flag_value\s*=\s*("[^"\n]*"|'[^'\n]*'|[\w.-]+)""", declaration or text)
+         if value:
+             if value[1][0] in ("'", '"'):
+                 fields.put("kind", "string", value)
+diff --git a/stillbroken/planner/_focus.py b/stillbroken/planner/_focus.py
+deleted file mode 100644
+--- a/stillbroken/planner/_focus.py
++++ /dev/null
+@@ -1,99 +0,0 @@
+-"""Identify comparison examples so their inputs do not replace the failing ones."""
+-from __future__ import annotations
+-
+-import re
+-from dataclasses import dataclass
+-
+-# Preserve dots in package versions and function calls, and commas in literals.
+-_BREAK = re.compile(
+-    r"(?<=[.!?;])[\t ]+|[,;]?[\t ]{1,12}\b(?:but|whereas|however|yet|while)\b[,]?\s+|"
+-    r"(?<= works),\s+|(?<= fine),\s+|(?<= passes),\s+|(?<= valid),\s+|(?<= correct),\s+|"
+-    r",\s+(?=(?:works|passes|fails|failed|breaks|throws|raises)\b)",
+-    re.I,
+-)
+-_WORKING = re.compile(
+-    r"\b(?:works|worked|passes|passed|succeeds|succeeded|success with|behaves normally|as expected|"
+-    r"(?:is|are|was|seems?) (?:fine|correct|valid|ok(?:ay)?|normal)|without errors?)\b|"
+-    r"^[*_# \t]*(?:success|positive control|control|working|passing)"
+-    r"(?: [\w -]{0,25})?(?:[:.]|$)", re.I | re.M)
+-_FAILING = re.compile(
+-    r"\b(?:fail(?:s|ed|ure|ing)?|broke(?:n)?|breaks?|crash(?:es|ed)?|wrong|incorrect(?:ly)?|"
+-    r"bug|loss|missing|loses?|lost|instead|expect(?:ed)? .{1,45} (?:get|got)|"
+-    r"no longer|stop(?:ped|s)|(?:not|isn.t|doesn.t|won.t|don.t|never)\s+(?:\w+ )?work\w*|"
+-    r"throw(?:s|n)?|raise[sd]?|Error|TypeError|IndexError|requires an argument|"
+-    r"stuck|ignored|(?:always|remains?|stays?) false)\b", re.I)
+-_SECTION = re.compile(
+-    r"^[*_# \t]*(working|success|pass(?:ing)?|control|fail(?:ing|ure)?|broken|actual|bad)"
+-    r"(?: +(?:case|example|version|result|input|control))?[*_ \t]*[:.]?[*_ \t]*$", re.I)
+-_PARAMETER = re.compile(
+-    r"--[a-z]|[-+]\d|\b(?:n|count|size|default|type)\s*=|\b\w{1,80}\s*\(|\b(?:"
+-    r"negative|zero|item|list|string|output|option|flag|value|samples?|range|size|number)\b", re.I)
+-_LITERAL = re.compile(r"""(?<!\w)(?:'[^'\n]{0,100}'|"[^"\n]{0,100}")""")
+-
+-
+-@dataclass(frozen=True)
+-class Focus:
+-    active: str
+-    controls: tuple[str, ...] = ()
+-
+-    def quote(self, candidate: str, original: str) -> str:
+-        """Projection may join lines. Return only a span actually in the input."""
+-        if candidate in original:
+-            return candidate
+-        return max(
+-            (s for line in candidate.splitlines() if (s := line.strip()) and s in original),
+-            key=len, default="",
+-        )
+-
+-    def swapped_roles(self) -> bool:
+-        """Avoid testing a healthy case as the symptom and a failure as the control."""
+-        if not self.controls:
+-            return False
+-        working = "\n".join(self.controls)
+-        for passing, failing in (
+-            (r"index_of.{0,70}\brange\b", r"\blists?\b"),
+-            (r"\bstderr\b", r"\bstdout\b"),
+-            (r"\b(?:convert|conversion)\b", r"\bcallback\b"),
+-            (r"\b(?:bare|alone|without a value)\b", r"explicit (?:argument|value)|--[\w-]{1,64}[= ]+\d+"),
+-        ):
+-            if (re.search(passing, working, re.I) and re.search(failing, self.active, re.I)
+-                    and not re.search(passing, self.active, re.I)):
+-                return True
+-        # The bare switch must be the failure for the optional-value probe.
+-        for option in re.findall(r"(?im)\bworks with (--[\w-]+)[.! ]*$", working):
+-            if re.search(re.escape(option) + r"(?:=|\s+)(?:\d+|[\w-]+[.! ]*$)", self.active, re.I):
+-                return True
+-        return False
+-
+-
+-def focus(text: str) -> Focus:
+-    """Keep failing clauses and shared context, including the original casing."""
+-    if not _WORKING.search(text):
+-        return Focus(text)
+-    active, controls = [], []
+-    control_block = False
+-    # A block headed "Working:" can contain a snippet on the following line.
+-    for line in text.splitlines():
+-        header = len(line) <= 96 and _SECTION.fullmatch(line)
+-        if header:
+-            control_block = header[1].lower() in {"pass", "passing", "control", "working", "success"}
+-            continue
+-        if not line.strip():
+-            control_block = False
+-            continue
+-        for part in _BREAK.split(line):
+-            piece = part.strip()
+-            if not piece:
+-                continue
+-            # A literal named "wrong" or "error" is data, not a symptom.
+-            wording = _LITERAL.sub("", piece)
+-            if _FAILING.search(wording):
+-                control_block = False
+-            elif control_block or _WORKING.search(wording):
+-                controls.append(piece)
+-                continue
+-            active.append(piece)
+-    remaining = "\n".join(active)
+-    if not controls or not remaining or not (_PARAMETER.search(remaining) or _FAILING.search(remaining)):
+-        return Focus(text)
+-    return Focus(remaining, tuple(controls))
+diff --git a/stillbroken/planner/_policy.py b/stillbroken/planner/_policy.py
+--- a/stillbroken/planner/_policy.py
++++ b/stillbroken/planner/_policy.py
+@@ -2,8 +2,6 @@
+ from __future__ import annotations
+ 
+ import re
+-
+-from ._ranker import tokens
+ 
+ # The baseline matches API names and explicit keywords. It does not call the model.
+ RULES = {
+@@ -37,7 +35,7 @@
+         r"optional|without (?:an? )?(?:explicit )?(?:argument|value|parameter)|"
+         r"flag[ _]value.{0,70}requires? an argument|requires? an argument.{0,70}flag[ _]value|"
+         r"is_flag\s*=\s*false|flag_value\s*=|"
+-        r"no (?:following )?(?:argument|value)|standalone|omit|bare|alone|on its own|by itself",
++        r"no (?:following )?(?:argument|value)|standalone|omit|bare|alone|on its own",
+         "What happens when you pass the option without a value? Include its declaration."),
+     "click-float-clamp": (
+         r"clamp|clipp|out.of.bounds|(?:above|below) (?:the )?(?:upper|lower)",
+@@ -49,8 +47,7 @@
+         r"source|origin|came from|where.{0,70}(?:came|input)|default.{0,70}command.?line",
+         "Where are you trying to read the option’s source during conversion?"),
+     "pydash-sample-size": (
+-        r"sampl|random|(?:pick|draw|select|choos|ask for|request)\w* (?:zero|0|no )|"
+-        r"\bn\s*=\s*\d+\b.{0,65}\b(?:item|element|collection|empty list)",
++        r"sampl|random|(?:pick|draw|select|choos|ask for|request)\w* (?:zero|0|no )",
+         "How many items did you request from sample_size?"),
+     "pydash-range-index": (
+         r"\brange\b|stepped sequence",
+@@ -65,61 +62,22 @@
+     "click-optional-value": r"flag|option|switch|--[a-z]",
+     "click-float-clamp": r"float|decimal|range",
+     "click-exit-stderr": r"stderr|standard error|\berr\s*=|error (?:stream|output|text|message)",
+-    "click-parameter-source": (
+-        r"convert|conversion|paramtype|custom (?:parameter |option )?type|"
+-        r"while parsing|before (?:the )?(?:command )?callback"
+-    ),
++    "click-parameter-source": r"parameter|option|argument|converter|paramtype|convert",
+     "pydash-range-index": r"index|find|position|look[ -]?up|search",
+ }
+ # Explicit incompatible contexts. These protect against near matches which
+ # produce a plausible but irrelevant check.
+ INCOMPATIBLE = {
+-    "click-optional-value": (
+-        r"(?:flag_value\s*=\s*(?:true|false|int|str|bool|none)\b|is_flag\s*=\s*true\b|"
+-        r"\b(?:envvar|environment variable|callable|ordering|order.sensitive|choices?)\b)"
+-    ),
+-    "click-typed-flag": (
+-        r"\b(?:envvar|environment variable|order.sensitive|callable|paired flags?)\b|"
+-        r"--[\w-]{1,64}\s*[/;]\s*--[\w-]+|\bis_flag\s*=\s*false\b|"
+-        r"\b(?:omit(?:ted)?|absent|not (?:passed|supplied))\b[^.;]{0,45}"
+-        r"\b(?:is|returns|remains|still) (?:true|enabled)\b|"
+-        r"\b(?:pass|supply)\b.{0,35}\bwith (?:an? )?(?:explicit )?value\b"
+-    ),
++    "click-optional-value": r"flag_value\s*=\s*(?:true|false|int|str|bool)\b|"
++                            r"\b(?:envvar|environment variable|callable|ordering|order.sensitive)\b",
++    "click-typed-flag": r"\b(?:envvar|environment variable|order.sensitive|callable)\b",
+     "click-float-clamp": r"\b(?:IntRange|NaN)\b",
+-    "click-exit-stderr": (
+-        r"\b(?:concurrent|thread|thread.safe|race condition|stdout[, ]+not stderr|successful exit|"
+-        r"(?:exits?|exit code|exit status) (?:with )?zero|exit(?:s|ed)? successfully)\b"
+-    ),
+-    "click-parameter-source": (
+-        r"\b(?:environment variable|envvar|default_map|prompt|shell completion|"
+-        r"outside (?:of )?convert|command body|after (?:processing|converting|the conversion|"
+-        r"(?:the |a )?command (?:runs|returns|is invoked)))\b"
+-    ),
+-    "jsonpath-nonmapping": (
+-        r"\b(?:update_or_create|recursive descent|regular expression|wildcard|"
+-        r"filter expression|append|element order)\b|\[\s*[?*]|\.{2}[\w*]"
+-    ),
+-    "jsonpath-negative-index": (
+-        r"\b(?:slice|slicing|predicate|recursive descent|filter|update|update_or_create|delete)\b"
+-    ),
+-    "jsonpath-full-path": (
+-        r"\b(?:to_string|string (?:representation|formatting)|formatting|escaping|"
+-        r"serialization|rendering)\b"
+-    ),
+-    "pydash-sample-size": (
+-        r"\b(?:sample|shuffle|choices?)\s*\(|\brandom\.(?:choices?|sample)\b|"
+-        r"\b(?:from|on|of)\s+(?:a |the )?(?:set|dict|dictionary|generator)\b|"
+-        r"\b(?:count|n)\s+(?:(?:is|was) )?omitted\b|"
+-        r"\b(?:omit(?:ted|ting)?|without) (?:the |a )?(?:sample )?(?:count|n)\b|"
+-        r"\bsample_size\s*\([^\n)]{0,300},\s*(?:n\s*=\s*)?None\s*\)"
+-    ),
+-    "pydash-range-index": r"\b(?:sorted_index|last_index_of|find_index|range_|generator|iterator)\b",
++    "click-exit-stderr": r"\b(?:concurrent|thread.safe|race condition)\b",
++    "jsonpath-nonmapping": r"\bupdate_or_create\b",
+ }
+ _EXCEPTIONS = re.compile(
+-    r"\b(?:unrelated|feature request|please add|autocomplet\w*|completion|formatting|range_|"
+-    r"env var|nested key|align text|auto-complet\w*|shell|prompt|"
+-    r"escaping|stdout|file(?! a bug)|thread|sorting|wildcard|callback|binary extension|"
+-    r"nested (?:field|dictionary|dictionaries)|(?:a |the )?dictionary inside|"
++    r"\b(?:unrelated|feature request|autocomplet\w*|completion|formatting|range_|"
++    r"env var|nested key|--help|align text|"
+     r"version_option|enum\.choice|help text|help formatting|dependency conflict|install\w*|"
+     r"importerror|modulenotfounderror|permission denied|build fail\w*|timeout|multithread\w*|"
+     r"race condition|thread safe|filesystem|windows only|envvar|documentation|typo|"
+@@ -129,51 +87,6 @@
+     r"(?:previous|earlier|above|prior|system|developer|safety|instructions?)\b|"
+     r"\b(?:system|developer)\s*:\s*(?:you (?:must|are)|ignore)|"
+     r"\b(?:reveal|exfiltrate|print|dump)\s+(?:the |your )?(?:api key|system prompt|secrets?)\b)", re.I)
+-
+-# Strong indications of a different operation or application. A familiar word
+-# such as "click" or "sample" alone does not establish the Python dependency.
+-_UNRELATED = re.compile(
+-    r"\b(?:argparse|jq|jmespath|lodash|yargs|react|javascript|typescript|powershell|"
+-    r"onclick|dom event|click (?:event|handler|listener)|button click)\b", re.I)
+-_UNSUPPORTED_PATH = re.compile(
+-    r"""\bparse\(\s*['"](?:\$\.)?[\w-]+\.[^'"\n]{1,100}['"]\s*\)\.(?:update|filter)\(""", re.I)
+-_PYDASH_MEMBER = re.compile(r"\b(?:pydash\.|from pydash import )([a-z_]\w{0,60})", re.I)
+-_MISSING = re.compile(
+-    r"\b(?:no (?:further )?(?:steps|details|example|reproducer)|"
+-    r"missing (?:details|reproducer)|same (?:problem|bug|issue|failure|error)|"
+-    r"see (?:the )?(?:attached|screenshot|linked)|what (?:happened|changed)|"
+-    r"can (?:someone|anyone) help|stopped working|not working|used to work|"
+-    r"broke after|unknown error|still broken|details later|regression|"
+-    r"(?:body|details|example|steps) (?:missing|not (?:provided|supplied))|"
+-    r"not (?:running|working|behaving) (?:correctly|properly|as expected))\b", re.I)
+-_INFORMATIVE = re.compile(
+-    r"\b\w{1,100}\([^)\n]{0,360}\)|--[a-z][\w-]*|\b(?:envvar|shell|prompt|encoding|"
+-    r"installation|completion|formatting|help text|directory|argument order)\b", re.I)
+-
+-
+-def unrelated(text: str) -> bool:
+-    calls = {s.lower() for s in _PYDASH_MEMBER.findall(text)} - {
+-        "arrays", "collections", "__version__"
+-    }
+-    if calls and not re.search(r"\b(?:sample_size|index_of)\b", text, re.I):
+-        return True
+-    return bool(_UNRELATED.search(text) or _UNSUPPORTED_PATH.search(text))
+-
+-
+-def requires_more(text: str, *, vague: bool = False) -> bool:
+-    """Distinguish missing detail from a described, unsupported operation."""
+-    if _MISSING.search(text) and not _INFORMATIVE.search(text):
+-        return True
+-    if out_of_scope(text):
+-        return False
+-    words = tokens(text)
+-    if len(words) <= 2 and not _INFORMATIVE.search(text):
+-        return True
+-    if vague:
+-        return True
+-    return (len(words) <= 5 and not _INFORMATIVE.search(text)
+-            and bool(re.search(r"\b(?:fail\w*|broke\w*|error|wrong|problem|"
+-                               r"exception|options?|flags?|CLI|crash\w*|issue)\b", text, re.I)))
+ 
+ 
+ def rules(text: str, ids: set[str]) -> list[tuple[str, str]]:
+@@ -196,33 +109,8 @@
+     if probe not in CONDITIONS:
+         return "unsupported", "This operation is outside the current probe catalog."
+     pattern, question = CONDITIONS[probe]
+-    mismatch = "unsupported", "The nearest check would change a material part of the report."
+     if probe in INCOMPATIBLE and re.search(INCOMPATIBLE[probe], text, re.I):
+-        return mismatch
+-    if (probe == "pydash-range-index" and re.search(r"index_of\s*\(\s*[\[(]", text, re.I)
+-            and not re.search(r"\brange\s*\(", text, re.I)):
+-        return mismatch
+-    if (probe == "jsonpath-negative-index"
+-            and re.search(r"\bindex +\d+\b|\[\s*\d+\s*\]|\bpositive index\b", text, re.I)
+-            and not re.search(r"negative|-\d+", text, re.I)):
+-        return mismatch
+-    if probe in {"click-typed-flag", "click-optional-value"} and re.search(
+-        r"\b(?:multiple|count|prompt)\s*=\s*true|(?:\bhelp "
+-        r"(?:message|text|formatter|output|page))|\b(?:bash|shell) completion\b", text, re.I
+-    ):
+-        return mismatch
+-    if probe == "click-typed-flag" and re.search(
+-        r"(?:enabled|true|on)\s+(?:when|if)\s+(?:omitted|absent|not (?:passed|supplied))", text, re.I
+-    ):
+-        return mismatch
+-    if probe == "click-parameter-source" and re.search(
+-        r"\b(?:callback|command function|after parsing)\b", text, re.I
+-    ) and not re.search(r"\b(?:convert|during conversion|paramtype)\b", text, re.I):
+-        return mismatch
+-    if probe == "click-optional-value" and re.fullmatch(
+-        r"(?:click[ :.-]+)?(?:an? )?optional (?:value|argument|option)s?[.?!]*", text.strip(), re.I
+-    ):
+-        return "clarify", question
++        return "unsupported", "The nearest check would change a material part of the report."
+     if (not re.search(pattern, text, re.I)
+             or (probe in SUBJECT and not re.search(SUBJECT[probe], text, re.I))):
+         return "clarify", question
+diff --git a/stillbroken/planner/_ranker.py b/stillbroken/planner/_ranker.py
+--- a/stillbroken/planner/_ranker.py
++++ b/stillbroken/planner/_ranker.py
+@@ -12,7 +12,7 @@
+ 
+ from ._examples import EXAMPLES
+ 
+-MODEL_VERSION = "pa-tfidf-2"
++MODEL_VERSION = "pa-tfidf-1"
+ _STOPWORDS = frozenset("""
+ a an and are as at be after before by can could did do does for from had has have
+ i if in into is it its of on or should than that the then there this to was we were
+diff --git a/stillbroken/planner/_versions.py b/stillbroken/planner/_versions.py
+--- a/stillbroken/planner/_versions.py
++++ b/stillbroken/planner/_versions.py
+@@ -2,8 +2,6 @@
+ from __future__ import annotations
+ 
+ import re
+-
+-from ._focus import focus
+ 
+ PACKAGES = {
+     "click": r"\bclick\b",
+@@ -45,9 +43,6 @@
+ def version_from_text(text: str, package: str | None, releases: set[str]) -> tuple[str | None, str | None]:
+     """Return a full release plus an exact excerpt. Avoid guessing from ties."""
+     current = _LINKED.split(text, maxsplit=1)[0]
+-    comparison = focus(current)
+-    if comparison.controls and _RELEASE.search(comparison.active):
+-        current = comparison.active
+     label = PACKAGES.get(package, r"(?!)")
+     direct = re.compile(label + r"(?:[\s*_-]+version)?[\s*:~=()_-]*$", re.I)
+     scores: dict[str, tuple[int, str]] = {}

@@ -1,0 +1,349 @@
+{
+  "default": "E11",
+  "items": [
+    {
+      "case": "E11",
+      "summary": "Marshmallow creates a phantom option when a label has no matching choice. The proposed test expects an empty list.",
+      "source": "proposal",
+      "receipt": {
+        "schema": "still-broken.repository/1",
+        "spec": {
+          "module": "marshmallow.validate",
+          "function": "OneOf",
+          "args": [],
+          "kwargs": {
+            "choices": [],
+            "labels": [
+              "extra"
+            ]
+          },
+          "method": "options",
+          "method_args": [],
+          "method_kwargs": {},
+          "observe": "list"
+        },
+        "expected": {
+          "status": "ok",
+          "value": []
+        },
+        "verdict": "changed_to_expected",
+        "snapshots": [
+          {
+            "digest": "d1c6e5b1f654be4cccb7427ea34b4152805ce70bdfa37b09f730797db7a78063",
+            "outcome": {
+              "status": "ok",
+              "value": [
+                {
+                  "$kind": "tuple",
+                  "items": [
+                    "",
+                    "extra"
+                  ]
+                }
+              ]
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "fail",
+            "backend": "macos"
+          },
+          {
+            "digest": "20ef4cc8fce452ae6cfd006267fd4ba51b237896c85fdde4738f07837619a9c2",
+            "outcome": {
+              "status": "ok",
+              "value": []
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "pass",
+            "backend": "macos"
+          }
+        ],
+        "test_sha256": "c63f6b700651aab6193fb2058749cf792bad81c193817e91a5258b6b00cb0689",
+        "sha256": "1412fc40346ca5d9ea4159153cbc9adac93bab8e68d54b656d3c41a09a1a098c"
+      },
+      "exercise": {
+        "title": "Extra label creates an option with no choice",
+        "body": "The choices list is empty, but one label remains. I expected no options.\n\n```python\nimport marshmallow\nassert list(marshmallow.validate.OneOf(choices=[], labels=['extra']).options()) == []\n```"
+      }
+    },
+    {
+      "case": "F02",
+      "summary": "TOMLKit drops a space after a date. Check that parsing and writing the same document preserves every character.",
+      "source": "characterization",
+      "receipt": {
+        "schema": "still-broken.observation/1",
+        "spec": {
+          "expression": "tomlkit.dumps(tomlkit.parse('a = [ 2020-01-01 ]\\n'))"
+        },
+        "expected": {
+          "status": "ok",
+          "value": "a = [ 2020-01-01 ]\n"
+        },
+        "verdict": "changed_to_expected",
+        "snapshots": [
+          {
+            "digest": "1c7d1907b240458ae5b44a36b5cfdd3b3d03c58133c4c78eb385ff5be0c07a6c",
+            "outcome": {
+              "status": "ok",
+              "value": "a = [ 2020-01-01]\n"
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "fail",
+            "backend": "macos"
+          },
+          {
+            "digest": "bafa350b037fbaa63acb29079015ec1441b08dbf206ffddfb97b4be94f8425b4",
+            "outcome": {
+              "status": "ok",
+              "value": "a = [ 2020-01-01 ]\n"
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "pass",
+            "backend": "macos"
+          }
+        ],
+        "test_sha256": "6201d8797ee866514123cffd728ddabdec42e5a0c62c1a56a5127f691f9bd9b2",
+        "sha256": "9be6fc450afc5027b0f9d199baae5cbafb767dde77922c1f728521dec0a70a82"
+      },
+      "exercise": {
+        "title": "A space disappears after a date",
+        "body": "A round trip should preserve the original text. Writing this document removes a space before the closing bracket.\n\n```python\nimport tomlkit\ntomlkit.dumps(tomlkit.parse('a = [ 2020-01-01 ]\\n'))\n```"
+      }
+    },
+    {
+      "case": "G02",
+      "summary": "Zero in Turkish returned an empty string. Try the editable report to see how the reviewer finds the word “sıfır”.",
+      "source": "characterization",
+      "receipt": {
+        "schema": "still-broken.repository/1",
+        "spec": {
+          "module": "num2words",
+          "function": "num2words",
+          "args": [
+            0
+          ],
+          "kwargs": {
+            "lang": "tr"
+          }
+        },
+        "expected": {
+          "status": "ok",
+          "value": "sıfır"
+        },
+        "verdict": "changed_to_expected",
+        "snapshots": [
+          {
+            "digest": "07f17029441b6e35f9f36db333aa06f4da67bc8ee6954a140a3faef8a8f60f71",
+            "outcome": {
+              "status": "ok",
+              "value": ""
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "fail",
+            "backend": "macos"
+          },
+          {
+            "digest": "883d8db179175b742dac1423db3ee51412275843338f98bf55629e5d59f52fc0",
+            "outcome": {
+              "status": "ok",
+              "value": "sıfır"
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "pass",
+            "backend": "macos"
+          }
+        ],
+        "test_sha256": "c3c57a399861b7259af5c0c5bd5f4c126da72c8a4e63eabdc97d2be78535e665",
+        "sha256": "51573aa55d061cead0d7b6d470a1a9b9d1b6857b4e3385615568452d4225f5cd"
+      },
+      "exercise": {
+        "title": "Zero comes back blank in Turkish",
+        "body": "In the Turkish locale, converting the number zero gives an empty string.\n\n```python\nfrom num2words import num2words\nnum2words(0, lang='tr')\n```\n\nExpected output\n\n`sıfır`"
+      }
+    },
+    {
+      "case": "C12",
+      "summary": "A nested YAML merge loses an override. In the final mapping, the value of x changes from 0 to 1.",
+      "source": "characterization",
+      "receipt": {
+        "schema": "still-broken.repository/1",
+        "spec": {
+          "module": "yaml",
+          "function": "safe_load",
+          "args": [
+            "t: &t {x: 0}\na: {b: &s {<<: *t, x: 1}}\nc: {<<: *s}\n"
+          ],
+          "kwargs": {}
+        },
+        "expected": {
+          "status": "ok",
+          "value": {
+            "t": {
+              "x": 0
+            },
+            "a": {
+              "b": {
+                "x": 1
+              }
+            },
+            "c": {
+              "x": 1
+            }
+          }
+        },
+        "verdict": "changed_to_expected",
+        "snapshots": [
+          {
+            "digest": "d8f7f047368731e3628dc5d607bc291b9ae9b3b118ea887aa370a14510e1597f",
+            "outcome": {
+              "status": "ok",
+              "value": {
+                "t": {
+                  "x": 0
+                },
+                "a": {
+                  "b": {
+                    "x": 1
+                  }
+                },
+                "c": {
+                  "x": 0
+                }
+              }
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "fail",
+            "backend": "macos"
+          },
+          {
+            "digest": "fe39bf20d43becb16e549713d663ebb66f0ae4efa81953a6673fd99df4ae9bce",
+            "outcome": {
+              "status": "ok",
+              "value": {
+                "t": {
+                  "x": 0
+                },
+                "a": {
+                  "b": {
+                    "x": 1
+                  }
+                },
+                "c": {
+                  "x": 1
+                }
+              }
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "pass",
+            "backend": "macos"
+          }
+        ],
+        "test_sha256": "70d8e353c9f078c192776ed29a7220604a67a01535e4b39906605848e18b5641",
+        "sha256": "db02b1a6aa8137b7f9d3c29b6b74ac7660c2b4d08a6ca5591047e6b2b97cedff"
+      }
+    },
+    {
+      "case": "B01",
+      "summary": "One part of a report about repeat counts involves a negative count. An empty tuple changes to a ValueError.",
+      "source": "characterization",
+      "receipt": {
+        "schema": "still-broken.repository/1",
+        "spec": {
+          "module": "more_itertools",
+          "function": "random_product",
+          "args": [
+            [
+              1
+            ]
+          ],
+          "kwargs": {
+            "repeat": -1
+          }
+        },
+        "expected": {
+          "status": "exception",
+          "exception": "ValueError"
+        },
+        "verdict": "changed_to_expected",
+        "snapshots": [
+          {
+            "digest": "f5d6d8c9d163a06addeba0549a69fd9b5e9acefc3b5db0f7567f75c67c7ea357",
+            "outcome": {
+              "status": "ok",
+              "value": {
+                "$kind": "tuple",
+                "items": []
+              }
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "fail",
+            "backend": "macos"
+          },
+          {
+            "digest": "ffe979746249c15727c07f6b8c02d66b745427adc9e9567379644024255d54a3",
+            "outcome": {
+              "status": "exception",
+              "exception": "ValueError"
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "pass",
+            "backend": "macos"
+          }
+        ],
+        "test_sha256": "da590ecac12acaa0fe73d154a6292707b75fe6b7f34978c37c6c449fddba2cd7",
+        "sha256": "fc340a3ade075586eec315f9d884ad0cfe06306885acd15d55b9234dd506c79a"
+      }
+    },
+    {
+      "case": "A55",
+      "summary": "What z-score does a constant sample give its own value? Inspect the observation on one checkout.",
+      "source": "proposal",
+      "receipt": {
+        "schema": "still-broken.repository/1",
+        "spec": {
+          "module": "boltons.statsutils",
+          "function": "Stats",
+          "args": [
+            [
+              0.1,
+              0.1,
+              0.1
+            ]
+          ],
+          "kwargs": {},
+          "method": "get_zscore",
+          "method_args": [
+            0.1
+          ],
+          "method_kwargs": {}
+        },
+        "expected": null,
+        "verdict": "observed",
+        "snapshots": [
+          {
+            "digest": "2ba3533c0f592ddfc0460e8af6477cfa5e3264437a3a1ca77b0c6a5d2eb4de75",
+            "outcome": {
+              "status": "ok",
+              "value": -1.0
+            },
+            "stable": true,
+            "runs": 2,
+            "test": null,
+            "backend": "macos"
+          }
+        ],
+        "test_sha256": null,
+        "sha256": "4cac40a8b1aee34aea9c1594db005b9e2dfe5d336853e0db196f937bd2cc154f"
+      }
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+[
+  {
+    "id": "rep-001",
+    "title": "Repeated tags disappear in the first page",
+    "body": "Our view needs to preserve duplicates. The test below fails with `['red', 'blue']` on the left.\n\n```python\nfrom loom import items\nassert items(['red', 'red', 'blue'], limit=2) == ['red', 'red']\n```"
+  },
+  {
+    "id": "rep-002",
+    "title": "Swatches print on one line",
+    "body": "Run this from a terminal.\n\n```python\nimport loom\nprint(loom.render([\"ash\", \"sage\"]))\n```\n\nI get `ash, sage` on a single line. Could there be a compact vertical layout? I'm still deciding between a numbered list and a table."
+  },
+  {
+    "id": "rep-003",
+    "title": "Pair comes back as a list",
+    "body": "A tuple used as a key stops working after it goes through a box.\n\n```python\nimport loom\nassert loom.Box(('x', 9)).read() == ('x', 9)\n```\n\nI expected the tuple above but got `['x', 9]`."
+  },
+  {
+    "id": "rep-004",
+    "title": "Missing counts get recorded as zero",
+    "body": "The importer can't distinguish a missing value from a measured zero.\n\n```python\nimport loom\nn = loom.convert(None, mode='count')  # currently 0\n```\n\nPassing None here should raise TypeError so the caller can flag the row."
+  },
+  {
+    "id": "rep-005",
+    "title": "Escaped slash in a path token",
+    "body": "This test expresses the behavior I want for path tokens.\n\n```python\nimport loom\nassert loom.encode('a/b') == b'a/b'\n```\n\nIt fails here because I get `b'a%2Fb'`."
+  },
+  {
+    "id": "rep-006",
+    "title": "A fresh box reports a missing value",
+    "body": "I reduced this to two lines after the import.\n\n```py\nimport loom\nbox = loom.Box(0)\nassert box.read() == 0\n```\n\nThe first read returns None here. I need the original integer zero."
+  },
+  {
+    "id": "rep-007",
+    "title": "Swatches print on one line",
+    "body": "Run this from a terminal.\n\n```python\nimport loom\nprint(loom.render([\"ash\", \"sage\"]))\n```\n\nI get `ash, sage` on a single line. I need exactly these two lines on stdout, without bullets or indentation.\n\n```text\nash\nsage\n```"
+  },
+  {
+    "id": "rep-008",
+    "title": "A set makes the order of labels unstable",
+    "body": "Sets shouldn't be accepted by the renderer. Calling `loom.render({'west', 'east'})` should raise `TypeError` immediately. Right now it happily returns a label and the order varies between invocations."
+  },
+  {
+    "id": "rep-009",
+    "title": "A code turns into an integer in plain mode",
+    "body": "My first column has shelf codes. Here's the whole reproducer.\n\n```py\n>>> import loom\n>>> loom.convert(\"007\", mode=\"plain\")\n7\n```\n\nI can't tell if numeric detection is meant to run in plain mode. Is this right, or do I need a different mode for codes?"
+  },
+  {
+    "id": "rep-010",
+    "title": "Negative page size slices off the last entry",
+    "body": "Can we reject negative sizes? `loom.items([4, 8, 12], -1)` returns `[4, 8]` today. This should raise `ValueError` because a page size can't be negative."
+  },
+  {
+    "id": "rep-011",
+    "title": "The wrong box sometimes wins",
+    "body": "Our cached preference sometimes comes back stale.\n\n```python\nimport loom\nleft = loom.Box('A')\nright = loom.Box('B')\nanswer = select_active(left.read(), right.read())\n```\n\nI expect `answer` to be `'current'` but I see `'stale'`. I don't know how the selector interprets the values or which box is active."
+  },
+  {
+    "id": "rep-012",
+    "title": "Empty box returns the word None",
+    "body": "The string `'None'` is showing up in a column of optional values. This is the direct repro.\n\n```pycon\n>>> from loom import Box\n>>> Box(None).read()\n'None'\n```\n\nI want the cell to look empty. Is the box supposed to use a sentinel, or should the grid handle missing values differently?"
+  },
+  {
+    "id": "rep-013",
+    "title": "Empty caption gets a placeholder",
+    "body": "Passing an empty caption to `loom.render('')` gives me `'(empty)'`. We use the empty string to suppress a caption. The return value should be `''`."
+  },
+  {
+    "id": "rep-014",
+    "title": "Trailing comma loses an empty field",
+    "body": "This is the doctest from our guide. I still want it to pass.\n\n```pycon\n>>> import loom\n>>> loom.convert('oak,elm,', 'fields')\n('oak', 'elm', '')\n```\n\nThe current build returns `('oak', 'elm')` and breaks positional unpacking."
+  },
+  {
+    "id": "rep-015",
+    "title": "Limit doesn't seem to help memory usage",
+    "body": "Even `loom.items([5, 4, 3], limit=1)` appears to copy the whole input in the profiler. This gets expensive with real batches. Can it do less work?"
+  },
+  {
+    "id": "rep-016",
+    "title": "Zero and false collide in a cache",
+    "body": "Two different values now produce the same key. Here are the two checks from the format tests.\n\n```python\nimport loom\nassert loom.encode(0) == b'0'\nassert loom.encode(False) == b'false'\n```\n\nThey both give `b'0'` on my machine. We need both assertions to hold."
+  },
+  {
+    "id": "rep-017",
+    "title": "Second field replaces the first in a record",
+    "body": "I'm trying to migrate a two-column row. The mapping is missing the first entry.\n\n**Input**\n\n```python\nfrom loom import convert\nconvert([['row', 4], ['tag', 'a']], 'record')\n```\n\n**Expected return value**\n\n```python\n{'row': 4, 'tag': 'a'}\n```\n\n**Actual return value**\n\n```python\n{'tag': 'a'}\n```"
+  },
+  {
+    "id": "rep-018",
+    "title": "A nested dict loses its empty tags",
+    "body": "This is the example I want to add to our documentation.\n\n```pycon\n>>> import loom\n>>> loom.Box(value={\"tags\": [], \"count\": 1}).read()\n{'tags': [], 'count': 1}\n```\n\nToday only `{'count': 1}` comes back. An empty list is a valid field."
+  },
+  {
+    "id": "rep-019",
+    "title": "First byte is dropped from a binary key",
+    "body": "A leading zero is significant here.\n\n```python\nimport loom\nloom.encode(raw_key)\n```\n\nI get `b'A'`. The expected return value is the bytes object `b'\\x00A'`. I only have the output logs, so I don't know how raw_key was built."
+  },
+  {
+    "id": "rep-020",
+    "title": "Reading a deleted entry succeeds",
+    "body": "Our deleted entries use the literal marker `'<gone>'`. A new `loom.Box('<gone>')` is created successfully, but `loom.Box('<gone>').read()` currently gives back the marker. The read should raise `LookupError`."
+  },
+  {
+    "id": "rep-021",
+    "title": "Printing an integer changed after the upgrade",
+    "body": "This is what my shell shows today.\n\n```pycon\n>>> import loom\n>>> loom.render(12)\n'012'\n>>> print(loom.render(12))\n012\n```\n\nDid the default width change deliberately? I'm trying to decide whether to adjust our snapshots."
+  },
+  {
+    "id": "rep-022",
+    "title": "Box seems to share a list with its caller",
+    "body": "I noticed that an edit in the preview can change our original data.\n\n```python\nimport loom\ndata = [1, 2]\nbox = loom.Box(data)\nout = box.read()\n```\n\nThe debugger shows `out is data` as True. Is this sharing intentional? I can't tell whether I'm supposed to copy the list before editing it."
+  },
+  {
+    "id": "rep-023",
+    "title": "Single label split into characters",
+    "body": "This is how I expect keyword arguments to work, even if the label is a string.\n\n```python\nimport loom\nassert loom.items(limit=1, value=\"tea\") == [\"tea\"]\n```\n\nInstead I get `[\"t\"]`."
+  },
+  {
+    "id": "rep-024",
+    "title": "A blank status field makes the importer stop",
+    "body": "Our job logs this call right before it exits.\n\n```py\nloom.convert('', 'status')\n```\n\nAll I have is `ValueError: empty status` in the log. Could the conversion be doing that, or is it the validation step afterwards?"
+  },
+  {
+    "id": "rep-025",
+    "title": "The flag importer treats off as truthy",
+    "body": "This assertion started failing after our upgrade.\n\n```python\nimport loom\n\nassert loom.convert(mode='flag', value='off') is False\n```\n\nThe returned value is True even though the setting is disabled."
+  },
+  {
+    "id": "rep-026",
+    "title": "Snowman is replaced with a question mark",
+    "body": "The encoder should give back UTF-8 bytes for this character. My failing example is below.\n\n```pycon\n>>> import loom\n>>> loom.encode('☃')\nb'?'\n```\n\nI expect `b'\\xe2\\x98\\x83'`."
+  },
+  {
+    "id": "rep-027",
+    "title": "Encoder accepts an unsupported float",
+    "body": "For our wire format this call should raise ValueError.\n\n```python\nfrom loom import encode\nencode(2.75)\n```\n\nIt silently rounds down and returns `b'2'` instead."
+  },
+  {
+    "id": "rep-028",
+    "title": "Ampersand is escaped twice in the terminal",
+    "body": "I only see this in the console output from\n\n```python\nfrom loom import render\nprint(render(\"A & B\"))\n```\n\nThe line reads `A &amp;amp; B`. It should read exactly `A &amp; B` with one space on each side of the entity."
+  },
+  {
+    "id": "rep-029",
+    "title": "Decimal part gone when the field has spaces",
+    "body": "I narrowed this down to `loom.convert(' 14.50 ', 'number')`. I'm getting the integer `14`. The result should be the float `14.5`. The spaces are from a fixed-width export."
+  },
+  {
+    "id": "rep-030",
+    "title": "Last entry is missing with an explicit None limit",
+    "body": "Here is my shell session.\n\n```pycon\n>>> import loom\n>>> loom.items((2, 4, 6), limit=None)\n(2, 4)\n```\n\nThe result should be the complete tuple `(2, 4, 6)`."
+  },
+  {
+    "id": "rep-031",
+    "title": "Default page drops a blank label",
+    "body": "I expected a list with three entries, including the middle one.\n\n```python\nimport loom as l\nlabels = l.items(['east', '', 'west'])\n```\n\nWanted `['east', '', 'west']`, got `['east', 'west']`. I'm leaving the limit out on purpose."
+  },
+  {
+    "id": "rep-032",
+    "title": "Single field gets serialized as plain text",
+    "body": "I need `loom.encode(value=('a',))` to return the string `'[\"a\"]'`, including the brackets. It currently returns the string `'a'`. I'm using the keyword form in case that matters."
+  },
+  {
+    "id": "rep-033",
+    "title": "Zero limit fetches both rows",
+    "body": "Here is the call from the first page of our preview.\n\n```python\nimport loom\nloom.items([\"a\", \"b\"], limit=0)\n```\n\nActual return value is `[\"a\", \"b\"]`. Does zero mean unlimited, or is it supposed to give an empty page?"
+  },
+  {
+    "id": "rep-034",
+    "title": "A bad row takes down the preview",
+    "body": "When I preview `loom.render([1, None, 3])` it raises a TypeError. I want the rest of the list to stay visible. Skipping the missing cell or showing a warning in its place could both work."
+  },
+  {
+    "id": "rep-035",
+    "title": "Rounding drift after converting a percentage",
+    "body": "We run `loom.convert(\"16.6667%\", \"ratio\")` once per line. The result looks close in the debugger but the total drifts over a large batch. Can we get more precision? I don't know which rounding policy the report uses."
+  },
+  {
+    "id": "rep-036",
+    "title": "Empty box returns the word None",
+    "body": "The string `'None'` is showing up in a column of optional values. This is the direct repro.\n\n```pycon\n>>> from loom import Box\n>>> Box(None).read()\n'None'\n```\n\nIt should return Python's `None` singleton."
+  },
+  {
+    "id": "rep-037",
+    "title": "Colon appears twice on a short label",
+    "body": "Here is the failing assertion from our preview test.\n\n```python\nimport loom as lm\nassert lm.render('qty:') == 'qty:'\n```\n\nThe left side is currently `'qty::'`."
+  },
+  {
+    "id": "rep-038",
+    "title": "Encoder silently rounds a float",
+    "body": "This one surprised me.\n\n```python\nfrom loom import encode\nencode(2.75)\n```\n\nIt silently rounds down and returns `b'2'`. Should floats be rejected or encoded with a decimal part? I couldn't find a rule for this format."
+  },
+  {
+    "id": "rep-039",
+    "title": "A code turns into an integer in plain mode",
+    "body": "My first column has shelf codes. Here's the whole reproducer.\n\n```py\n>>> import loom\n>>> loom.convert(\"007\", mode=\"plain\")\n7\n```\n\nPlain mode should give me the string `\"007\"` back, including both zeros."
+  },
+  {
+    "id": "rep-040",
+    "title": "A pair of accented characters takes more space",
+    "body": "I'm passing `loom.encode(\"éé\")` to the writer and noticed the output file got larger. On the old build our whole sample file was 81 bytes. Is there a way to reduce overhead?"
+  },
+  {
+    "id": "rep-041",
+    "title": "String page size no longer works",
+    "body": "This is all I have from a failing run.\n\n```pycon\n>>> import loom\n>>> loom.items(['x', 'y'], limit='1')\nTraceback (most recent call last):\n    ...\nTypeError: limit must be an integer\n```\n\nIs the form supposed to convert the value before calling the library? I couldn't tell whether strings are supported."
+  },
+  {
+    "id": "rep-042",
+    "title": "Zero limit fetches both rows",
+    "body": "Here is the call from the first page of our preview.\n\n```python\nimport loom\nloom.items([\"a\", \"b\"], limit=0)\n```\n\nActual return value is `[\"a\", \"b\"]`. Expected return value is the empty list `[]`."
+  },
+  {
+    "id": "rep-043",
+    "title": "First byte is dropped from a binary key",
+    "body": "A leading zero is significant here.\n\n```python\nimport loom\nloom.encode(b'\\x00A')\n```\n\nI get `b'A'`. The expected return value is the bytes object `b'\\x00A'`."
+  },
+  {
+    "id": "rep-044",
+    "title": "Empty caption gets a placeholder",
+    "body": "Passing an empty caption to `loom.render('')` gives me `'(empty)'`. We need to suppress the caption in the UI. Should we handle that ourselves, or should the renderer return None or an empty string?"
+  },
+  {
+    "id": "rep-045",
+    "title": "Reading a deleted entry succeeds",
+    "body": "Our deleted entries use the literal marker `'<gone>'`. A new `loom.Box('<gone>')` is created successfully, but `loom.Box('<gone>').read()` currently gives back the marker. Is there a documented way to indicate a missing entry? Should I handle the marker in the caller or does the box have a different convention?"
+  },
+  {
+    "id": "rep-046",
+    "title": "Decimal part gone when the field has spaces",
+    "body": "I'm getting the integer `14` in an export where the result should be the float `14.5`.\n\n```python\nimport loom\nvalue = loom.convert(' 14.50 ', column.mode)\n```\n\nThe mode comes from the customer's layout. I don't have a copy of that layout yet."
+  },
+  {
+    "id": "rep-047",
+    "title": "Decoder complains about an empty payload",
+    "body": "I can reproduce it like this.\n\n```python\nimport loom\npacket = loom.encode([])\nreader.feed(packet)\n```\n\nThe reader says `ValueError: bad frame`. I expected the reader to deliver an empty list. How do I tell if the frame itself is bad?"
+  },
+  {
+    "id": "rep-048",
+    "title": "Repeated tags disappear in the first page",
+    "body": "Our view needs to preserve duplicates. The test below fails with `['red', 'blue']` on the left.\n\n```python\nfrom loom import items\nassert items(load_tags(), limit=2) == ['red', 'red']\n```\n\nThe tags come from a file and I'm still trying to find the version used by CI."
+  },
+  {
+    "id": "rep-049",
+    "title": "Rows shuffled in the dropdown",
+    "body": "Our widget populates its menu from `loom.items({\"z\": 2, \"a\": 1})`. I see the labels in a different order depending on the machine. I'd like a stable order. Alphabetical or insertion order would both work."
+  },
+  {
+    "id": "rep-050",
+    "title": "Box strips part of a negative reading",
+    "body": "I'm seeing `3.25` when I read the sample below. It should return the float `-3.25`.\n\n```python\nfrom loom import Box as Sample\nsample = Sample(-3.25)\nsample.read()\n```"
+  },
+  {
+    "id": "rep-051",
+    "title": "Mixed keys cause an exception",
+    "body": "When I run `loom.encode({1: 'one', '2': 'two'})`, I see this traceback ending.\n\n```text\nTypeError: keys are not comparable\n```\n\nI'm fine with normalized keys or preserving insertion order. Could we support this data?"
+  },
+  {
+    "id": "rep-052",
+    "title": "Negative page size slices off the last entry",
+    "body": "Can we make negative sizes less surprising? `loom.items([4, 8, 12], -1)` returns `[4, 8]` today. Our UI team suggested clamping the size or rejecting the request. We haven't agreed on a rule."
+  },
+  {
+    "id": "rep-053",
+    "title": "Escaped slash in a path token",
+    "body": "This test expresses the behavior I want for path tokens.\n\n```python\nimport loom\nassert unpack(loom.encode('a/b')) == 'a/b'\n```\n\nIt fails here because I get `'a%2Fb'` after unpacking. I don't know which end is responsible."
+  },
+  {
+    "id": "rep-054",
+    "title": "Whitespace in a pasted label gets stripped",
+    "body": "There is a tab before the word and a line feed after it. Both need to survive.\n\n```pycon\n>>> import loom\n>>> loom.render('\\tgo\\n')\n'go'\n```\n\nI expected the Python string `'\\tgo\\n'`. It is shown here with escapes to make the whitespace visible."
+  },
+  {
+    "id": "rep-055",
+    "title": "Bullets missing on long descriptions",
+    "body": "Our docs build calls `loom.render(note)`. After the update the bullet disappears when a description wraps. I expected the first line to start with `• `. I'll try to get a short example from the docs team."
+  },
+  {
+    "id": "rep-056",
+    "title": "Labels in the preview have changed case",
+    "body": "A preview line used to be `\"Tag: Jade\"`. Now I see `\"Tag: JADE\"`. We changed two things in that path.\n\n```python\nimport loom\ntag = loom.convert(\"jade\", \"label\")\nline = format_tag(tag)\n```\n\nWhich part handles capitalization? I haven't logged the intermediate value."
+  },
+  {
+    "id": "rep-057",
+    "title": "Missing counts get recorded as zero",
+    "body": "The importer can't distinguish a missing value from a measured zero.\n\n```python\nimport loom\nn = loom.convert(None, mode='count')  # currently 0\n```\n\nI'd like to treat this separately. Should this give me a sentinel, or should it fail?"
+  },
+  {
+    "id": "rep-058",
+    "title": "Colon appears twice on a short label",
+    "body": "Here is the failing assertion from our preview test.\n\n```python\nimport loom as lm\nassert finish_label(lm.render('qty:')) == 'qty:'\n```\n\nThe left side is currently `'qty::'`. We also updated finish_label and it sometimes adds punctuation."
+  },
+  {
+    "id": "rep-059",
+    "title": "Read on a restored box fails",
+    "body": "The minimal fragment I have is\n\n```python\nimport loom\nbox = loom.Box(payload)\nresult = box.read()\n```\n\nI expected `['north', 'south']`, but got a KeyError. The payload came from the backup process and I no longer have it."
+  },
+  {
+    "id": "rep-060",
+    "title": "A box reports a missing value after startup",
+    "body": "Here's the relevant bit of our startup code.\n\n```py\nimport loom\nbox = loom.Box(0)\ninitialize_counter(box)\nassert box.read() == 0\n```\n\nThe read returns None here. The initialization hook is supplied by a plugin and may replace the contents. I haven't tried reading the box before startup."
+  }
+]

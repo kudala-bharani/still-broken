@@ -1,0 +1,268 @@
+{
+  "G01": {
+    "line": 83,
+    "path": "tests/test_pt_BR.py",
+    "relation": "same",
+    "summary": "The upstream assertion checks the same number, locale and string.",
+    "title": "Large numbers in Portuguese"
+  },
+  "G02": {
+    "line": 189,
+    "path": "tests/test_tr.py",
+    "relation": "same",
+    "summary": "The Turkish table contains the same cardinal input and spelling.",
+    "title": "Zero in Turkish"
+  },
+  "G03": {
+    "line": 1177,
+    "path": "tests/test_more.py",
+    "relation": "same",
+    "summary": "Upstream checks this input and a variant with an explicit lengths argument.",
+    "title": "Interleaving an empty input"
+  },
+  "G04": {
+    "line": 33,
+    "path": "tests/test_modern_combining_marks.py",
+    "relation": "related",
+    "summary": "Upstream exercises the same behavior with another Hindi phrase and additional scripts.",
+    "title": "Combining marks in Hindi"
+  },
+  "G06": {
+    "line": 111,
+    "path": "test/test_markdown2.py",
+    "relation": "narrower",
+    "summary": "Upstream compares normalized HTML using a fixture. The new test ignores line endings and a final terminator.",
+    "title": "Two Markdown links on one line"
+  },
+  "G07": {
+    "line": 111,
+    "path": "test/test_markdown2.py",
+    "relation": "narrower",
+    "summary": "The upstream fixture uses an HTML comparison helper. This check covers the rendered line.",
+    "title": "Emphasis inside parentheses"
+  },
+  "G08": {
+    "line": 509,
+    "path": "test/test_regression.py",
+    "relation": "narrower",
+    "summary": "Upstream checks the same table and widths. The displayed lines check ignores line endings and a final terminator.",
+    "title": "Tuple widths in a text table"
+  },
+  "G09": {
+    "line": 185,
+    "path": "tests/test_parse.py",
+    "relation": "related",
+    "summary": "Upstream checks one parsed statement using a different query.",
+    "title": "Semicolons inside a quoted SQL value"
+  },
+  "G10": {
+    "line": 409,
+    "path": "tests/test_regressions.py",
+    "relation": "related",
+    "summary": "The merged regression uses a smaller query with the same spacing requirement.",
+    "title": "A missing space in formatted SQL"
+  },
+  "G11": {
+    "line": 64,
+    "path": "tests/dialects/test_dialect.py",
+    "relation": "narrower",
+    "summary": "Upstream also checks generated SQL. This narrower check says nothing about the expression tree or generated statement.",
+    "title": "A Snowflake expression that failed to parse"
+  },
+  "G12": {
+    "line": 64,
+    "path": "tests/dialects/test_dialect.py",
+    "relation": "related",
+    "summary": "The merged test makes the same scope distinction using another identifier.",
+    "title": "A schema interpreted as a table"
+  },
+  "H01": {
+    "line": 125,
+    "path": "tests/test_fr.py",
+    "relation": "related",
+    "summary": "Both spell amounts in French currency. v8 expects 50 centimes for 1.5 euros, while the upstream example expects 20 centimes for 81.2 euros.",
+    "title": "French currency loses a digit in the centimes"
+  },
+  "H02": {
+    "line": 70,
+    "path": "tests/test_en.py",
+    "relation": "same",
+    "summary": "Both spell 2017 as an English year and expect “twenty seventeen”. v8 uses the default language, while upstream selects English explicitly.",
+    "title": "English years read as ordinary numbers"
+  },
+  "H05": {
+    "line": 111,
+    "path": "test/test_markdown2.py",
+    "relation": "related",
+    "summary": "With default options, v8 expects a linked image on three lines without a paragraph wrapper. Upstream checks normalized HTML for a different linked image with blank lines and formatted text, also without a wrapper.",
+    "title": "Markdown adds a paragraph around a linked image"
+  },
+  "H06": {
+    "line": 110,
+    "path": "test/test_markdown2.py",
+    "relation": "related",
+    "summary": "v8 enables four Markdown extras and checks a video link with query parameters between bracketed labels. Upstream uses a simpler URL and default options, and also expects the link to render between the unchanged labels.",
+    "title": "Bracketed text prevents the next link from rendering"
+  },
+  "H07": {
+    "line": 209,
+    "path": "tests/test_emojis.py",
+    "relation": "same",
+    "summary": "Both measure a heart followed by the emoji variation selector using the default Unicode version and expect two columns. The upstream loop includes this pair among the sequences it checks.",
+    "title": "A heart emoji measures one column too narrow"
+  },
+  "H09": {
+    "line": 207,
+    "path": "tests/test_dicttoxml.py",
+    "relation": "same",
+    "summary": "Both serialize a true Boolean under the key x with default options and compare the whole XML document, including the UTF-8 declaration and the lowercase value.",
+    "title": "XML emits a capitalized Boolean"
+  },
+  "H11": {
+    "line": 172,
+    "path": "tests/test_api.py",
+    "relation": "narrower",
+    "summary": "Both load the same two assignments and enable key sorting when writing them back. v8 checks that aaa precedes zzz and both values survive, while upstream also requires the final newline.",
+    "title": "Sorting keys has no effect on parsed TOML"
+  },
+  "H12": {
+    "line": 739,
+    "path": "tests/dialects/test_postgres.py",
+    "relation": "related",
+    "summary": "v8 converts a PostgreSQL LIKE call on column s, while upstream uses a string literal and tests PostgreSQL and Redshift input. Both expect the value on the left and the prefix pattern on the right.",
+    "title": "PostgreSQL LIKE reverses its operands"
+  },
+  "H14": {
+    "line": 778,
+    "path": "test_semver.py",
+    "relation": "related",
+    "summary": "v8 constructs a prerelease of 0.1.0 and reads the patch at index 2, while upstream parses 1.0.2 and reads the minor component at index 1. Both expect zero.",
+    "title": "Indexing a zero version component raises an error"
+  },
+  "H22": {
+    "line": 665,
+    "path": "test/test_block_token.py",
+    "relation": "related",
+    "summary": "v8 renders a single paragraph containing U+2028, while upstream adds a heading and tries several separators. Both expect U+2028 between the same letters with no extra line break.",
+    "title": "Markdown splits a paragraph at a Unicode separator"
+  },
+  "H25": {
+    "line": 72,
+    "path": "tests/test_markupsafe.py",
+    "relation": "related",
+    "summary": "v8 strips a multiline comment containing a line break tag split over two lines and expects empty text. Upstream removes comments and tags from a longer fragment and expects the visible text with its ampersand decoded.",
+    "title": "Multiline HTML comments survive tag removal"
+  },
+  "H28": {
+    "line": 64,
+    "path": "test/test_config_box.py",
+    "relation": "same",
+    "summary": "Both enable default_box on a configuration containing only a name and request the missing debug flag with a true fallback. Both require the Boolean result to be true.",
+    "title": "A missing Boolean setting ignores its fallback"
+  },
+  "I04": {
+    "line": 155,
+    "path": "pypika/tests/test_date_math.py",
+    "relation": "narrower",
+    "summary": "Both render minus one microsecond with the default SQL dialect and require the minus sign and singular unit. v8 compares one displayed line, so an extra final newline would pass only in v8.",
+    "title": "A negative microsecond loses its sign in SQL"
+  },
+  "I10": {
+    "line": 18,
+    "path": "tests/test_write.py",
+    "relation": "related",
+    "summary": "v8 writes a newline in both the key and value and expects both escaped on one line. Upstream uses a newline only in the key, checks the exact output, then reads it back.",
+    "title": "A newline breaks a quoted TOML key"
+  },
+  "I11": {
+    "line": 39,
+    "path": "test_inflection.py",
+    "relation": "same",
+    "summary": "Both singularize the lowercase word reserves and require reserve. Upstream also checks the capitalized form separately.",
+    "title": "The singular of reserves gets the wrong ending"
+  },
+  "J01": {
+    "line": 220,
+    "path": "tests/test_util_search.py",
+    "relation": "same",
+    "summary": "Both search the same nested lists with one wildcard at each level and expect the three values in order. v8 compares the whole result, while upstream checks the inner list length and each value.",
+    "title": "Two wildcards break a nested list search"
+  },
+  "J04": {
+    "line": 382,
+    "path": "_python_utils_tests/test_formatters.py",
+    "relation": "same",
+    "summary": "Both pass the Greek capitals ΟΣ to the case converter and expect ος with a final sigma. v8 compares the string representation and upstream checks the return value directly.",
+    "title": "Lowercasing a Greek word loses its final sigma"
+  },
+  "J06": {
+    "line": 2130,
+    "path": "tests/dialects/test_mysql.py",
+    "relation": "related",
+    "summary": "v8 translates a full SQLite query directly to DuckDB, while upstream tests SQLite input and DuckDB output separately through MySQL. Both expect DuckDB to use NULLIF on the divisor to handle zero.",
+    "title": "DuckDB modulo lacks a zero divisor guard"
+  },
+  "J08": {
+    "line": 995,
+    "path": "numpydoc/tests/test_docscrape.py",
+    "relation": "narrower",
+    "summary": "Both parse the same unnamed return type and expect the class reference to stay intact. v8 checks the rendered lines, while upstream checks the parsed type as well as the rendered reference.",
+    "title": "A return type breaks a Sphinx class reference"
+  },
+  "J19": {
+    "line": 56,
+    "path": "pypika/tests/test_date_math.py",
+    "relation": "related",
+    "summary": "Both construct an interval of zero days and expect the DAY unit. v8 calls get_sql on the interval alone, while upstream checks the entire SQL expression after adding it to a field.",
+    "title": "An interval of zero days loses its SQL unit"
+  },
+  "K05": {
+    "line": 3792,
+    "path": "tests/test_c_parser.py",
+    "relation": "same",
+    "summary": "Both tests pass an unmatched closing brace to a new parser and require ParseError. The diagnostic filenames differ.",
+    "title": "A closing brace crashes the parser"
+  },
+  "K14": {
+    "line": 265,
+    "path": "titlecase/tests.py",
+    "relation": "same",
+    "summary": "The upstream table uses the same title and the same lowercase spelling on either side of the slash.",
+    "title": "Preserving a lowercase word across a slash"
+  },
+  "L01": {
+    "line": 90,
+    "path": "test.py",
+    "relation": "same",
+    "summary": "The upstream table contains the same invalid duration. Both tests require DurationError.",
+    "title": "Rejecting extra characters in a duration"
+  },
+  "L05": {
+    "line": 409,
+    "path": "docstring_parser/tests/test_google.py",
+    "relation": "narrower",
+    "summary": "The generated test checks the displayed type name for one example. The upstream checks cover several type annotations, descriptions and serialization.",
+    "title": "Keeping backticks around a generic return type"
+  },
+  "L06": {
+    "line": 51,
+    "path": "docstring_parser/tests/test_google.py",
+    "relation": "same",
+    "summary": "Both tests parse a multiline annotation and check the first argument’s name.",
+    "title": "A parameter type wraps onto another line"
+  },
+  "O03": {
+    "line": 10,
+    "path": "tests/issues/test_issue26.py",
+    "relation": "same",
+    "summary": "Both tests compare versions ' 123' and '123' for equality.",
+    "title": "Ignore leading space in a version"
+  },
+  "O16": {
+    "line": 48,
+    "path": "tests/types_test.py",
+    "relation": "narrower",
+    "summary": "The generated test matches the maintainer’s first assertion for true = 1. The upstream test also checks false = 0.",
+    "title": "Keep true distinct from 1"
+  }
+}

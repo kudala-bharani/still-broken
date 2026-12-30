@@ -1,0 +1,56 @@
+[
+  {
+    "case": "I04",
+    "repo": "kayak/pypika",
+    "number": 3526,
+    "base": "da6ea2a21bedb1bfb32f8f44822d05d42fe53f27",
+    "merge": "8b1c1ec7a0f1c65cdfdb7c1f2fd458ac897a0336",
+    "phase": "development",
+    "call": "str(pypika.Interval(microseconds=-1).get_sql()).splitlines()",
+    "scope": "display",
+    "expected": "[\"INTERVAL '-1 MICROSECOND'\"]",
+    "before": "[\"INTERVAL '1 MICROSECOND'\"]",
+    "test": {
+      "filename": "test_regression_c50bc2cc9078.py",
+      "source": "\"\"\"Regression check b59c4d530035d65a. Run with the intended package installed.\"\"\"\n\nimport inspect\nimport unittest\n\nfrom pypika import Interval as api_1\n\n\nclass RegressionTest(unittest.TestCase):\n    def test_reported_behavior(self):\n        try:\n            inspect.signature(api_1).bind(microseconds=-1)\n            value_1 = api_1(microseconds=-1)\n            if not any(t.__name__ == 'Interval' and t.__module__ == 'pypika.terms' for t in type(value_1).__mro__):\n                raise TypeError('Unexpected receiver type')\n            inspect.signature(value_1.get_sql).bind()\n            reported_value = value_1.get_sql()\n            def display(value):\n                try:\n                    rendered = str(value)\n                    if type(rendered) is not str or len(rendered) > 32768:\n                        raise ValueError('Unsupported rendered text')\n                    lines = rendered.splitlines()\n                    if len(lines) > 128:\n                        raise ValueError('Too many lines')\n                    return lines\n                except Exception as error:\n                    raise ImportError('Could not display the return value') from error\n        except Exception as error:\n            raise ImportError('Could not prepare the observation') from error\n        actual = display(reported_value)\n        def assert_same(got, wanted):\n            self.assertIs(type(got), type(wanted))\n            if type(wanted) is dict:\n                assert_same(list(got.items()), list(wanted.items()))\n            elif type(wanted) in (tuple, list):\n                self.assertEqual(len(got), len(wanted))\n                for left, right in zip(got, wanted):\n                    assert_same(left, right)\n            elif type(wanted) is float:\n                self.assertEqual(got.hex(), wanted.hex())\n            else:\n                self.assertEqual(got, wanted)\n\n        assert_same(actual, [\"INTERVAL '-1 MICROSECOND'\"])\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n",
+      "sha256": "c50bc2cc9078a2cec6d03a8c56034a77ddfb4ae1336e00a0731d9cba2ff0c72e"
+    },
+    "receipt": "{\"schema\":\"still-broken.observation/1\",\"spec\":{\"expression\":\"str(pypika.Interval(microseconds=-1).get_sql()).splitlines()\",\"grammar\":\"returns/1\"},\"expected\":{\"status\":\"ok\",\"value\":[\"INTERVAL '-1 MICROSECOND'\"]},\"verdict\":\"changed_to_expected\",\"snapshots\":[{\"digest\":\"53caf5dca087838857cda272126195cddce2abdbb395eb3ef42e57f60ace89c9\",\"outcome\":{\"status\":\"ok\",\"value\":[\"INTERVAL '1 MICROSECOND'\"]},\"stable\":true,\"runs\":2,\"test\":\"fail\",\"backend\":\"macos\"},{\"digest\":\"24e0c9390897278b59b22fd2b4ab79eb3ac830d4f80d73b850864b7decce025c\",\"outcome\":{\"status\":\"ok\",\"value\":[\"INTERVAL '-1 MICROSECOND'\"]},\"stable\":true,\"runs\":2,\"test\":\"pass\",\"backend\":\"macos\"}],\"test_sha256\":\"c50bc2cc9078a2cec6d03a8c56034a77ddfb4ae1336e00a0731d9cba2ff0c72e\",\"sha256\":\"e5c0611baffac799310ca73192851bbf949c4bc11835bf65089946b420c1df4f\"}"
+  },
+  {
+    "case": "I10",
+    "repo": "python-poetry/tomlkit",
+    "number": 136,
+    "base": "3c3f4695c376cfb74b50704f923b5f3144e57360",
+    "merge": "725a79e65da40a1e9955ae8fb97ab02f463547d0",
+    "phase": "development",
+    "call": "str(tomlkit.dumps({'a\\nb': 'a\\nb'})).splitlines()",
+    "scope": "display",
+    "expected": "['\"a\\\\nb\" = \"a\\\\nb\"']",
+    "before": "['\"a', 'b\" = \"a\\\\nb\"']",
+    "test": {
+      "filename": "test_regression_5132cbdf7a28.py",
+      "source": "\"\"\"Regression check af7d64751052768c. Run with the intended package installed.\"\"\"\n\nimport inspect\nimport unittest\n\nfrom tomlkit import dumps as api_1\n\n\nclass RegressionTest(unittest.TestCase):\n    def test_reported_behavior(self):\n        try:\n            if not inspect.isfunction(api_1) or (api_1.__module__, api_1.__name__) != ('tomlkit.api', 'dumps'):\n                raise TypeError('Expected the indexed function')\n            inspect.signature(api_1).bind({'a\\nb': 'a\\nb'})\n            def display(value):\n                try:\n                    rendered = str(value)\n                    if type(rendered) is not str or len(rendered) > 32768:\n                        raise ValueError('Unsupported rendered text')\n                    lines = rendered.splitlines()\n                    if len(lines) > 128:\n                        raise ValueError('Too many lines')\n                    return lines\n                except Exception as error:\n                    raise ImportError('Could not display the return value') from error\n        except Exception as error:\n            raise ImportError('Could not prepare the observation') from error\n        actual = display(api_1({'a\\nb': 'a\\nb'}))\n        def assert_same(got, wanted):\n            self.assertIs(type(got), type(wanted))\n            if type(wanted) is dict:\n                assert_same(list(got.items()), list(wanted.items()))\n            elif type(wanted) in (tuple, list):\n                self.assertEqual(len(got), len(wanted))\n                for left, right in zip(got, wanted):\n                    assert_same(left, right)\n            elif type(wanted) is float:\n                self.assertEqual(got.hex(), wanted.hex())\n            else:\n                self.assertEqual(got, wanted)\n\n        assert_same(actual, ['\"a\\\\nb\" = \"a\\\\nb\"'])\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n",
+      "sha256": "5132cbdf7a280dbda8e3bd5f92a28438dc18db6479c56afbbc7c93be5783563d"
+    },
+    "receipt": "{\"schema\":\"still-broken.observation/1\",\"spec\":{\"expression\":\"str(tomlkit.dumps({'a\\\\nb': 'a\\\\nb'})).splitlines()\",\"grammar\":\"returns/1\"},\"expected\":{\"status\":\"ok\",\"value\":[\"\\\"a\\\\nb\\\" = \\\"a\\\\nb\\\"\"]},\"verdict\":\"changed_to_expected\",\"snapshots\":[{\"digest\":\"1c262343f41f53748a8a277519dcb3489c527cf5d9762f559a867f04eb983461\",\"outcome\":{\"status\":\"ok\",\"value\":[\"\\\"a\",\"b\\\" = \\\"a\\\\nb\\\"\"]},\"stable\":true,\"runs\":2,\"test\":\"fail\",\"backend\":\"macos\"},{\"digest\":\"b1b0a31c26d19d3ab70b90fe8302898274905a4b0a53e4485feaef554301ac7e\",\"outcome\":{\"status\":\"ok\",\"value\":[\"\\\"a\\\\nb\\\" = \\\"a\\\\nb\\\"\"]},\"stable\":true,\"runs\":2,\"test\":\"pass\",\"backend\":\"macos\"}],\"test_sha256\":\"5132cbdf7a280dbda8e3bd5f92a28438dc18db6479c56afbbc7c93be5783563d\",\"sha256\":\"1bbc5d2d8ad8143493a05fa7a242e70fb8d304208526ecc8928844e40cfb31f3\"}"
+  },
+  {
+    "case": "I11",
+    "repo": "jpvanhal/inflection",
+    "number": 56,
+    "base": "f06593039c0675f8c44b7981ffe0d707062e29ae",
+    "merge": "599942614fe521efa21a99c5c773b3a0d9bec1ef",
+    "phase": "development",
+    "call": "inflection.singularize('reserves')",
+    "scope": "value",
+    "expected": "'reserve'",
+    "before": "'reserf'",
+    "test": {
+      "filename": "test_regression_0780c66fcb42.py",
+      "source": "\"\"\"Regression check 4b74fa88a96619c2. Run with the intended package installed.\"\"\"\n\nimport unittest\n\nfrom inflection import singularize as subject\n\n\nclass RegressionTest(unittest.TestCase):\n    def test_reported_behavior(self):\n        actual = subject('reserves')\n        self.assertIs(type(actual), str)\n        self.assertEqual(actual, 'reserve')\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n",
+      "sha256": "0780c66fcb42a34728c67f4be96512f17b574eca752239361ffa9ae470e31b52"
+    },
+    "receipt": "{\"schema\":\"still-broken.repository/1\",\"spec\":{\"module\":\"inflection\",\"function\":\"singularize\",\"args\":[\"reserves\"],\"kwargs\":{}},\"expected\":{\"status\":\"ok\",\"value\":\"reserve\"},\"verdict\":\"changed_to_expected\",\"snapshots\":[{\"digest\":\"7cecae01cad103eab296d9c84c0fb6d5d1673b58f388b207b20f9fbeec5598be\",\"outcome\":{\"status\":\"ok\",\"value\":\"reserf\"},\"stable\":true,\"runs\":2,\"test\":\"fail\",\"backend\":\"macos\"},{\"digest\":\"85e058c1ab85f0c87869707d5fad69993d3bcf94e2a734829c8f5e235e9d13fb\",\"outcome\":{\"status\":\"ok\",\"value\":\"reserve\"},\"stable\":true,\"runs\":2,\"test\":\"pass\",\"backend\":\"macos\"}],\"test_sha256\":\"0780c66fcb42a34728c67f4be96512f17b574eca752239361ffa9ae470e31b52\",\"sha256\":\"4f7ca372e9528156151bac45139040cc84aae0683598f38c63945caf42c9bb21\"}"
+  }
+]

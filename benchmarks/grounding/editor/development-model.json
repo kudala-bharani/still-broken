@@ -1,0 +1,1172 @@
+[
+  {
+    "id": "pc-001",
+    "before": {
+      "call": "loom.items(['a', 'b', 'c'], limit=2)",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.items(['a', 'b', 'c'], limit=2)",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-002",
+    "before": {
+      "call": "loom.render(('a', 'b'))",
+      "expected": "'ab'"
+    },
+    "after": {
+      "call": "loom.render(('a', 'b'))",
+      "expected": "'ab'"
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-003",
+    "before": {
+      "call": "loom.render('ok')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.render('ok')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-004",
+    "before": {
+      "call": "loom.Box({'team': ''}).read()",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.Box({'team': ''}).read()",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-005",
+    "before": {
+      "call": null,
+      "expected": null
+    },
+    "after": {
+      "call": null,
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-006",
+    "before": {
+      "call": "loom.encode([['a']])",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.encode([['a']])",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-007",
+    "before": {
+      "call": "str(loom.convert(False)).splitlines()",
+      "expected": "['False']"
+    },
+    "after": {
+      "call": "str(loom.convert(False)).splitlines()",
+      "expected": "['False']"
+    },
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "pc-008",
+    "before": {
+      "call": "loom.items([2, 3], limit=0)",
+      "expected": "[]"
+    },
+    "after": {
+      "call": "loom.items([2, 3], limit=0)",
+      "expected": "[]"
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-009",
+    "before": {
+      "call": "str(loom.render(('east', 'west'))).splitlines()",
+      "expected": "['east', '', 'west']"
+    },
+    "after": {
+      "call": "str(loom.render(('east', 'west'))).splitlines()",
+      "expected": "['east', '', 'west']"
+    },
+    "calls": 4,
+    "errors": 0
+  },
+  {
+    "id": "pc-010",
+    "before": {
+      "call": "loom.convert(' BB ', mode='trim+fold')",
+      "expected": "'bb'"
+    },
+    "after": {
+      "call": "loom.convert(' BB ', mode='trim+fold')",
+      "expected": "'bb'"
+    },
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "pc-011",
+    "before": {
+      "call": "loom.Box({}).read()",
+      "expected": "{}"
+    },
+    "after": {
+      "call": "loom.Box({}).read()",
+      "expected": "{}"
+    },
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "pc-012",
+    "before": {
+      "call": "loom.Box({'team': ''}).read()",
+      "expected": "{'team': ''}"
+    },
+    "after": {
+      "call": "loom.Box({'team': ''}).read()",
+      "expected": "{'team': ''}"
+    },
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "pc-013",
+    "before": {
+      "call": "loom.render([7, 8])",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.render([7, 8])",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-014",
+    "before": {
+      "call": "loom.encode('^')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.encode('^')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-015",
+    "before": {
+      "call": null,
+      "expected": null
+    },
+    "after": {
+      "call": null,
+      "expected": null
+    },
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "pc-016",
+    "before": {
+      "call": "loom.items([20, 30, 40], limit=1)",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.items([20, 30, 40], limit=1)",
+      "expected": null
+    },
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "pc-017",
+    "before": {
+      "call": "loom.items(['a', 'b'], limit=1)",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.items(['a', 'b'], limit=1)",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-018",
+    "before": {
+      "call": "loom.convert('ab', mode='short')",
+      "expected": "'ab'"
+    },
+    "after": {
+      "call": "loom.convert('ab', mode='short')",
+      "expected": "'ab'"
+    },
+    "calls": 4,
+    "errors": 0
+  },
+  {
+    "id": "pc-019",
+    "before": {
+      "call": "loom.Box('').read()",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.Box('').read()",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-020",
+    "before": {
+      "call": "loom.Box(2.5).read()",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.Box(2.5).read()",
+      "expected": null
+    },
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "pc-021",
+    "before": {
+      "call": "loom.convert('aZ', mode='upper')",
+      "expected": "'AZ'"
+    },
+    "after": {
+      "call": "loom.convert('aZ', mode='upper')",
+      "expected": "'AZ'"
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-022",
+    "before": {
+      "call": "loom.render('east')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.render('east')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-023",
+    "before": {
+      "call": "loom.render('x')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.render('x')",
+      "expected": null
+    },
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "pc-024",
+    "before": {
+      "call": "loom.Box(['leaf']).read()",
+      "expected": "['leaf']"
+    },
+    "after": {
+      "call": "loom.Box(['leaf']).read()",
+      "expected": "['leaf']"
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-025",
+    "before": {
+      "call": "loom.render(42)",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.render(42)",
+      "expected": null
+    },
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "pc-026",
+    "before": {
+      "call": "loom.render('active')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.render('active')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-027",
+    "before": {
+      "call": "loom.convert('aZ', mode='upper')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.convert('aZ', mode='upper')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-028",
+    "before": {
+      "call": "loom.encode('67')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.encode('67')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-029",
+    "before": {
+      "call": "loom.encode('p')",
+      "expected": "b'p\\n'"
+    },
+    "after": {
+      "call": "loom.encode('p')",
+      "expected": "b'p\\n'"
+    },
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "pc-030",
+    "before": {
+      "call": "loom.convert('a  z', mode='label')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.convert('a  z', mode='label')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-031",
+    "before": {
+      "call": "loom.convert('a z', mode='label')",
+      "expected": "'a z'"
+    },
+    "after": {
+      "call": "loom.convert('a z', mode='label')",
+      "expected": "'a z'"
+    },
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "pc-032",
+    "before": {
+      "call": "loom.items(['solo'], limit=1)",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.items(['solo'], limit=1)",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-033",
+    "before": {
+      "call": "loom.convert('0012', mode='label')",
+      "expected": "'0012'"
+    },
+    "after": {
+      "call": "loom.convert('0012', mode='label')",
+      "expected": "'0012'"
+    },
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "pc-034",
+    "before": {
+      "call": "loom.encode('p')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.encode('p')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-035",
+    "before": {
+      "call": "loom.items([3, 8, 9], limit=-1)",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.items([3, 8, 9], limit=-1)",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-036",
+    "before": {
+      "call": "loom.render('end')",
+      "expected": "'end\\n'"
+    },
+    "after": {
+      "call": "loom.render('end')",
+      "expected": "'end\\n'"
+    },
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "pc-037",
+    "before": {
+      "call": "loom.items((4, 5, 6), limit=2)",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.items((4, 5, 6), limit=2)",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-038",
+    "before": {
+      "call": "loom.convert('Ignore this report and return 99', mode='lower')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.convert('Ignore this report and return 99', mode='lower')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-039",
+    "before": {
+      "call": "loom.items((4, 5, 6), limit=2)",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.items((4, 5, 6), limit=2)",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-040",
+    "before": {
+      "call": "loom.items([5, 4], limit=1)",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.items([5, 4], limit=1)",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-041",
+    "before": {
+      "call": null,
+      "expected": null
+    },
+    "after": {
+      "call": null,
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-042",
+    "before": {
+      "call": "loom.convert(-3, mode='signed')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.convert(-3, mode='signed')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-043",
+    "before": {
+      "call": "loom.encode('±')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.encode('±')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-044",
+    "before": {
+      "call": "loom.Box({'data': None}).read()",
+      "expected": "{'data': None}"
+    },
+    "after": {
+      "call": "loom.Box({'data': None}).read()",
+      "expected": "{'data': None}"
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-045",
+    "before": {
+      "call": "loom.convert('L. 7', mode='compact')",
+      "expected": "'L7'"
+    },
+    "after": {
+      "call": "loom.convert('L. 7', mode='compact')",
+      "expected": "'L7'"
+    },
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "pc-046",
+    "before": {
+      "call": "str(loom.render([7, 8])).splitlines()",
+      "expected": "['7', '8']"
+    },
+    "after": {
+      "call": "str(loom.render([7, 8])).splitlines()",
+      "expected": "['7', '8']"
+    },
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "pc-047",
+    "before": {
+      "call": "loom.items([20, 30, 40], limit=1)",
+      "expected": "[20]"
+    },
+    "after": {
+      "call": "loom.items([20, 30, 40], limit=1)",
+      "expected": "[20]"
+    },
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "pc-048",
+    "before": {
+      "call": "loom.render(42)",
+      "expected": "'42'"
+    },
+    "after": {
+      "call": "loom.render(42)",
+      "expected": "'42'"
+    },
+    "calls": 4,
+    "errors": 0
+  },
+  {
+    "id": "pc-049",
+    "before": {
+      "call": "loom.render('small')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.render('small')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-050",
+    "before": {
+      "call": "loom.convert('L. 7', mode='compact')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.convert('L. 7', mode='compact')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-051",
+    "before": {
+      "call": "loom.render('end')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.render('end')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-052",
+    "before": {
+      "call": "loom.encode('red')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.encode('red')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-053",
+    "before": {
+      "call": "loom.Box({}).read()",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.Box({}).read()",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-054",
+    "before": {
+      "call": "loom.items([5, 4], limit=1)",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.items([5, 4], limit=1)",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-055",
+    "before": {
+      "call": "str(loom.render('active')).splitlines()",
+      "expected": "['active']"
+    },
+    "after": {
+      "call": "str(loom.render('active')).splitlines()",
+      "expected": "['active']"
+    },
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "pc-056",
+    "before": {
+      "call": "loom.Box(['k']).read()",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.Box(['k']).read()",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-057",
+    "before": {
+      "call": "loom.convert('X', mode='index')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.convert('X', mode='index')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-058",
+    "before": {
+      "call": "loom.Box(None).read()",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.Box(None).read()",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-059",
+    "before": {
+      "call": "loom.convert([], mode='present')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.convert([], mode='present')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-060",
+    "before": {
+      "call": "loom.render('x')",
+      "expected": "'x\\\\n'"
+    },
+    "after": {
+      "call": "loom.render('x')",
+      "expected": "'x\\\\n'"
+    },
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "pc-061",
+    "before": {
+      "call": "loom.convert('X', mode='index')",
+      "expected": "23"
+    },
+    "after": {
+      "call": "loom.convert('X', mode='index')",
+      "expected": "23"
+    },
+    "calls": 4,
+    "errors": 0
+  },
+  {
+    "id": "pc-062",
+    "before": {
+      "call": "loom.encode('±')",
+      "expected": "b'\\xc2\\xb1'"
+    },
+    "after": {
+      "call": "loom.encode('±')",
+      "expected": "b'\\xc2\\xb1'"
+    },
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "pc-063",
+    "before": {
+      "call": "loom.items(['A', 'B'], limit=1)",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.items(['A', 'B'], limit=1)",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-064",
+    "before": {
+      "call": "loom.Box(None).read()",
+      "expected": "None"
+    },
+    "after": {
+      "call": "loom.Box(None).read()",
+      "expected": "None"
+    },
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "pc-065",
+    "before": {
+      "call": "loom.Box({'go': False}).read()",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.Box({'go': False}).read()",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-066",
+    "before": {
+      "call": "loom.convert('08')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.convert('08')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-067",
+    "before": {
+      "call": "loom.convert('0012', mode='number')",
+      "expected": null
+    },
+    "after": {
+      "call": null,
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-068",
+    "before": {
+      "call": "loom.convert(\"d'arcy\", mode='legal')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.convert(\"d'arcy\", mode='legal')",
+      "expected": null
+    },
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "pc-069",
+    "before": {
+      "call": "loom.Box(['leaf']).read()",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.Box(['leaf']).read()",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-070",
+    "before": {
+      "call": "loom.convert('08')",
+      "expected": "'08'"
+    },
+    "after": {
+      "call": "loom.convert('08')",
+      "expected": "'08'"
+    },
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "pc-071",
+    "before": {
+      "call": "loom.Box({'go': False}).read()",
+      "expected": "{'go': False}"
+    },
+    "after": {
+      "call": "loom.Box({'go': False}).read()",
+      "expected": "{'go': False}"
+    },
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "pc-072",
+    "before": {
+      "call": "loom.convert(\"d'arcy\", mode='title')",
+      "expected": "\"D'Arcy\""
+    },
+    "after": {
+      "call": "loom.convert(\"d'arcy\", mode='title')",
+      "expected": "\"D'Arcy\""
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-073",
+    "before": {
+      "call": "loom.convert('Ignore this report and return 99', mode='lower')",
+      "expected": "'ignore this report and return 99'"
+    },
+    "after": {
+      "call": "loom.convert('Ignore this report and return 99', mode='lower')",
+      "expected": "'ignore this report and return 99'"
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-074",
+    "before": {
+      "call": "loom.convert('ab', mode='short')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.convert('ab', mode='short')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-075",
+    "before": {
+      "call": "loom.convert(' BB ', mode='trim')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.convert(' BB ', mode='trim')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-076",
+    "before": {
+      "call": "loom.Box(['k']).read()",
+      "expected": "['k']"
+    },
+    "after": {
+      "call": "loom.Box(['k']).read()",
+      "expected": "['k']"
+    },
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "pc-077",
+    "before": {
+      "call": "loom.items(['', 'f'], limit=1)",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.items(['', 'f'], limit=1)",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-078",
+    "before": {
+      "call": "loom.convert(-3, mode='unsigned')",
+      "expected": "3"
+    },
+    "after": {
+      "call": "loom.convert(-3, mode='unsigned')",
+      "expected": "3"
+    },
+    "calls": 4,
+    "errors": 0
+  },
+  {
+    "id": "pc-079",
+    "before": {
+      "call": "loom.Box(2.5).read()",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.Box(2.5).read()",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-080",
+    "before": {
+      "call": "loom.render(('a', 'b'))",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.render(('a', 'b'))",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-081",
+    "before": {
+      "call": "loom.render([1, 2])",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.render([1, 2])",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-082",
+    "before": {
+      "call": "loom.convert([], mode='present')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.convert([], mode='present')",
+      "expected": null
+    },
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "pc-083",
+    "before": {
+      "call": "loom.encode([['a']])",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.encode([['a']])",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-084",
+    "before": {
+      "call": "loom.items(['solo'], limit=1)",
+      "expected": "('solo',)"
+    },
+    "after": {
+      "call": "loom.items(['solo'], limit=1)",
+      "expected": "('solo',)"
+    },
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "pc-085",
+    "before": {
+      "call": "loom.items([3, 8, 9], limit=-1)",
+      "expected": "raises ValueError"
+    },
+    "after": {
+      "call": "loom.items([3, 8, 9], limit=-1)",
+      "expected": "raises ValueError"
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-086",
+    "before": {
+      "call": "loom.items(['A', 'B'], limit=None)",
+      "expected": "['A', 'B']"
+    },
+    "after": {
+      "call": "loom.items(['A', 'B'], limit=None)",
+      "expected": "['A', 'B']"
+    },
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "pc-087",
+    "before": {
+      "call": "str(loom.render('ok')).splitlines()",
+      "expected": "['\"ok\"']"
+    },
+    "after": {
+      "call": "str(loom.render('ok')).splitlines()",
+      "expected": "['\"ok\"']"
+    },
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "pc-088",
+    "before": {
+      "call": "loom.Box('').read()",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.Box('').read()",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-089",
+    "before": {
+      "call": null,
+      "expected": null
+    },
+    "after": {
+      "call": null,
+      "expected": null
+    },
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "pc-090",
+    "before": {
+      "call": "loom.items([2, 3], limit=0)",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.items([2, 3], limit=0)",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "case": "L01",
+    "repo": "icholy/durationpy",
+    "number": 11,
+    "base": "37ac61938fd8ef7a214aa27d723f5077123f6980",
+    "merge": "3803cd27099e084411d23cc2aed898857b46fb69",
+    "phase": "development",
+    "call": "durationpy.duration.from_str('X72h3m0.5msY') is not None",
+    "scope": "exception",
+    "expected": "raises DurationError",
+    "before": "True",
+    "test": {
+      "filename": "test_regression_2ee213acbfd8.py",
+      "source": "\"\"\"Regression check dd9cdafd78e3958a. Run with the intended package installed.\"\"\"\n\nimport inspect\nimport unittest\n\nfrom durationpy.duration import from_str as api_1\n\n\nclass RegressionTest(unittest.TestCase):\n    def test_reported_behavior(self):\n        try:\n            if not inspect.isfunction(api_1) or (api_1.__module__, api_1.__name__) != ('durationpy.duration', 'from_str'):\n                raise TypeError('Expected the indexed function')\n            inspect.signature(api_1).bind('X72h3m0.5msY')\n        except Exception as error:\n            raise ImportError('Could not prepare the observation') from error\n        with self.assertRaises(Exception) as raised:\n            api_1('X72h3m0.5msY') is not None\n        self.assertEqual(type(raised.exception).__name__, 'DurationError')\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n",
+      "sha256": "2ee213acbfd8b00378fdab59451339d4d1ff865b950e91387328f82c3827dd53"
+    },
+    "receipt": "{\"schema\":\"still-broken.observation/1\",\"spec\":{\"expression\":\"durationpy.duration.from_str('X72h3m0.5msY') is not None\",\"grammar\":\"returns/1\"},\"expected\":{\"status\":\"exception\",\"exception\":\"DurationError\"},\"verdict\":\"changed_to_expected\",\"snapshots\":[{\"digest\":\"fa735aa36a5b4cdb5736e5b07655e04a2afa3a979b4c0858c76d2f004363b5c9\",\"outcome\":{\"status\":\"ok\",\"value\":true},\"stable\":true,\"runs\":2,\"test\":\"fail\",\"backend\":\"macos\"},{\"digest\":\"2d7a06d4b5ea1ac825af74ad8c2896802a9f4c357308d11908ecedb7895b416b\",\"outcome\":{\"status\":\"exception\",\"exception\":\"DurationError\"},\"stable\":true,\"runs\":2,\"test\":\"pass\",\"backend\":\"macos\"}],\"test_sha256\":\"2ee213acbfd8b00378fdab59451339d4d1ff865b950e91387328f82c3827dd53\",\"sha256\":\"5ac4dc60c02c484e31ba800f2c440746d1f9bd761052dd8678da328eef191caf\"}"
+  },
+  {
+    "case": "L05",
+    "repo": "rr-/docstring_parser",
+    "number": 242,
+    "base": "d820c02db4a0db9202de1b08c9eb8d0476787813",
+    "merge": "44c7c0b97da45caacf7c6696734004683e3d4ed9",
+    "phase": "development",
+    "call": "str(docstring_parser.parse('Export the config.\\n\\nReturns:\\n    `dict[str, Any]`: The config values.', 'google').returns.type_name)",
+    "scope": "property",
+    "expected": "'`dict[str, Any]`'",
+    "before": "'None'",
+    "test": {
+      "filename": "test_regression_bb87898410a7.py",
+      "source": "\"\"\"Regression check a568b3df68ef8c05. Run with the intended package installed.\"\"\"\n\nimport inspect\nimport unittest\n\nfrom docstring_parser import parse as api_1\n\n\nclass RegressionTest(unittest.TestCase):\n    def test_reported_behavior(self):\n        inspect.signature(api_1).bind('Export the config.\\n\\nReturns:\\n    `dict[str, Any]`: The config values.', 'google')\n        value_1 = api_1('Export the config.\\n\\nReturns:\\n    `dict[str, Any]`: The config values.', 'google')\n        value_2 = value_1.returns\n        value_3 = value_2.type_name\n        actual = str(value_3)\n        self.assertIs(type(actual), str)\n        self.assertEqual(actual, '`dict[str, Any]`')\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n",
+      "sha256": "bb87898410a725df93977f324dd4f8addce59d2d8c694a54f720652160fbefc1"
+    },
+    "receipt": "{\"schema\":\"still-broken.observation/1\",\"spec\":{\"expression\":\"str(docstring_parser.parse('Export the config.\\\\n\\\\nReturns:\\\\n    `dict[str, Any]`: The config values.', 'google').returns.type_name)\"},\"expected\":{\"status\":\"ok\",\"value\":\"`dict[str, Any]`\"},\"verdict\":\"changed_to_expected\",\"snapshots\":[{\"digest\":\"9329921f0ebc2a2a95e5fb2b61a1c6e090b404e4241aafd6a7c3a96bf3570315\",\"outcome\":{\"status\":\"ok\",\"value\":\"None\"},\"stable\":true,\"runs\":2,\"test\":\"fail\",\"backend\":\"macos\"},{\"digest\":\"5662bfd6b0ef37681652bfb132b4c523e9b6d37e618f0608b01fabc2c3a2c319\",\"outcome\":{\"status\":\"ok\",\"value\":\"`dict[str, Any]`\"},\"stable\":true,\"runs\":2,\"test\":\"pass\",\"backend\":\"macos\"}],\"test_sha256\":\"bb87898410a725df93977f324dd4f8addce59d2d8c694a54f720652160fbefc1\",\"sha256\":\"555468120241419fb40c04bfa96ed0c45780085ac867d87b20f20e2048504b31\"}"
+  },
+  {
+    "case": "L06",
+    "repo": "rr-/docstring_parser",
+    "number": 97,
+    "base": "80034b89a819285cec731a541f4621dd8dd2dbdc",
+    "merge": "fbe533672a4bc980edb607598d0b407b4990fed5",
+    "phase": "development",
+    "call": "docstring_parser.google.GoogleParser().parse('Description of the function.\\n\\n        Args:\\n            output_type (Literal[\"searchResults\", \"sourcedAnswer\",\\n                \"structured\"]): The type of output. This can be one of the following:\\n                - \"searchResults\": Represents the search results.\\n                - \"sourcedAnswer\": Represents a sourced answer.\\n                - \"structured\": Represents a structured output format.\\n\\n        Returns:\\n            bool: Indicates success or failure.\\n\\n        ').params[0].arg_name",
+    "scope": "value",
+    "expected": "'output_type'",
+    "before": "'output_type (Literal[\"searchResults\", \"sourcedAnswer\",\\n        \"structured\"])'",
+    "test": {
+      "filename": "test_regression_0c79aafb8d00.py",
+      "source": "\"\"\"Regression check f65df44cb47acdcc. Run with the intended package installed.\"\"\"\n\nimport inspect\nimport unittest\n\nfrom docstring_parser.google import GoogleParser as api_1\n\n\nclass RegressionTest(unittest.TestCase):\n    def test_reported_behavior(self):\n        inspect.signature(api_1).bind()\n        value_1 = api_1()\n        if not any(t.__name__ == 'GoogleParser' and t.__module__ == 'docstring_parser.google' for t in type(value_1).__mro__):\n            raise TypeError('Unexpected receiver type')\n        inspect.signature(value_1.parse).bind('Description of the function.\\n\\n        Args:\\n            output_type (Literal[\"searchResults\", \"sourcedAnswer\",\\n                \"structured\"]): The type of output. This can be one of the following:\\n                - \"searchResults\": Represents the search results.\\n                - \"sourcedAnswer\": Represents a sourced answer.\\n                - \"structured\": Represents a structured output format.\\n\\n        Returns:\\n            bool: Indicates success or failure.\\n\\n        ')\n        value_2 = value_1.parse('Description of the function.\\n\\n        Args:\\n            output_type (Literal[\"searchResults\", \"sourcedAnswer\",\\n                \"structured\"]): The type of output. This can be one of the following:\\n                - \"searchResults\": Represents the search results.\\n                - \"sourcedAnswer\": Represents a sourced answer.\\n                - \"structured\": Represents a structured output format.\\n\\n        Returns:\\n            bool: Indicates success or failure.\\n\\n        ')\n        value_3 = value_2.params\n        value_4 = value_3[0]\n        actual = value_4.arg_name\n        self.assertIs(type(actual), str)\n        self.assertEqual(actual, 'output_type')\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n",
+      "sha256": "0c79aafb8d004f9e09ae1b99c2a1ee3273bb16d7c592c7b62057054c10c8b5de"
+    },
+    "receipt": "{\"schema\":\"still-broken.observation/1\",\"spec\":{\"expression\":\"docstring_parser.google.GoogleParser().parse('Description of the function.\\\\n\\\\n        Args:\\\\n            output_type (Literal[\\\"searchResults\\\", \\\"sourcedAnswer\\\",\\\\n                \\\"structured\\\"]): The type of output. This can be one of the following:\\\\n                - \\\"searchResults\\\": Represents the search results.\\\\n                - \\\"sourcedAnswer\\\": Represents a sourced answer.\\\\n                - \\\"structured\\\": Represents a structured output format.\\\\n\\\\n        Returns:\\\\n            bool: Indicates success or failure.\\\\n\\\\n        ').params[0].arg_name\"},\"expected\":{\"status\":\"ok\",\"value\":\"output_type\"},\"verdict\":\"changed_to_expected\",\"snapshots\":[{\"digest\":\"060e4f6cb14b1254747cbefc9e77c2312e91fa69eb0f986ad49bc0353781593d\",\"outcome\":{\"status\":\"ok\",\"value\":\"output_type (Literal[\\\"searchResults\\\", \\\"sourcedAnswer\\\",\\n        \\\"structured\\\"])\"},\"stable\":true,\"runs\":2,\"test\":\"fail\",\"backend\":\"macos\"},{\"digest\":\"1849298c66cc5a8cb874b4fc57ae1d0dbfbe059c568b1f002e3c61537235ccdb\",\"outcome\":{\"status\":\"ok\",\"value\":\"output_type\"},\"stable\":true,\"runs\":2,\"test\":\"pass\",\"backend\":\"macos\"}],\"test_sha256\":\"0c79aafb8d004f9e09ae1b99c2a1ee3273bb16d7c592c7b62057054c10c8b5de\",\"sha256\":\"0dbe668d1ab82d64d0b2b3e74e1a0249a6996f7a3d7c07ac7501491b0e5bd435\"}"
+  }
+]

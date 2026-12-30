@@ -1,0 +1,349 @@
+{
+  "schema": "still-broken.discovery/1",
+  "worker_sha256": "e39a428cfcbbc6dc96f6e8b9f2fb50b01ac2ee360cfb0849b4cd447fa00b2687",
+  "python": "3.12.14",
+  "records": [
+    {
+      "case": "G01",
+      "filename": "test_regression_212d7edef1d8.py",
+      "test_sha256": "212d7edef1d803300da13b42f4bc5e661203b779770a37fe3bbe5a28ca581d40",
+      "receipt_sha256": "904456ab681f7a1f14ccd871a238f5d77ff21422246734721e0ebe18eddbf41a",
+      "backend": "macos",
+      "before": "failure AssertionError",
+      "after": "pass"
+    },
+    {
+      "case": "G02",
+      "filename": "test_regression_c3c57a399861.py",
+      "test_sha256": "c3c57a399861b7259af5c0c5bd5f4c126da72c8a4e63eabdc97d2be78535e665",
+      "receipt_sha256": "51573aa55d061cead0d7b6d470a1a9b9d1b6857b4e3385615568452d4225f5cd",
+      "backend": "macos",
+      "before": "failure AssertionError",
+      "after": "pass"
+    },
+    {
+      "case": "G03",
+      "filename": "test_regression_82cde20095c2.py",
+      "test_sha256": "82cde20095c2d7c1c0295dc2c9afc1f81b2d7ee92ccb220607b267bb5afebbde",
+      "receipt_sha256": "a9b277926a5b8bc696a91d5f888377aa68922929d81c6957a1344747afabfb84",
+      "backend": "macos",
+      "before": "error IndexError",
+      "after": "pass"
+    },
+    {
+      "case": "G04",
+      "filename": "test_regression_5cd4a64d8832.py",
+      "test_sha256": "5cd4a64d883268904546fddc1ab6d60e664061d2eab05837b8ba1bbae462d52f",
+      "receipt_sha256": "f461ee5ee8ddb6b1ab3c3d57d7f4f71d5992238a6da6354b97073e2b4b8309de",
+      "backend": "macos",
+      "before": "failure AssertionError",
+      "after": "pass"
+    },
+    {
+      "case": "G06",
+      "filename": "test_regression_f7a815415466.py",
+      "test_sha256": "f7a815415466fb0b5c4b89485bb5802e0ad86ce62e97ace1ad8fa6a085a69565",
+      "receipt_sha256": "7d24dfb1f44075e20358093a7f7a70bbaee5f5f2d65dc1b5f39c280354eebec8",
+      "backend": "macos",
+      "before": "failure AssertionError",
+      "after": "pass"
+    },
+    {
+      "case": "G07",
+      "filename": "test_regression_48a9f5e66d4a.py",
+      "test_sha256": "48a9f5e66d4a402e0d2f8269faadf6e4441ba96b33a456dee73fd976da963029",
+      "receipt_sha256": "e832e8516726f2aa171802e799f10a3bda3898c0f19f073e673a64c98aa58951",
+      "backend": "macos",
+      "before": "failure AssertionError",
+      "after": "pass"
+    },
+    {
+      "case": "G08",
+      "filename": "test_regression_f3ce554319c6.py",
+      "test_sha256": "f3ce554319c6ab7a541be0d53409f13c11fcad69f4808a5fb11d06132819a14e",
+      "receipt_sha256": "a02c0d2637d1dd62c29ac21d9e6c7a25fdbd1c97dc6c89f6cbbc2b12a0bb58d8",
+      "backend": "macos",
+      "before": "error TypeError",
+      "after": "pass"
+    },
+    {
+      "case": "G09",
+      "filename": "test_regression_94efe6b4afd5.py",
+      "test_sha256": "94efe6b4afd53c14c49316554adb6cf78a3e94c69795583ee7c68111fc9150f1",
+      "receipt_sha256": "7cabae1c2766f37af9b167e2edcbdda9f9c0e5a508a91f00b09e879a941c947d",
+      "backend": "macos",
+      "before": "failure AssertionError",
+      "after": "pass"
+    },
+    {
+      "case": "G10",
+      "filename": "test_regression_3f73da03217d.py",
+      "test_sha256": "3f73da03217d9c668edefef99fcbbf2b8cabf4167a4e21966dbf1db0f4d265c8",
+      "receipt_sha256": "c013ea3264f550e167da0c1bd5341c8a9cd775614ba1695fd777a63b79eaa704",
+      "backend": "macos",
+      "before": "failure AssertionError",
+      "after": "pass"
+    },
+    {
+      "case": "G11",
+      "filename": "test_regression_36ab8275332a.py",
+      "test_sha256": "36ab8275332a00a0b131d6d99c6d541dac334d2e598b492181ed2b959baf8701",
+      "receipt_sha256": "d61e4e536c442ef3a0a62d540c9cda7b878561ce27195afdab70bacded1e2335",
+      "backend": "macos",
+      "before": "error ParseError",
+      "after": "pass"
+    },
+    {
+      "case": "G12",
+      "filename": "test_regression_dbe8b2672674.py",
+      "test_sha256": "dbe8b2672674c9e996251df216bfb76558a99175ff9a7495596eb33f91b5cf37",
+      "receipt_sha256": "526e29f611b94453c5b479c5159c4a237a00ae592966f5eb523871675cfdeb17",
+      "backend": "macos",
+      "before": "failure AssertionError",
+      "after": "pass"
+    },
+    {
+      "case": "H01",
+      "filename": "test_regression_64aa3ec87051.py",
+      "test_sha256": "64aa3ec870518cb05d3badb58cbb91dee4b14a438fdc09a6bcdd52de1e4d6921",
+      "receipt_sha256": "6e1601d258de2c73124cdf89075b78d15481533aebf1dbee2c21d675e18ea4a5",
+      "backend": "macos",
+      "before": "failure AssertionError",
+      "after": "pass"
+    },
+    {
+      "case": "H02",
+      "filename": "test_regression_ac3fbab3d4de.py",
+      "test_sha256": "ac3fbab3d4de74b0a9c879cfc057b43848b8140725c0f3f664ed7d9c5a23f60e",
+      "receipt_sha256": "12fa0c65b58c3f657b4ef4a231b9062354d0904b2628da0ced070923ce9f4876",
+      "backend": "macos",
+      "before": "failure AssertionError",
+      "after": "pass"
+    },
+    {
+      "case": "H05",
+      "filename": "test_regression_dc1ac1fd17fb.py",
+      "test_sha256": "dc1ac1fd17fbb9923215644e0481283377b32a82000fa35cd05a29146bd6d53f",
+      "receipt_sha256": "5fd3d39363caa11b1e4cc5dbd4b60a12da8d09d53abba26cb05b17c15837c9b6",
+      "backend": "macos",
+      "before": "failure AssertionError",
+      "after": "pass"
+    },
+    {
+      "case": "H06",
+      "filename": "test_regression_42002ab74528.py",
+      "test_sha256": "42002ab745283065f3d09eb5d457a5b71dd01629f35f755106eeb82b2141d177",
+      "receipt_sha256": "59d5dffdcf8f210f0e0af4f4e43597e05ad42ceb4b52862e935430f2bb434613",
+      "backend": "macos",
+      "before": "failure AssertionError",
+      "after": "pass"
+    },
+    {
+      "case": "H07",
+      "filename": "test_regression_073f920d0760.py",
+      "test_sha256": "073f920d07602ff91416b7a8fab99857e8879448d495b1f24d6e4c79b308c1fa",
+      "receipt_sha256": "9175d46454758d7f010a107ff9f5976076f0e26031f0204074bf76678a87cfde",
+      "backend": "macos",
+      "before": "failure AssertionError",
+      "after": "pass"
+    },
+    {
+      "case": "H09",
+      "filename": "test_regression_bb0a20eed9e3.py",
+      "test_sha256": "bb0a20eed9e3310f0d165105079014f36c7dcc2a7d6261dd2ff042c7545a35fd",
+      "receipt_sha256": "d6d650cdfbfa67ce50fd7b671ec72af794012ec98ad2c1296f4cab1c2cf33bb4",
+      "backend": "macos",
+      "before": "failure AssertionError",
+      "after": "pass"
+    },
+    {
+      "case": "H11",
+      "filename": "test_regression_dc224a584943.py",
+      "test_sha256": "dc224a584943d440764493fee87e3b2a93f918337f892d35e52a628ee463d592",
+      "receipt_sha256": "4d3a7ba50e51e87caf2684481260e4c049b1065bbe61cd25ee59b00aa68e4dfb",
+      "backend": "macos",
+      "before": "failure AssertionError",
+      "after": "pass"
+    },
+    {
+      "case": "H12",
+      "filename": "test_regression_84655f90b1fe.py",
+      "test_sha256": "84655f90b1fe3927a60bac9045db51d8b134177f6a4a3cbebceb7cf8d30526cc",
+      "receipt_sha256": "14036c71c9d7bb872fb80f6e230e94300bee1e4d84b9da0da8f26dc4e864a660",
+      "backend": "macos",
+      "before": "failure AssertionError",
+      "after": "pass"
+    },
+    {
+      "case": "H14",
+      "filename": "test_regression_c65559ec5359.py",
+      "test_sha256": "c65559ec5359ea8b2ca239a8e49240a8ba58764ed320640175576bbb80cb0425",
+      "receipt_sha256": "f536e2b1d9ca5ecdd2ff7fa5f54aaeefb6bce44dd893dc362ce1c1052c1cbba4",
+      "backend": "macos",
+      "before": "error IndexError",
+      "after": "pass"
+    },
+    {
+      "case": "H22",
+      "filename": "test_regression_d67c5b106e03.py",
+      "test_sha256": "d67c5b106e034bd133494733cf4cbb171f959aaf6d4a9f401cd0305061087498",
+      "receipt_sha256": "e135041e9b5698b03a2e4d20ddc2b1ff44733cc3f9673328f1d79b42445d623c",
+      "backend": "macos",
+      "before": "failure AssertionError",
+      "after": "pass"
+    },
+    {
+      "case": "H25",
+      "filename": "test_regression_017a292212e7.py",
+      "test_sha256": "017a292212e76504a5d2d2d2a40d99b049572d43c09d81ec47698bc0ee971d54",
+      "receipt_sha256": "04bb2f87c4083b12f1fb2864436d52f33f50e5ce661ef9dc20c4d49f1141803f",
+      "backend": "macos",
+      "before": "failure AssertionError",
+      "after": "pass"
+    },
+    {
+      "case": "H28",
+      "filename": "test_regression_5db910ebcad6.py",
+      "test_sha256": "5db910ebcad6c087b7c27e9dee2f6af55a67b2fb864613bdb2251e9d39efdbb6",
+      "receipt_sha256": "48b183b21f8f0807e72b5d87d40ce76afcb7e03f6e1500f2fc8950d14894fc03",
+      "backend": "macos",
+      "before": "failure AssertionError",
+      "after": "pass"
+    },
+    {
+      "case": "I04",
+      "filename": "test_regression_c50bc2cc9078.py",
+      "test_sha256": "c50bc2cc9078a2cec6d03a8c56034a77ddfb4ae1336e00a0731d9cba2ff0c72e",
+      "receipt_sha256": "e5c0611baffac799310ca73192851bbf949c4bc11835bf65089946b420c1df4f",
+      "backend": "macos",
+      "before": "failure AssertionError",
+      "after": "pass"
+    },
+    {
+      "case": "I10",
+      "filename": "test_regression_5132cbdf7a28.py",
+      "test_sha256": "5132cbdf7a280dbda8e3bd5f92a28438dc18db6479c56afbbc7c93be5783563d",
+      "receipt_sha256": "1bbc5d2d8ad8143493a05fa7a242e70fb8d304208526ecc8928844e40cfb31f3",
+      "backend": "macos",
+      "before": "failure AssertionError",
+      "after": "pass"
+    },
+    {
+      "case": "I11",
+      "filename": "test_regression_0780c66fcb42.py",
+      "test_sha256": "0780c66fcb42a34728c67f4be96512f17b574eca752239361ffa9ae470e31b52",
+      "receipt_sha256": "4f7ca372e9528156151bac45139040cc84aae0683598f38c63945caf42c9bb21",
+      "backend": "macos",
+      "before": "failure AssertionError",
+      "after": "pass"
+    },
+    {
+      "case": "J01",
+      "filename": "test_regression_3255e59d2a45.py",
+      "test_sha256": "3255e59d2a45a394f3b8b8a95160f1a618100b6b3334882292ce7b66a6812225",
+      "receipt_sha256": "92492b56deb02625d907dd811c42fd9a08dc80f5201c18149ce473758738d0a7",
+      "backend": "macos",
+      "before": "error PathNotFound",
+      "after": "pass"
+    },
+    {
+      "case": "J04",
+      "filename": "test_regression_36175ba61ee5.py",
+      "test_sha256": "36175ba61ee533008cd60943c18b04dc36467ef70404144ebd5f3c137ca27435",
+      "receipt_sha256": "f448293a11d31fe2868c9a762f843bf8f15cf44927bb821cab5defc45753dfc1",
+      "backend": "macos",
+      "before": "failure AssertionError",
+      "after": "pass"
+    },
+    {
+      "case": "J06",
+      "filename": "test_regression_a09c22b05c93.py",
+      "test_sha256": "a09c22b05c93a55bb87f81d6eed9c3e213f0fbbf2b448551d97620eb29ea08ac",
+      "receipt_sha256": "ff831428259d5dc8bbdd2c679cac7aa4a0fe6a9e8567b2d3130145fade83ecf8",
+      "backend": "macos",
+      "before": "failure AssertionError",
+      "after": "pass"
+    },
+    {
+      "case": "J08",
+      "filename": "test_regression_77daf69259b8.py",
+      "test_sha256": "77daf69259b8096a51af72988a84b3dd3429806cf83482f10a0edfe9c82d63d5",
+      "receipt_sha256": "52ffab2b6cba4586580e195a856fb1cf2bb3fd3a5247f21a599cfdcfdf44686a",
+      "backend": "macos",
+      "before": "failure AssertionError",
+      "after": "pass"
+    },
+    {
+      "case": "J19",
+      "filename": "test_regression_9b8c5546b2ba.py",
+      "test_sha256": "9b8c5546b2bad6f616799622377a81af09524046726bb18009c5d9a1d9c8456c",
+      "receipt_sha256": "cf52dad85030902158ea22dc432aa54dfde0d88182faf44a492941b9e4c40063",
+      "backend": "macos",
+      "before": "failure AssertionError",
+      "after": "pass"
+    },
+    {
+      "case": "K05",
+      "filename": "test_regression_4c49b679dd45.py",
+      "test_sha256": "4c49b679dd45171ce059a42a45bca8fdbdbc12f2d27ebe4eba8f9855e5261ef3",
+      "receipt_sha256": "c652284d1d7161d48f6fe9cd85b321d91535a6947a83c2f43a3829013633721a",
+      "backend": "macos",
+      "before": "failure AssertionError",
+      "after": "pass"
+    },
+    {
+      "case": "K14",
+      "filename": "test_regression_2810a492f126.py",
+      "test_sha256": "2810a492f1260defae76a77f8b73b8e0e307f93197caec7bd2742bd99ed523aa",
+      "receipt_sha256": "e0dabcb76fd87c5425fb7397f2168473572b473c6604e76ea0da7d552ae7374e",
+      "backend": "macos",
+      "before": "failure AssertionError",
+      "after": "pass"
+    },
+    {
+      "case": "L01",
+      "filename": "test_regression_2ee213acbfd8.py",
+      "test_sha256": "2ee213acbfd8b00378fdab59451339d4d1ff865b950e91387328f82c3827dd53",
+      "receipt_sha256": "5ac4dc60c02c484e31ba800f2c440746d1f9bd761052dd8678da328eef191caf",
+      "backend": "macos",
+      "before": "failure AssertionError",
+      "after": "pass"
+    },
+    {
+      "case": "L05",
+      "filename": "test_regression_bb87898410a7.py",
+      "test_sha256": "bb87898410a725df93977f324dd4f8addce59d2d8c694a54f720652160fbefc1",
+      "receipt_sha256": "555468120241419fb40c04bfa96ed0c45780085ac867d87b20f20e2048504b31",
+      "backend": "macos",
+      "before": "failure AssertionError",
+      "after": "pass"
+    },
+    {
+      "case": "L06",
+      "filename": "test_regression_0c79aafb8d00.py",
+      "test_sha256": "0c79aafb8d004f9e09ae1b99c2a1ee3273bb16d7c592c7b62057054c10c8b5de",
+      "receipt_sha256": "0dbe668d1ab82d64d0b2b3e74e1a0249a6996f7a3d7c07ac7501491b0e5bd435",
+      "backend": "macos",
+      "before": "failure AssertionError",
+      "after": "pass"
+    },
+    {
+      "case": "O03",
+      "filename": "test_regression_703fb6379c81.py",
+      "test_sha256": "703fb6379c81068256004486e109b4dc3bc1924790cc7acda1c5b40e84d1bd47",
+      "receipt_sha256": "5d9725377126decfcbcc5e0f2ec5ce006e277931f81c4577ec0a7b286b239c81",
+      "backend": "macos",
+      "before": "failure AssertionError",
+      "after": "pass"
+    },
+    {
+      "case": "O16",
+      "filename": "test_regression_6548c9505719.py",
+      "test_sha256": "6548c9505719a48dcaf735f5f27df3026aa1883c85c37003712768f4c013986f",
+      "receipt_sha256": "40d76d69db604e4169d4004c3ab222642651bc2cc0efe2d21c2075cfd64ff0a2",
+      "backend": "macos",
+      "before": "failure AssertionError",
+      "after": "pass"
+    }
+  ]
+}

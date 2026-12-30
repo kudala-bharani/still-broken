@@ -1,0 +1,3601 @@
+{
+  "diagnosis": {
+    "total": 240,
+    "non_behavior": 104,
+    "environment_or_integration": 37,
+    "new_check_sufficient": 88,
+    "different_behavior_incomplete": 7,
+    "existing_check_incomplete": 1,
+    "supported": 0,
+    "out_of_scope": 3
+  },
+  "runtime": "3.12.14",
+  "first": "a35cc8bf8bf84ba586b5bd6e6aecb0eed189a8c98a5ee464f732663d6484e851",
+  "latest": "29b0a63abc0d97ffc727bc5688c668b5759f623efa4cf2b8ae7f01321603cabc",
+  "cohorts": {
+    "followup": {
+      "score": {
+        "total": 122,
+        "withheld": 2,
+        "original": 0,
+        "combined": 2,
+        "gained": 2,
+        "lost": 0,
+        "symptom_observed": 1,
+        "upgrade_actions": 0,
+        "both_candidates": 0,
+        "no_candidate": 117,
+        "strata": {
+          "click": {
+            "total": 101,
+            "original": 0,
+            "combined": 2,
+            "symptom_observed": 1
+          },
+          "pydash": {
+            "total": 21,
+            "original": 0,
+            "combined": 0,
+            "symptom_observed": 0
+          }
+        },
+        "fixed": {
+          "presented": 0,
+          "both_exact": 0,
+          "executable": 0,
+          "grade_counts": {},
+          "different": 0,
+          "different_without_paths": 0,
+          "affected_named": 0,
+          "affected_tested": 0,
+          "affected_detected": 0,
+          "symptom_observed": 0,
+          "symptom_on_affected": 0,
+          "measurements": 0,
+          "failed": 0
+        },
+        "example": {
+          "presented": 5,
+          "both_exact": 2,
+          "executable": 2,
+          "grade_counts": {
+            "different": 1,
+            "exact": 2,
+            "illustration": 1,
+            "partial": 1
+          },
+          "different": 1,
+          "different_without_paths": 1,
+          "affected_named": 2,
+          "affected_tested": 0,
+          "affected_detected": 0,
+          "symptom_observed": 1,
+          "symptom_on_affected": 0,
+          "measurements": 91,
+          "failed": 0
+        }
+      },
+      "target_met": false,
+      "previous": null,
+      "triage": {
+        "categories": {
+          "integration": 15,
+          "missing": 3,
+          "other": 66,
+          "testable": 36,
+          "withheld": 2
+        },
+        "inside": 2,
+        "outside": 0
+      },
+      "cases": [
+        {
+          "repo": "pallets/click",
+          "number": 1446,
+          "package": "click",
+          "arm": "example",
+          "operation": "invoke",
+          "status": "unconfirmed",
+          "grades": [
+            "illustration",
+            "illustration"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 3,
+          "symptom": [],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "pallets/click",
+          "number": 1436,
+          "package": "click",
+          "arm": "example",
+          "operation": "invoke",
+          "status": "measured",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [],
+          "reported": "7.0",
+          "reported_tested": false
+        },
+        {
+          "repo": "pallets/click",
+          "number": 705,
+          "package": "click",
+          "arm": "example",
+          "operation": "invoke",
+          "status": "unconfirmed",
+          "grades": [
+            "different",
+            "different"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "pallets/click",
+          "number": 486,
+          "package": "click",
+          "arm": "example",
+          "operation": "invoke",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "7.1.2",
+            "8.0.0",
+            "8.0.1",
+            "8.0.2",
+            "8.0.3",
+            "8.0.4",
+            "8.1.3",
+            "8.1.7",
+            "8.1.8",
+            "8.2.0",
+            "8.2.1",
+            "8.2.2",
+            "8.3.0",
+            "8.3.1",
+            "8.3.2",
+            "8.3.3",
+            "8.4.0",
+            "8.4.1",
+            "8.4.2",
+            "8.5.0",
+            "8.5.1"
+          ],
+          "reported": "6.2",
+          "reported_tested": false
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 35,
+          "package": "pydash",
+          "arm": "example",
+          "operation": "merge",
+          "status": "unconfirmed",
+          "grades": [
+            "partial",
+            "partial"
+          ],
+          "tested": 7,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [],
+          "reported": null,
+          "reported_tested": false
+        }
+      ],
+      "packages": {
+        "click": {
+          "total": 101,
+          "original": 0,
+          "combined": 2,
+          "symptom_observed": 1
+        },
+        "pydash": {
+          "total": 21,
+          "original": 0,
+          "combined": 0,
+          "symptom_observed": 0
+        }
+      },
+      "start": "2014-05-13",
+      "end": "2024-01-03"
+    },
+    "reserve": {
+      "score": {
+        "total": 112,
+        "withheld": 1,
+        "original": 0,
+        "combined": 9,
+        "gained": 9,
+        "lost": 0,
+        "symptom_observed": 7,
+        "upgrade_actions": 0,
+        "both_candidates": 0,
+        "no_candidate": 98,
+        "strata": {
+          "click": {
+            "total": 60,
+            "original": 0,
+            "combined": 5,
+            "symptom_observed": 5
+          },
+          "downstream": {
+            "total": 40,
+            "original": 0,
+            "combined": 2,
+            "symptom_observed": 2
+          },
+          "pydash": {
+            "total": 12,
+            "original": 0,
+            "combined": 2,
+            "symptom_observed": 0
+          }
+        },
+        "fixed": {
+          "presented": 2,
+          "both_exact": 0,
+          "executable": 0,
+          "grade_counts": {
+            "different": 1,
+            "disputed": 1
+          },
+          "different": 0,
+          "different_without_paths": 0,
+          "affected_named": 0,
+          "affected_tested": 0,
+          "affected_detected": 0,
+          "symptom_observed": 0,
+          "symptom_on_affected": 0,
+          "measurements": 10,
+          "failed": 0
+        },
+        "example": {
+          "presented": 12,
+          "both_exact": 9,
+          "executable": 9,
+          "grade_counts": {
+            "exact": 9,
+            "illustration": 3
+          },
+          "different": 3,
+          "different_without_paths": 3,
+          "affected_named": 5,
+          "affected_tested": 4,
+          "affected_detected": 4,
+          "symptom_observed": 7,
+          "symptom_on_affected": 4,
+          "measurements": 191,
+          "failed": 0
+        }
+      },
+      "target_met": false,
+      "previous": null,
+      "triage": {
+        "categories": {
+          "integration": 29,
+          "missing": 2,
+          "other": 39,
+          "testable": 40,
+          "withheld": 2
+        },
+        "inside": 9,
+        "outside": 0
+      },
+      "cases": [
+        {
+          "repo": "pallets/click",
+          "number": 2538,
+          "package": "click",
+          "arm": "example",
+          "operation": "invoke",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [
+            "7.1.2",
+            "8.0.0",
+            "8.0.1",
+            "8.0.2",
+            "8.0.3",
+            "8.0.4",
+            "8.1.3",
+            "8.1.7",
+            "8.1.8",
+            "8.2.0",
+            "8.2.1",
+            "8.2.2",
+            "8.3.0",
+            "8.3.1",
+            "8.3.2",
+            "8.3.3",
+            "8.4.0",
+            "8.4.1",
+            "8.4.2",
+            "8.5.0",
+            "8.5.1"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "pallets/click",
+          "number": 2436,
+          "package": "click",
+          "arm": "example",
+          "operation": "invoke",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [
+            "7.1.2",
+            "8.0.0",
+            "8.0.1",
+            "8.0.2",
+            "8.0.3",
+            "8.0.4",
+            "8.1.3",
+            "8.1.7",
+            "8.1.8",
+            "8.2.0",
+            "8.2.1",
+            "8.2.2",
+            "8.3.0",
+            "8.3.1",
+            "8.3.2",
+            "8.3.3",
+            "8.4.0",
+            "8.4.1",
+            "8.4.2",
+            "8.5.0",
+            "8.5.1"
+          ],
+          "reported": "8.1.3",
+          "reported_tested": true
+        },
+        {
+          "repo": "pallets/click",
+          "number": 1993,
+          "package": "click",
+          "arm": "example",
+          "operation": "invoke",
+          "status": "unconfirmed",
+          "grades": [
+            "illustration",
+            "illustration"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "pallets/click",
+          "number": 1897,
+          "package": "click",
+          "arm": "fixed",
+          "operation": "click-typed-flag",
+          "status": "unconfirmed",
+          "grades": [
+            "different",
+            "different"
+          ],
+          "tested": 5,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [],
+          "reported": "8.0.0",
+          "reported_tested": false
+        },
+        {
+          "repo": "pallets/click",
+          "number": 1817,
+          "package": "click",
+          "arm": "example",
+          "operation": "invoke",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 3,
+          "symptom": [
+            "7.1.2",
+            "8.0.0",
+            "8.0.1",
+            "8.0.2",
+            "8.0.3",
+            "8.0.4",
+            "8.1.3",
+            "8.1.7",
+            "8.1.8",
+            "8.2.0",
+            "8.2.1",
+            "8.2.2",
+            "8.3.0",
+            "8.3.1",
+            "8.3.2",
+            "8.3.3",
+            "8.4.0",
+            "8.4.1",
+            "8.4.2",
+            "8.5.0",
+            "8.5.1"
+          ],
+          "reported": "7.1.2",
+          "reported_tested": true
+        },
+        {
+          "repo": "pallets/click",
+          "number": 1706,
+          "package": "click",
+          "arm": "fixed",
+          "operation": "click-typed-flag",
+          "status": "unconfirmed",
+          "grades": [
+            "different",
+            "illustration"
+          ],
+          "tested": 5,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "pallets/click",
+          "number": 1653,
+          "package": "click",
+          "arm": "example",
+          "operation": "invoke",
+          "status": "unconfirmed",
+          "grades": [
+            "illustration",
+            "illustration"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "pallets/click",
+          "number": 1651,
+          "package": "click",
+          "arm": "example",
+          "operation": "invoke",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [
+            "7.1.2",
+            "8.0.0",
+            "8.0.1",
+            "8.0.2",
+            "8.0.3",
+            "8.0.4",
+            "8.1.3",
+            "8.1.7",
+            "8.1.8",
+            "8.2.0",
+            "8.2.1",
+            "8.2.2",
+            "8.3.0",
+            "8.3.1",
+            "8.3.2",
+            "8.3.3",
+            "8.4.0",
+            "8.4.1",
+            "8.4.2",
+            "8.5.0",
+            "8.5.1"
+          ],
+          "reported": "7.1.2",
+          "reported_tested": true
+        },
+        {
+          "repo": "pallets/click",
+          "number": 1548,
+          "package": "click",
+          "arm": "example",
+          "operation": "invoke",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 3,
+          "symptom": [
+            "7.1.2"
+          ],
+          "reported": "7.1.2",
+          "reported_tested": true
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 25,
+          "package": "pydash",
+          "arm": "example",
+          "operation": "values",
+          "status": "measured",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 7,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 24,
+          "package": "pydash",
+          "arm": "example",
+          "operation": "keys",
+          "status": "measured",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 7,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "meridianlabs-ai/inspect_ai",
+          "number": 599,
+          "package": "jsonpath-ng",
+          "arm": "example",
+          "operation": "find",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 10,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "1.16.0",
+            "1.18.0"
+          ],
+          "reported": "1.13.0",
+          "reported_tested": false
+        },
+        {
+          "repo": "ashphy/jsonpath-online-evaluator",
+          "number": 64,
+          "package": "jsonpath-ng",
+          "arm": "example",
+          "operation": "parse",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 10,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [
+            "1.4.3",
+            "1.5.3",
+            "1.6.0",
+            "1.7.0",
+            "1.8.0",
+            "1.9.0",
+            "1.9.1",
+            "1.10.0",
+            "1.16.0",
+            "1.18.0"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "clericpy/uniparser",
+          "number": 12,
+          "package": "jsonpath-ng",
+          "arm": "example",
+          "operation": "find",
+          "status": "unconfirmed",
+          "grades": [
+            "illustration",
+            "illustration"
+          ],
+          "tested": 10,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [],
+          "reported": null,
+          "reported_tested": false
+        }
+      ],
+      "packages": {
+        "click": {
+          "total": 60,
+          "original": 0,
+          "combined": 5,
+          "symptom_observed": 5
+        },
+        "downstream": {
+          "total": 40,
+          "original": 0,
+          "combined": 2,
+          "symptom_observed": 2
+        },
+        "pydash": {
+          "total": 12,
+          "original": 0,
+          "combined": 2,
+          "symptom_observed": 0
+        }
+      },
+      "start": "2014-07-26",
+      "end": "2026-12-27"
+    },
+    "holdout": {
+      "score": {
+        "total": 138,
+        "withheld": 2,
+        "original": 0,
+        "combined": 23,
+        "gained": 23,
+        "lost": 0,
+        "symptom_observed": 13,
+        "upgrade_actions": 0,
+        "both_candidates": 0,
+        "no_candidate": 113,
+        "strata": {
+          "click": {
+            "total": 60,
+            "original": 0,
+            "combined": 5,
+            "symptom_observed": 5
+          },
+          "jsonpath-ng": {
+            "total": 18,
+            "original": 0,
+            "combined": 7,
+            "symptom_observed": 6
+          },
+          "pydash": {
+            "total": 60,
+            "original": 0,
+            "combined": 11,
+            "symptom_observed": 2
+          }
+        },
+        "fixed": {
+          "presented": 0,
+          "both_exact": 0,
+          "executable": 0,
+          "grade_counts": {},
+          "different": 0,
+          "different_without_paths": 0,
+          "affected_named": 0,
+          "affected_tested": 0,
+          "affected_detected": 0,
+          "symptom_observed": 0,
+          "symptom_on_affected": 0,
+          "measurements": 0,
+          "failed": 0
+        },
+        "example": {
+          "presented": 25,
+          "both_exact": 23,
+          "executable": 23,
+          "grade_counts": {
+            "disputed": 1,
+            "exact": 23,
+            "illustration": 1
+          },
+          "different": 13,
+          "different_without_paths": 11,
+          "affected_named": 3,
+          "affected_tested": 3,
+          "affected_detected": 3,
+          "symptom_observed": 13,
+          "symptom_on_affected": 3,
+          "measurements": 280,
+          "failed": 0
+        }
+      },
+      "target_met": true,
+      "previous": {
+        "original": 0,
+        "combined": 5,
+        "symptom_observed": 4
+      },
+      "triage": {
+        "categories": {
+          "integration": 16,
+          "missing": 1,
+          "other": 60,
+          "testable": 59,
+          "withheld": 2
+        },
+        "inside": 23,
+        "outside": 0
+      },
+      "cases": [
+        {
+          "repo": "pallets/click",
+          "number": 2867,
+          "package": "click",
+          "arm": "example",
+          "operation": "invoke",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 3,
+          "symptom": [
+            "8.0.0",
+            "8.0.1",
+            "8.0.2",
+            "8.0.3",
+            "8.0.4",
+            "8.1.3",
+            "8.1.7",
+            "8.1.8"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "pallets/click",
+          "number": 2801,
+          "package": "click",
+          "arm": "example",
+          "operation": "invoke",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "7.1.2",
+            "8.0.0",
+            "8.0.1",
+            "8.0.2",
+            "8.0.3",
+            "8.0.4",
+            "8.1.3",
+            "8.1.7",
+            "8.1.8",
+            "8.2.0",
+            "8.2.1",
+            "8.2.2",
+            "8.3.0",
+            "8.3.1",
+            "8.3.2",
+            "8.3.3",
+            "8.4.0",
+            "8.4.1",
+            "8.4.2",
+            "8.5.0",
+            "8.5.1"
+          ],
+          "reported": "8.1.7",
+          "reported_tested": true
+        },
+        {
+          "repo": "pallets/click",
+          "number": 2779,
+          "package": "click",
+          "arm": "example",
+          "operation": "invoke",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 3,
+          "symptom": [
+            "7.1.2",
+            "8.0.0",
+            "8.0.1",
+            "8.0.2",
+            "8.0.3",
+            "8.0.4",
+            "8.1.3",
+            "8.1.7",
+            "8.1.8",
+            "8.2.0",
+            "8.2.1",
+            "8.2.2",
+            "8.3.0",
+            "8.3.1",
+            "8.3.2",
+            "8.3.3",
+            "8.4.0",
+            "8.4.1",
+            "8.4.2",
+            "8.5.0",
+            "8.5.1"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "pallets/click",
+          "number": 2768,
+          "package": "click",
+          "arm": "example",
+          "operation": "invoke",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "7.1.2",
+            "8.0.0",
+            "8.0.1",
+            "8.0.2",
+            "8.0.3",
+            "8.0.4",
+            "8.1.3",
+            "8.1.7",
+            "8.1.8",
+            "8.2.0",
+            "8.2.1",
+            "8.2.2",
+            "8.3.0",
+            "8.3.1",
+            "8.3.2",
+            "8.3.3"
+          ],
+          "reported": "8.1.7",
+          "reported_tested": true
+        },
+        {
+          "repo": "pallets/click",
+          "number": 2748,
+          "package": "click",
+          "arm": "example",
+          "operation": "invoke",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "7.1.2",
+            "8.0.0",
+            "8.0.1",
+            "8.0.2",
+            "8.0.3",
+            "8.0.4",
+            "8.1.3",
+            "8.1.7",
+            "8.1.8"
+          ],
+          "reported": "8.1.7",
+          "reported_tested": true
+        },
+        {
+          "repo": "pallets/click",
+          "number": 2689,
+          "package": "click",
+          "arm": "example",
+          "operation": "parse",
+          "status": "unconfirmed",
+          "grades": [
+            "exact",
+            "partial"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 3,
+          "symptom": [],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "jsonpath-ng/jsonpath-ng",
+          "number": 67,
+          "package": "jsonpath-ng",
+          "arm": "example",
+          "operation": "find",
+          "status": "measured",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 10,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "jsonpath-ng/jsonpath-ng",
+          "number": 65,
+          "package": "jsonpath-ng",
+          "arm": "example",
+          "operation": "parse",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 10,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "1.4.3"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "jsonpath-ng/jsonpath-ng",
+          "number": 51,
+          "package": "jsonpath-ng",
+          "arm": "example",
+          "operation": "find",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 10,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [
+            "1.4.3",
+            "1.5.3",
+            "1.6.0",
+            "1.7.0",
+            "1.8.0",
+            "1.9.0",
+            "1.9.1",
+            "1.10.0",
+            "1.16.0",
+            "1.18.0"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "jsonpath-ng/jsonpath-ng",
+          "number": 32,
+          "package": "jsonpath-ng",
+          "arm": "example",
+          "operation": "find",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 10,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "1.4.3"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "jsonpath-ng/jsonpath-ng",
+          "number": 17,
+          "package": "jsonpath-ng",
+          "arm": "example",
+          "operation": "parse",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 10,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "1.4.3"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "jsonpath-ng/jsonpath-ng",
+          "number": 11,
+          "package": "jsonpath-ng",
+          "arm": "example",
+          "operation": "find",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 10,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "1.4.3",
+            "1.5.3",
+            "1.6.0",
+            "1.7.0",
+            "1.8.0",
+            "1.9.0",
+            "1.9.1",
+            "1.10.0"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "jsonpath-ng/jsonpath-ng",
+          "number": 9,
+          "package": "jsonpath-ng",
+          "arm": "example",
+          "operation": "find",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 10,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [
+            "1.4.3",
+            "1.5.3",
+            "1.6.0",
+            "1.7.0",
+            "1.8.0",
+            "1.9.0",
+            "1.9.1",
+            "1.10.0",
+            "1.16.0",
+            "1.18.0"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 217,
+          "package": "pydash",
+          "arm": "example",
+          "operation": "multiply",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 7,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "5.0.1",
+            "6.0.2",
+            "7.0.7"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 190,
+          "package": "pydash",
+          "arm": "example",
+          "operation": "slugify",
+          "status": "unconfirmed",
+          "grades": [
+            "illustration",
+            "illustration"
+          ],
+          "tested": 7,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 187,
+          "package": "pydash",
+          "arm": "example",
+          "operation": "to_dict",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 7,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "5.0.1",
+            "6.0.2"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 163,
+          "package": "pydash",
+          "arm": "example",
+          "operation": "merge_with",
+          "status": "measured",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 7,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 156,
+          "package": "pydash",
+          "arm": "example",
+          "operation": "get",
+          "status": "measured",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 7,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 144,
+          "package": "pydash",
+          "arm": "example",
+          "operation": "pick_by",
+          "status": "measured",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 7,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 136,
+          "package": "pydash",
+          "arm": "example",
+          "operation": "order_by",
+          "status": "measured",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 7,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 125,
+          "package": "pydash",
+          "arm": "example",
+          "operation": "clone_deep_with",
+          "status": "measured",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 7,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 121,
+          "package": "pydash",
+          "arm": "example",
+          "operation": "get",
+          "status": "measured",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 7,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 110,
+          "package": "pydash",
+          "arm": "example",
+          "operation": "pick",
+          "status": "measured",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 7,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 102,
+          "package": "pydash",
+          "arm": "example",
+          "operation": "omit",
+          "status": "measured",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 7,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 80,
+          "package": "pydash",
+          "arm": "example",
+          "operation": "get",
+          "status": "measured",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 7,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [],
+          "reported": null,
+          "reported_tested": false
+        }
+      ],
+      "packages": {
+        "click": {
+          "total": 60,
+          "original": 0,
+          "combined": 5,
+          "symptom_observed": 5
+        },
+        "jsonpath-ng": {
+          "total": 18,
+          "original": 0,
+          "combined": 7,
+          "symptom_observed": 6
+        },
+        "pydash": {
+          "total": 60,
+          "original": 0,
+          "combined": 11,
+          "symptom_observed": 2
+        }
+      },
+      "start": "2016-03-16",
+      "end": "2025-05-11"
+    },
+    "development": {
+      "score": {
+        "total": 240,
+        "withheld": 3,
+        "original": 0,
+        "combined": 67,
+        "gained": 67,
+        "lost": 0,
+        "symptom_observed": 66,
+        "upgrade_actions": 0,
+        "both_candidates": 7,
+        "no_candidate": 163,
+        "strata": {
+          "downstream": {
+            "total": 40,
+            "original": 0,
+            "combined": 8,
+            "symptom_observed": 8
+          },
+          "fieldtest": {
+            "total": 50,
+            "original": 0,
+            "combined": 5,
+            "symptom_observed": 4
+          },
+          "queue": {
+            "total": 90,
+            "original": 0,
+            "combined": 35,
+            "symptom_observed": 35
+          },
+          "topic": {
+            "total": 60,
+            "original": 0,
+            "combined": 19,
+            "symptom_observed": 19
+          }
+        },
+        "fixed": {
+          "presented": 16,
+          "both_exact": 0,
+          "executable": 0,
+          "grade_counts": {
+            "different": 9,
+            "disputed": 1,
+            "illustration": 3,
+            "partial": 3
+          },
+          "different": 0,
+          "different_without_paths": 0,
+          "affected_named": 0,
+          "affected_tested": 0,
+          "affected_detected": 0,
+          "symptom_observed": 0,
+          "symptom_on_affected": 0,
+          "measurements": 81,
+          "failed": 0
+        },
+        "example": {
+          "presented": 68,
+          "both_exact": 67,
+          "executable": 67,
+          "grade_counts": {
+            "different": 1,
+            "exact": 67
+          },
+          "different": 39,
+          "different_without_paths": 38,
+          "affected_named": 28,
+          "affected_tested": 25,
+          "affected_detected": 22,
+          "symptom_observed": 66,
+          "symptom_on_affected": 25,
+          "measurements": 892,
+          "failed": 0
+        }
+      },
+      "target_met": true,
+      "previous": {
+        "original": 0,
+        "combined": 57,
+        "symptom_observed": 56
+      },
+      "triage": {
+        "categories": {
+          "different_behavior_incomplete": 7,
+          "environment_or_integration": 37,
+          "existing_check_incomplete": 1,
+          "new_check_sufficient": 88,
+          "non_behavior": 104,
+          "out_of_scope": 3
+        },
+        "inside": 65,
+        "outside": 2
+      },
+      "cases": [
+        {
+          "repo": "pallets/click",
+          "number": 3846,
+          "package": "click",
+          "arm": "fixed",
+          "operation": "click-typed-flag",
+          "status": "unconfirmed",
+          "grades": [
+            "different",
+            "different"
+          ],
+          "tested": 6,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "pallets/click",
+          "number": 3846,
+          "package": "click",
+          "arm": "example",
+          "operation": "call",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "7.1.2",
+            "8.2.2",
+            "8.3.0",
+            "8.3.1",
+            "8.3.2",
+            "8.3.3",
+            "8.4.0",
+            "8.4.1",
+            "8.4.2",
+            "8.5.0",
+            "8.5.1"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "pallets/click",
+          "number": 3843,
+          "package": "click",
+          "arm": "example",
+          "operation": "invoke",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [
+            "7.1.2",
+            "8.0.0",
+            "8.0.1",
+            "8.0.2",
+            "8.0.3",
+            "8.0.4",
+            "8.1.3",
+            "8.1.7",
+            "8.1.8",
+            "8.2.0",
+            "8.2.1",
+            "8.2.2",
+            "8.3.0",
+            "8.3.1",
+            "8.3.2",
+            "8.3.3",
+            "8.4.0",
+            "8.4.1",
+            "8.4.2",
+            "8.5.0",
+            "8.5.1"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "pallets/click",
+          "number": 3841,
+          "package": "click",
+          "arm": "example",
+          "operation": "invoke",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [
+            "7.1.2",
+            "8.0.0",
+            "8.0.1",
+            "8.0.2",
+            "8.0.3",
+            "8.0.4",
+            "8.1.3",
+            "8.1.7",
+            "8.1.8",
+            "8.2.0",
+            "8.2.1",
+            "8.2.2",
+            "8.3.0",
+            "8.3.1",
+            "8.3.2",
+            "8.3.3",
+            "8.4.0",
+            "8.4.1",
+            "8.4.2",
+            "8.5.0",
+            "8.5.1"
+          ],
+          "reported": "8.5.1.dev0",
+          "reported_tested": false
+        },
+        {
+          "repo": "pallets/click",
+          "number": 3838,
+          "package": "click",
+          "arm": "example",
+          "operation": "reuse",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [
+            "7.1.2",
+            "8.0.0",
+            "8.0.1",
+            "8.0.2",
+            "8.0.3",
+            "8.0.4",
+            "8.1.3",
+            "8.1.7",
+            "8.1.8",
+            "8.2.0",
+            "8.2.1",
+            "8.2.2",
+            "8.3.0",
+            "8.3.1",
+            "8.3.2",
+            "8.3.3",
+            "8.4.0",
+            "8.4.1",
+            "8.4.2",
+            "8.5.0",
+            "8.5.1"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "pallets/click",
+          "number": 3756,
+          "package": "click",
+          "arm": "fixed",
+          "operation": "click-optional-value",
+          "status": "unconfirmed",
+          "grades": [
+            "different",
+            "different"
+          ],
+          "tested": 6,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [],
+          "reported": "8.4.2",
+          "reported_tested": true
+        },
+        {
+          "repo": "pallets/click",
+          "number": 3702,
+          "package": "click",
+          "arm": "example",
+          "operation": "invoke",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "8.0.0",
+            "8.0.1",
+            "8.0.2",
+            "8.0.3",
+            "8.0.4",
+            "8.1.3",
+            "8.1.7",
+            "8.1.8",
+            "8.2.0",
+            "8.2.1",
+            "8.2.2",
+            "8.3.0",
+            "8.3.1",
+            "8.3.2",
+            "8.3.3",
+            "8.4.0",
+            "8.4.1",
+            "8.4.2",
+            "8.5.0",
+            "8.5.1"
+          ],
+          "reported": "8.5.0.dev0",
+          "reported_tested": false
+        },
+        {
+          "repo": "jsonpath-ng/jsonpath-ng",
+          "number": 153,
+          "package": "jsonpath-ng",
+          "arm": "example",
+          "operation": "find",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 10,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "1.4.3",
+            "1.5.3",
+            "1.6.0",
+            "1.7.0"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "jsonpath-ng/jsonpath-ng",
+          "number": 141,
+          "package": "jsonpath-ng",
+          "arm": "example",
+          "operation": "parse",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 10,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [
+            "1.4.3",
+            "1.5.3",
+            "1.6.0",
+            "1.7.0",
+            "1.8.0",
+            "1.9.0",
+            "1.9.1",
+            "1.10.0",
+            "1.16.0",
+            "1.18.0"
+          ],
+          "reported": "1.6.0",
+          "reported_tested": true
+        },
+        {
+          "repo": "jsonpath-ng/jsonpath-ng",
+          "number": 129,
+          "package": "jsonpath-ng",
+          "arm": "example",
+          "operation": "parse",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 10,
+          "failed": 0,
+          "distinct": 3,
+          "symptom": [
+            "1.5.3",
+            "1.6.0",
+            "1.7.0",
+            "1.8.0",
+            "1.9.0",
+            "1.9.1",
+            "1.10.0"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "jsonpath-ng/jsonpath-ng",
+          "number": 127,
+          "package": "jsonpath-ng",
+          "arm": "example",
+          "operation": "find",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 10,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [
+            "1.4.3",
+            "1.5.3",
+            "1.6.0",
+            "1.7.0",
+            "1.8.0",
+            "1.9.0",
+            "1.9.1",
+            "1.10.0",
+            "1.16.0",
+            "1.18.0"
+          ],
+          "reported": "1.5.3",
+          "reported_tested": true
+        },
+        {
+          "repo": "jsonpath-ng/jsonpath-ng",
+          "number": 124,
+          "package": "jsonpath-ng",
+          "arm": "example",
+          "operation": "find",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 10,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [
+            "1.4.3",
+            "1.5.3",
+            "1.6.0",
+            "1.7.0",
+            "1.8.0",
+            "1.9.0",
+            "1.9.1",
+            "1.10.0",
+            "1.16.0",
+            "1.18.0"
+          ],
+          "reported": "1.5.3",
+          "reported_tested": true
+        },
+        {
+          "repo": "jsonpath-ng/jsonpath-ng",
+          "number": 123,
+          "package": "jsonpath-ng",
+          "arm": "example",
+          "operation": "parse",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 10,
+          "failed": 0,
+          "distinct": 3,
+          "symptom": [
+            "1.5.3",
+            "1.6.0"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "jsonpath-ng/jsonpath-ng",
+          "number": 120,
+          "package": "jsonpath-ng",
+          "arm": "example",
+          "operation": "find",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 10,
+          "failed": 0,
+          "distinct": 3,
+          "symptom": [
+            "1.4.3",
+            "1.5.3",
+            "1.6.0",
+            "1.7.0",
+            "1.8.0",
+            "1.9.0",
+            "1.9.1",
+            "1.10.0"
+          ],
+          "reported": "1.5.3",
+          "reported_tested": true
+        },
+        {
+          "repo": "jsonpath-ng/jsonpath-ng",
+          "number": 117,
+          "package": "jsonpath-ng",
+          "arm": "example",
+          "operation": "parse",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 10,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "1.5.3",
+            "1.6.0",
+            "1.7.0",
+            "1.8.0",
+            "1.9.0",
+            "1.9.1",
+            "1.10.0",
+            "1.16.0",
+            "1.18.0"
+          ],
+          "reported": "1.5.3",
+          "reported_tested": true
+        },
+        {
+          "repo": "jsonpath-ng/jsonpath-ng",
+          "number": 116,
+          "package": "jsonpath-ng",
+          "arm": "example",
+          "operation": "parse",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 10,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "1.5.3",
+            "1.6.0",
+            "1.7.0",
+            "1.8.0",
+            "1.9.0",
+            "1.9.1",
+            "1.10.0",
+            "1.16.0",
+            "1.18.0"
+          ],
+          "reported": "1.5.3",
+          "reported_tested": true
+        },
+        {
+          "repo": "jsonpath-ng/jsonpath-ng",
+          "number": 113,
+          "package": "jsonpath-ng",
+          "arm": "example",
+          "operation": "parse",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 10,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [
+            "1.4.3",
+            "1.5.3",
+            "1.6.0",
+            "1.7.0",
+            "1.8.0",
+            "1.9.0",
+            "1.9.1",
+            "1.10.0",
+            "1.16.0",
+            "1.18.0"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "jsonpath-ng/jsonpath-ng",
+          "number": 108,
+          "package": "jsonpath-ng",
+          "arm": "example",
+          "operation": "update_or_create",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 10,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "1.4.3",
+            "1.5.3",
+            "1.6.0"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "jsonpath-ng/jsonpath-ng",
+          "number": 107,
+          "package": "jsonpath-ng",
+          "arm": "example",
+          "operation": "parse",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 10,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "1.5.3",
+            "1.6.0",
+            "1.7.0",
+            "1.8.0",
+            "1.9.0",
+            "1.9.1",
+            "1.10.0",
+            "1.16.0",
+            "1.18.0"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "jsonpath-ng/jsonpath-ng",
+          "number": 97,
+          "package": "jsonpath-ng",
+          "arm": "example",
+          "operation": "find",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 10,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [
+            "1.4.3",
+            "1.5.3",
+            "1.6.0",
+            "1.7.0",
+            "1.8.0",
+            "1.9.0",
+            "1.9.1",
+            "1.10.0",
+            "1.16.0",
+            "1.18.0"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "jsonpath-ng/jsonpath-ng",
+          "number": 96,
+          "package": "jsonpath-ng",
+          "arm": "example",
+          "operation": "find",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 10,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "1.4.3",
+            "1.5.3",
+            "1.6.0",
+            "1.7.0",
+            "1.8.0",
+            "1.9.0",
+            "1.9.1",
+            "1.10.0"
+          ],
+          "reported": "1.5.3",
+          "reported_tested": true
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 394,
+          "package": "pydash",
+          "arm": "example",
+          "operation": "number_format",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 7,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [
+            "5.0.1",
+            "6.0.2",
+            "7.0.7",
+            "8.0.4",
+            "8.0.5",
+            "8.0.6",
+            "8.1.0"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 372,
+          "package": "pydash",
+          "arm": "example",
+          "operation": "clone_with",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 7,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [
+            "5.0.1",
+            "6.0.2",
+            "7.0.7",
+            "8.0.4",
+            "8.0.5",
+            "8.0.6",
+            "8.1.0"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 367,
+          "package": "pydash",
+          "arm": "example",
+          "operation": "map_",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 7,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "5.0.1",
+            "6.0.2",
+            "8.0.5",
+            "8.0.6",
+            "8.1.0"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 358,
+          "package": "pydash",
+          "arm": "example",
+          "operation": "pull_all_by",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 7,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [
+            "5.0.1",
+            "6.0.2",
+            "7.0.7",
+            "8.0.4",
+            "8.0.5",
+            "8.0.6",
+            "8.1.0"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 353,
+          "package": "pydash",
+          "arm": "fixed",
+          "operation": "pydash-sample-size",
+          "status": "unconfirmed",
+          "grades": [
+            "different",
+            "different"
+          ],
+          "tested": 4,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 349,
+          "package": "pydash",
+          "arm": "example",
+          "operation": "prune",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 7,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [
+            "5.0.1",
+            "6.0.2",
+            "7.0.7",
+            "8.0.4",
+            "8.0.5",
+            "8.0.6",
+            "8.1.0"
+          ],
+          "reported": "8.1.0",
+          "reported_tested": true
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 345,
+          "package": "pydash",
+          "arm": "example",
+          "operation": "zip_with",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 7,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [
+            "5.0.1",
+            "6.0.2",
+            "7.0.7",
+            "8.0.4",
+            "8.0.5",
+            "8.0.6",
+            "8.1.0"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 341,
+          "package": "pydash",
+          "arm": "example",
+          "operation": "is_match_with",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 7,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [
+            "5.0.1",
+            "6.0.2",
+            "7.0.7",
+            "8.0.4",
+            "8.0.5",
+            "8.0.6",
+            "8.1.0"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 340,
+          "package": "pydash",
+          "arm": "example",
+          "operation": "is_equal_with",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 7,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [
+            "5.0.1",
+            "6.0.2",
+            "7.0.7",
+            "8.0.4",
+            "8.0.5",
+            "8.0.6",
+            "8.1.0"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 336,
+          "package": "pydash",
+          "arm": "fixed",
+          "operation": "pydash-range-index",
+          "status": "unconfirmed",
+          "grades": [
+            "different",
+            "different"
+          ],
+          "tested": 4,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 336,
+          "package": "pydash",
+          "arm": "example",
+          "operation": "includes",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 7,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [
+            "5.0.1",
+            "6.0.2",
+            "7.0.7",
+            "8.0.4",
+            "8.0.5",
+            "8.0.6",
+            "8.1.0"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 335,
+          "package": "pydash",
+          "arm": "example",
+          "operation": "sort_by",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 7,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [
+            "5.0.1",
+            "6.0.2",
+            "7.0.7",
+            "8.0.4",
+            "8.0.5",
+            "8.0.6",
+            "8.1.0"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 323,
+          "package": "pydash",
+          "arm": "example",
+          "operation": "order_by",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 7,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [
+            "5.0.1",
+            "6.0.2",
+            "7.0.7",
+            "8.0.4",
+            "8.0.5",
+            "8.0.6",
+            "8.1.0"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 322,
+          "package": "pydash",
+          "arm": "example",
+          "operation": "substr_left_end",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 7,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [
+            "5.0.1",
+            "6.0.2",
+            "7.0.7",
+            "8.0.4",
+            "8.0.5",
+            "8.0.6",
+            "8.1.0"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 316,
+          "package": "pydash",
+          "arm": "example",
+          "operation": "sort",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 7,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [
+            "5.0.1",
+            "6.0.2",
+            "7.0.7",
+            "8.0.4",
+            "8.0.5",
+            "8.0.6",
+            "8.1.0"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 313,
+          "package": "pydash",
+          "arm": "example",
+          "operation": "conforms",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 7,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [
+            "5.0.1",
+            "6.0.2",
+            "7.0.7",
+            "8.0.4",
+            "8.0.5",
+            "8.0.6",
+            "8.1.0"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 312,
+          "package": "pydash",
+          "arm": "example",
+          "operation": "pick_by",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 7,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [
+            "5.0.1",
+            "6.0.2",
+            "7.0.7",
+            "8.0.4",
+            "8.0.5",
+            "8.0.6",
+            "8.1.0"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 309,
+          "package": "pydash",
+          "arm": "example",
+          "operation": "reduce_right",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 7,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [
+            "5.0.1",
+            "6.0.2",
+            "7.0.7",
+            "8.0.4",
+            "8.0.5",
+            "8.0.6",
+            "8.1.0"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "jsonpath-ng/jsonpath-ng",
+          "number": 28,
+          "package": "jsonpath-ng",
+          "arm": "fixed",
+          "operation": "jsonpath-negative-index",
+          "status": "unconfirmed",
+          "grades": [
+            "different",
+            "different"
+          ],
+          "tested": 5,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "jsonpath-ng/jsonpath-ng",
+          "number": 28,
+          "package": "jsonpath-ng",
+          "arm": "example",
+          "operation": "find",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 10,
+          "failed": 0,
+          "distinct": 3,
+          "symptom": [
+            "1.4.3"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "jsonpath-ng/jsonpath-ng",
+          "number": 93,
+          "package": "jsonpath-ng",
+          "arm": "example",
+          "operation": "find",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 10,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "1.4.3",
+            "1.5.3",
+            "1.6.0",
+            "1.7.0",
+            "1.8.0"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "jsonpath-ng/jsonpath-ng",
+          "number": 3,
+          "package": "jsonpath-ng",
+          "arm": "example",
+          "operation": "find",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 10,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "1.4.3"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "jsonpath-ng/jsonpath-ng",
+          "number": 8,
+          "package": "jsonpath-ng",
+          "arm": "example",
+          "operation": "parse",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 10,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [
+            "1.4.3",
+            "1.5.3",
+            "1.6.0",
+            "1.7.0",
+            "1.8.0",
+            "1.9.0",
+            "1.9.1",
+            "1.10.0",
+            "1.16.0",
+            "1.18.0"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "jsonpath-ng/jsonpath-ng",
+          "number": 38,
+          "package": "jsonpath-ng",
+          "arm": "fixed",
+          "operation": "jsonpath-full-path",
+          "status": "unconfirmed",
+          "grades": [
+            "different",
+            "different"
+          ],
+          "tested": 5,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "jsonpath-ng/jsonpath-ng",
+          "number": 38,
+          "package": "jsonpath-ng",
+          "arm": "example",
+          "operation": "find",
+          "status": "unconfirmed",
+          "grades": [
+            "different",
+            "different"
+          ],
+          "tested": 10,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "pallets/click",
+          "number": 2035,
+          "package": "click",
+          "arm": "example",
+          "operation": "count",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "8.0.0",
+            "8.0.1"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "pallets/click",
+          "number": 1951,
+          "package": "click",
+          "arm": "example",
+          "operation": "count",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "8.0.0",
+            "8.0.1"
+          ],
+          "reported": "8.0.1",
+          "reported_tested": true
+        },
+        {
+          "repo": "pallets/click",
+          "number": 1976,
+          "package": "click",
+          "arm": "example",
+          "operation": "count",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "8.0.0",
+            "8.0.1"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "pallets/click",
+          "number": 1980,
+          "package": "click",
+          "arm": "example",
+          "operation": "count",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "8.0.0",
+            "8.0.1"
+          ],
+          "reported": "8.0.1",
+          "reported_tested": true
+        },
+        {
+          "repo": "pallets/click",
+          "number": 2081,
+          "package": "click",
+          "arm": "example",
+          "operation": "count",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "8.0.0",
+            "8.0.1"
+          ],
+          "reported": "8.0.1",
+          "reported_tested": true
+        },
+        {
+          "repo": "pallets/click",
+          "number": 2246,
+          "package": "click",
+          "arm": "example",
+          "operation": "invoke",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 4,
+          "symptom": [
+            "8.0.2",
+            "8.0.3",
+            "8.0.4"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "KnpLabs/kitipy",
+          "number": 23,
+          "package": "click",
+          "arm": "fixed",
+          "operation": "click-typed-flag",
+          "status": "unconfirmed",
+          "grades": [
+            "illustration",
+            "illustration"
+          ],
+          "tested": 5,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "pallets/click",
+          "number": 1062,
+          "package": "click",
+          "arm": "example",
+          "operation": "invoke",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "7.1.2",
+            "8.0.0"
+          ],
+          "reported": "6.7",
+          "reported_tested": false
+        },
+        {
+          "repo": "ansys/pymapdl",
+          "number": 4298,
+          "package": "click",
+          "arm": "fixed",
+          "operation": "click-typed-flag",
+          "status": "unconfirmed",
+          "grades": [
+            "illustration",
+            "illustration"
+          ],
+          "tested": 5,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "Awakeniing/espacenet-cli",
+          "number": 2,
+          "package": "click",
+          "arm": "example",
+          "operation": "invoke",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 3,
+          "symptom": [
+            "8.0.0",
+            "8.0.1",
+            "8.0.2",
+            "8.0.3",
+            "8.0.4",
+            "8.1.3",
+            "8.1.7",
+            "8.1.8",
+            "8.2.0",
+            "8.2.1",
+            "8.2.2",
+            "8.3.2",
+            "8.3.3",
+            "8.4.0",
+            "8.4.1",
+            "8.4.2",
+            "8.5.0",
+            "8.5.1"
+          ],
+          "reported": "8.4.1",
+          "reported_tested": true
+        },
+        {
+          "repo": "pallets/click",
+          "number": 2001,
+          "package": "click",
+          "arm": "example",
+          "operation": "invoke",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 3,
+          "symptom": [
+            "8.0.0",
+            "8.0.1"
+          ],
+          "reported": "8.0.1",
+          "reported_tested": true
+        },
+        {
+          "repo": "pallets/click",
+          "number": 1672,
+          "package": "click",
+          "arm": "example",
+          "operation": "invoke",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [
+            "7.1.2",
+            "8.0.0",
+            "8.0.1",
+            "8.0.2",
+            "8.0.3",
+            "8.0.4",
+            "8.1.3",
+            "8.1.7",
+            "8.1.8",
+            "8.2.0",
+            "8.2.1",
+            "8.2.2",
+            "8.3.0",
+            "8.3.1",
+            "8.3.2",
+            "8.3.3",
+            "8.4.0",
+            "8.4.1",
+            "8.4.2",
+            "8.5.0",
+            "8.5.1"
+          ],
+          "reported": "7.1.2",
+          "reported_tested": true
+        },
+        {
+          "repo": "pallets/click",
+          "number": 1682,
+          "package": "click",
+          "arm": "example",
+          "operation": "invoke",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 3,
+          "symptom": [
+            "7.1.2",
+            "8.0.0",
+            "8.0.1",
+            "8.0.2",
+            "8.0.3",
+            "8.0.4",
+            "8.1.3",
+            "8.1.7",
+            "8.1.8",
+            "8.2.0",
+            "8.2.1"
+          ],
+          "reported": "7.1.2",
+          "reported_tested": true
+        },
+        {
+          "repo": "pallets/click",
+          "number": 2351,
+          "package": "click",
+          "arm": "example",
+          "operation": "invoke",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "7.1.2",
+            "8.0.0",
+            "8.0.1",
+            "8.0.2",
+            "8.0.3",
+            "8.0.4",
+            "8.1.3",
+            "8.1.7",
+            "8.1.8",
+            "8.2.0",
+            "8.2.1",
+            "8.2.2"
+          ],
+          "reported": "8.1.3",
+          "reported_tested": true
+        },
+        {
+          "repo": "qubitrenegade/clickwork",
+          "number": 17,
+          "package": "click",
+          "arm": "fixed",
+          "operation": "click-exit-stderr",
+          "status": "unconfirmed",
+          "grades": [
+            "illustration",
+            "illustration"
+          ],
+          "tested": 5,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "pallets/click",
+          "number": 2136,
+          "package": "click",
+          "arm": "example",
+          "operation": "invoke",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "7.1.2",
+            "8.0.0",
+            "8.0.1",
+            "8.0.2",
+            "8.0.3",
+            "8.0.4",
+            "8.1.3",
+            "8.1.7",
+            "8.1.8"
+          ],
+          "reported": "8.0.3",
+          "reported_tested": true
+        },
+        {
+          "repo": "pallets/click",
+          "number": 2179,
+          "package": "click",
+          "arm": "fixed",
+          "operation": "click-exit-stderr",
+          "status": "unconfirmed",
+          "grades": [
+            "partial",
+            "partial"
+          ],
+          "tested": 5,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [],
+          "reported": "8.0.3",
+          "reported_tested": false
+        },
+        {
+          "repo": "pallets/click",
+          "number": 2179,
+          "package": "click",
+          "arm": "example",
+          "operation": "stderr",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "7.1.2",
+            "8.0.0",
+            "8.0.1",
+            "8.0.2",
+            "8.0.3",
+            "8.0.4",
+            "8.1.3",
+            "8.1.7",
+            "8.1.8"
+          ],
+          "reported": "8.0.3",
+          "reported_tested": true
+        },
+        {
+          "repo": "jsonpath-ng/jsonpath-ng",
+          "number": 46,
+          "package": "jsonpath-ng",
+          "arm": "example",
+          "operation": "find",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 10,
+          "failed": 0,
+          "distinct": 3,
+          "symptom": [
+            "1.4.3"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 291,
+          "package": "pydash",
+          "arm": "example",
+          "operation": "floor",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 7,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [
+            "5.0.1",
+            "6.0.2",
+            "7.0.7",
+            "8.0.4",
+            "8.0.5",
+            "8.0.6",
+            "8.1.0"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 289,
+          "package": "pydash",
+          "arm": "example",
+          "operation": "number_format",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 7,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [
+            "5.0.1",
+            "6.0.2",
+            "7.0.7",
+            "8.0.4",
+            "8.0.5",
+            "8.0.6",
+            "8.1.0"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 249,
+          "package": "pydash",
+          "arm": "example",
+          "operation": "to_list",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 7,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "5.0.1",
+            "6.0.2",
+            "7.0.7",
+            "8.0.4",
+            "8.0.5",
+            "8.0.6"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 237,
+          "package": "pydash",
+          "arm": "example",
+          "operation": "pick",
+          "status": "measured",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 7,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 229,
+          "package": "pydash",
+          "arm": "example",
+          "operation": "merge",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 7,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [
+            "5.0.1",
+            "6.0.2",
+            "7.0.7",
+            "8.0.4",
+            "8.0.5",
+            "8.0.6",
+            "8.1.0"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "apache/arrow",
+          "number": 55161,
+          "package": "click",
+          "arm": "fixed",
+          "operation": "click-typed-flag",
+          "status": "unconfirmed",
+          "grades": [
+            "different",
+            "partial"
+          ],
+          "tested": 5,
+          "failed": 0,
+          "distinct": 1,
+          "symptom": [],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "meridianlabs-ai/inspect_ai",
+          "number": 619,
+          "package": "jsonpath-ng",
+          "arm": "example",
+          "operation": "nodes",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 10,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "1.16.0",
+            "1.18.0"
+          ],
+          "reported": "1.16.0",
+          "reported_tested": true
+        },
+        {
+          "repo": "oruscam/RIVeR",
+          "number": 262,
+          "package": "click",
+          "arm": "example",
+          "operation": "invoke",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "8.2.2",
+            "8.3.0",
+            "8.3.1",
+            "8.3.2",
+            "8.3.3",
+            "8.4.0",
+            "8.4.1",
+            "8.4.2",
+            "8.5.0",
+            "8.5.1"
+          ],
+          "reported": "8.5.1",
+          "reported_tested": true
+        },
+        {
+          "repo": "getmoto/moto",
+          "number": 10078,
+          "package": "jsonpath-ng",
+          "arm": "example",
+          "operation": "parse",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 10,
+          "failed": 0,
+          "distinct": 3,
+          "symptom": [
+            "1.5.3",
+            "1.6.0",
+            "1.7.0",
+            "1.8.0",
+            "1.9.0",
+            "1.9.1",
+            "1.10.0"
+          ],
+          "reported": "1.8.0",
+          "reported_tested": true
+        },
+        {
+          "repo": "datahelix-platform/mosaic",
+          "number": 70,
+          "package": "click",
+          "arm": "fixed",
+          "operation": "click-exit-stderr",
+          "status": "unconfirmed",
+          "grades": [
+            "partial",
+            "partial"
+          ],
+          "tested": 5,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [],
+          "reported": "8.1.8",
+          "reported_tested": true
+        },
+        {
+          "repo": "datahelix-platform/mosaic",
+          "number": 70,
+          "package": "click",
+          "arm": "example",
+          "operation": "stderr",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "7.1.2",
+            "8.0.0",
+            "8.0.1",
+            "8.0.2",
+            "8.0.3",
+            "8.0.4",
+            "8.1.3",
+            "8.1.7",
+            "8.1.8"
+          ],
+          "reported": "8.1.8",
+          "reported_tested": true
+        },
+        {
+          "repo": "mick-gsk/drift",
+          "number": 506,
+          "package": "click",
+          "arm": "fixed",
+          "operation": "click-exit-stderr",
+          "status": "unconfirmed",
+          "grades": [
+            "different",
+            "different"
+          ],
+          "tested": 5,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "mshirel/song-history",
+          "number": 99,
+          "package": "click",
+          "arm": "fixed",
+          "operation": "click-exit-stderr",
+          "status": "unconfirmed",
+          "grades": [
+            "different",
+            "different"
+          ],
+          "tested": 5,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "cloudbees-oss/smart-tests-cli",
+          "number": 1006,
+          "package": "click",
+          "arm": "example",
+          "operation": "runner",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "8.2.0",
+            "8.2.1",
+            "8.2.2",
+            "8.3.0",
+            "8.3.1",
+            "8.3.2",
+            "8.3.3",
+            "8.4.0",
+            "8.4.1",
+            "8.4.2",
+            "8.5.0",
+            "8.5.1"
+          ],
+          "reported": "8.2.1",
+          "reported_tested": true
+        },
+        {
+          "repo": "ThayneStudio/orcest",
+          "number": 228,
+          "package": "click",
+          "arm": "example",
+          "operation": "stderr",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "7.1.2",
+            "8.0.0",
+            "8.0.1",
+            "8.0.2",
+            "8.0.3",
+            "8.0.4",
+            "8.1.3",
+            "8.1.7",
+            "8.1.8"
+          ],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "bridge2ai/data-sheets-schema",
+          "number": 1723,
+          "package": "click",
+          "arm": "fixed",
+          "operation": "click-exit-stderr",
+          "status": "unconfirmed",
+          "grades": [
+            "different",
+            "different"
+          ],
+          "tested": 5,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [],
+          "reported": null,
+          "reported_tested": false
+        },
+        {
+          "repo": "BreachSAFE/qureddy",
+          "number": 16,
+          "package": "click",
+          "arm": "fixed",
+          "operation": "click-exit-stderr",
+          "status": "unconfirmed",
+          "grades": [
+            "partial",
+            "partial"
+          ],
+          "tested": 6,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [],
+          "reported": "8.4.2",
+          "reported_tested": true
+        },
+        {
+          "repo": "BreachSAFE/qureddy",
+          "number": 16,
+          "package": "click",
+          "arm": "example",
+          "operation": "runner",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "8.2.0",
+            "8.2.1",
+            "8.2.2",
+            "8.3.0",
+            "8.3.1",
+            "8.3.2",
+            "8.3.3",
+            "8.4.0",
+            "8.4.1",
+            "8.4.2",
+            "8.5.0",
+            "8.5.1"
+          ],
+          "reported": "8.4.2",
+          "reported_tested": true
+        },
+        {
+          "repo": "agent-fox-dev/agent-fox-legacy",
+          "number": 818,
+          "package": "click",
+          "arm": "example",
+          "operation": "runner",
+          "status": "reproduced",
+          "grades": [
+            "exact",
+            "exact"
+          ],
+          "tested": 21,
+          "failed": 0,
+          "distinct": 2,
+          "symptom": [
+            "8.2.0",
+            "8.2.1",
+            "8.2.2",
+            "8.3.0",
+            "8.3.1",
+            "8.3.2",
+            "8.3.3",
+            "8.4.0",
+            "8.4.1",
+            "8.4.2",
+            "8.5.0",
+            "8.5.1"
+          ],
+          "reported": "8.3.2",
+          "reported_tested": true
+        }
+      ],
+      "packages": {
+        "click": {
+          "total": 80,
+          "original": 0,
+          "combined": 18,
+          "symptom_observed": 18
+        },
+        "downstream": {
+          "total": 66,
+          "original": 0,
+          "combined": 9,
+          "symptom_observed": 9
+        },
+        "jsonpath-ng": {
+          "total": 47,
+          "original": 0,
+          "combined": 19,
+          "symptom_observed": 19
+        },
+        "pydash": {
+          "total": 47,
+          "original": 0,
+          "combined": 21,
+          "symptom_observed": 20
+        }
+      },
+      "start": "2014-07-23",
+      "end": "2026-12-25"
+    }
+  }
+}

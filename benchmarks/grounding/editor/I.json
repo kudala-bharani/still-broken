@@ -1,0 +1,230 @@
+{
+  "sealed_at": "2026-12-29T21:32:46+00:00",
+  "lock": "69c9758e15ed2e424bbb2d8871f91936ea6b7d8d3d348e959ba07ef34a054411",
+  "rows": [
+    {
+      "case": "I01",
+      "arm": "repo-v9",
+      "decision": "7aad3c583dc1e0a88e8da2df1aae43d12247e3d116bbef52ff4baeeda93293ec",
+      "call": true,
+      "scope": "open",
+      "change": "unchanged"
+    },
+    {
+      "case": "I01",
+      "arm": "without-model",
+      "decision": "acba76929d18088fb6dc5bc146c52265c4bd00e07e025098f8282776ea45df57",
+      "call": false,
+      "scope": "open",
+      "change": "unchanged"
+    },
+    {
+      "case": "I02",
+      "arm": "repo-v9",
+      "decision": "95cb5b9d019aec949c893d043a3846354c281a2738d642f86e5e0b0ad917fdc7",
+      "call": true,
+      "scope": "open",
+      "change": "unchanged"
+    },
+    {
+      "case": "I02",
+      "arm": "without-model",
+      "decision": "2fc3469e3b1e5132a4fcdd70561bb79c6e3eb8b85a326c5faaad81a403716d7c",
+      "call": true,
+      "scope": "open",
+      "change": "unchanged"
+    },
+    {
+      "case": "I03",
+      "arm": "repo-v9",
+      "decision": "22c1652a0d015bdca5eda2b1dd44e423ecda7158450728939a590a53fa78efe7",
+      "call": true,
+      "scope": "list",
+      "change": "unchanged"
+    },
+    {
+      "case": "I03",
+      "arm": "without-model",
+      "decision": "31af37fd5d1054fa0dd67b29d188f1977edb6e795d8bb4ea117040eaba225ed8",
+      "call": true,
+      "scope": "open",
+      "change": "unchanged"
+    },
+    {
+      "case": "I04",
+      "arm": "repo-v9",
+      "decision": "71bac437de857596b067914a4c495777ad1b2aa2157c37986398ffce4b963057",
+      "call": true,
+      "scope": "display",
+      "change": "unchanged"
+    },
+    {
+      "case": "I04",
+      "arm": "without-model",
+      "decision": "05e5241ab10a180ec4144a1eef2803f5f410a4e3d1fd911e38c65feae6a50a73",
+      "call": false,
+      "scope": "open",
+      "change": "unchanged"
+    },
+    {
+      "case": "I05",
+      "arm": "repo-v9",
+      "decision": "77e67f9b88559df0af7b76e5a8a40d569f7fb6126196734ac8ffb8b1c7f3fd5a",
+      "call": true,
+      "scope": "open",
+      "change": "unchanged"
+    },
+    {
+      "case": "I05",
+      "arm": "without-model",
+      "decision": "c98aae2b139a508b14d2c49467f912815e7af733c9c153fd9353c7c86f267865",
+      "call": false,
+      "scope": "open",
+      "change": "unchanged"
+    },
+    {
+      "case": "I06",
+      "arm": "repo-v9",
+      "decision": "2c9cbf71d4f1267d871b59b4b33c67a0954be596d33f75b4a9767a126f8add84",
+      "call": false,
+      "scope": "open",
+      "change": "unchanged"
+    },
+    {
+      "case": "I06",
+      "arm": "without-model",
+      "decision": "8e29fa8f7d59e04aa92aa05c2ac250d64fbfd6aea183c568ea99b0aac89e176b",
+      "call": false,
+      "scope": "open",
+      "change": "unchanged"
+    },
+    {
+      "case": "I07",
+      "arm": "repo-v9",
+      "decision": "e4167cb9fa5c24b486354d1c7b5f1b724064580665228cfb875a51426df7920a",
+      "call": true,
+      "scope": "open",
+      "change": "unchanged"
+    },
+    {
+      "case": "I07",
+      "arm": "without-model",
+      "decision": "abb84abcdc3bdd63ab95dae01564f8d49a668c7d1a5dc0b8fdac9cff7ec896ae",
+      "call": false,
+      "scope": "open",
+      "change": "unchanged"
+    },
+    {
+      "case": "I08",
+      "arm": "repo-v9",
+      "decision": "e7236c66357b12a1dde2399cbe0110c31114cbb20cf64290b458dcf0cfc9021d",
+      "call": true,
+      "scope": "open",
+      "change": "unchanged"
+    },
+    {
+      "case": "I08",
+      "arm": "without-model",
+      "decision": "6662d0ca671d0b979943320372051b73fc90b2a977136086c87f3d740dbb2451",
+      "call": true,
+      "scope": "open",
+      "change": "unchanged"
+    },
+    {
+      "case": "I09",
+      "arm": "repo-v9",
+      "decision": "fd449807be77468525d1e97182b1d6189b4601c85a20e78de5fd83b496f16c89",
+      "call": false,
+      "scope": "open",
+      "change": "unchanged"
+    },
+    {
+      "case": "I09",
+      "arm": "without-model",
+      "decision": "0d47cb3875c879d54f42065d00f8a5d2d25d044414803bd631ee770e23cc56b2",
+      "call": false,
+      "scope": "open",
+      "change": "unchanged"
+    },
+    {
+      "case": "I10",
+      "arm": "repo-v9",
+      "decision": "f1aae1d5c3a3f7164c1cc62d75c527440a7bda13b1e9afcf16f35e27bd4c4e93",
+      "call": true,
+      "scope": "display",
+      "change": "unchanged"
+    },
+    {
+      "case": "I10",
+      "arm": "without-model",
+      "decision": "64bc3072739d71d969d6d3a4ee7e370c740b8482b2e13453172274519439cf57",
+      "call": true,
+      "scope": "open",
+      "change": "unchanged"
+    },
+    {
+      "case": "I11",
+      "arm": "repo-v9",
+      "decision": "79d69d670e951a53e59779cb5f2a87336dcfda85d00e7d3c29c27912aa22728b",
+      "call": true,
+      "scope": "value",
+      "change": "unchanged"
+    },
+    {
+      "case": "I11",
+      "arm": "without-model",
+      "decision": "9bd67392ccdb2f8dab32fea5c1cfe72572a3a6f0606224d2ee4f9921aa8ec5a1",
+      "call": false,
+      "scope": "open",
+      "change": "unchanged"
+    },
+    {
+      "case": "I12",
+      "arm": "repo-v9",
+      "decision": "6e18b89d429e0e97d53af5b9d2fd3ace93d3b0fdce1f9fbadb9dff3f9cb41359",
+      "call": true,
+      "scope": "display",
+      "change": "unchanged"
+    },
+    {
+      "case": "I12",
+      "arm": "without-model",
+      "decision": "e47736b402074f14388c155ca118e109727e751f3fa3c14a9f578230764da811",
+      "call": true,
+      "scope": "display",
+      "change": "unchanged"
+    },
+    {
+      "case": "I13",
+      "arm": "repo-v9",
+      "decision": "25c4304e07122f62f5b29f1ed342767e61c9a1d0f44f8b5701442eaed76e7222",
+      "call": true,
+      "scope": "value",
+      "change": "unchanged"
+    },
+    {
+      "case": "I13",
+      "arm": "without-model",
+      "decision": "94b9656d0295bb54a1fcf8f0428d1ff2a2ccaf5794929b26ff58b4ab5a3dab15",
+      "call": true,
+      "scope": "value",
+      "change": "unchanged"
+    },
+    {
+      "case": "I14",
+      "arm": "repo-v9",
+      "decision": "16c84174d688d142387068611c27f5f56e418cb8b2717f64ab732e3d5c55c427",
+      "call": true,
+      "scope": "value",
+      "change": "unchanged"
+    },
+    {
+      "case": "I14",
+      "arm": "without-model",
+      "decision": "9a657424c05f531c143bb30accab89c2b73191e765abbbeb9573068e6f78a20c",
+      "call": false,
+      "scope": "open",
+      "change": "unchanged"
+    }
+  ]
+}

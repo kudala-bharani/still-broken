@@ -1,0 +1,102 @@
+{
+  "reports": 1,
+  "projects": 1,
+  "unique_proposals": 0,
+  "arms": {
+    "repo-v4": {
+      "proposed": 0,
+      "with_expectation": 0,
+      "both_accept_operation": 0,
+      "both_accept_test": 0,
+      "rejected_or_unclear": 0,
+      "stable": 0,
+      "measured_changes_to_expected": 0,
+      "success": 0,
+      "direct_or_exception": 0,
+      "success_by_scope": {},
+      "success_ids": [],
+      "successful_projects": 0,
+      "verdicts": {
+        "abstain": 1
+      },
+      "status": {
+        "ok": 1
+      },
+      "median_ms": 5927,
+      "total_ms": 5927,
+      "turns": 2,
+      "input_tokens": 3496,
+      "output_tokens": 88
+    },
+    "repo-v9-review.1": {
+      "proposed": 0,
+      "with_expectation": 0,
+      "both_accept_operation": 0,
+      "both_accept_test": 0,
+      "rejected_or_unclear": 0,
+      "stable": 0,
+      "measured_changes_to_expected": 0,
+      "success": 0,
+      "direct_or_exception": 0,
+      "success_by_scope": {},
+      "success_ids": [],
+      "successful_projects": 0,
+      "verdicts": {
+        "abstain": 1
+      },
+      "status": {
+        "ok": 1
+      },
+      "median_ms": 5115,
+      "total_ms": 5115,
+      "turns": 2,
+      "input_tokens": 3496,
+      "output_tokens": 88
+    },
+    "without-model": {
+      "proposed": 0,
+      "with_expectation": 0,
+      "both_accept_operation": 0,
+      "both_accept_test": 0,
+      "rejected_or_unclear": 0,
+      "stable": 0,
+      "measured_changes_to_expected": 0,
+      "success": 0,
+      "direct_or_exception": 0,
+      "success_by_scope": {},
+      "success_ids": [],
+      "successful_projects": 0,
+      "verdicts": {
+        "abstain": 1
+      },
+      "status": {
+        "ok": 1
+      },
+      "median_ms": 490,
+      "total_ms": 490,
+      "turns": 0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "paired": {
+    "repo-v4": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 1,
+      "gained": [],
+      "lost": [],
+      "sign_p": 1.0,
+      "delta_points": 0.0
+    },
+    "without-model": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 1,
+      "gained": [],
+      "lost": [],
+      "sign_p": 1.0,
+      "delta_points": 0.0
+    }
+  }
+}

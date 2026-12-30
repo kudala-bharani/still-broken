@@ -1,0 +1,92 @@
+[
+  {
+    "case": "M01",
+    "repo": "scikit-hep/awkward",
+    "number": 1377,
+    "url": "https://github.com/scikit-hep/awkward/issues/1377",
+    "created_at": "2022-03-20T17:51:44Z",
+    "sha256": "d16d630b40404a83e3572dd70fe15594011d00e909cedbcba7d7b5ccb303a63f",
+    "skip": false,
+    "base": "248c4221401966500213eeb1b26065201165ed35",
+    "merge": "818dc10d359864ab73f7f641ccfa84b6c605cdbe",
+    "pr": 1934,
+    "runtime": [
+      "src/awkward/contents/listarray.py",
+      "src/awkward/contents/listoffsetarray.py",
+      "src/awkward/contents/regulararray.py"
+    ],
+    "tests": [
+      "tests/test_1377-ravel-string.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_1377-ravel-string.py",
+        19
+      ],
+      [
+        "tests/test_1377-ravel-string.py",
+        20
+      ],
+      [
+        "tests/test_1377-ravel-string.py",
+        38
+      ],
+      [
+        "tests/test_1377-ravel-string.py",
+        39
+      ],
+      [
+        "tests/test_1377-ravel-string.py",
+        55
+      ],
+      [
+        "tests/test_1377-ravel-string.py",
+        56
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_1377-ravel-string.py",
+        11
+      ],
+      [
+        "tests/test_1377-ravel-string.py",
+        16
+      ],
+      [
+        "tests/test_1377-ravel-string.py",
+        18
+      ],
+      [
+        "tests/test_1377-ravel-string.py",
+        26
+      ],
+      [
+        "tests/test_1377-ravel-string.py",
+        33
+      ],
+      [
+        "tests/test_1377-ravel-string.py",
+        37
+      ],
+      [
+        "tests/test_1377-ravel-string.py",
+        45
+      ],
+      [
+        "tests/test_1377-ravel-string.py",
+        52
+      ],
+      [
+        "tests/test_1377-ravel-string.py",
+        54
+      ]
+    ],
+    "before_digest": "e9ee7a52198fe78d407bae49a09402c5d6719f531dddbb4e420d76f4bf0960d2",
+    "after_digest": "2ce419e1702915d6011ac1d54991c56ba4df9765010f6ed1a7d8eb935580bde6",
+    "partial": [
+      false,
+      false
+    ]
+  }
+]

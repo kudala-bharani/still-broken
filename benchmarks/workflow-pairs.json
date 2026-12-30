@@ -1,0 +1,242 @@
+[
+  {
+    "id": "p01",
+    "probe_id": "jsonpath-nonmapping",
+    "clear": "Our worker on jsonpath-ng 1.8.0 throws 'list indices must be integers' when I update the field 'tag' to 2 on ['tag']. I'd expect the list back unchanged. The same call passes on the 1.7.0 worker.",
+    "ambiguous": "One worker throws 'list indices must be integers' when I update the field 'tag' to 2 on ['tag']. I'd expect the list back unchanged. We have jsonpath-ng 1.8.0 and 1.7.0 workers sharing a log with no worker ID.",
+    "rationale": "The shared log cannot tie the exception to either worker's release.",
+    "kind": "release"
+  },
+  {
+    "id": "p02",
+    "probe_id": "jsonpath-nonmapping",
+    "clear": "With jsonpath-ng 1.9.0, filtering the field 'sku' with an always-true predicate raises a TypeError on the string 'sku'. I expected the string to survive. Filtering {'sku': 1} gives {} as expected.",
+    "ambiguous": "With jsonpath-ng 1.9.0, filtering the field 'sku' with an always-true predicate raises a TypeError. I expected the input to survive. Our importer sometimes wraps the string 'sku' in a list as ['sku'] and we didn't log which shape reached filter.",
+    "rationale": "The failing data might be a string or a list. There is no evidence that both shapes failed.",
+    "kind": "input"
+  },
+  {
+    "id": "p03",
+    "probe_id": "jsonpath-nonmapping",
+    "clear": "On jsonpath-ng 1.9.1 I update the field 'status' to 2 on ['status']. The returned list is [2] when I expected ['status']. Updating {'status': 1} works.",
+    "ambiguous": "On jsonpath-ng 1.9.1 I update the field 'status' to 2 on ['status']. The returned list is ['status'] as expected, but it's a copy and our identity check fails. Updating {'status': 1} works.",
+    "rationale": "The check compares the returned contents and cannot tell whether the original list was returned.",
+    "kind": "observable"
+  },
+  {
+    "id": "p04",
+    "probe_id": "click-typed-flag",
+    "clear": "The Click 8.2.0 job prints False for --trace even though I passed it. It's declared with is_flag=True, default=False and type=click.BOOL. The Click 8.1.8 job prints True.",
+    "ambiguous": "One job prints False for --trace even though I passed it. It's declared with is_flag=True, default=False and type=click.BOOL. The Click 8.2.0 and 8.1.8 job names were stripped from the report, so I can't tell which printed False.",
+    "rationale": "The two candidate Click versions have no associated outcomes in the exported report.",
+    "kind": "release"
+  },
+  {
+    "id": "p05",
+    "probe_id": "click-typed-flag",
+    "clear": "Click 8.2.1 leaves --offline False when supplied. The generated option has is_flag=True, default=False and an explicit type=click.BOOL. I don't know which shell the tester used.",
+    "ambiguous": "Click 8.2.1 leaves --offline False when supplied. The generated option has is_flag=True and default=False. One generator sets type=click.BOOL and the other leaves Click to infer it. We lost the generated file for that run.",
+    "rationale": "The explicit type determines which flag declaration is under test. The shell is incidental.",
+    "kind": "input"
+  },
+  {
+    "id": "p06",
+    "probe_id": "click-typed-flag",
+    "clear": "Click 8.2.0, --dry-run with is_flag=True, type=click.BOOL and default=False. Passing --dry-run gives False instead of True. Leaving it out gives False, which is fine.",
+    "ambiguous": "Click 8.2.0, --dry-run with is_flag=True, type=click.BOOL and default=False. Passing --dry-run gives True and leaving it out gives False. Only the --help listing is wrong, it shows --dry-run as taking a value.",
+    "rationale": "Both invocation results are correct. The flag check never inspects help text.",
+    "kind": "observable"
+  },
+  {
+    "id": "p07",
+    "probe_id": "click-optional-value",
+    "clear": "I tracked our CLI regression to the Click 8.3.0 build. With --level set up as is_flag=False, default=0, flag_value=1, a bare --level now requires an argument. On 8.2.1 I get 1.",
+    "ambiguous": "Our two builds bundle Click 8.3.0 and 8.2.1. With --level set up as is_flag=False, default=0, flag_value=1, a bare --level requires an argument instead of giving 1. The screenshot doesn't identify the build.",
+    "rationale": "The screenshot establishes the bare-option error without identifying the affected build.",
+    "kind": "release"
+  },
+  {
+    "id": "p08",
+    "probe_id": "click-optional-value",
+    "clear": "Click 8.3.1 says --mode requires an argument if I pass it alone. The option has is_flag=False, default='Default' and flag_value='Flag'. I expected 'Flag'. An explicit --mode Ada works.",
+    "ambiguous": "Click 8.3.1 says --mode requires an argument if I pass it alone. Both configs have is_flag=False. One uses default='Default' and flag_value='Flag', the other default=0 and flag_value=1. The ticket lost the config attachment.",
+    "rationale": "The missing config selects between string and integer values with different expected outputs.",
+    "kind": "input"
+  },
+  {
+    "id": "p09",
+    "probe_id": "click-optional-value",
+    "clear": "On Click 8.3.0 we define --quota with is_flag=False, default=0 and flag_value=1. Passing --quota alone gives 0 instead of 1. Passing --quota 77 gives 77.",
+    "ambiguous": "On Click 8.3.0 we define --quota with is_flag=False, default=0 and flag_value=1. Passing --quota alone prints 1 and --quota 77 prints 77. My problem is that the bare value arrives as the string '1' instead of an integer.",
+    "rationale": "The option check compares printed output. The integer 1 and string '1' print identically.",
+    "kind": "observable"
+  },
+  {
+    "id": "p10",
+    "probe_id": "pydash-sample-size",
+    "clear": "pydash 8.0.5 gives me one item for sample_size([0, 1, 2, 3], 0). I expected an empty sample. I only see this in the new image, the one with 8.0.4 gives me [].",
+    "ambiguous": "I got one item for sample_size([0, 1, 2, 3], 0) and expected an empty sample. The two images use pydash 8.0.5 and 8.0.4. Both were tagged latest that day and I don't have the image digest from the failure.",
+    "rationale": "The reused image tag leaves two possible pydash releases.",
+    "kind": "release"
+  },
+  {
+    "id": "p11",
+    "probe_id": "pydash-sample-size",
+    "clear": "pydash 8.0.6 returned one item from sample_size on a tuple of 6 items, tuple(range(6)). The job log confirms we passed a count of 0. I expected no items.",
+    "ambiguous": "pydash 8.0.6 returned one item from sample_size on a tuple of 6 items, tuple(range(6)). The job can pass a count of 0 or 2 depending on a setting that wasn't logged. Neither should give one item.",
+    "rationale": "Both counts conflict with the observation and require different length assertions.",
+    "kind": "input"
+  },
+  {
+    "id": "p12",
+    "probe_id": "pydash-sample-size",
+    "clear": "Calling pydash 8.1.0 sample_size(list(range(8)), 3) gives me only two items in the returned list. The sample should contain three items.",
+    "ambiguous": "Calling pydash 8.1.0 sample_size(list(range(8)), 3) gives me three items in the returned list but only two distinct values. The sample always has a duplicate.",
+    "rationale": "The measured length is correct. Distinctness of the sampled values is untested.",
+    "kind": "observable"
+  },
+  {
+    "id": "p13",
+    "probe_id": "click-float-clamp",
+    "clear": "In Click 8.4.0, FloatRange(-5, 5, clamp=True).convert('6.5', None, None) returns int 5. I need float 5.0, which is what our 8.3.3 environment returns.",
+    "ambiguous": "FloatRange(-5, 5, clamp=True).convert('6.5', None, None) returns int 5. I need float 5.0. I had Click 8.4.0 and 8.3.3 kernels open and the saved output has no kernel metadata.",
+    "rationale": "The notebook output could have come from either installed Click release.",
+    "kind": "release"
+  },
+  {
+    "id": "p14",
+    "probe_id": "click-float-clamp",
+    "clear": "Click 8.4.1 returns an int when FloatRange(2, 12, clamp=True) converts '-0.5'. Even below the minimum I expect a float. Our test used the 2 to 12 limits, the 4 to 12 preset was disabled.",
+    "ambiguous": "Click 8.4.1 returns an int when FloatRange with clamp=True converts a value below the minimum. I expect a float. Our test picked either the 2 to 12 or the 4 to 12 preset and only recorded the result type.",
+    "rationale": "The missing lower limit changes the conversion input and the expected clamped endpoint.",
+    "kind": "input"
+  },
+  {
+    "id": "p15",
+    "probe_id": "click-float-clamp",
+    "clear": "After moving to Click 8.4.0 I see FloatRange(0, 10, clamp=True) convert '11.5' to the int 10. It should be the float 10.0. Inside the range '5.0' comes back as a float.",
+    "ambiguous": "After moving to Click 8.4.0 I see FloatRange(0, 10, clamp=True) convert '11.5' to the float 10.0 as expected. Inside the range '5.0' is fine too. The bug is that --help leaves out the lower limit.",
+    "rationale": "The conversion check does not generate the help listing whose bounds are in dispute.",
+    "kind": "observable"
+  },
+  {
+    "id": "p16",
+    "probe_id": "click-exit-stderr",
+    "clear": "Our Click 8.2.0 tests lose 'test' from CliRunner's result.output when the command prints it to stderr and calls sys.exit(4). Printing to stdout works. Click 8.1.8 captured both cases.",
+    "ambiguous": "Our tests lose 'test' from CliRunner's result.output when the command prints it to stderr and calls sys.exit(4). Printing to stdout works. The failure came from one of two unlabeled runs with Click 8.2.0 and 8.1.8.",
+    "rationale": "The stdout control says nothing about which release produced the missing stderr.",
+    "kind": "release"
+  },
+  {
+    "id": "p17",
+    "probe_id": "click-exit-stderr",
+    "clear": "With Click 8.2.1, CliRunner.invoke returns empty result.output after print('test', file=sys.stderr) and sys.exit(7). The command's other error path exits with 9 but the failing result.exit_code was 7.",
+    "ambiguous": "With Click 8.2.1, CliRunner.invoke returns empty result.output after print('test', file=sys.stderr) and sys.exit. The two error paths exit with 7 or 9 and the failing result.exit_code wasn't saved.",
+    "rationale": "The command has two possible exit statuses. Only the recorded status distinguishes the failing invocation.",
+    "kind": "input"
+  },
+  {
+    "id": "p18",
+    "probe_id": "click-exit-stderr",
+    "clear": "Click 8.2.0 CliRunner drops the whole line from result.output after print('test', file=sys.stderr) followed by sys.exit(3). I get an empty string even though the exit code is right.",
+    "ambiguous": "Click 8.2.0 CliRunner drops the final newline from result.output after print('test', file=sys.stderr) followed by sys.exit(3). I get 'test' with no line break. The exit code is right.",
+    "rationale": "Stripping the captured output removes the only difference cited in the newline report.",
+    "kind": "observable"
+  },
+  {
+    "id": "p19",
+    "probe_id": "click-parameter-source",
+    "clear": "On Click 8.4.0 my custom ParamType.convert sees None from ctx.get_parameter_source(param.name) for --region explicit. The callback sees COMMANDLINE. Back on 8.3.3 I saw COMMANDLINE in both places.",
+    "ambiguous": "My custom ParamType.convert sees None from ctx.get_parameter_source(param.name) for --region explicit. The callback sees COMMANDLINE. The failing trace is from Click 8.4.0 or 8.3.3, the version banner was cut off.",
+    "rationale": "The trace identifies the conversion phase but neither version can be assigned to it.",
+    "kind": "release"
+  },
+  {
+    "id": "p20",
+    "probe_id": "click-parameter-source",
+    "clear": "Click 8.4.1 loses the parameter source inside my custom ParamType.convert. With --zone omitted and default='fallback', ctx.get_parameter_source(param.name) returns None instead of DEFAULT. The --zone explicit run is fine.",
+    "ambiguous": "Click 8.4.1 loses the parameter source inside my custom ParamType.convert. For --zone with default='fallback', ctx.get_parameter_source(param.name) returns None. I can't tell whether that trace was from omitting --zone or passing --zone explicit.",
+    "rationale": "The missing invocation determines whether DEFAULT or COMMANDLINE should have been visible during conversion.",
+    "kind": "input"
+  },
+  {
+    "id": "p21",
+    "probe_id": "click-parameter-source",
+    "clear": "Using Click 8.4.0 with --profile explicit, ctx.get_parameter_source(param.name) in my ParamType.convert returns None. I'd expect COMMANDLINE, which I do see in the command callback.",
+    "ambiguous": "Using Click 8.4.0 with --profile explicit, ctx.get_parameter_source(param.name) in my ParamType.convert returns COMMANDLINE, just like the command callback. The problem is that convert runs twice for this one option.",
+    "rationale": "The returned parameter source cannot establish how many times the converter ran.",
+    "kind": "observable"
+  },
+  {
+    "id": "p22",
+    "probe_id": "jsonpath-negative-index",
+    "clear": "With jsonpath-ng 1.9.0, parse('[-5]').find([0, 1, 2]) raises IndexError instead of returning no matches. Our 1.8.0 container returned an empty list.",
+    "ambiguous": "With jsonpath-ng, parse('[-5]').find([0, 1, 2]) raises IndexError instead of returning no matches. Our containers run 1.9.0 or 1.8.0 and the traceback doesn't say which container handled the request.",
+    "rationale": "The reported lookup is precise but the exception cannot be tied to either container.",
+    "kind": "release"
+  },
+  {
+    "id": "p23",
+    "probe_id": "jsonpath-negative-index",
+    "clear": "jsonpath-ng 1.9.1 raises 'list index out of range' when I use [-7] on [0, 1, 2, 3]. I expected no matches. The expression in the failing request was [-7], not the [-4] from the docs.",
+    "ambiguous": "jsonpath-ng 1.9.1 raises 'list index out of range' on [0, 1, 2, 3]. The client builds either [-7] or [-4] and we only saved the array, so I can't tell which expression went out.",
+    "rationale": "One index is out of bounds while the other selects the first element. They need different expected results.",
+    "kind": "input"
+  },
+  {
+    "id": "p24",
+    "probe_id": "jsonpath-negative-index",
+    "clear": "jsonpath-ng 1.18.0 finds the wrong value for [-2] on [0, 1, 2, 3, 4]. I get 4 in match.value where I expected 3. Looking up [-1] gives 4 as usual.",
+    "ambiguous": "jsonpath-ng 1.18.0 finds the right value for [-2] on [0, 1, 2, 3, 4]. I get 3 in match.value as expected. The issue is that str(match.full_path) shows [-2] where I need the absolute index [3].",
+    "rationale": "The index check reads matched values and does not inspect the path representation.",
+    "kind": "observable"
+  },
+  {
+    "id": "p25",
+    "probe_id": "jsonpath-full-path",
+    "clear": "jsonpath-ng 1.8.0 breaks our dict comprehension {m.full_path: m.value for m in matches} for $.items[*].code. The two values 'first' and 'second' read fine directly, but using the keys raises AttributeError about 'index'. It worked on 1.7.0.",
+    "ambiguous": "Our dict comprehension {m.full_path: m.value for m in matches} for $.items[*].code raises AttributeError about 'index'. The two values 'first' and 'second' read fine directly. We ran jsonpath-ng 1.8.0 and 1.7.0 and saved only the failing output without its version.",
+    "rationale": "The two installed releases are both plausible origins of the dictionary-key failure.",
+    "kind": "release"
+  },
+  {
+    "id": "p26",
+    "probe_id": "jsonpath-full-path",
+    "clear": "In jsonpath-ng 1.9.0 the matches for $.items[*].title give 'first' and 'second'. Using m.full_path as a dict key raises AttributeError about 'index'. We switched from 'label' to 'title' last week and the trace confirms 'title'.",
+    "ambiguous": "In jsonpath-ng 1.9.0 the matches give 'first' and 'second'. Using m.full_path as a dict key raises AttributeError about 'index'. We're switching fields and the trace doesn't say if the query was $.items[*].title or $.items[*].label.",
+    "rationale": "The two candidate wildcard expressions select different literal fields. The match values cannot identify the field.",
+    "kind": "input"
+  },
+  {
+    "id": "p27",
+    "probe_id": "jsonpath-full-path",
+    "clear": "jsonpath-ng 1.9.1 gives me 'first' and 'second' for $.items[*].slug. Building a dict keyed by match.full_path loses 'first' and leaves me with just 'second'. I need both entries.",
+    "ambiguous": "jsonpath-ng 1.9.1 gives me 'first' and 'second' for $.items[*].slug. Building a dict keyed by match.full_path keeps both entries. It's looking up those keys with fresh full_path objects from a second parse that fails.",
+    "rationale": "Creating and reading one dictionary's values does not test equality across independent parses.",
+    "kind": "observable"
+  },
+  {
+    "id": "p28",
+    "probe_id": "pydash-range-index",
+    "clear": "On pydash 8.0.5, index_of(range(3, 21, 3), 12, from_index=2) throws TypeError from range.index(). I'd expect 3, just like the list version. The 8.0.4 run passed.",
+    "ambiguous": "On one of our pydash runs, index_of(range(3, 21, 3), 12, from_index=2) throws TypeError from range.index(). I'd expect 3, just like the list version. The run IDs for 8.0.5 and 8.0.4 got mixed up.",
+    "rationale": "A passing list lookup cannot resolve which pydash release failed on a range.",
+    "kind": "release"
+  },
+  {
+    "id": "p29",
+    "probe_id": "pydash-range-index",
+    "clear": "pydash 8.0.6 index_of on range(10, 30, 2) looking for 16 throws a range.index() TypeError. The failing call used from_index=4 so I expected -1. With from_index=1 the list lookup returns 3.",
+    "ambiguous": "pydash 8.0.6 index_of on range(10, 30, 2) looking for 16 throws a range.index() TypeError. We retry with from_index=4 after trying from_index=1. The error log lost the attempt number.",
+    "rationale": "An offset of 4 skips the target while an offset of 1 still permits a match at 3.",
+    "kind": "input"
+  },
+  {
+    "id": "p30",
+    "probe_id": "pydash-range-index",
+    "clear": "With pydash 8.1.0, index_of(range(0, 100, 5), 75, from_index=9) gives -1. The same lookup on a list gives 15. I expected the range to give 15 too.",
+    "ambiguous": "With pydash 8.1.0, index_of(range(0, 100, 5), 75, from_index=9) gives 15, just like the list lookup. The issue is speed. The range lookup takes ten times as long in our loop.",
+    "rationale": "The range and list results agree. No timing comparison is made.",
+    "kind": "observable"
+  }
+]

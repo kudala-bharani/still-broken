@@ -1,0 +1,187 @@
+{
+  "schema": 1,
+  "sample": "F",
+  "mode": "exploratory_wheels",
+  "backend": "macos",
+  "python": "3.12.14",
+  "source": {
+    "plan": "8815e5970e3d710166e0ca7bc69f0cc39a495ab195f8d1f42efd9e9819e796c9",
+    "linked": "9c01c72c1a8153e0984faeb1065b0bced4c13961531fa166e3ec43c2783bbcff",
+    "predictions": "50b3f71d34f78a91e981fa8c6bed97c30ceff1df993f6ae1a9520bc9f2dbb2fa",
+    "measurements": "2a0ffd79f882a0b234c8f001f87aee790739f2f0b488e9c0284f0e5af0fb661a"
+  },
+  "runtime": {
+    "workbench.dependency_wheels": "be15d1509cd9598a789e8521e66de9e2b4ad66a69c6db15eb0d74f2ba51e898c",
+    "workbench.index": "17d8caf6822a4fc5422cd3d24dbef4a61ff31a16286399c781f64912cb794cd6",
+    "workbench.predicates": "364b96de178b6dd348ab24bdf36dd558b41f3ba6e10927f8849de20facb53bf4",
+    "workbench.probe_worker": "0e50332db49298f4189b0b7eb176f7ff89d1800ea364f56bdf33f127ca79f0e6"
+  },
+  "projects": {
+    "arrow-py/arrow": [
+      "python-dateutil",
+      "six"
+    ],
+    "hgrecco/pint": [
+      "flexcache",
+      "flexparser",
+      "packaging",
+      "platformdirs",
+      "typing-extensions"
+    ],
+    "prettytable/prettytable": [
+      "wcwidth"
+    ],
+    "pyeve/cerberus": [],
+    "executablebooks/markdown-it-py": [
+      "mdurl"
+    ],
+    "spulec/freezegun": [
+      "python-dateutil",
+      "six"
+    ],
+    "textualize/rich": [
+      "markdown-it-py",
+      "mdurl",
+      "pygments"
+    ],
+    "rspeer/python-ftfy": [
+      "wcwidth"
+    ]
+  },
+  "criterion": "both_first_base_attempts_import_error",
+  "treatment": "one_pinned_bundle_per_project_both_sides_no_substitution",
+  "metric": "repeatable_on_both_and_consistent_test_if_predicted",
+  "wheels": {
+    "flexcache": {
+      "version": "0.3",
+      "filename": "flexcache-0.3-py3-none-any.whl",
+      "sha256": "d43c9fea82336af6e0115e308d9d33a185390b8346a017564611f1466dcd2e32",
+      "bytes": 13263
+    },
+    "flexparser": {
+      "version": "0.4",
+      "filename": "flexparser-0.4-py3-none-any.whl",
+      "sha256": "3738b456192dcb3e15620f324c447721023c0293f6af9955b481e91d00179846",
+      "bytes": 27625
+    },
+    "markdown-it-py": {
+      "version": "3.0.0",
+      "filename": "markdown_it_py-3.0.0-py3-none-any.whl",
+      "sha256": "355216845c60bd96232cd8d8c40e8f9765cc86f46880e43a8fd22dc1a1a8cab1",
+      "bytes": 87528
+    },
+    "mdurl": {
+      "version": "0.1.2",
+      "filename": "mdurl-0.1.2-py3-none-any.whl",
+      "sha256": "84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8",
+      "bytes": 9979
+    },
+    "packaging": {
+      "version": "25.0",
+      "filename": "packaging-25.0-py3-none-any.whl",
+      "sha256": "29572ef2b1f17581046b3a2227d5c611fb25ec70ca1ba8554b24b0e69331a484",
+      "bytes": 66469
+    },
+    "platformdirs": {
+      "version": "4.3.8",
+      "filename": "platformdirs-4.3.8-py3-none-any.whl",
+      "sha256": "ff7059bb7eb1179e2685604f4aaf157cfd9535242bd23742eadc3c13542139b4",
+      "bytes": 18567
+    },
+    "pygments": {
+      "version": "2.19.2",
+      "filename": "pygments-2.19.2-py3-none-any.whl",
+      "sha256": "86540386c03d588bb81d44bc3928634ff26449851e99741617ecb9037ee5ec0b",
+      "bytes": 1225217
+    },
+    "python-dateutil": {
+      "version": "2.9.0.post0",
+      "filename": "python_dateutil-2.9.0.post0-py2.py3-none-any.whl",
+      "sha256": "a8b2bc7bffae282281c8140a97d3aa9c14da0b136dfe83f850eea9a5f7470427",
+      "bytes": 229892
+    },
+    "six": {
+      "version": "1.17.0",
+      "filename": "six-1.17.0-py2.py3-none-any.whl",
+      "sha256": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274",
+      "bytes": 11050
+    },
+    "typing-extensions": {
+      "version": "4.15.0",
+      "filename": "typing_extensions-4.15.0-py3-none-any.whl",
+      "sha256": "f0fa19c6845758ab08074a0cfa8b7aecb71c999ca73d62883bc25cc018c4e548",
+      "bytes": 44614
+    },
+    "wcwidth": {
+      "version": "0.9.6",
+      "filename": "wcwidth-0.9.6-py3-none-any.whl",
+      "sha256": "a1e564ff7fc57c735e8d798048c2be7ccad6f6e8caa5e2e44979ec56b98aa85c",
+      "bytes": 329650
+    }
+  },
+  "reports": 32,
+  "proposals": 19,
+  "selected": {
+    "F03": {
+      "repo": "arrow-py/arrow",
+      "proposal": "ccd74c84136214b818403d02410aee7ac43de0db699117183ff7d4fc34a6dd13",
+      "operation": "bc0be3d0041d1053834f56ca0e5189a3598c51376606b8bb5c3b3ea46e974a18",
+      "expected": "70d926bff2842c88d292726f274052cc437ca401de6ec01d3a703207d0199151"
+    },
+    "F10": {
+      "repo": "hgrecco/pint",
+      "proposal": "d72ffe048066eb4471d16b5b1b896bbd6deb49100c1dc1327eb283b4ff50c250",
+      "operation": "5723246a3f9f32d8a9a419ecdf5caf6220325618c954aacdae10cee29ad88094",
+      "expected": null
+    },
+    "F13": {
+      "repo": "prettytable/prettytable",
+      "proposal": "b75e3f85f35433512a52d108a6334f2d41ea2c28eec870703339cf059b672e46",
+      "operation": "fbc84b45a7a25c2ae8b78a53514743d6f69c91b730ad9260ff7308ca9fbf9920",
+      "expected": null
+    },
+    "F14": {
+      "repo": "prettytable/prettytable",
+      "proposal": "902cf84138fa19a31512781b559bfaee6f78c12eb26014b4d1104fe0dbf53be5",
+      "operation": "fa0e0193acab02c7a1cd523ef32c7bf95962e0d846fb0b1b7d97d3b2d006a7f8",
+      "expected": null
+    },
+    "F18": {
+      "repo": "pyeve/cerberus",
+      "proposal": "d9774f84047adfa26fd1fe20b624cdbb214ce30cbb78960308bcec28490e3b7a",
+      "operation": "d00586e1dc9bd4af03ea3bf53364aaba114cb0038bca2c4263225d3c5f314aaf",
+      "expected": "ffa02901d812713ba0e98e72d74e69880283f83a027d0da746875928d7607d98"
+    },
+    "F19": {
+      "repo": "executablebooks/markdown-it-py",
+      "proposal": "453c568216f113f7b79720030404da733f72a2bc0e1e301ad3398155ca13779b",
+      "operation": "13ba80857bf01bd1462cbf89d9f19bf7816de9663f4af8d3ee9ce8002d56aa64",
+      "expected": "aebf4f8dc65b71a68aaab58decb77e3fa456aa6305a16ebb1b2b220337d4984d"
+    },
+    "F23": {
+      "repo": "spulec/freezegun",
+      "proposal": "4194535a5c758171ff2a177478811dc0e99fc551bd17936e33965701480b09bc",
+      "operation": "fef8e431d606389c775bc92f993bfe0dd10f9325a68db71834e0093c3ac4a913",
+      "expected": null
+    },
+    "F24": {
+      "repo": "spulec/freezegun",
+      "proposal": "9ba0d67dee58a779d85b3a766527bfcbe26af61134b92d076919ad967ea5f544",
+      "operation": "16da05128cf2dc13c58b0852e009bdc70898d5a609ffaefb9b161a3cdddb0d93",
+      "expected": null
+    },
+    "F25": {
+      "repo": "textualize/rich",
+      "proposal": "14cc2bc8c88ded9c6681de4741646ba034e7427ee4341b3c7de6a2eede5f7560",
+      "operation": "f750a2e6b06fa96dd23ed5c788a60fe6462ca7daecad71a5aa0ff6d8c901482f",
+      "expected": null
+    },
+    "F28": {
+      "repo": "rspeer/python-ftfy",
+      "proposal": "97918f6d2855d7fef50fd85a50cd6986979aacfc884a2d98f706c0532c269887",
+      "operation": "622fb1e9c8d70e7ed28b54e7945f8ac427c49d47a985a9f6e5a3cbb7fb8d6b5a",
+      "expected": null
+    }
+  },
+  "sealed_at": "2026-12-29T04:11:58+00:00"
+}

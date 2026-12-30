@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en" translate="no">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Developer study · Still Broken?</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/study.css" />
+    <script type="module" src="/study.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap top">
+        <div class="brand">
+          <svg aria-hidden="true" viewBox="0 0 36 36" fill="none">
+            <rect x="1" y="1" width="34" height="34" rx="10" fill="#6453e9" />
+            <path
+              d="M23.5 9h-9a5 5 0 0 0 0 10H16m-3.5 8h9a5 5 0 0 0 0-10H20"
+              stroke="white"
+              stroke-width="3.6"
+              stroke-linecap="round"
+            />
+            <path
+              d="m22 6.5 3 2.5-3 2.5m-8 13-3 2.5 3 2.5"
+              stroke="white"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            /></svg
+          >Still Broken<span>?</span>
+        </div>
+        <span class="crumb">Developer study</span>
+        <span class="private">
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <rect x="4" y="10" width="16" height="12" rx="3" />
+            <path d="M8 10V6a4 4 0 0 1 8 0v4m-4 5v2" />
+          </svg>
+          On this computer
+        </span>
+        <button id="stop" hidden>Stop and discard</button>
+      </div>
+    </header>
+    <main class="wrap">
+      <noscript>This local study needs JavaScript.</noscript>
+      <p class="error" id="alert" role="alert" hidden></p>
+      <section id="welcome" class="welcome screen">
+        <div>
+          <p class="eyebrow">Python · Developer study</p>
+          <h1>Did the change fix the bug?</h1>
+          <p class="lede">
+            Review eight short, fictional bug reports. Half start with a blank editor. For the other half, a
+            local assistant can suggest a test.
+          </p>
+          <ol class="guide">
+            <li>
+              <strong>Find the reported call</strong>
+              <p>
+                Use the source to pick a function. Enter its inputs and the return value the reporter
+                expected.
+              </p>
+            </li>
+            <li>
+              <strong>Check both versions</strong>
+              <p>
+                Run the same call before and after a proposed change. You can edit any suggestion and try
+                again.
+              </p>
+            </li>
+            <li>
+              <strong>Make a decision</strong>
+              <p>
+                Choose whether the reported failure is fixed or persists. Ask for details if the report lacks
+                a reproducible example.
+              </p>
+            </li>
+          </ol>
+          <div class="example">
+            <span>For <code>add(4, 3) == 7</code></span>
+            <span>Arguments <code>[4, 3]</code></span>
+            <span>Expected <code>7</code></span>
+          </div>
+        </div>
+        <section class="card begin">
+          <h2>Before you begin</h2>
+          <div class="timing">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M12 7v5l3 2" />
+            </svg>
+            <span><strong>90 seconds per report</strong><br />Up to 12 minutes, plus optional breaks</span>
+          </div>
+          <p>
+            The timer includes local suggestions and test runs. You may skip a task or stop and discard your
+            session at any time.
+          </p>
+          <p>
+            No names or contact details. Choices, timings, run counts and use of suggestions stay in memory.
+            You decide whether to save an anonymous file at the end.
+          </p>
+          <label for="schedule">Assigned schedule</label>
+          <select id="schedule" disabled>
+            <option>Checking local setup…</option>
+          </select>
+          <small id="modeHelp">Use only the supplied examples. Keep private data out of the editor.</small>
+          <label class="check"
+            ><input id="consent" type="checkbox" disabled /> I understand and choose to take part.</label
+          >
+          <button class="primary" id="start" disabled>Start review</button>
+          <small id="runtime" role="status">Checking isolation…</small>
+        </section>
+      </section>
+      <section id="task" class="screen" hidden>
+        <div class="track">
+          <strong id="position"></strong>
+          <div id="steps" aria-hidden="true"></div>
+          <span id="practice" class="pill" hidden>Practice</span>
+          <span id="timer" role="timer" aria-label="Remaining time"></span>
+        </div>
+        <div class="workspace">
+          <div>
+            <article aria-labelledby="title">
+              <p class="eyebrow">Issue report</p>
+              <h1 id="title" tabindex="-1"></h1>
+              <p id="report"></p>
+              <pre id="sample" hidden></pre>
+            </article>
+            <section class="card source" aria-label="Source code">
+              <div class="row">
+                <h2 id="filename"></h2>
+                <div class="toggle" role="group" aria-label="Version">
+                  <button id="base" aria-pressed="true">Before</button>
+                  <button id="target" aria-pressed="false">Candidate</button>
+                </div>
+              </div>
+              <pre id="source" tabindex="0" aria-label="Python source"></pre>
+              <div class="example"><span>Existing check</span> <code id="example"></code></div>
+            </section>
+          </div>
+          <section class="card editor" aria-labelledby="editorTitle">
+            <div class="row">
+              <h2 id="editorTitle">Review the call</h2>
+              <span class="pill" id="arm"></span>
+            </div>
+            <p id="hint" role="status"></p>
+            <fieldset id="inputs">
+              <legend class="sr">Function inputs</legend>
+              <label for="fn">Function</label>
+              <select id="fn"></select>
+              <div class="values">
+                <div>
+                  <label for="args">Arguments <small>JSON array</small></label>
+                  <input
+                    id="args"
+                    type="text"
+                    autocomplete="off"
+                    autocapitalize="off"
+                    spellcheck="false"
+                    placeholder="[4, 3]"
+                    maxlength="512"
+                  />
+                </div>
+                <div>
+                  <label for="expected">Expected <small>JSON</small></label>
+                  <input
+                    id="expected"
+                    type="text"
+                    autocomplete="off"
+                    autocapitalize="off"
+                    spellcheck="false"
+                    placeholder='7 or "blue"'
+                    maxlength="256"
+                  />
+                </div>
+              </div>
+              <small>Use whole numbers or double-quoted text from the report.</small>
+              <button class="primary" id="run">Run both versions</button>
+            </fieldset>
+            <div id="live" role="status"></div>
+            <div class="decision">
+              <label for="choice">Your conclusion</label>
+              <select id="choice">
+                <option value="">Choose a conclusion</option>
+                <option value="fixed" disabled>Reproduced and fixed</option>
+                <option value="persists" disabled>Failure persists</option>
+                <option value="clarify">Ask for more details</option>
+              </select>
+              <small id="decisionHelp">Run a check to claim a result. You can ask for details now.</small>
+              <div class="row">
+                <button class="plain" id="skip">Skip report</button>
+                <button id="answer" disabled>Record answer</button>
+              </div>
+            </div>
+          </section>
+        </div>
+      </section>
+      <section id="rest" class="screen card center" hidden>
+        <p class="eyebrow" id="breakCount"></p>
+        <h1 id="breakTitle" tabindex="-1">Take a break</h1>
+        <p>
+          Timing is paused. Start the next report when you’re ready. An inactive session is discarded after 10
+          minutes.
+        </p>
+        <button class="primary" id="next">Next report</button>
+      </section>
+      <section id="done" class="screen card center" hidden>
+        <p class="eyebrow" id="finishLabel"></p>
+        <h1 id="finishTitle" tabindex="-1">Review complete</h1>
+        <p id="summary"></p>
+        <p id="saveNote"></p>
+        <button id="save" class="primary">Download private JSON</button>
+        <button id="finish">Discard session</button>
+        <p role="status" id="saved"></p>
+      </section>
+      <section id="closed" class="screen card center" hidden>
+        <h1 id="closedTitle" tabindex="-1">Session discarded</h1>
+        <p>
+          Nothing remains in the study session. Any files you downloaded are still yours to keep or delete.
+        </p>
+        <p>You can close this tab.</p>
+      </section>
+    </main>
+    <dialog id="confirm" aria-labelledby="stopTitle">
+      <h2 id="stopTitle">Discard this session?</h2>
+      <p>The local study will forget all your answers. Any downloaded files will remain on this computer.</p>
+      <div class="row">
+        <button id="keep" autofocus>Keep reviewing</button>
+        <button id="discard" class="danger">Stop and discard</button>
+      </div>
+    </dialog>
+  </body>
+</html>

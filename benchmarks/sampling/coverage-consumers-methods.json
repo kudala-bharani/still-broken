@@ -1,0 +1,349 @@
+{
+  "study": "Recent public application reports with a matching Python import",
+  "protocol_sha256": "da4826ebae0eabddf7d4c97ba12aa2cccfb43419ea79fe518a043a665c30bf9c",
+  "start": "2026-01-01T00:00:00Z",
+  "cutoff": "2026-12-28T22:10:51Z",
+  "source": "GitHub connector search_issues",
+  "sort": "created",
+  "order": "desc",
+  "topn": 100,
+  "states": [
+    "open",
+    "closed"
+  ],
+  "sort_and_paging": "Search markers in declaration order. Advance inclusively at the oldest creation time, checking ties and deduplicating by lowercase repository and number. Rank by descending creation time, descending issue number, then ascending lowercase repository. Only the newest 300 distinct search results per marker enter intake counts after the cap. Stop at the quota after ties, exhaustion, or this cap.",
+  "quota_per_marker": 25,
+  "per_repository_per_marker": 2,
+  "distinct_limit_per_marker": 300,
+  "excluded_repositories": [
+    "pallets/click",
+    "jsonpath-ng/jsonpath-ng",
+    "dgilland/pydash",
+    "python-markdown/markdown",
+    "dateutil/dateutil"
+  ],
+  "redistribution": false,
+  "expected_total": 125,
+  "selected": 24,
+  "skipped": 1,
+  "ordinary": 23,
+  "shortfall": 101,
+  "inputs": "Use original public issue title and body only. Null body becomes empty. No comments or linked context, and no execution. Preserve repository and marker for accounting. The application receives no marker.",
+  "required_prefix": "Require exact case at a line start after optional spaces or tabs and an optional Python or IPython prompt. Allow spaces or tabs between words. Require a word boundary after the module. A report belongs to the first matching marker. No further topic, language, symptom or example filter.",
+  "prefix_regex": [
+    "(?m)^[ \\t]*(?:(?:>>>|\\.\\.\\.:?|In[ \\t]*\\[\\d*\\]:)[ \\t]*)?import[ \\t]+click\\b",
+    "(?m)^[ \\t]*(?:(?:>>>|\\.\\.\\.:?|In[ \\t]*\\[\\d*\\]:)[ \\t]*)?from[ \\t]+jsonpath_ng\\b",
+    "(?m)^[ \\t]*(?:(?:>>>|\\.\\.\\.:?|In[ \\t]*\\[\\d*\\]:)[ \\t]*)?import[ \\t]+pydash\\b",
+    "(?m)^[ \\t]*(?:(?:>>>|\\.\\.\\.:?|In[ \\t]*\\[\\d*\\]:)[ \\t]*)?import[ \\t]+markdown\\b",
+    "(?m)^[ \\t]*(?:(?:>>>|\\.\\.\\.:?|In[ \\t]*\\[\\d*\\]:)[ \\t]*)?from[ \\t]+dateutil\\b"
+  ],
+  "intake": "Require a canonical GitHub issue URL matching its positive number, state, creation time and repository. Exclude pull requests. Raw title length at most 512, nonblank after stripping. Raw body length at most 32000 and at most 31980 with stripped title. Reject NUL and unpaired surrogates. Normalized text length 4 through 32000.",
+  "identity_exclusion": "All earlier screened identities in consumers-exclusions.json, all five library repositories, and identities already selected in this collection. Withheld rows consume quota.",
+  "identity_exclusions_total": 2880,
+  "normalization": "SHA-256 of UTF-8 title and body separately stripped with Python str.strip(), nonempty parts joined with two LF characters. Case and internal line endings preserved.",
+  "digest_exclusion": "Exclude the complete prior union in consumers-exclusions.json, newly observed normalized digests of prior identities within the scope of this study, and earlier selected text including withheld records.",
+  "before_search_digests": 3173,
+  "additional_encountered_prior_digests": 3,
+  "prior_digests_total": 3176,
+  "sensitive_handling": "Conservative automated screening for security issues, exploits, exposed secrets and other sensitive subjects. Withheld reports have blank title and body and count against the quota and denominator. Screening is heuristic.",
+  "limitations": [
+    "The literal GitHub search can include results without a qualifying import line. Verification of the actual body is case-sensitive.",
+    "The connector exposes no independent completeness indicator or raw HTTP response size. The creation interval does not freeze edits, deletions or indexing.",
+    "The cap applies to distinct search hits before local exclusions and intake. The last page can exceed the cap. Such surplus hits do not enter the sample. Page counts describe the full pages, while group filters and selections use the capped scope.",
+    "This recent import-enriched sample cannot estimate general GitHub coverage. Keep shortfalls and marker groups separate."
+  ],
+  "groups": [
+    {
+      "group": "click",
+      "query": "is:public is:issue in:body \"import click\" created:2026-01-01T00:00:00Z..2026-12-28T22:10:51Z",
+      "body_literals": [
+        "import click"
+      ],
+      "marker": "click",
+      "literal": "import click",
+      "target": 25,
+      "pages": [
+        {
+          "query": "is:public is:issue in:body \"import click\" created:2026-01-01T00:00:00Z..2026-12-28T22:10:51Z",
+          "received": 100,
+          "unique_new_ids": 100,
+          "eligible_before_digest_check": 1,
+          "oldest": "2026-12-28T06:08:18Z"
+        },
+        {
+          "query": "is:public is:issue in:body \"import click\" created:2026-01-01T00:00:00Z..2026-12-28T06:08:18Z",
+          "received": 100,
+          "unique_new_ids": 99,
+          "eligible_before_digest_check": 0,
+          "oldest": "2026-12-27T14:06:20Z"
+        },
+        {
+          "query": "is:public is:issue in:body \"import click\" created:2026-01-01T00:00:00Z..2026-12-27T14:06:20Z",
+          "received": 100,
+          "unique_new_ids": 99,
+          "eligible_before_digest_check": 1,
+          "oldest": "2026-12-26T17:39:04Z"
+        },
+        {
+          "query": "is:public is:issue in:body \"import click\" created:2026-01-01T00:00:00Z..2026-12-26T17:39:04Z",
+          "received": 100,
+          "unique_new_ids": 99,
+          "eligible_before_digest_check": 0,
+          "oldest": "2026-12-26T01:22:13Z"
+        }
+      ],
+      "received": 400,
+      "page_repeats": 3,
+      "unavailable_identity_or_pr": 0,
+      "unique_public_ids": 397,
+      "within_limit": 300,
+      "beyond_distinct_limit": 97,
+      "prior_ids": 0,
+      "upstream": 0,
+      "invalid_intake": 5,
+      "literal_prefix_absent": 293,
+      "earlier_marker": 0,
+      "eligible_before_digest_check": 2,
+      "cross_marker_repeat": 0,
+      "previous_text": 0,
+      "duplicate_text": 0,
+      "repository_limit": 0,
+      "below_quota_cutoff": 0,
+      "selected": 2,
+      "sensitive_skips": 0,
+      "ordinary": 2,
+      "shortfall": 23,
+      "newest_selected": "2026-12-28T22:07:49Z",
+      "oldest_selected": "2026-12-27T01:48:15Z",
+      "stop": "300 distinct result limit with all boundary ties checked"
+    },
+    {
+      "group": "jsonpath-ng",
+      "query": "is:public is:issue in:body \"from jsonpath_ng\" created:2026-01-01T00:00:00Z..2026-12-28T22:10:51Z",
+      "body_literals": [
+        "from jsonpath_ng"
+      ],
+      "marker": "jsonpath-ng",
+      "literal": "from jsonpath_ng",
+      "target": 25,
+      "pages": [
+        {
+          "query": "is:public is:issue in:body \"from jsonpath_ng\" created:2026-01-01T00:00:00Z..2026-12-28T22:10:51Z",
+          "received": 14,
+          "unique_new_ids": 14,
+          "eligible_before_digest_check": 0,
+          "oldest": "2026-01-16T05:28:30Z"
+        },
+        {
+          "query": "is:public is:issue in:body \"from jsonpath_ng\" created:2026-01-01T00:00:00Z..2026-01-16T05:28:30Z",
+          "received": 1,
+          "unique_new_ids": 0,
+          "eligible_before_digest_check": 0,
+          "oldest": "2026-01-16T05:28:30Z"
+        }
+      ],
+      "received": 15,
+      "page_repeats": 1,
+      "unavailable_identity_or_pr": 0,
+      "unique_public_ids": 14,
+      "within_limit": 14,
+      "beyond_distinct_limit": 0,
+      "prior_ids": 13,
+      "upstream": 0,
+      "invalid_intake": 0,
+      "literal_prefix_absent": 1,
+      "earlier_marker": 0,
+      "eligible_before_digest_check": 0,
+      "cross_marker_repeat": 0,
+      "previous_text": 0,
+      "duplicate_text": 0,
+      "repository_limit": 0,
+      "below_quota_cutoff": 0,
+      "selected": 0,
+      "sensitive_skips": 0,
+      "ordinary": 0,
+      "shortfall": 25,
+      "newest_selected": null,
+      "oldest_selected": null,
+      "stop": "search exhausted"
+    },
+    {
+      "group": "pydash",
+      "query": "is:public is:issue in:body \"import pydash\" created:2026-01-01T00:00:00Z..2026-12-28T22:10:51Z",
+      "body_literals": [
+        "import pydash"
+      ],
+      "marker": "pydash",
+      "literal": "import pydash",
+      "target": 25,
+      "pages": [
+        {
+          "query": "is:public is:issue in:body \"import pydash\" created:2026-01-01T00:00:00Z..2026-12-28T22:10:51Z",
+          "received": 70,
+          "unique_new_ids": 70,
+          "eligible_before_digest_check": 1,
+          "oldest": "2026-06-29T01:38:23Z"
+        },
+        {
+          "query": "is:public is:issue in:body \"import pydash\" created:2026-01-01T00:00:00Z..2026-06-29T01:38:23Z",
+          "received": 1,
+          "unique_new_ids": 0,
+          "eligible_before_digest_check": 0,
+          "oldest": "2026-06-29T01:38:23Z"
+        }
+      ],
+      "received": 71,
+      "page_repeats": 1,
+      "unavailable_identity_or_pr": 0,
+      "unique_public_ids": 70,
+      "within_limit": 70,
+      "beyond_distinct_limit": 0,
+      "prior_ids": 69,
+      "upstream": 0,
+      "invalid_intake": 0,
+      "literal_prefix_absent": 0,
+      "earlier_marker": 0,
+      "eligible_before_digest_check": 1,
+      "cross_marker_repeat": 0,
+      "previous_text": 0,
+      "duplicate_text": 0,
+      "repository_limit": 0,
+      "below_quota_cutoff": 0,
+      "selected": 1,
+      "sensitive_skips": 0,
+      "ordinary": 1,
+      "shortfall": 24,
+      "newest_selected": "2026-10-14T14:52:41Z",
+      "oldest_selected": "2026-10-14T14:52:41Z",
+      "stop": "search exhausted"
+    },
+    {
+      "group": "markdown",
+      "query": "is:public is:issue in:body \"import markdown\" created:2026-01-01T00:00:00Z..2026-12-28T22:10:51Z",
+      "body_literals": [
+        "import markdown"
+      ],
+      "marker": "markdown",
+      "literal": "import markdown",
+      "target": 25,
+      "pages": [
+        {
+          "query": "is:public is:issue in:body \"import markdown\" created:2026-01-01T00:00:00Z..2026-12-28T22:10:51Z",
+          "received": 100,
+          "unique_new_ids": 100,
+          "eligible_before_digest_check": 0,
+          "oldest": "2026-12-28T05:23:05Z"
+        },
+        {
+          "query": "is:public is:issue in:body \"import markdown\" created:2026-01-01T00:00:00Z..2026-12-28T05:23:05Z",
+          "received": 100,
+          "unique_new_ids": 99,
+          "eligible_before_digest_check": 1,
+          "oldest": "2026-12-27T12:46:44Z"
+        },
+        {
+          "query": "is:public is:issue in:body \"import markdown\" created:2026-01-01T00:00:00Z..2026-12-27T12:46:44Z",
+          "received": 100,
+          "unique_new_ids": 99,
+          "eligible_before_digest_check": 0,
+          "oldest": "2026-12-26T22:26:54Z"
+        },
+        {
+          "query": "is:public is:issue in:body \"import markdown\" created:2026-01-01T00:00:00Z..2026-12-26T22:26:54Z",
+          "received": 100,
+          "unique_new_ids": 99,
+          "eligible_before_digest_check": 0,
+          "oldest": "2026-12-26T08:36:18Z"
+        }
+      ],
+      "received": 400,
+      "page_repeats": 3,
+      "unavailable_identity_or_pr": 0,
+      "unique_public_ids": 397,
+      "within_limit": 300,
+      "beyond_distinct_limit": 97,
+      "prior_ids": 0,
+      "upstream": 0,
+      "invalid_intake": 6,
+      "literal_prefix_absent": 293,
+      "earlier_marker": 0,
+      "eligible_before_digest_check": 1,
+      "cross_marker_repeat": 0,
+      "previous_text": 0,
+      "duplicate_text": 0,
+      "repository_limit": 0,
+      "below_quota_cutoff": 0,
+      "selected": 1,
+      "sensitive_skips": 0,
+      "ordinary": 1,
+      "shortfall": 24,
+      "newest_selected": "2026-12-27T12:46:44Z",
+      "oldest_selected": "2026-12-27T12:46:44Z",
+      "stop": "300 distinct result limit with all boundary ties checked"
+    },
+    {
+      "group": "python-dateutil",
+      "query": "is:public is:issue in:body \"from dateutil\" created:2026-01-01T00:00:00Z..2026-12-28T22:10:51Z",
+      "body_literals": [
+        "from dateutil"
+      ],
+      "marker": "python-dateutil",
+      "literal": "from dateutil",
+      "target": 25,
+      "pages": [
+        {
+          "query": "is:public is:issue in:body \"from dateutil\" created:2026-01-01T00:00:00Z..2026-12-28T22:10:51Z",
+          "received": 100,
+          "unique_new_ids": 100,
+          "eligible_before_digest_check": 8,
+          "oldest": "2026-12-05T11:27:41Z"
+        },
+        {
+          "query": "is:public is:issue in:body \"from dateutil\" created:2026-01-01T00:00:00Z..2026-12-05T11:27:41Z",
+          "received": 100,
+          "unique_new_ids": 99,
+          "eligible_before_digest_check": 3,
+          "oldest": "2026-11-24T14:32:48Z"
+        },
+        {
+          "query": "is:public is:issue in:body \"from dateutil\" created:2026-01-01T00:00:00Z..2026-11-24T14:32:48Z",
+          "received": 100,
+          "unique_new_ids": 99,
+          "eligible_before_digest_check": 9,
+          "oldest": "2026-10-24T20:15:55Z"
+        },
+        {
+          "query": "is:public is:issue in:body \"from dateutil\" created:2026-01-01T00:00:00Z..2026-10-24T20:15:55Z",
+          "received": 100,
+          "unique_new_ids": 99,
+          "eligible_before_digest_check": 9,
+          "oldest": "2026-09-04T06:50:41Z"
+        }
+      ],
+      "received": 400,
+      "page_repeats": 3,
+      "unavailable_identity_or_pr": 0,
+      "unique_public_ids": 397,
+      "within_limit": 300,
+      "beyond_distinct_limit": 97,
+      "prior_ids": 9,
+      "upstream": 0,
+      "invalid_intake": 144,
+      "literal_prefix_absent": 127,
+      "earlier_marker": 0,
+      "eligible_before_digest_check": 20,
+      "cross_marker_repeat": 0,
+      "previous_text": 0,
+      "duplicate_text": 0,
+      "repository_limit": 0,
+      "below_quota_cutoff": 0,
+      "selected": 20,
+      "sensitive_skips": 1,
+      "ordinary": 19,
+      "shortfall": 5,
+      "newest_selected": "2026-12-28T01:29:12Z",
+      "oldest_selected": "2026-10-28T21:02:58Z",
+      "stop": "300 distinct result limit with all boundary ties checked"
+    }
+  ]
+}

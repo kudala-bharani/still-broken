@@ -1,0 +1,1238 @@
+[
+  {
+    "case": "H01",
+    "repo": "savoirfairelinux/num2words",
+    "number": 179,
+    "url": "https://github.com/savoirfairelinux/num2words/issues/179",
+    "created_at": "2018-07-24T15:23:28Z",
+    "sha256": "ca1502bbf83d446af9e9ba37d129f7b872b77e5dcd66dd6db9a43d60563d59dc",
+    "skip": false,
+    "base": "b541ee8d8efb45dcd0be368bcb75055da367ff32",
+    "merge": "23902ab7c5a687a59b80552e6f695867224cab23",
+    "pr": 192,
+    "runtime": [
+      "num2words/lang_FR.py"
+    ],
+    "tests": [
+      "tests/test_fr.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_fr.py",
+        177
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_fr.py",
+        125
+      ],
+      [
+        "tests/test_fr.py",
+        176
+      ],
+      [
+        "tests/test_fr.py",
+        178
+      ],
+      [
+        "tests/test_fr.py",
+        179
+      ]
+    ],
+    "before_digest": "0c1af7a49ceb858228aac0ce9b8964426c6d16e50b4a28bfbbedf303d21e9024",
+    "after_digest": "1106dce424f806708d7050002f7044104ff7be7a61862765337756b7122e72bb",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "H02",
+    "repo": "savoirfairelinux/num2words",
+    "number": 141,
+    "url": "https://github.com/savoirfairelinux/num2words/issues/141",
+    "created_at": "2017-12-01T22:00:57Z",
+    "sha256": "ef4887c283a9ad482c5c1913bd02089f5663a2ce75b5b49e370e1ca962c015cd",
+    "skip": false,
+    "base": "ab54bed93aa9959cdd0db49cce7d677a155f8b40",
+    "merge": "1a2b783d31667db52a27e498475d366b8553c733",
+    "pr": 144,
+    "runtime": [
+      "num2words/lang_EN.py"
+    ],
+    "tests": [
+      "tests/test_en.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_en.py",
+        70
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_en.py",
+        71
+      ]
+    ],
+    "before_digest": "2c1501aa0e01883957302840f9dc1c70debf49b7d889b0b744e4f39f94a093cd",
+    "after_digest": "534e722fb31bfcb57a0667496e8dbd6fd19b8ee28843056e6ab41714b48c4e45",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "H03",
+    "repo": "python-humanize/humanize",
+    "number": 174,
+    "url": "https://github.com/python-humanize/humanize/issues/174",
+    "created_at": "2024-02-25T14:21:32Z",
+    "sha256": "69183e14c571a28f15623d8ea94473535aed5d4a3a752b6163980af1a6e760d8",
+    "skip": false,
+    "base": "6ab21b6fb2ceb774bafaeea5a15dec7582bba187",
+    "merge": "3dca143f7884b928632f68449423d914531ca267",
+    "pr": 272,
+    "runtime": [
+      "src/humanize/time.py"
+    ],
+    "tests": [
+      "tests/test_time.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_time.py",
+        136
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_time.py",
+        109
+      ],
+      [
+        "tests/test_time.py",
+        111
+      ],
+      [
+        "tests/test_time.py",
+        135
+      ]
+    ],
+    "before_digest": "3f0e7239f9cf1c3d440c1781270902758a404c7ecc7a7d3c11bf69c6b68dbbff",
+    "after_digest": "7922470fafd43e69d18e64e72a2dbc0351d3eb162cc6b4eef78371e9b51ecef6",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "H04",
+    "repo": "python-humanize/humanize",
+    "number": 30,
+    "url": "https://github.com/python-humanize/humanize/issues/30",
+    "created_at": "2022-06-28T00:25:35Z",
+    "sha256": "4b4b1889e60183b002e1f3664e9166b3a504ffeb205fb8b5ec34e685faa56b85",
+    "skip": false,
+    "base": "58d10b43175a22eb9ece2c6f3dcff6b6b681e2df",
+    "merge": "0f5d2948d674a88a611f8e341c0df520767b1b80",
+    "pr": 254,
+    "runtime": [
+      "src/humanize/time.py"
+    ],
+    "tests": [
+      "tests/test_time.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_time.py",
+        681
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_time.py",
+        659
+      ],
+      [
+        "tests/test_time.py",
+        678
+      ]
+    ],
+    "before_digest": "60064126c663e11bc1dd79265730ed20616ca727294f6efcfd151101afbab266",
+    "after_digest": "8accf5809cc03d4e4cd878e1077e68272098421fd37236ddc291e77464918899",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "H05",
+    "repo": "trentm/python-markdown2",
+    "number": 571,
+    "url": "https://github.com/trentm/python-markdown2/issues/571",
+    "created_at": "2024-03-17T10:32:56Z",
+    "sha256": "0debc13f85261da81de3b6c73b7140a147bc7d724a6a573467280f42a7381abe",
+    "skip": false,
+    "base": "54a9dd23ed1b0676bd96e9be3d57fe9037f126f8",
+    "merge": "47224421b55c3eb7e1aa0d9e2d19ae0fab43e7c9",
+    "pr": 572,
+    "runtime": [
+      "lib/markdown2.py"
+    ],
+    "tests": [
+      "test/test_markdown2.py"
+    ],
+    "assertions": [
+      [
+        "test/test_markdown2.py",
+        111
+      ]
+    ],
+    "context": [
+      [
+        "test/tm-cases/block_like_spans.html",
+        1
+      ],
+      [
+        "test/tm-cases/block_like_spans.html",
+        3
+      ],
+      [
+        "test/tm-cases/block_like_spans.html",
+        7
+      ],
+      [
+        "test/tm-cases/block_like_spans.text",
+        1
+      ],
+      [
+        "test/tm-cases/block_like_spans.text",
+        3
+      ],
+      [
+        "test/tm-cases/block_like_spans.text",
+        7
+      ],
+      [
+        "test/test_markdown2.py",
+        65
+      ],
+      [
+        "test/test_markdown2.py",
+        145
+      ],
+      [
+        "test/test_markdown2.py",
+        193
+      ]
+    ],
+    "before_digest": "fba4bb08aeef5467d98d2ebf1bb30727672256656b8c27ab9c9ff1e172be8f0a",
+    "after_digest": "27698ccd201f93264ce9910a8847ae6ca33c8596cdc855d94b03e1089b628f4b",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "H06",
+    "repo": "trentm/python-markdown2",
+    "number": 552,
+    "url": "https://github.com/trentm/python-markdown2/issues/552",
+    "created_at": "2023-12-11T08:46:22Z",
+    "sha256": "5a4678e34cf579ddcb6b76e2d202b67320c0886ef4483d07cdeeaad1df8d566e",
+    "skip": false,
+    "base": "c34c9574d992a2c3a5eba93c299e831f937d2fe7",
+    "merge": "5ddad685ab760e82685bae9f3c9a47d67fc7253d",
+    "pr": 556,
+    "runtime": [
+      "lib/markdown2.py"
+    ],
+    "tests": [
+      "test/test_markdown2.py"
+    ],
+    "assertions": [
+      [
+        "test/test_markdown2.py",
+        110
+      ]
+    ],
+    "context": [
+      [
+        "test/tm-cases/link_after_square_brackets.html",
+        1
+      ],
+      [
+        "test/tm-cases/link_after_square_brackets.html",
+        2
+      ],
+      [
+        "test/tm-cases/link_after_square_brackets.html",
+        3
+      ],
+      [
+        "test/tm-cases/link_after_square_brackets.text",
+        1
+      ],
+      [
+        "test/tm-cases/link_after_square_brackets.text",
+        2
+      ],
+      [
+        "test/tm-cases/link_after_square_brackets.text",
+        3
+      ],
+      [
+        "test/test_markdown2.py",
+        64
+      ],
+      [
+        "test/test_markdown2.py",
+        144
+      ],
+      [
+        "test/test_markdown2.py",
+        189
+      ]
+    ],
+    "before_digest": "5addb2872474040679c1fa29cc8396258c5ba4cb311ab16fd8afec53d32cb613",
+    "after_digest": "78beed23b4c34c2683212aadd403a462cba0ddb2b8e2172ab18421fbcf32633b",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "H07",
+    "repo": "jquast/wcwidth",
+    "number": 96,
+    "url": "https://github.com/jquast/wcwidth/issues/96",
+    "created_at": "2023-10-31T13:09:40Z",
+    "sha256": "63daf64d248f9ef1b41edd53a6bfee207af9ae855b4f7dd51f707e5b8983359b",
+    "skip": false,
+    "base": "f4368e351cb4e02e28aa752366693c11476f56ff",
+    "merge": "42e7af837b21e6627c79c2119a81c6041056e4e3",
+    "pr": 97,
+    "runtime": [
+      "wcwidth/table_vs16.py",
+      "wcwidth/wcwidth.py"
+    ],
+    "tests": [
+      "tests/test_emojis.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_emojis.py",
+        227
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_emojis.py",
+        215
+      ],
+      [
+        "tests/test_emojis.py",
+        216
+      ],
+      [
+        "tests/test_emojis.py",
+        219
+      ],
+      [
+        "tests/test_emojis.py",
+        223
+      ]
+    ],
+    "before_digest": "458d7bc8a2049e1df903ddcd550c978c4eeb2f783357b25e3fd55b4914603af8",
+    "after_digest": "98119726343c91a9ef0fc4074b051206a1433244c1068d55ca821aeb63cbf5e9",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "H08",
+    "repo": "scrapy/w3lib",
+    "number": 125,
+    "url": "https://github.com/scrapy/w3lib/issues/125",
+    "created_at": "2019-03-08T11:18:53Z",
+    "sha256": "8a7c4557068bd8e8f52257d133c5645d6de8905d1a1af47a24a6eba00b8c0ef6",
+    "skip": false,
+    "base": "11d988bd8c6e9b77422cd65cf3948f82451e1827",
+    "merge": "165f1654a1de82cbaad170a20489527733c2f015",
+    "pr": 126,
+    "runtime": [
+      "w3lib/url.py"
+    ],
+    "tests": [
+      "tests/test_url.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_url.py",
+        325
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_url.py",
+        324
+      ],
+      [
+        "tests/test_url.py",
+        326
+      ]
+    ],
+    "before_digest": "2b0294bc8b780da76a56c4a6a48345db97ba2b7e428c5f8ece7de90f803387b0",
+    "after_digest": "88b6caad7686ab8914eebf94b8281882bacfbd3923c652bd3a7dd2e115fc30fa",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "H09",
+    "repo": "martinblech/xmltodict",
+    "number": 179,
+    "url": "https://github.com/martinblech/xmltodict/issues/179",
+    "created_at": "2018-03-06T09:03:26Z",
+    "sha256": "71c21da48d35a9ac62f6c541f158ca047519499eaeb6797c43e9bbdb0123a7b7",
+    "skip": false,
+    "base": "c67709df6052de05c6a9b5c1a03a3772320125d9",
+    "merge": "79ac9a49629aed90f20253e0c21317fcf76cab2e",
+    "pr": 180,
+    "runtime": [
+      "xmltodict.py"
+    ],
+    "tests": [
+      "tests/test_dicttoxml.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_dicttoxml.py",
+        207
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_dicttoxml.py",
+        205
+      ],
+      [
+        "tests/test_dicttoxml.py",
+        206
+      ]
+    ],
+    "before_digest": "e44138bfe25375eccbc54c5d15056ef588b6c38709d6ebca6bff88c1250674f5",
+    "after_digest": "dbd7d0e3c2738bc67956929b577bc36400d6ce4c8c97ea8375be7424b93b58ae",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "H10",
+    "repo": "python-poetry/tomlkit",
+    "number": 523,
+    "url": "https://github.com/python-poetry/tomlkit/issues/523",
+    "created_at": "2026-06-15T21:22:03Z",
+    "sha256": "0c35c038ab13bed019b33b05f063a1a36d7274b7bf126e78cfe0c031e6ac5d32",
+    "skip": false,
+    "base": "f40ae46323992b1cda523424bdfb30de899eb4f6",
+    "merge": "d3c76f0bbe90af4b12a3b83bd8e59bc9061dfe85",
+    "pr": 530,
+    "runtime": [
+      "tomlkit/container.py"
+    ],
+    "tests": [
+      "tests/test_toml_document.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_toml_document.py",
+        615
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_toml_document.py",
+        616
+      ]
+    ],
+    "before_digest": "2d4b64fcf77472e6f1e4330dc97bcd44f387d0fd2a2a9a9e7f3c9b316e8f7207",
+    "after_digest": "5b1c1b9bcc1199ef0bd432d8964776321074a29154add5e5adbbdb384a348977",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "H11",
+    "repo": "python-poetry/tomlkit",
+    "number": 466,
+    "url": "https://github.com/python-poetry/tomlkit/issues/466",
+    "created_at": "2026-04-01T12:39:01Z",
+    "sha256": "f40e67192e1a2c58f4b7a0bbc1d83287ae50bbeb4f01e65150b98df53196e877",
+    "skip": false,
+    "base": "8e32f9cb7fcfbc45e893c34e0e9a590a26675fd6",
+    "merge": "2c87eafe7c852d19c1b91a1c9bed4d47bd03816f",
+    "pr": 471,
+    "runtime": [
+      "tomlkit/api.py"
+    ],
+    "tests": [
+      "tests/test_api.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_api.py",
+        172
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_api.py",
+        170
+      ]
+    ],
+    "before_digest": "5e1e261bdd966cac2912cfcf0fe166344e61b447048316668aef7e6c60133ac0",
+    "after_digest": "4740daf55f58491a740bf9d047767e7c130169b7ba7f4bc10c2e266db979f754",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "H12",
+    "repo": "tobymao/sqlglot",
+    "number": 9406,
+    "url": "https://github.com/tobymao/sqlglot/issues/9406",
+    "created_at": "2026-11-29T22:58:20Z",
+    "sha256": "5662344122718f452f819f752c366fe1fc1eb003a42afe44099efc1b6cde1ef0",
+    "skip": false,
+    "base": "1bd4f3c5c05ac3a6c68c7fad995544b8a8066b5a",
+    "merge": "2c7c416314cbb366acc30af253f48dff1474f53a",
+    "pr": 9416,
+    "runtime": [
+      "sqlglot/parsers/postgres.py"
+    ],
+    "tests": [
+      "tests/dialects/test_dialect.py",
+      "tests/dialects/test_postgres.py"
+    ],
+    "assertions": [
+      [
+        "tests/dialects/test_dialect.py",
+        92
+      ]
+    ],
+    "context": [
+      [
+        "tests/dialects/test_postgres.py",
+        739
+      ],
+      [
+        "tests/dialects/test_postgres.py",
+        740
+      ],
+      [
+        "tests/dialects/test_postgres.py",
+        741
+      ],
+      [
+        "tests/dialects/test_dialect.py",
+        93
+      ],
+      [
+        "tests/dialects/test_dialect.py",
+        99
+      ]
+    ],
+    "before_digest": "826e12b296b5b040e7df06714338f7afeaa8af78819ce3cb7d127c9c39c3a37e",
+    "after_digest": "3181bb76ac24b000105e503467e5453691e0023025c9cc940f1c57e90afbb2c4",
+    "partial": [
+      true,
+      true
+    ]
+  },
+  {
+    "case": "H13",
+    "repo": "tobymao/sqlglot",
+    "number": 9392,
+    "url": "https://github.com/tobymao/sqlglot/issues/9392",
+    "created_at": "2026-11-27T03:20:16Z",
+    "sha256": "2f98693295c7e4e507e0ac092bf98379a21327687b15857782dc7c1ba7c35e5e",
+    "skip": false,
+    "base": "eef45a566c8cf764dff6a20ca7068e3cdab33b08",
+    "merge": "70a5027e8637e28225577260e2f532da9c9821f2",
+    "pr": 9400,
+    "runtime": [
+      "sqlglot/generators/doris.py"
+    ],
+    "tests": [
+      "tests/dialects/test_dialect.py",
+      "tests/dialects/test_doris.py"
+    ],
+    "assertions": [
+      [
+        "tests/dialects/test_dialect.py",
+        92
+      ]
+    ],
+    "context": [
+      [
+        "tests/dialects/test_doris.py",
+        39
+      ],
+      [
+        "tests/dialects/test_doris.py",
+        40
+      ],
+      [
+        "tests/dialects/test_doris.py",
+        41
+      ],
+      [
+        "tests/dialects/test_dialect.py",
+        93
+      ],
+      [
+        "tests/dialects/test_dialect.py",
+        99
+      ]
+    ],
+    "before_digest": "269f5fcb038b840fef461e1a326b6f427584d12eecd0831d284686e57c54570e",
+    "after_digest": "9cca783a34a36999b69c21d44eb5381918f1010f5d404bdc486241f9dccf691f",
+    "partial": [
+      true,
+      true
+    ]
+  },
+  {
+    "case": "H14",
+    "repo": "python-semver/python-semver",
+    "number": 260,
+    "url": "https://github.com/python-semver/python-semver/issues/260",
+    "created_at": "2020-06-09T02:31:13Z",
+    "sha256": "cc6e3542add911678ada609d4a4a2f9afdfd8929000baa7744244b45f0338c85",
+    "skip": false,
+    "base": "69d1cf205aba68f2e20f0d321d740db5ddce36a1",
+    "merge": "f332326e54a5582092b50c8fa113d11bbdf1a9e6",
+    "pr": 261,
+    "runtime": [
+      "semver.py"
+    ],
+    "tests": [
+      "test_semver.py"
+    ],
+    "assertions": [
+      [
+        "test_semver.py",
+        783
+      ]
+    ],
+    "context": [
+      [
+        "test_semver.py",
+        778
+      ],
+      [
+        "test_semver.py",
+        781
+      ],
+      [
+        "test_semver.py",
+        782
+      ]
+    ],
+    "before_digest": "90fa011b063dbb368075de1407f27ee73f4335c415243363e473260c22a86ee9",
+    "after_digest": "ced4e4ca66c46411a8e478f8e9c327be7a02d2d4848f3e65b413c2ec945d36e1",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "H15",
+    "repo": "dateutil/dateutil",
+    "number": 991,
+    "url": "https://github.com/dateutil/dateutil/issues/991",
+    "created_at": "2020-01-02T16:44:51Z",
+    "sha256": "ac4769cdb2bdb1169afdf494b79eba14305d6629d61cd38bf729171e3749a410",
+    "skip": false,
+    "base": "21fe6e9669191b413e59cd9abd22610191575c1f",
+    "merge": "110a09b4ad46fb87ae858a14bfb5a6b92557b01d",
+    "pr": 993,
+    "runtime": [
+      "dateutil/parser/_parser.py"
+    ],
+    "tests": [
+      "dateutil/test/test_parser.py"
+    ],
+    "assertions": [
+      [
+        "dateutil/test/test_parser.py",
+        954
+      ]
+    ],
+    "context": [
+      [
+        "dateutil/test/test_parser.py",
+        952
+      ]
+    ],
+    "before_digest": "8a61f09f48d1aed77559569697e83f68be0ed00184d4e1fb3dffab5fe16dc9a5",
+    "after_digest": "0c0bc4dc3ffe42016cc72f14f747a85532bb2fcd0f7306f1c2c849261b773bef",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "H16",
+    "repo": "dateutil/dateutil",
+    "number": 800,
+    "url": "https://github.com/dateutil/dateutil/issues/800",
+    "created_at": "2018-08-14T13:56:56Z",
+    "sha256": "de35506cba4d745d15257f1a5093f9c977de25d8810c95015a608924d4a6e910",
+    "skip": false,
+    "base": "510359df834bd304ae7745ee7f22a843486bc1ce",
+    "merge": "a5d860d370a8486fdbcd338c244dc5f583beba5f",
+    "pr": 801,
+    "runtime": [
+      "dateutil/tz/tz.py"
+    ],
+    "tests": [
+      "dateutil/test/test_tz.py"
+    ],
+    "assertions": [
+      [
+        "dateutil/test/test_tz.py",
+        1096
+      ]
+    ],
+    "context": [
+      [
+        "dateutil/test/test_tz.py",
+        1095
+      ]
+    ],
+    "before_digest": "9c98468029d14dc8abd6c39e2c6bd2b582594e6b5283b9e4dca9287781e27da5",
+    "after_digest": "a88e55149a3df88fb5d69421eec1b5b7e6c11d1ce632e6f4304f80446a178d45",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "H17",
+    "repo": "scrapinghub/dateparser",
+    "number": 1020,
+    "url": "https://github.com/scrapinghub/dateparser/issues/1020",
+    "created_at": "2021-11-19T07:59:22Z",
+    "sha256": "64a46f34156a5be294540409141f0be582753f06f9484a8864399a80d9876813",
+    "skip": false,
+    "base": "699855ac77bae4c6c7e2b64300020d8a0beeb642",
+    "merge": "8ed5f3af4fe38340d089ee194a60668b13ee2bfb",
+    "pr": 1440,
+    "runtime": [
+      "dateparser/parser.py"
+    ],
+    "tests": [
+      "tests/test_date_parser.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_date_parser.py",
+        2938
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_date_parser.py",
+        2930
+      ],
+      [
+        "tests/test_date_parser.py",
+        2933
+      ],
+      [
+        "tests/test_date_parser.py",
+        2939
+      ]
+    ],
+    "before_digest": "cbbac1f4c23b160f8d7a9e4c7c4b0292d44f5d24308e2be3c95b3d892a95c149",
+    "after_digest": "14903d7dac26fbb782a442c40cafc3c5c3ea9c6c163df4ebd8e3b5f9302cad72",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "H18",
+    "repo": "python-pendulum/pendulum",
+    "number": 849,
+    "url": "https://github.com/python-pendulum/pendulum/issues/849",
+    "created_at": "2024-10-12T11:59:10Z",
+    "sha256": "b56e6d4df8f6cc6645500bc277ba5f4820beacd8d79a93f125087b5e45d18aec",
+    "skip": false,
+    "base": "0a88aece8ece78e44c6a9dac1d9db661cfdfbee0",
+    "merge": "b99bd1468b5562f045c90d851c4fab0072b26df8",
+    "pr": 965,
+    "runtime": [
+      "src/pendulum/parsing/__init__.py"
+    ],
+    "tests": [
+      "tests/parsing/test_parsing.py"
+    ],
+    "assertions": [
+      [
+        "tests/parsing/test_parsing.py",
+        688
+      ]
+    ],
+    "context": [
+      [
+        "tests/parsing/test_parsing.py",
+        689
+      ]
+    ],
+    "before_digest": "2cfab519195082cd1ece78cc85309083235c11e6e844d01aee4108a61fa3ff11",
+    "after_digest": "813c024553ef2a0e30a8adb9b7153f25991bcb20a461dcdcc02beb7194a0e26e",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "H19",
+    "repo": "matthewwithanm/python-markdownify",
+    "number": 226,
+    "url": "https://github.com/matthewwithanm/python-markdownify/issues/226",
+    "created_at": "2025-06-24T06:39:45Z",
+    "sha256": "6e23d40b92e79ac25a9fb1b475947948e391736626dbd42462a0fed819c559b5",
+    "skip": false,
+    "base": "9b1412aa5b5bca345806068b66d35086cbc88b25",
+    "merge": "48724e700270353b5bbf53f98e85d89796b7d0bf",
+    "pr": 230,
+    "runtime": [
+      "markdownify/__init__.py"
+    ],
+    "tests": [
+      "tests/test_conversions.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_conversions.py",
+        104
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_conversions.py",
+        105
+      ]
+    ],
+    "before_digest": "8e290edd2e168de79f0f2c940296668bcb6ea98adea7894cf0ff19d2512ddcb9",
+    "after_digest": "3f414cb7872dcdf1dd490679edf63a9e75eb557b8f87d264a93500d7560888b7",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "H20",
+    "repo": "matthewwithanm/python-markdownify",
+    "number": 88,
+    "url": "https://github.com/matthewwithanm/python-markdownify/issues/88",
+    "created_at": "2023-05-29T16:51:08Z",
+    "sha256": "5a4e8b80fd6975f522f1640aa01b0899be38a5382eea895ab9148103cf70db67",
+    "skip": false,
+    "base": "4399ee75db340524c3a92593d2d248bb8d819957",
+    "merge": "c2ffe46e858b3d98ed73f6c7107c88e186e3d43d",
+    "pr": 150,
+    "runtime": [
+      "markdownify/__init__.py"
+    ],
+    "tests": [
+      "tests/test_conversions.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_conversions.py",
+        116
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_conversions.py",
+        114
+      ],
+      [
+        "tests/test_conversions.py",
+        115
+      ]
+    ],
+    "before_digest": "e80e309a7bc84e62412c327b7e2783fcaa891cbf3e350705e30be99026ee66c9",
+    "after_digest": "c7bed134316b798be2e15babd172cb5305a8e4745cb3ba987db27ef1069846ee",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "H21",
+    "repo": "facelessuser/pymdown-extensions",
+    "number": 2471,
+    "url": "https://github.com/facelessuser/pymdown-extensions/issues/2471",
+    "created_at": "2024-09-29T10:21:15Z",
+    "sha256": "83b888084c8d7b5b65080446f0c6bdcfb2dbeaa0061064d1254e22368c47d0e6",
+    "skip": false,
+    "base": "79dabb16c0fb7b7f44d30ffc5842f496d1089da9",
+    "merge": "d43141d7b0dc1c489b33a329f9a8140bf1bd7579",
+    "pr": 2472,
+    "runtime": [
+      "pymdownx/superfences.py"
+    ],
+    "tests": [
+      "tests/test_extensions/test_superfences.py",
+      "tests/util.py"
+    ],
+    "assertions": [
+      [
+        "tests/util.py",
+        91
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_extensions/test_superfences.py",
+        631
+      ],
+      [
+        "tests/test_extensions/test_superfences.py",
+        633
+      ],
+      [
+        "tests/test_extensions/test_superfences.py",
+        639
+      ],
+      [
+        "tests/util.py",
+        67
+      ],
+      [
+        "tests/util.py",
+        78
+      ],
+      [
+        "tests/util.py",
+        81
+      ],
+      [
+        "tests/util.py",
+        82
+      ],
+      [
+        "tests/util.py",
+        83
+      ]
+    ],
+    "before_digest": "5b671a84a48ee5ed27639ad9176b77e29554a81f548dbbedab236a08f4afc621",
+    "after_digest": "119b2a570d9d9e5e9b7bcf3a65b8d0dd189f9b1c5fbb48e02ad8eb7af95b2e10",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "H22",
+    "repo": "miyuchina/mistletoe",
+    "number": 385,
+    "url": "https://github.com/miyuchina/mistletoe/issues/385",
+    "created_at": "2026-12-03T00:27:44Z",
+    "sha256": "5cb4b467f494af3183e6938d4f0bf5670e912e9bf65efd7b8998a7c2947eb99d",
+    "skip": false,
+    "base": "a107c8a0990b6582afef09bd5d346793b4902d29",
+    "merge": "0dc02f1e4aa67a34f06b173f7828d9a9878eb1d9",
+    "pr": 387,
+    "runtime": [
+      "mistletoe/block_token.py"
+    ],
+    "tests": [
+      "test/test_block_token.py"
+    ],
+    "assertions": [
+      [
+        "test/test_block_token.py",
+        665
+      ]
+    ],
+    "context": [
+      [
+        "test/test_block_token.py",
+        660
+      ],
+      [
+        "test/test_block_token.py",
+        663
+      ],
+      [
+        "test/test_block_token.py",
+        664
+      ]
+    ],
+    "before_digest": "fd1731beab815f719418e5dfd4de640d8b8896cfb75becc83457b4c4a4f5a64d",
+    "after_digest": "faa43df3e522015a7020a3b5dbd5e13fb37eac2f3fea6624c1a25d3218c92a1c",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "H23",
+    "repo": "mpmath/mpmath",
+    "number": 1004,
+    "url": "https://github.com/mpmath/mpmath/issues/1004",
+    "created_at": "2025-10-03T02:22:21Z",
+    "sha256": "d2cf40b805ef9ca0651a575e22fc1341a822f199417e2724921f708b80670bef",
+    "skip": false,
+    "base": "23b8bbfd798dedce1f5d408c126406d8fdff9763",
+    "merge": "47917f0d905e79da108cbe6a7ae19951b7a1fc86",
+    "pr": 1005,
+    "runtime": [
+      "mpmath/matrices/matrices.py"
+    ],
+    "tests": [
+      "mpmath/tests/test_matrices.py"
+    ],
+    "assertions": [
+      [
+        "mpmath/tests/test_matrices.py",
+        79
+      ]
+    ],
+    "context": [
+      [
+        "mpmath/tests/test_matrices.py",
+        78
+      ]
+    ],
+    "before_digest": "22b8b65c16c504a9dedb83427085ea42b902ae2dba307476f7b335a598e5298e",
+    "after_digest": "4332a2cb5e8007f23cb2f3eb608e4ee1fe92e5e5d0c0ed01db804421a82351e0",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "H24",
+    "repo": "mpmath/mpmath",
+    "number": 917,
+    "url": "https://github.com/mpmath/mpmath/issues/917",
+    "created_at": "2025-02-28T03:33:50Z",
+    "sha256": "460cf3a1f810b09159a20b471ee487b4b883fd88285ead84117a04accd5a2e8e",
+    "skip": false,
+    "base": "f816f92923c623d070438dd566a4bb86594ac629",
+    "merge": "ac5dc65288657cf195749f78bff398d3b08c3692",
+    "pr": 922,
+    "runtime": [
+      "mpmath/libmp/libmpf.py"
+    ],
+    "tests": [
+      "mpmath/tests/test_format.py"
+    ],
+    "assertions": [
+      [
+        "mpmath/tests/test_format.py",
+        496
+      ]
+    ],
+    "context": [
+      [
+        "mpmath/tests/test_format.py",
+        479
+      ],
+      [
+        "mpmath/tests/test_format.py",
+        487
+      ]
+    ],
+    "before_digest": "a5e475a48b92a83d4b109fa3cfed68c879ebe7cb374a6dfb7cc26eaab2c22011",
+    "after_digest": "98d0f9b31fdd3ba1aaf160ac70906595e75f0698d1610e5fef07980a322507c9",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "H25",
+    "repo": "pallets/markupsafe",
+    "number": 310,
+    "url": "https://github.com/pallets/markupsafe/issues/310",
+    "created_at": "2022-06-13T13:37:20Z",
+    "sha256": "87b336d5be531a422d8e4d08f79b9673b17741ab9ec689503fd27a4e157058c0",
+    "skip": false,
+    "base": "0e366be90424816156802b41997b37b5dadd0851",
+    "merge": "58fafb063997c5025c98cf9a025dee3e20d01674",
+    "pr": 311,
+    "runtime": [
+      "src/markupsafe/__init__.py"
+    ],
+    "tests": [
+      "tests/test_markupsafe.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_markupsafe.py",
+        72
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_markupsafe.py",
+        78
+      ],
+      [
+        "tests/test_markupsafe.py",
+        79
+      ],
+      [
+        "tests/test_markupsafe.py",
+        80
+      ],
+      [
+        "tests/test_markupsafe.py",
+        81
+      ]
+    ],
+    "before_digest": "b666e24cf7765258f7cb2e4c5b99807eef78ecab24f12a6641eda8494e4f3e1d",
+    "after_digest": "7225faa56dfadc81246a001ba8c3c079400cd909c8444d0fc558ebbb2c49b147",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "H26",
+    "repo": "fabiocaccamo/python-benedict",
+    "number": 715,
+    "url": "https://github.com/fabiocaccamo/python-benedict/issues/715",
+    "created_at": "2026-12-26T13:21:23Z",
+    "sha256": "37595b9bd78442bb546d2e5f654dac20a9ef8dc2e642640e3053d449356ed498",
+    "skip": false,
+    "base": "2a423bde6603ce5819d9a09d8566bbf6131bde77",
+    "merge": "9e86078060556057921ee99926b0aa45e1ec8258",
+    "pr": 716,
+    "runtime": [
+      "benedict/core/flatten.py"
+    ],
+    "tests": [
+      "tests/dicts/test_benedict.py"
+    ],
+    "assertions": [
+      [
+        "tests/dicts/test_benedict.py",
+        596
+      ]
+    ],
+    "context": [
+      [
+        "tests/dicts/test_benedict.py",
+        590
+      ],
+      [
+        "tests/dicts/test_benedict.py",
+        591
+      ]
+    ],
+    "before_digest": "18c77cd0d9b16a70a9c96e0c39e92a7f7ad517c1a5b09e2f3fdbe9a2e1a4d40e",
+    "after_digest": "7ff3172997244c7f524a739f58dfb01ad9cb674293e3fa3068ba5e527bd17218",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "H27",
+    "repo": "fabiocaccamo/python-benedict",
+    "number": 683,
+    "url": "https://github.com/fabiocaccamo/python-benedict/issues/683",
+    "created_at": "2026-11-26T14:33:26Z",
+    "sha256": "78f4480421d47d94cecf5b0141677a8171c88fb5bacc236d28ae11625a2e49c7",
+    "skip": false,
+    "base": "d87cb4b20fdb55dd72bd71732f61a1c00b4da82e",
+    "merge": "f2ddb308c4e63ddd574a2dcbd0e888b2e290adcd",
+    "pr": 684,
+    "runtime": [
+      "benedict/dicts/keypath/keypath_dict.py"
+    ],
+    "tests": [
+      "tests/github/test_issue_0683.py"
+    ],
+    "assertions": [
+      [
+        "tests/github/test_issue_0683.py",
+        17
+      ]
+    ],
+    "context": [
+      [
+        "tests/github/test_issue_0683.py",
+        16
+      ]
+    ],
+    "before_digest": "e68c8e7971d5555519429d4c3ce26e51054a2c23927276fccb1d6d143b746c9c",
+    "after_digest": "a767563e1ddc20c06b211aadfbc25652211f3f4397190b7a5212973176204cca",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "H28",
+    "repo": "cdgriffith/box",
+    "number": 392,
+    "url": "https://github.com/cdgriffith/Box/issues/392",
+    "created_at": "2026-12-17T07:30:30Z",
+    "sha256": "746059e974feee4e5526b5b707e69ec100222025766386f1165fbd569c19d71b",
+    "skip": false,
+    "base": "faddb385a3303812674b0cdf75f40ac1ed4eda17",
+    "merge": "ec0be743d556dd453b83fb95b7c1420edb241ef7",
+    "pr": 407,
+    "runtime": [
+      "box/config_box.py"
+    ],
+    "tests": [
+      "test/test_config_box.py"
+    ],
+    "assertions": [
+      [
+        "test/test_config_box.py",
+        64
+      ]
+    ],
+    "context": [
+      [
+        "test/test_config_box.py",
+        54
+      ],
+      [
+        "test/test_config_box.py",
+        57
+      ],
+      [
+        "test/test_config_box.py",
+        63
+      ]
+    ],
+    "before_digest": "b05c814252331fdd772dde90e47c0a653c505d33c56f23e87913bd9fd258118f",
+    "after_digest": "27b7464863bfa0bb7ac39e827654a8f39eb8429016f1b7736b55452abf19d10a",
+    "partial": [
+      false,
+      false
+    ]
+  }
+]

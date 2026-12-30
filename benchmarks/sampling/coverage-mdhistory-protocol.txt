@@ -1,0 +1,16 @@
+Python-Markdown historical release comparison sample
+Selection rules sealed 2026-12-29T00:42:49Z before retrieval.
+Coverage history plan SHA-256 1643614d70eaff3c8ac139f9c32a69cc0c3fc33400ee9f52d555efb73d7b40d2.
+Prior exclusion union SHA-256 26f8664233fbe4cb31aecf4f1e5374152dc12e440a68d03987cba9f81fc0a770.
+
+Use read-only GitHub connector search_issues. Only original public issue title and body, both states. No content, programming, version, topic, label or keyword filters. Exclude pull requests. No linked context, comments, execution, interpretation or manual selection. The common creation cutoff is 2026-12-28T22:10:51Z.
+
+Use repo:Python-Markdown/markdown is:issue created:<=2026-12-28T22:10:51Z. Retain up to 120 of the newest remaining eligible public reports.
+
+Request 100 results per call, sorted by creation descending. Advance on a full page using the oldest timestamp inclusively, deduplicating overlapping identities. If further results are needed after a short page, check strictly earlier, subtracting one second from the upper bound. Stop once the quota and all boundary ties are covered or the search is exhausted. Record any irrecoverable paging limitation. Rank by descending UTC creation timestamp then higher issue number. Resume paging if deduplication removes a required row. No redistribution.
+
+Exclude every identity and digest in benchmarks/coverage-routing-exclusions.json, the prior union of 3,085 identities and 3,378 digests. Include normalized hashes of excluded identities encountered during collection. Deduplicate retained normalized hashes. Excess unreviewed hits are not prior study records.
+
+Require a matching upstream issue URL, repository, positive number and timestamp. Convert null body to empty. Require a nonblank title up to 512 characters, raw body up to 32000 characters and at most 31980 with the stripped title. Reject NUL and unpaired surrogate. Use SHA-256 of UTF-8 title and body separately stripped with Python str.strip(), nonempty parts joined with two LF characters. Keep case and internal line endings. Require 4 to 32000 characters of normalized text. Raw HTTP response size unavailable.
+
+Apply conservative automated screening for security reports, CVEs, exploits, cross-site scripting, exposed secrets and other sensitive subjects. Avoid flagging neutral syntax or tests on that basis alone. Withheld reports consume quota and count in the denominator. Store only identity, creation time, normalized hash, skip flag and empty title and body for those reports. Keep unedited title and body otherwise. Retain documentation, questions, requests, difficult and unrelated reports. Record search counts, age, gaps, digest checks and limitations. Freeze methods, sources, exclusions and inputs before triage, prediction or review.

@@ -1,0 +1,12 @@
+{
+  "status": "agreed",
+  "counts": {
+    "reports": 60,
+    "positive": 30,
+    "negative": 30,
+    "pairs": 30,
+    "candidate_pairs": 42,
+    "label_disagreements": 0
+  },
+  "proposed_changes": []
+}

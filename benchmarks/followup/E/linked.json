@@ -1,0 +1,883 @@
+[
+  {
+    "case": "E01",
+    "repo": "more-itertools/more-itertools",
+    "number": 1275,
+    "base": "3ea9b009b19db0e01a83d51cee43e9935c0d657f",
+    "merge": "8a930acd4fa0222af8209ae84806c18f260ee9a3",
+    "pr": 1276,
+    "runtime": [
+      "more_itertools/more.py"
+    ],
+    "tests": [
+      "tests/test_more.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_more.py",
+        3196
+      ],
+      [
+        "tests/test_more.py",
+        3205
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_more.py",
+        3190
+      ],
+      [
+        "tests/test_more.py",
+        3195
+      ],
+      [
+        "tests/test_more.py",
+        3200
+      ],
+      [
+        "tests/test_more.py",
+        3204
+      ]
+    ]
+  },
+  {
+    "case": "E02",
+    "repo": "more-itertools/more-itertools",
+    "number": 1284,
+    "base": "b2f3aff7633057d234ec9186c18a53f4df306d08",
+    "merge": "3ea9b009b19db0e01a83d51cee43e9935c0d657f",
+    "pr": 1285,
+    "runtime": [
+      "more_itertools/more.py"
+    ],
+    "tests": [
+      "tests/test_more.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_more.py",
+        1117
+      ],
+      [
+        "tests/test_more.py",
+        1125
+      ],
+      [
+        "tests/test_more.py",
+        1134
+      ],
+      [
+        "tests/test_more.py",
+        1142
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_more.py",
+        1115
+      ],
+      [
+        "tests/test_more.py",
+        1116
+      ],
+      [
+        "tests/test_more.py",
+        1123
+      ],
+      [
+        "tests/test_more.py",
+        1124
+      ],
+      [
+        "tests/test_more.py",
+        1132
+      ],
+      [
+        "tests/test_more.py",
+        1133
+      ],
+      [
+        "tests/test_more.py",
+        1139
+      ],
+      [
+        "tests/test_more.py",
+        1141
+      ]
+    ]
+  },
+  {
+    "case": "E03",
+    "repo": "more-itertools/more-itertools",
+    "number": 1277,
+    "base": "9ed3dbb0ae527230cd156d91d0af305478558fba",
+    "merge": "4ebeea3e569388911a0bec740092f3cf996d79f3",
+    "pr": 1278,
+    "runtime": [
+      "more_itertools/more.py"
+    ],
+    "tests": [
+      "tests/test_more.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_more.py",
+        5460
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_more.py",
+        5451
+      ],
+      [
+        "tests/test_more.py",
+        5452
+      ],
+      [
+        "tests/test_more.py",
+        5456
+      ],
+      [
+        "tests/test_more.py",
+        5459
+      ],
+      [
+        "tests/test_more.py",
+        5461
+      ],
+      [
+        "tests/test_more.py",
+        5462
+      ]
+    ]
+  },
+  {
+    "case": "E04",
+    "repo": "python-semver/python-semver",
+    "number": 484,
+    "base": "f53d13d13814a180a464763d6363bacb8a9f6c7f",
+    "merge": "8c0a3f7d80b98962b9db2861a02a035af831b2ac",
+    "pr": 485,
+    "runtime": [
+      "src/semver/version.py"
+    ],
+    "tests": [
+      "tests/test_issue484.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_issue484.py",
+        9
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_issue484.py",
+        8
+      ]
+    ]
+  },
+  {
+    "case": "E05",
+    "repo": "python-semver/python-semver",
+    "number": 426,
+    "base": "757ada63d134b9b414b1df35d0b9a890e52f4fab",
+    "merge": "c5c779a6e4047fd0740cb330fc8e498389b37920",
+    "pr": 427,
+    "runtime": [
+      "src/semver/version.py"
+    ],
+    "tests": [
+      "tests/test_subclass.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_subclass.py",
+        53
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_subclass.py",
+        25
+      ],
+      [
+        "tests/test_subclass.py",
+        50
+      ],
+      [
+        "tests/test_subclass.py",
+        51
+      ]
+    ]
+  },
+  {
+    "case": "E06",
+    "repo": "dateutil/dateutil",
+    "number": 1074,
+    "base": "6e1864c7c309f4d905e8b337864ca8b5d3ff9d34",
+    "merge": "6f1362220007b9d868638630043636e0f3285a3f",
+    "pr": 1617,
+    "runtime": [
+      "src/dateutil/parser/isoparser.py"
+    ],
+    "tests": [
+      "tests/test_isoparser.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_isoparser.py",
+        277
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_isoparser.py",
+        273
+      ],
+      [
+        "tests/test_isoparser.py",
+        278
+      ]
+    ]
+  },
+  {
+    "case": "E07",
+    "repo": "dateutil/dateutil",
+    "number": 926,
+    "base": "4a50ff7c8ead9cb4c02080d9f8f302e2ea7b34bd",
+    "merge": "0905e27cc1e58eb33265d366834cbd55b420c122",
+    "pr": 1024,
+    "runtime": [
+      "dateutil/tz/tz.py"
+    ],
+    "tests": [
+      "dateutil/test/property/test_tz_prop.py",
+      "dateutil/test/test_tz.py"
+    ],
+    "assertions": [
+      [
+        "dateutil/test/property/test_tz_prop.py",
+        33
+      ],
+      [
+        "dateutil/test/property/test_tz_prop.py",
+        34
+      ],
+      [
+        "dateutil/test/property/test_tz_prop.py",
+        35
+      ],
+      [
+        "dateutil/test/test_tz.py",
+        1087
+      ],
+      [
+        "dateutil/test/test_tz.py",
+        1088
+      ]
+    ],
+    "context": [
+      [
+        "dateutil/test/property/test_tz_prop.py",
+        15
+      ],
+      [
+        "dateutil/test/property/test_tz_prop.py",
+        23
+      ],
+      [
+        "dateutil/test/property/test_tz_prop.py",
+        27
+      ],
+      [
+        "dateutil/test/test_tz.py",
+        1084
+      ],
+      [
+        "dateutil/test/test_tz.py",
+        1085
+      ]
+    ]
+  },
+  {
+    "case": "E08",
+    "repo": "python-babel/babel",
+    "number": 1429,
+    "base": "b15eb7bd3af46d93d568d41cd46812eb7338c856",
+    "merge": "fcead2cc43a5a07027259abedc469cdd94c651e8",
+    "pr": 1430,
+    "runtime": [
+      "babel/numbers.py"
+    ],
+    "tests": [
+      "tests/test_numbers.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_numbers.py",
+        716
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_numbers.py",
+        699
+      ],
+      [
+        "tests/test_numbers.py",
+        705
+      ],
+      [
+        "tests/test_numbers.py",
+        706
+      ],
+      [
+        "tests/test_numbers.py",
+        708
+      ],
+      [
+        "tests/test_numbers.py",
+        717
+      ],
+      [
+        "tests/test_numbers.py",
+        718
+      ]
+    ]
+  },
+  {
+    "case": "E09",
+    "repo": "python-babel/babel",
+    "number": 417,
+    "base": "5471e67ab438664154e26cab86d5686060c69d16",
+    "merge": "b33ab761a08fec7df2418429515cff8244beecae",
+    "pr": 1348,
+    "runtime": [
+      "babel/messages/catalog.py"
+    ],
+    "tests": [
+      "tests/messages/test_catalog.py",
+      "tests/messages/test_pofile.py"
+    ],
+    "assertions": [
+      [
+        "tests/messages/test_catalog.py",
+        84
+      ],
+      [
+        "tests/messages/test_catalog.py",
+        85
+      ],
+      [
+        "tests/messages/test_pofile.py",
+        36
+      ],
+      [
+        "tests/messages/test_pofile.py",
+        51
+      ]
+    ],
+    "context": [
+      [
+        "tests/messages/test_catalog.py",
+        77
+      ],
+      [
+        "tests/messages/test_catalog.py",
+        83
+      ],
+      [
+        "tests/messages/test_pofile.py",
+        29
+      ],
+      [
+        "tests/messages/test_pofile.py",
+        34
+      ],
+      [
+        "tests/messages/test_pofile.py",
+        35
+      ],
+      [
+        "tests/messages/test_pofile.py",
+        42
+      ],
+      [
+        "tests/messages/test_pofile.py",
+        45
+      ],
+      [
+        "tests/messages/test_pofile.py",
+        48
+      ],
+      [
+        "tests/messages/test_pofile.py",
+        50
+      ]
+    ]
+  },
+  {
+    "case": "E10",
+    "repo": "python-babel/babel",
+    "number": 1413,
+    "base": "8517068c6d09228dcfa10756738069252200ab89",
+    "merge": "add1bc0667593d3b12c70c815c2c96f1b6c521d0",
+    "pr": 1414,
+    "runtime": [
+      "babel/plural.py"
+    ],
+    "tests": [
+      "tests/test_plural.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_plural.py",
+        71
+      ],
+      [
+        "tests/test_plural.py",
+        116
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_plural.py",
+        70
+      ],
+      [
+        "tests/test_plural.py",
+        114
+      ],
+      [
+        "tests/test_plural.py",
+        117
+      ]
+    ]
+  },
+  {
+    "case": "E11",
+    "repo": "marshmallow-code/marshmallow",
+    "number": 2869,
+    "base": "070dde08bad456e743a0d2e1842c142a799a9568",
+    "merge": "65374df0c31cdc45acc4435741779298201306a2",
+    "pr": 2909,
+    "runtime": [
+      "src/marshmallow/validate.py"
+    ],
+    "tests": [
+      "tests/test_validate.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_validate.py",
+        730
+      ],
+      [
+        "tests/test_validate.py",
+        738
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_validate.py",
+        728
+      ],
+      [
+        "tests/test_validate.py",
+        729
+      ],
+      [
+        "tests/test_validate.py",
+        737
+      ]
+    ]
+  },
+  {
+    "case": "E12",
+    "repo": "marshmallow-code/marshmallow",
+    "number": 2891,
+    "base": "78a94ea0e7ee9f35f8322318064232fe6147f190",
+    "merge": "39e7c833e9c8711a49d6d710f7e3ee5cf2effbbe",
+    "pr": 2892,
+    "runtime": [
+      "src/marshmallow/validate.py"
+    ],
+    "tests": [
+      "tests/test_validate.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_validate.py",
+        239
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_validate.py",
+        227
+      ],
+      [
+        "tests/test_validate.py",
+        228
+      ],
+      [
+        "tests/test_validate.py",
+        233
+      ],
+      [
+        "tests/test_validate.py",
+        238
+      ]
+    ]
+  },
+  {
+    "case": "E13",
+    "repo": "delgan/loguru",
+    "number": 1608,
+    "base": "894d538395bf40aa0514e41ec2d80b87a07e46a8",
+    "merge": "cc5d4bf3583700004683b552faa60cda9252bf47",
+    "pr": 1609,
+    "runtime": [
+      "loguru/_better_exceptions.py"
+    ],
+    "tests": [
+      "tests/test_exceptions_formatting.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_exceptions_formatting.py",
+        312
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_exceptions_formatting.py",
+        299
+      ],
+      [
+        "tests/test_exceptions_formatting.py",
+        302
+      ],
+      [
+        "tests/test_exceptions_formatting.py",
+        305
+      ],
+      [
+        "tests/test_exceptions_formatting.py",
+        310
+      ]
+    ]
+  },
+  {
+    "case": "E14",
+    "repo": "delgan/loguru",
+    "number": 1550,
+    "base": "54a8986954c0d611606e7ce10f22a9c07192daeb",
+    "merge": "58e8b7318efee74eb226b516ac626fcca54cacfe",
+    "pr": 1552,
+    "runtime": [
+      "loguru/_string_parsers.py"
+    ],
+    "tests": [
+      "tests/test_string_parsers.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_string_parsers.py",
+        34
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_string_parsers.py",
+        29
+      ],
+      [
+        "tests/test_string_parsers.py",
+        30
+      ],
+      [
+        "tests/test_string_parsers.py",
+        33
+      ]
+    ]
+  },
+  {
+    "case": "E15",
+    "repo": "delgan/loguru",
+    "number": 1542,
+    "base": "2a8da3cac0267e7ab57f2b1940043c9a2cf335b3",
+    "merge": "a3cdbeb0bc91af69810424c7249928447e365037",
+    "pr": 1543,
+    "runtime": [
+      "loguru/_better_exceptions.py"
+    ],
+    "tests": [
+      "tests/exceptions/source/modern/grouped_base_exception.py",
+      "tests/test_exceptions_formatting.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_exceptions_formatting.py",
+        123
+      ]
+    ],
+    "context": [
+      [
+        "tests/exceptions/source/modern/grouped_base_exception.py",
+        9
+      ],
+      [
+        "tests/exceptions/source/modern/grouped_base_exception.py",
+        10
+      ],
+      [
+        "tests/exceptions/source/modern/grouped_base_exception.py",
+        14
+      ],
+      [
+        "tests/test_exceptions_formatting.py",
+        100
+      ],
+      [
+        "tests/test_exceptions_formatting.py",
+        101
+      ],
+      [
+        "tests/test_exceptions_formatting.py",
+        259
+      ],
+      [
+        "tests/test_exceptions_formatting.py",
+        277
+      ]
+    ]
+  },
+  {
+    "case": "E16",
+    "repo": "pycqa/pycodestyle",
+    "number": 1277,
+    "base": "b852994a89639577d86070f513a9c186a74479b6",
+    "merge": "24ce381bf221a71b146a2fa7c36ecbed16fb7ea3",
+    "pr": 1278,
+    "runtime": [
+      "pycodestyle.py"
+    ],
+    "tests": [
+      "testing/data/python313.py",
+      "tests/test_data.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_data.py",
+        95
+      ]
+    ],
+    "context": [
+      [
+        "testing/data/python313.py",
+        4
+      ],
+      [
+        "tests/test_data.py",
+        30
+      ],
+      [
+        "tests/test_data.py",
+        51
+      ],
+      [
+        "tests/test_data.py",
+        64
+      ],
+      [
+        "tests/test_data.py",
+        81
+      ],
+      [
+        "tests/test_data.py",
+        94
+      ]
+    ]
+  },
+  {
+    "case": "E17",
+    "repo": "pycqa/pycodestyle",
+    "number": 1084,
+    "base": "9a0da24c4eab1a290f8c63db4df962e9721061e1",
+    "merge": "2326e168e0a667fd847f2a06f9a303131e081b60",
+    "pr": 1086,
+    "runtime": [
+      "pycodestyle.py"
+    ],
+    "tests": [
+      "testsuite/E72.py",
+      "testsuite/support.py"
+    ],
+    "assertions": [
+      [
+        "testsuite/support.py",
+        43
+      ]
+    ],
+    "context": [
+      [
+        "testsuite/E72.py",
+        29
+      ],
+      [
+        "testsuite/E72.py",
+        30
+      ],
+      [
+        "testsuite/E72.py",
+        31
+      ],
+      [
+        "testsuite/E72.py",
+        32
+      ],
+      [
+        "testsuite/support.py",
+        47
+      ],
+      [
+        "testsuite/support.py",
+        48
+      ],
+      [
+        "testsuite/support.py",
+        75
+      ],
+      [
+        "testsuite/support.py",
+        76
+      ],
+      [
+        "testsuite/support.py",
+        196
+      ],
+      [
+        "testsuite/support.py",
+        198
+      ]
+    ]
+  },
+  {
+    "case": "E18",
+    "repo": "python-pillow/pillow",
+    "number": 10930,
+    "base": "3c49135a8bce1921c14ff5ef32a02adfdd2e241a",
+    "merge": "d81d6c0ca46f4a902c5a41b14c43460b606ce6ee",
+    "pr": 10932,
+    "runtime": [
+      "src/PIL/TiffImagePlugin.py"
+    ],
+    "tests": [
+      "Tests/test_file_tiff.py"
+    ],
+    "assertions": [
+      [
+        "Tests/test_file_tiff.py",
+        699
+      ],
+      [
+        "Tests/test_file_tiff.py",
+        702
+      ],
+      [
+        "Tests/test_file_tiff.py",
+        703
+      ]
+    ],
+    "context": [
+      [
+        "Tests/test_file_tiff.py",
+        695
+      ],
+      [
+        "Tests/test_file_tiff.py",
+        697
+      ],
+      [
+        "Tests/test_file_tiff.py",
+        701
+      ]
+    ]
+  },
+  {
+    "case": "E19",
+    "repo": "pydata/numexpr",
+    "number": 558,
+    "base": "ffc084ff5d77ec1fc9f0b231fe6b4b15c4697926",
+    "merge": "b065396faa0cc1a3947f789d07aa0561c529c035",
+    "pr": 560,
+    "runtime": [
+      "numexpr/necompiler.py"
+    ],
+    "tests": [
+      "numexpr/tests/test_numexpr.py"
+    ],
+    "assertions": [
+      [
+        "numexpr/tests/test_numexpr.py",
+        425
+      ]
+    ],
+    "context": [
+      [
+        "numexpr/tests/test_numexpr.py",
+        419
+      ],
+      [
+        "numexpr/tests/test_numexpr.py",
+        421
+      ],
+      [
+        "numexpr/tests/test_numexpr.py",
+        422
+      ],
+      [
+        "numexpr/tests/test_numexpr.py",
+        423
+      ]
+    ]
+  },
+  {
+    "case": "E20",
+    "repo": "pydata/numexpr",
+    "number": 310,
+    "base": "54fc031d1abb71240f113df8319cc8dc37528350",
+    "merge": "efd333db299175d75aaa8f73a35c56960e104469",
+    "pr": 311,
+    "runtime": [
+      "numexpr/necompiler.py"
+    ],
+    "tests": [
+      "numexpr/tests/test_numexpr.py"
+    ],
+    "assertions": [
+      [
+        "numexpr/tests/test_numexpr.py",
+        315
+      ]
+    ],
+    "context": [
+      [
+        "numexpr/tests/test_numexpr.py",
+        312
+      ],
+      [
+        "numexpr/tests/test_numexpr.py",
+        313
+      ],
+      [
+        "numexpr/tests/test_numexpr.py",
+        314
+      ]
+    ]
+  }
+]

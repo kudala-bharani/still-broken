@@ -1,0 +1,578 @@
+[
+  {
+    "case": "G01",
+    "repo": "savoirfairelinux/num2words",
+    "number": 435,
+    "base": "b28fb086ccd595b8bc8fa4b24cfb8b6eccff11bd",
+    "merge": "a218b332d25d716ea45acdd7f1f50ef9e5ad1e7a",
+    "pr": 436,
+    "runtime": [
+      "num2words/lang_PT_BR.py"
+    ],
+    "tests": [
+      "tests/test_pt_BR.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_pt_BR.py",
+        83
+      ],
+      [
+        "tests/test_pt_BR.py",
+        86
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_pt_BR.py",
+        84
+      ],
+      [
+        "tests/test_pt_BR.py",
+        87
+      ]
+    ]
+  },
+  {
+    "case": "G02",
+    "repo": "savoirfairelinux/num2words",
+    "number": 346,
+    "base": "3f5f6163cd1efcba3a7b78a8386c70f3da3a4521",
+    "merge": "8061cf3b20c69d7272ab2d20193b0eae80f24b2b",
+    "pr": 347,
+    "runtime": [
+      "num2words/lang_TR.py"
+    ],
+    "tests": [
+      "tests/test_tr.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_tr.py",
+        189
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_tr.py",
+        27
+      ],
+      [
+        "tests/test_tr.py",
+        112
+      ],
+      [
+        "tests/test_tr.py",
+        188
+      ],
+      [
+        "tests/test_tr.py",
+        190
+      ],
+      [
+        "tests/test_tr.py",
+        193
+      ]
+    ]
+  },
+  {
+    "case": "G03",
+    "repo": "more-itertools/more-itertools",
+    "number": 1192,
+    "base": "5d946b3590bfe92f1465c1b9b9830dd434745c84",
+    "merge": "b363d6b82c7082db647bd350560fca5e1d724a16",
+    "pr": 1193,
+    "runtime": [
+      "more_itertools/more.py"
+    ],
+    "tests": [
+      "tests/test_more.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_more.py",
+        1177
+      ],
+      [
+        "tests/test_more.py",
+        1178
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_more.py",
+        1176
+      ]
+    ]
+  },
+  {
+    "case": "G04",
+    "repo": "un33k/python-slugify",
+    "number": 214,
+    "base": "35aca63fc2672cba2c739ff6dff685a4f26a4f9a",
+    "merge": "cb0539e97077c66f8b9d080d87ac294c5072540b",
+    "pr": 215,
+    "runtime": [
+      "slugify/slugify.py"
+    ],
+    "tests": [
+      "tests/test_modern_combining_marks.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_modern_combining_marks.py",
+        33
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_modern_combining_marks.py",
+        10
+      ],
+      [
+        "tests/test_modern_combining_marks.py",
+        18
+      ],
+      [
+        "tests/test_modern_combining_marks.py",
+        19
+      ],
+      [
+        "tests/test_modern_combining_marks.py",
+        31
+      ]
+    ]
+  },
+  {
+    "case": "G05",
+    "repo": "un33k/python-slugify",
+    "number": 17,
+    "base": "eeabcc29eb67dd9ab34c693db44f9ece312e7a2c",
+    "merge": "fc829041f6b180d739a26ee6a455af15d3550992",
+    "pr": 23,
+    "runtime": [
+      "slugify/slugify.py"
+    ],
+    "tests": [
+      "test.py"
+    ],
+    "assertions": [
+      [
+        "test.py",
+        36
+      ]
+    ],
+    "context": [
+      [
+        "test.py",
+        34
+      ],
+      [
+        "test.py",
+        35
+      ]
+    ]
+  },
+  {
+    "case": "G06",
+    "repo": "trentm/python-markdown2",
+    "number": 680,
+    "base": "a1e159c472d0e5c3bdda1d904cf37a414349db88",
+    "merge": "c84f913c468fa4063b5e395d5a75929d26e386c2",
+    "pr": 681,
+    "runtime": [
+      "lib/markdown2.py"
+    ],
+    "tests": [
+      "test/test_markdown2.py"
+    ],
+    "assertions": [
+      [
+        "test/test_markdown2.py",
+        111
+      ]
+    ],
+    "context": [
+      [
+        "test/tm-cases/reference_link_lookalike_issue680.html",
+        1
+      ],
+      [
+        "test/tm-cases/reference_link_lookalike_issue680.text",
+        1
+      ],
+      [
+        "test/test_markdown2.py",
+        55
+      ],
+      [
+        "test/test_markdown2.py",
+        65
+      ],
+      [
+        "test/test_markdown2.py",
+        77
+      ],
+      [
+        "test/test_markdown2.py",
+        145
+      ],
+      [
+        "test/test_markdown2.py",
+        193
+      ]
+    ]
+  },
+  {
+    "case": "G07",
+    "repo": "trentm/python-markdown2",
+    "number": 641,
+    "base": "8d50892bb041d3179d37ad8aca1ffaa92eea3648",
+    "merge": "9a88ce16a96cf55c835f252ec9763c9ca9763ecd",
+    "pr": 644,
+    "runtime": [
+      "lib/markdown2.py"
+    ],
+    "tests": [
+      "test/test_markdown2.py"
+    ],
+    "assertions": [
+      [
+        "test/test_markdown2.py",
+        111
+      ]
+    ],
+    "context": [
+      [
+        "test/tm-cases/middle_word_em_issue641.html",
+        1
+      ],
+      [
+        "test/tm-cases/middle_word_em_issue641.opts",
+        1
+      ],
+      [
+        "test/tm-cases/middle_word_em_issue641.text",
+        1
+      ],
+      [
+        "test/test_markdown2.py",
+        55
+      ],
+      [
+        "test/test_markdown2.py",
+        65
+      ],
+      [
+        "test/test_markdown2.py",
+        77
+      ],
+      [
+        "test/test_markdown2.py",
+        145
+      ],
+      [
+        "test/test_markdown2.py",
+        151
+      ],
+      [
+        "test/test_markdown2.py",
+        193
+      ]
+    ]
+  },
+  {
+    "case": "G08",
+    "repo": "astanin/python-tabulate",
+    "number": 214,
+    "base": "3a8c941663990aa689a27864333c5b6f85ca1827",
+    "merge": "f99343a616885852264806920f61b2bfbddad7fc",
+    "pr": 300,
+    "runtime": [
+      "tabulate/__init__.py"
+    ],
+    "tests": [
+      "test/test_regression.py"
+    ],
+    "assertions": [
+      [
+        "test/test_regression.py",
+        509
+      ]
+    ],
+    "context": [
+      [
+        "test/test_regression.py",
+        493
+      ],
+      [
+        "test/test_regression.py",
+        494
+      ],
+      [
+        "test/test_regression.py",
+        508
+      ]
+    ]
+  },
+  {
+    "case": "G09",
+    "repo": "andialbrecht/sqlparse",
+    "number": 763,
+    "base": "f101546dafa921edfea5b3107731504665b758ea",
+    "merge": "ab84201f0baf75fd20dd5458d65920e1a50a5be2",
+    "pr": 764,
+    "runtime": [
+      "sqlparse/keywords.py"
+    ],
+    "tests": [
+      "tests/test_parse.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_parse.py",
+        185
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_parse.py",
+        184
+      ]
+    ]
+  },
+  {
+    "case": "G10",
+    "repo": "andialbrecht/sqlparse",
+    "number": 562,
+    "base": "9d2cb6fc950386e9e59f29faf0d3742c4b12572c",
+    "merge": "3d3df9dcfb68dc3680daa81ac0f747bb3703ad57",
+    "pr": 676,
+    "runtime": [
+      "sqlparse/engine/grouping.py"
+    ],
+    "tests": [
+      "tests/test_regressions.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_regressions.py",
+        409
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_regressions.py",
+        406
+      ],
+      [
+        "tests/test_regressions.py",
+        407
+      ],
+      [
+        "tests/test_regressions.py",
+        410
+      ]
+    ]
+  },
+  {
+    "case": "G11",
+    "repo": "tobymao/sqlglot",
+    "number": 9680,
+    "base": "fdcff8fa4227a8ed6c4fd8316b266be7704873dd",
+    "merge": "3bd9a80224112233e860cca881e0ee0a396c1e00",
+    "pr": 9686,
+    "runtime": [
+      "sqlglot/parsers/snowflake.py"
+    ],
+    "tests": [
+      "tests/dialects/test_dialect.py",
+      "tests/dialects/test_snowflake.py"
+    ],
+    "assertions": [
+      [
+        "tests/dialects/test_dialect.py",
+        64
+      ]
+    ],
+    "context": [
+      [
+        "tests/dialects/test_snowflake.py",
+        993
+      ],
+      [
+        "tests/dialects/test_snowflake.py",
+        994
+      ],
+      [
+        "tests/dialects/test_snowflake.py",
+        995
+      ],
+      [
+        "tests/dialects/test_dialect.py",
+        54
+      ],
+      [
+        "tests/dialects/test_dialect.py",
+        62
+      ],
+      [
+        "tests/dialects/test_dialect.py",
+        65
+      ]
+    ]
+  },
+  {
+    "case": "G12",
+    "repo": "tobymao/sqlglot",
+    "number": 9614,
+    "base": "a57763301c64b01daf5e5ffc77b71e72d31652f0",
+    "merge": "d93d425605da1e638caf77efd2ec88787659467e",
+    "pr": 9619,
+    "runtime": [
+      "sqlglot/parsers/snowflake.py"
+    ],
+    "tests": [
+      "tests/dialects/test_dialect.py",
+      "tests/dialects/test_snowflake.py"
+    ],
+    "assertions": [
+      [
+        "tests/dialects/test_dialect.py",
+        64
+      ]
+    ],
+    "context": [
+      [
+        "tests/dialects/test_snowflake.py",
+        6210
+      ],
+      [
+        "tests/dialects/test_dialect.py",
+        54
+      ],
+      [
+        "tests/dialects/test_dialect.py",
+        62
+      ],
+      [
+        "tests/dialects/test_dialect.py",
+        65
+      ]
+    ]
+  },
+  {
+    "case": "G13",
+    "repo": "python-validators/validators",
+    "number": 481,
+    "base": "b3cf3e8745a134e4e723d88edcefe7a587229206",
+    "merge": "b0745b2f9f3a5a340e251349d5c8342be1cc79f1",
+    "pr": 483,
+    "runtime": [
+      "src/validators/url.py"
+    ],
+    "tests": [
+      "tests/test_url.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_url.py",
+        234
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_url.py",
+        227
+      ],
+      [
+        "tests/test_url.py",
+        232
+      ]
+    ]
+  },
+  {
+    "case": "G14",
+    "repo": "pycqa/isort",
+    "number": 2846,
+    "base": "584e222c9ca5adbff665abf21a526f9b058fcb59",
+    "merge": "8b43e2c95b59f4ba9b79b0a18e31185a4b01c3c5",
+    "pr": 2847,
+    "runtime": [
+      "isort/literal.py"
+    ],
+    "tests": [
+      "tests/unit/test_regressions.py"
+    ],
+    "assertions": [
+      [
+        "tests/unit/test_regressions.py",
+        2628
+      ]
+    ],
+    "context": [
+      [
+        "tests/unit/test_regressions.py",
+        2627
+      ]
+    ]
+  },
+  {
+    "case": "G15",
+    "repo": "pycqa/isort",
+    "number": 2673,
+    "base": "2acb491e283dd1c60c4390ce75901d034c21fb2e",
+    "merge": "5741a9b3959fa0af8d1757549b5b08cc2549a3cf",
+    "pr": 2674,
+    "runtime": [
+      "isort/_parse_utils.py",
+      "isort/identify.py",
+      "isort/parse.py"
+    ],
+    "tests": [
+      "tests/unit/test_isort.py"
+    ],
+    "assertions": [
+      [
+        "tests/unit/test_isort.py",
+        2205
+      ]
+    ],
+    "context": [
+      [
+        "tests/unit/test_isort.py",
+        2206
+      ]
+    ]
+  },
+  {
+    "case": "G16",
+    "repo": "mozillazg/python-pinyin",
+    "number": 41,
+    "base": "535b9812d4dd5f57107b3b0c5e0083474e3b9f8f",
+    "merge": "7512d670ee91fba59c8e3f9190e90fd1e0d44762",
+    "pr": 42,
+    "runtime": [
+      "pypinyin/phrases_dict.py"
+    ],
+    "tests": [
+      "tests/test_pinyin.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_pinyin.py",
+        294
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_pinyin.py",
+        288
+      ],
+      [
+        "tests/test_pinyin.py",
+        293
+      ]
+    ]
+  }
+]

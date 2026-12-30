@@ -1,0 +1,875 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src data:; font-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'"
+    />
+    <title>Still Broken? · Bharani Kudala</title>
+    <meta
+      name="description"
+      content="An interactive case study in AI-assisted bug reproduction. Explore recorded model decisions, inspect real release checks and see where human review matters."
+    />
+    <link rel="icon" href="ICON_DATA" />
+    <!-- STYLES -->
+  </head>
+  <body>
+    <a class="skip" href="#repository">Skip to the investigation</a>
+    <div class="opening">
+      <header class="wrap">
+        <a class="brand" href="#repository"><img src="ICON_DATA" alt="" />Still Broken<span>?</span></a>
+        <nav aria-label="Case study">
+          <a href="#drafting">Test results</a>
+          <a href="#replay">Release checks</a>
+          <a href="#model">Try the classifier</a>
+          <a href="#examples">Coverage</a>
+          <a href="#search">Find tests</a>
+          <a href="#workbench">Workbench</a>
+        </nav>
+        <a class="author" href="https://github.com/kudala-bharani" target="_blank" rel="noreferrer"
+          >Bharani Kudala <span aria-hidden="true">↗</span></a
+        >
+      </header>
+      <noscript
+        ><p class="wrap">
+          Open this file in a browser with JavaScript enabled for the recorded investigation and live
+          classifier and test search.
+        </p></noscript
+      >
+    </div>
+    <main>
+      <div class="opening hero-band">
+        <section class="hero wrap" id="repository">
+          <div class="intro">
+            <p class="eyebrow">AI product engineering</p>
+            <h1>Can an AI turn a bug report into <em>a test?</em></h1>
+            <p>
+              A Python library returns a phantom option for an empty list. A local model selects a check. The
+              generated test fails on the original code and passes on the fix.
+            </p>
+            <p>
+              The first agent verified none of 16 reports with a concrete example. The revised reader drafted
+              16 tests and verified 11 on those same issues. Inspect the files, then compare the results on
+              fresh issues.
+            </p>
+            <div class="hero-actions">
+              <a class="primary" id="model-example" href="#case-O16"
+                >Where AI helped <span aria-hidden="true">↓</span></a
+              >
+              <a class="ghost" href="#drafting">Test results <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="try">
+              <span aria-hidden="true">↳</span> Try “Wrong total” to see a test fail on both versions.
+            </div>
+          </div>
+          <section class="case-panel lab-card" aria-labelledby="lab-title">
+            <div class="flex lab-top">
+              <h2 id="lab-title">Repository lab</h2>
+              <span class="recorded"><i></i> Recorded on a Mac</span>
+            </div>
+            <div class="lab-tabs" role="group" aria-label="Sample bug reports">
+              <button aria-pressed="true" data-lab="4">GitHub #2869</button>
+              <button aria-pressed="false" data-lab="0">Night shift</button>
+              <button aria-pressed="false" data-lab="1">Midnight</button>
+              <button aria-pressed="false" data-lab="2">Wrong total</button>
+              <button aria-pressed="false" data-lab="3">Too vague</button>
+            </div>
+            <div aria-live="polite">
+              <p id="lab-issue"></p>
+              <div class="lab-call">
+                <div class="flex">
+                  <span id="lab-origin"></span
+                  ><button class="text-btn" id="lab-trace">
+                    Planning trace <span aria-hidden="true">↗</span>
+                  </button>
+                </div>
+                <code id="lab-spec"></code>
+                <div id="lab-expected"></div>
+              </div>
+              <div id="lab-outcomes">
+                <div><small>Before</small><strong id="lab-before"></strong><span id="lab-first"></span></div>
+                <div><small>After</small><strong id="lab-after"></strong><span id="lab-last"></span></div>
+              </div>
+              <p id="lab-verdict"></p>
+            </div>
+            <div class="flex lab-actions">
+              <button id="lab-inspect" class="text-btn">
+                Inspect generated test <span aria-hidden="true">↗</span>
+              </button>
+              <button id="lab-receipt" class="text-btn">
+                Replay receipt <span aria-hidden="true">↓</span>
+              </button>
+            </div>
+            <p class="lab-sample">
+              <span id="lab-credit"></span> This card replays recorded results. No Python or language model
+              runs here.
+            </p>
+          </section>
+        </section>
+      </div>
+      <section class="wrap section lab-benchmark" id="trial">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Original evaluation · 197 reports</p>
+            <h2>What happens on real reports?</h2>
+          </div>
+          <p>
+            Each tool received the same report and source revision. AI planners had up to four turns with the
+            same local Qwen3 4B model. Proposals were locked before testing the fixes.
+          </p>
+        </div>
+        <div class="lab-cohorts" role="group" aria-label="Real GitHub samples">
+          <button data-cohort="A" aria-pressed="false">Recent issues <span>72</span></button>
+          <button data-cohort="B" aria-pressed="false">Linked fixes <span>10</span></button>
+          <button data-cohort="C" aria-pressed="false">Other projects <span>25</span></button>
+          <button data-cohort="D" aria-pressed="false">New repositories <span>22</span></button>
+          <button data-cohort="E" aria-pressed="false">Stated expectations <span>20</span></button>
+          <button data-cohort="F" aria-pressed="false">Small examples <span>32</span></button>
+          <button data-cohort="G" aria-pressed="true">Exact outputs <span>16</span></button>
+        </div>
+        <div class="lab-pair" aria-live="polite">
+          <div>
+            <h3 id="lab-question"></h3>
+            <div id="lab-arms"></div>
+          </div>
+          <div class="lab-findings">
+            <p id="lab-sample"></p>
+            <p id="lab-funnel"></p>
+            <button id="lab-export" class="text-btn">
+              Download the numbers <span aria-hidden="true">↓</span>
+            </button>
+          </div>
+        </div>
+        <details class="lab-rules">
+          <summary>What counted as a success?</summary>
+          <p>
+            Two AI reviewers independently saw each report and check without tool identities or measured
+            outputs. Both had to accept the input and any expected value. After those decisions were frozen,
+            each operation ran twice per snapshot. Any generated test also had to give the corresponding
+            result in a fresh worker.
+          </p>
+          <p>
+            A linked fix favors bugs with published solutions. The original planner had to find a stable
+            difference. In the three later samples, the planner also had to state an expectation up front and
+            verify that the exported test failed before the merge and passed afterward. Separate groups use
+            different inclusion rules.
+          </p>
+          <p>
+            The comparison used read-only adapters for Aider’s AskCoder and mini-SWE-agent’s DefaultAgent. The
+            reviewers are AI systems. This experiment does not measure developer productivity. The public
+            issues might have appeared in training data. Two withheld issues in the first sample count as
+            misses.
+          </p>
+        </details>
+      </section>
+      <section id="drafting" class="wrap section" aria-labelledby="draft-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">From a bug report to a test</p>
+            <h2 id="draft-title">Why did the agent score zero out of 16?</h2>
+          </div>
+          <p>
+            It found 15 calls but predicted only one answer. The reporter disputed that answer. Six calls
+            reproduced a change with no assertion, four returned objects the runner couldn’t compare, and five
+            hit setup problems. One input was missed.
+          </p>
+        </div>
+        <div class="draft-overview">
+          <p>
+            <strong>16 drafts. 11 verified.</strong> Seven checked a full result and four checked a narrower
+            behavior. The remaining five needed help. In one case the fix was already present before the
+            linked pull request. Those replays earn no extra credit.
+          </p>
+          <button class="text-btn" id="draft-diagnosis">Explore the earlier fix ↓</button>
+        </div>
+        <div id="draft-groups" class="lab-cohorts" role="group" aria-label="Select prediction sample"></div>
+        <div class="lab-pair draft-pair">
+          <div>
+            <p class="eyebrow" id="draft-phase"></p>
+            <div aria-live="polite">
+              <h3 id="draft-headline"></h3>
+              <p id="draft-context"></p>
+            </div>
+            <div id="draft-rows" aria-label="Verified tests by planner" role="group"></div>
+            <p id="draft-metrics"></p>
+            <p id="draft-first"></p>
+            <button id="draft-export" class="text-btn">Save sample with misses ↓</button>
+          </div>
+          <div>
+            <label for="draft-choice">Inspect any report</label>
+            <div class="target"><select id="draft-choice"></select></div>
+            <div id="draft-card" aria-live="polite">
+              <h3 id="draft-example"></h3>
+              <p id="draft-explain"></p>
+            </div>
+            <details id="draft-model">
+              <summary>With and without the model <span id="model-difference"></span></summary>
+              <p id="model-example-detail" hidden></p>
+              <dl id="mode-outcomes"></dl>
+              <p>Same report and earlier code. Times cover planning. Only the first attempt counts.</p>
+              <p id="mode-replay"></p>
+              <div id="mode-examples" class="draft-actions"></div>
+            </details>
+            <details id="draft-original" hidden>
+              <summary>Why did the original reader miss this?</summary>
+              <p id="draft-origin"></p>
+            </details>
+            <div id="draft-proof">
+              <code id="draft-call"></code>
+              <div class="draft-outcomes">
+                <div><strong>Before · failed</strong><code id="draft-was"></code></div>
+                <div><strong>After · passed</strong><code id="draft-want"></code></div>
+              </div>
+              <p id="draft-note"></p>
+              <div class="draft-actions">
+                <button id="draft-inspect" class="text-btn">Read test</button>
+                <button id="draft-test" class="text-btn">Save Python ↓</button>
+                <button id="draft-receipt" class="text-btn">Save receipt ↓</button>
+              </div>
+            </div>
+            <div id="draft-assisted" hidden>
+              <div class="assist-toggle" role="group" aria-label="Choose evidence">
+                <button id="assist-first" aria-pressed="true">First attempt</button>
+                <button id="assist-replay" aria-pressed="false">Assisted replay</button>
+              </div>
+              <div aria-live="polite">
+                <p class="assist-kicker" id="assist-state"></p>
+                <code id="assist-call"></code>
+                <div class="draft-outcomes">
+                  <div><strong id="assist-base"></strong><code id="assist-before"></code></div>
+                  <div><strong id="assist-target"></strong><code id="assist-after"></code></div>
+                </div>
+                <p id="assist-detail"></p>
+                <p id="assist-refs"></p>
+              </div>
+              <div class="draft-actions">
+                <button id="assist-inspect" class="text-btn">Read test</button>
+                <button id="assist-test" class="text-btn">Save Python ↓</button>
+                <button id="assist-receipt" class="text-btn">Save receipt ↓</button>
+              </div>
+            </div>
+            <div class="draft-actions draft-external">
+              <a id="draft-anchor" href="#case-G02" title="Open this case at a bookmarkable address"
+                >Link to G02</a
+              >
+              <a id="draft-report" target="_blank" rel="noreferrer">GitHub issue ↗</a>
+              <a id="draft-upstream" target="_blank" rel="noreferrer">Maintainer’s test ↗</a>
+            </div>
+          </div>
+        </div>
+        <details class="lab-rules">
+          <summary>How to read these results</summary>
+          <p>
+            Development replays include issues that informed the design. The “Unseen” samples use reports the
+            developers had not seen when they froze the planner. Each group uses a different sampling rule. A
+            group score estimates performance on that sample only.
+          </p>
+          <p>
+            Two AI reviewers judged the proposed input and result without seeing the planner or the fix. Both
+            had to agree. Then the exact test had to fail before the fix and pass after it, alongside two
+            stable observations per version. These examples are saved runs. No model or Python code runs here.
+          </p>
+          <p>
+            A full check compares the selected value, list, method result or exception. A narrow check
+            verifies a display or property. Comparing lines ignores line endings and one final newline. Each
+            comparison with the project’s own tests was made after scoring. It is an interpretation and does
+            not change the score.
+          </p>
+        </details>
+      </section>
+
+      <div class="opening hero-band">
+        <section class="hero wrap" id="replay">
+          <div class="intro">
+            <p class="eyebrow">The original problem</p>
+            <h2 class="lab-origin-title">
+              Which release<br />
+              fixes <em>both</em> bugs?
+            </h2>
+            <p>
+              A Python maintainer gets one report about two failing operations. One release fixes only half
+              the problem. The next passes every check, then gets withdrawn.
+            </p>
+            <p>
+              My fix for jsonpath-ng inspired this tool. A local model suggests a test, then Python checks
+              real releases and drafts a reply for review.
+            </p>
+            <div class="hero-actions">
+              <a class="primary" href="#model">Try the model <span aria-hidden="true">↓</span></a>
+              <a
+                class="ghost"
+                href="https://github.com/jsonpath-ng/jsonpath-ng/pull/259"
+                target="_blank"
+                rel="noreferrer"
+                >My merged fix <span aria-hidden="true">↗</span></a
+              >
+            </div>
+            <div class="try">
+              <span aria-hidden="true">↳</span> Try filtering alone, then switch back to both checks on Python
+              3.10.
+            </div>
+          </div>
+          <div class="case-panel">
+            <div class="flex panel-top">
+              <a href="https://github.com/jsonpath-ng/jsonpath-ng/issues/104" target="_blank" rel="noreferrer"
+                >jsonpath-ng <span>#104</span> <span aria-hidden="true">↗</span></a
+              ><span class="recorded"><i></i> Recorded checks</span>
+            </div>
+            <div class="choices flex">
+              <div class="switch" role="group" aria-label="Operations to include">
+                <button data-scope="both" aria-pressed="true">Both</button>
+                <button data-scope="filter" aria-pressed="false">Filter only</button>
+                <button data-scope="update" aria-pressed="false">Update only</button>
+              </div>
+              <label class="target"
+                ><span class="sr">Python target</span
+                ><select id="target" aria-label="Python target">
+                  <option value="3.10">Python 3.10</option>
+                  <option value="3.11">Python 3.11</option>
+                  <option value="3.12" selected>Python 3.12</option>
+                  <option value="3.13">Python 3.13</option>
+                  <option value="3.14">Python 3.14</option>
+                </select></label
+              >
+            </div>
+            <div class="verdict" role="status">
+              <b id="recommendation"></b>
+              <p id="reason"></p>
+            </div>
+            <table id="matrix" aria-label="Release observations"></table>
+            <div class="detail flex">
+              <span id="details-label">Select a cell to inspect</span
+              ><button class="text-btn" id="inspect">View check <span aria-hidden="true">↗</span></button>
+            </div>
+            <div class="actual" id="actual" aria-live="polite"></div>
+            <div class="flex meta">
+              <small id="runtime"></small>
+              <button id="save" class="text-btn">Evidence JSON <span aria-hidden="true">↓</span></button>
+            </div>
+          </div>
+        </section>
+      </div>
+      <section id="model" class="wrap section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Live inference</p>
+            <h2>What should we test?</h2>
+          </div>
+          <p>
+            Click #3185 leaves out the failing command. Add the linked example to see what changes, or edit
+            the report to try the classifier with your own words.
+          </p>
+        </div>
+        <div class="lab">
+          <div class="prompt">
+            <div class="flex"><label for="report">Bug report</label><small id="chars"></small></div>
+            <textarea
+              id="report"
+              spellcheck="false"
+              autocomplete="off"
+              maxlength="4000"
+              rows="8"
+              placeholder="Paste a short Python bug report…"
+              aria-describedby="privacy"
+            ></textarea>
+            <div class="presets" role="group" aria-label="Example reports">
+              <button data-case="click-linked">Missing detail</button>
+              <button data-case="click-flag">Click flag</button>
+              <button data-case="jsonpath-fields">JSONPath</button>
+              <button data-case="pydash-samples">pydash</button>
+              <button data-case="known-miss">Known miss</button>
+            </div>
+            <p class="note" id="privacy">
+              Rankings update in this tab. Your text stays here. Only the “Missing detail” example includes a
+              recorded Python investigation.
+            </p>
+          </div>
+          <div class="rank">
+            <div class="flex">
+              <h3>Top matches</h3>
+              <span class="live"><i></i> Live in browser</span>
+            </div>
+            <div id="bars" aria-live="polite" aria-atomic="true"></div>
+            <div id="insight"></div>
+            <div id="context-actions" hidden>
+              <button id="include" class="primary" aria-controls="walkthrough" aria-expanded="false">
+                Add linked context #3130 <span aria-hidden="true">+</span>
+              </button>
+              <button id="preview-link" class="text-btn">Preview #3130</button>
+            </div>
+            <details>
+              <summary>What do the scores mean?</summary>
+              <p>
+                A supervised linear classifier and the closest training example both contribute to the
+                ranking. Higher scores indicate stronger matches. They can exceed 1 and do not represent
+                probabilities.
+              </p>
+              <p id="model-meta"></p>
+            </details>
+          </div>
+        </div>
+        <section id="walkthrough" aria-labelledby="step-title" hidden>
+          <div class="step-header flex">
+            <div>
+              <p class="recorded"><i></i><span id="step-source"></span></p>
+              <h3 id="step-title" tabindex="-1"></h3>
+            </div>
+            <button id="remove" class="text-btn">Remove #3130</button>
+          </div>
+          <div id="review-plan" class="step-pair">
+            <div>
+              <h4>What changed?</h4>
+              <p>
+                <a id="issue-link" class="text-btn" target="_blank" rel="noreferrer">Click #3185 ↗</a>
+                names the release, <code id="reported-release"></code>.
+                <a id="context-link" class="text-btn" target="_blank" rel="noreferrer">Issue #3130 ↗</a>
+                adds the option declaration.
+              </p>
+              <pre id="declaration"></pre>
+              <p id="proposal"></p>
+            </div>
+            <div>
+              <div class="flex plan-key">
+                <h4>Proposed checks</h4>
+                <span>Expected</span>
+              </div>
+              <div id="checks"></div>
+              <button id="view-test" class="text-btn">
+                View Python test <span aria-hidden="true">↗</span>
+              </button>
+            </div>
+          </div>
+          <div id="review-actions" class="step-actions flex">
+            <p>Does this cover the report? The local app lets you edit the plan before it runs.</p>
+            <button id="reveal" class="primary" aria-controls="recording">
+              Show recorded results <span aria-hidden="true">→</span>
+            </button>
+          </div>
+          <div class="step-pair" id="recording" hidden>
+            <div>
+              <h4>Output by release</h4>
+              <table id="click-results" aria-label="Click output by release"></table>
+              <p id="reported-error"></p>
+              <p id="controls-note"></p>
+              <div class="file-links">
+                <button id="save-click-test" class="text-btn">
+                  Python test <span aria-hidden="true">↓</span>
+                </button>
+                <button id="save-click" class="text-btn">
+                  Evidence JSON <span aria-hidden="true">↓</span>
+                </button>
+              </div>
+            </div>
+            <div>
+              <div class="flex">
+                <label for="reply">Reply to Click #3185</label>
+                <button id="reset-reply" class="text-btn">Reset draft</button>
+              </div>
+              <textarea
+                id="reply"
+                rows="11"
+                autocomplete="off"
+                spellcheck="false"
+                maxlength="8000"
+                aria-describedby="reply-note"
+              ></textarea>
+              <div class="flex reply-actions">
+                <p id="reply-note">Edit the draft. Nothing posts to GitHub.</p>
+                <button id="save-reply" class="text-btn">Save reply <span aria-hidden="true">↓</span></button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+      <div class="soft">
+        <section id="evaluation" class="wrap section">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Model evaluation</p>
+              <h2>When to hold back</h2>
+            </div>
+            <p id="evaluation-summary"></p>
+          </div>
+          <div class="presets study-switch" role="group" aria-label="Planning study">
+            <button id="challenge" aria-pressed="true">New challenge · 90</button>
+            <button id="earlier" aria-pressed="false">Earlier study · 60</button>
+          </div>
+          <div class="evaluation">
+            <div>
+              <h3>How often was the plan exact?</h3>
+              <p class="key" id="score-key"></p>
+              <div class="scores" id="scores" role="group" aria-label="Planning methods"></div>
+              <p class="note" id="ship-note"></p>
+              <button id="dataset" class="text-btn"></button>
+            </div>
+            <aside class="miss">
+              <div class="flex"><span class="eyebrow">If every plan ran</span><span id="method"></span></div>
+              <p id="hazard" aria-live="polite"></p>
+              <hr />
+              <div id="challenge-example">
+                <div class="presets" role="group" aria-label="Inspect an example">
+                  <button id="prevented">Caught by the model</button>
+                  <button id="missed">Missed by all five</button>
+                </div>
+                <h3 id="case-heading"></h3>
+                <blockquote id="case-quote"></blockquote>
+                <p id="case-reason"></p>
+                <button id="try-case" class="text-btn">Try in the classifier ↑</button>
+              </div>
+              <div id="earlier-example" hidden>
+                <h3>The wrong field still passed</h3>
+                <p>
+                  A synthetic report needed the literal dictionary key <code>part.id</code>. Every planner
+                  replaced it with <code>name</code>. The test passed on 1.9.1, leaving the original question
+                  unanswered.
+                </p>
+                <button class="text-btn" id="audit">
+                  Download the replay study <span aria-hidden="true">↓</span>
+                </button>
+              </div>
+            </aside>
+          </div>
+          <details class="review-exercise" id="exercise">
+            <summary>Try a review · Which failure can this test detect?</summary>
+            <div class="review-card">
+              <div class="eyebrow">Two synthetic reports · Same proposed test</div>
+              <h3>One missing line or one missing newline?</h3>
+              <p>
+                Both commands print <code>test</code> on stderr. The check compares the result of this Python
+                line with <code>'test'</code>.
+              </p>
+              <pre><code id="expression"></code></pre>
+              <div class="pair-grid">
+                <blockquote><strong>A · Missing line</strong><span id="pair-a"></span></blockquote>
+                <blockquote><strong>B · Missing newline</strong><span id="pair-b"></span></blockquote>
+              </div>
+              <div class="presets" role="group" aria-label="Which failure can the check detect?">
+                <button data-guess="a" aria-pressed="false">Only A</button>
+                <button data-guess="b" aria-pressed="false">Only B</button>
+                <button data-guess="both" aria-pressed="false">Both reports</button>
+                <button data-guess="neither" aria-pressed="false">Neither report</button>
+              </div>
+              <p id="pair-feedback" role="status"></p>
+              <div id="pair-result" hidden>
+                <p id="pair-lesson"></p>
+                <p id="field-lesson"></p>
+                <button class="text-btn" id="pair-download">Download all 30 pairs and scores ↓</button>
+              </div>
+            </div>
+          </details>
+          <details class="review-exercise" id="repairs">
+            <summary>Inspect the six mismatched recommendations</summary>
+            <div class="review-card">
+              <div class="eyebrow">Editor replay · 30 synthetic pairs</div>
+              <h3>Five questions and one recovered release</h3>
+              <p id="repair-overview"></p>
+              <div id="repair-choices" class="presets" role="group" aria-label="Original mismatches"></div>
+              <div id="repair-readout" aria-live="polite" aria-atomic="true">
+                <div id="repair-label" class="eyebrow"></div>
+                <blockquote id="repair-report"></blockquote>
+                <div class="pair-grid">
+                  <div>
+                    <span>Earlier suggestion</span>
+                    <strong id="repair-original"></strong>
+                    <p id="repair-reason"></p>
+                  </div>
+                  <div>
+                    <span>Current response</span>
+                    <strong id="repair-decision"></strong>
+                    <p id="repair-question"></p>
+                  </div>
+                </div>
+              </div>
+              <p id="repair-field"></p>
+              <div class="repair-links">
+                <a href="https://github.com/Toblerity/Fiona/issues/414" target="_blank" rel="noreferrer"
+                  >Read Fiona #414 ↗</a
+                >
+                <button id="repair-save" class="text-btn">Download the replay data ↓</button>
+              </div>
+            </div>
+          </details>
+          <details class="limits">
+            <summary>How were the cases chosen?</summary>
+            <div>
+              <p>
+                <b>90 new cases.</b> A separate AI agent wrote and labelled the challenge from the catalog. I
+                locked the models before scoring. Claim check combines stricter input rules with a model
+                trained on 164 pairs of contrasting descriptions. The row without that model isolates its
+                contribution.
+              </p>
+              <p>
+                <b>60 earlier cases.</b> This set has 22 summaries of public issues and 38 synthetic reports.
+                Only two supported cases came from public issues. The upgrade counts replay the proposals on
+                each set, assuming every one was accepted. They do not measure what people actually did.
+              </p>
+              <p>
+                <b>Curated coverage.</b> AI reviewers found no exact test for a separate sample of 90 recent
+                public reports across these packages. That sample cannot measure recall. An earlier, narrower
+                sample of 50 Click parsing issues had eight matches. No maintainer study has measured time
+                saved.
+              </p>
+            </div>
+          </details>
+        </section>
+      </div>
+      <div class="examples-band">
+        <section id="examples" class="wrap section" aria-labelledby="example-title">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">From the GitHub queue</p>
+              <h2 id="example-title">What if none of the tests fit?</h2>
+            </div>
+            <p>
+              Ten curated tests matched zero of 240 reports. I built a second path that turns an issue’s own
+              example into a small, reviewable check. Only the approved operation runs. Issue code stays text.
+            </p>
+          </div>
+          <div class="sample-grid">
+            <article class="sample-box">
+              <p class="eyebrow">Recorded example · <span id="sample-count"></span></p>
+              <h3 id="sample-title"></h3>
+              <div
+                class="presets"
+                role="group"
+                id="sample-choose"
+                aria-label="Recorded package examples"
+              ></div>
+              <pre id="sample-input"></pre>
+              <p id="sample-limit"></p>
+              <h4>Choose a group of releases</h4>
+              <div id="sample-periods" role="group" aria-label="Compare recorded releases"></div>
+              <div aria-live="polite">
+                <p class="observed-line" id="sample-observed"></p>
+                <pre id="sample-readout"></pre>
+              </div>
+              <div class="sample-actions">
+                <a class="text-btn" id="sample-source" target="_blank" rel="noreferrer"></a>
+                <span id="sample-synthetic">Synthetic example</span>
+                <button class="text-btn" id="sample-save">Save receipt ↓</button>
+              </div>
+            </article>
+            <article class="sample-box">
+              <p class="eyebrow">Coverage · Latest unseen samples</p>
+              <h3>How many reports yielded a matching check?</h3>
+              <p>
+                Choose a sample to compare checks with observed symptoms. Incomplete and withheld issues stay
+                in the totals.
+              </p>
+              <div id="sample-studies" role="group" aria-label="Coverage by issue sample"></div>
+              <div class="sample-detail" aria-live="polite">
+                <strong id="sample-study-title"></strong>
+                <p id="sample-score"></p>
+                <p id="sample-change"></p>
+              </div>
+              <p id="sample-original"></p>
+              <p>
+                Two AI reviewers judged the first proposal before seeing any outputs. A match required
+                agreement and stable results on at least two releases. A symptom required agreement on the
+                same release. These reviews are provisional.
+              </p>
+              <p id="sample-recent"></p>
+              <details class="sample-followups">
+                <summary>What changed after the five trials?</summary>
+                <p id="sample-upstream"></p>
+                <button id="sample-tests" class="text-btn">Save merged test comparisons ↓</button>
+                <p id="sample-archive"></p>
+                <p id="sample-fallback"></p>
+                <button id="sample-additional" class="text-btn">Save follow-up results ↓</button>
+              </details>
+              <p>Example replay compares observations. Only a curated test can support an upgrade.</p>
+              <button id="sample-evidence" class="text-btn">Save all five trials ↓</button>
+            </article>
+          </div>
+        </section>
+      </div>
+      <section id="patch" class="wrap section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Testing the test</p>
+            <h2>Can a bad fix pass?</h2>
+          </div>
+          <p>
+            Yes. One shortcut passes all six checks for issue #104 and still breaks a valid update. Add a
+            seventh check, then compare it with the guard from
+            <a
+              href="https://github.com/jsonpath-ng/jsonpath-ng/pull/259"
+              class="text-btn"
+              target="_blank"
+              rel="noreferrer"
+              >my merged PR <span aria-hidden="true">↗</span></a
+            >.
+          </p>
+        </div>
+        <div class="patch-lab">
+          <div class="patch-controls">
+            <h3>Choose a version of the code</h3>
+            <div id="variants" role="group" aria-label="Implementation"></div>
+            <label class="extra-label"><input type="checkbox" id="extra" /> Include a UserDict control</label>
+            <p class="note">
+              Python’s UserDict behaves like a dictionary without inheriting from dict. Its value should
+              change from 1 to 2.
+            </p>
+          </div>
+          <div class="patch-result" aria-live="polite" aria-atomic="true">
+            <div class="flex"><span class="eyebrow" id="revision"></span><strong id="tally"></strong></div>
+            <p id="rule"></p>
+            <div id="patch-rows"></div>
+            <p id="verdict"></p>
+          </div>
+        </div>
+        <div class="patch-notes flex">
+          <p id="patch-source"></p>
+          <div>
+            <button id="extended" class="text-btn">
+              Seven-test Python file <span aria-hidden="true">↓</span>
+            </button>
+            <button id="study" class="text-btn">Study JSON <span aria-hidden="true">↓</span></button>
+          </div>
+        </div>
+        <details class="limits state-study">
+          <summary>Can seven checks still miss a bug?</summary>
+          <div>
+            <p>
+              <b>Yes.</b> A second simulation updated a copy of a dictionary. The return value looked correct.
+              The dictionary the caller passed in stayed unchanged.
+            </p>
+            <p id="state-result"></p>
+            <p>
+              <button id="state-test" class="text-btn">
+                Eight-test Python file <span aria-hidden="true">↓</span></button
+              ><br />Run it against the package in a trusted checkout with <code>--checkout .</code>
+            </p>
+          </div>
+        </details>
+      </section>
+      <div class="soft">
+        <section id="search" class="wrap section">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Live search · 1,302 tests</p>
+              <h2>Where would you look?</h2>
+            </div>
+            <p>
+              Some bugs don’t fit any of the ten tests. Search real upstream suites for a place to start
+              reading. All three ranking methods run in this file.
+            </p>
+          </div>
+          <div class="lab finder">
+            <div class="prompt">
+              <div class="flex choices">
+                <label for="query">What went wrong?</label>
+                <div class="target">
+                  <select id="library" aria-label="Package to search">
+                    <option value="click">Click</option>
+                    <option value="jsonpath-ng">jsonpath-ng</option>
+                    <option value="pydash">pydash</option>
+                  </select>
+                </div>
+              </div>
+              <textarea
+                id="query"
+                rows="4"
+                maxlength="32000"
+                autocomplete="off"
+                spellcheck="false"
+                aria-describedby="privacy"
+              ></textarea>
+              <div class="presets" role="group" aria-label="Search examples">
+                <button data-query="click">Shell completion</button>
+                <button data-query="jsonpath-ng">Regex filters</button>
+                <button data-query="pydash">Rounding</button>
+              </div>
+              <button id="use-report" class="text-btn">Use the report from the classifier ↑</button>
+              <p class="note" id="privacy">
+                Search stays in your browser. The links open GitHub. Each file shows its highest ranked test.
+                No test runs here.
+              </p>
+            </div>
+            <div class="search-output">
+              <div class="flex choices">
+                <h3>Test files</h3>
+                <div class="switch" role="group" aria-label="Test search method">
+                  <button data-search="keyword">Keyword</button>
+                  <button data-search="dense">Semantic</button>
+                  <button data-search="hybrid">Hybrid</button>
+                </div>
+              </div>
+              <p class="note" id="found" role="status"></p>
+              <ol id="test-files"></ol>
+              <p class="note" id="approach"></p>
+            </div>
+          </div>
+          <div class="search-study">
+            <div>
+              <p class="eyebrow">Historical check</p>
+              <h3>Did a suggested file change in the fix?</h3>
+              <p class="note">
+                I searched an older checkout using issue reports linked to later merges. A hit means at least
+                one of the first three files changed. A file match can still point to the wrong function.
+              </p>
+              <div class="presets" role="group" aria-label="Search study">
+                <button data-study="pytest">pytest · 80 issues</button>
+                <button data-study="click">Click · 49 issues</button>
+              </div>
+              <button id="save-search" class="text-btn">Download results for both projects ↓</button>
+            </div>
+            <div>
+              <div id="hit-rates"></div>
+              <p class="note" id="rank-note"></p>
+            </div>
+          </div>
+        </section>
+      </div>
+      <section id="workbench" class="wrap section product">
+        <div>
+          <p class="eyebrow">The workbench</p>
+          <h2>From a report to a reply</h2>
+          <p>
+            Open a Python project, compare a Git commit with local edits, or check pinned releases. The model
+            proposes a call. You decide whether to run it in isolation.
+          </p>
+          <p>
+            Export a verified test or a replayable receipt. For supported release checks, review the suggested
+            version and edit a draft reply. The app never posts to GitHub.
+          </p>
+          <p class="stats">
+            10 curated tests · 5 libraries · 77 pinned releases<br />Python · TypeScript · React · Swift
+          </p>
+          <a
+            class="text-btn"
+            href="https://github.com/jsonpath-ng/jsonpath-ng/pull/259"
+            target="_blank"
+            rel="noreferrer"
+            >The pull request that started it <span aria-hidden="true">↗</span></a
+          >
+        </div>
+        <button class="product-shot" id="enlarge" aria-label="Enlarge workbench screenshot">
+          <img
+            src="SCREEN_DATA"
+            alt="Still Broken workbench with passing and failing tests on five jsonpath-ng releases."
+          /><span aria-hidden="true">↗</span>
+        </button>
+      </section>
+    </main>
+    <footer class="wrap flex">
+      <span>Bharani Kudala · AI Product Engineer</span>
+      <div><button id="credits">Licenses</button><a href="#repository">Back to top ↑</a></div>
+    </footer>
+    <dialog id="dialog" aria-labelledby="dialogTitle">
+      <div class="flex">
+        <h2 id="dialogTitle"></h2>
+        <button aria-label="Close" id="close">×</button>
+      </div>
+      <div id="contents"></div>
+    </dialog>
+    <template id="licenses">
+      <pre><!-- LICENSES --></pre>
+    </template>
+    <!-- DATA -->
+    <!-- LOGIC -->
+  </body>
+</html>

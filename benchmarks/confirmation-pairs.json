@@ -1,0 +1,226 @@
+[
+  {
+    "id": "u01",
+    "kind": "release",
+    "probe_id": "click-exit-stderr",
+    "clear": "Missing line in the failed publish test\n\nOur little Click command prints one line to stderr and calls sys.exit(23). CliRunner.invoke gets the status right, but result.output is empty. Switching just the print to stdout makes the line show up in result.output.\n\nThis still passes on my laptop with Click 8.2.1. The broken run is in CI. I printed the installed version from that test and got Click 8.2.0.",
+    "ambiguous": "Missing line in the failed publish test\n\nOur little Click command prints one line to stderr and calls sys.exit(23). CliRunner.invoke gets the status right, but result.output is empty. Switching just the print to stdout makes the line show up in result.output.\n\nThis still passes on my laptop with Click 8.2.1. The broken run is in CI. The image recipe pins Click 8.2.0 before the job replaces the environment. We have no record of what was installed for the tests."
+  },
+  {
+    "id": "u02",
+    "kind": "observable",
+    "probe_id": "jsonpath-full-path",
+    "clear": "jsonpath-ng 1.8.0, Python 3.12. I'm looking up $.items[*].aisle on two records. I can iterate both match values in order. The importer keeps a lookup table and also writes a breadcrumb next to each result.\n\nBuilding the lookup table fails at {m.full_path: m.value for m in matches}. I expected two dictionary entries. Instead I get AttributeError about a missing 'index' as soon as the first path is hashed.",
+    "ambiguous": "jsonpath-ng 1.8.0, Python 3.12. I'm looking up $.items[*].aisle on two records. I can iterate both match values in order. The importer keeps a lookup table and also writes a breadcrumb next to each result.\n\nThe breadcrumb is wrong. str(m.full_path) shows the same array position for both matches. Can we test the printed index for each row? The lookup table uses row numbers as keys."
+  },
+  {
+    "id": "u03",
+    "kind": "release",
+    "probe_id": "click-parameter-source",
+    "clear": "Wrong parameter source while converting --cache-dir\n\nIn our custom click.ParamType the call to ctx.get_parameter_source(param.name) inside convert returns None for both invocations. I expected DEFAULT when I leave the option out and COMMANDLINE when I type --cache-dir explicit. The latter gives COMMANDLINE inside the command, which is what I'd expect there too.\n\nThe failing interpreter has Click 8.4.0 installed. Our old image with Click 8.3.3 passes the same assertions.",
+    "ambiguous": "Wrong parameter source while converting --cache-dir\n\nIn our custom click.ParamType the call to ctx.get_parameter_source(param.name) inside convert returns None for both invocations. I expected DEFAULT when I leave the option out and COMMANDLINE when I type --cache-dir explicit. The latter gives COMMANDLINE inside the command, which is what I'd expect there too.\n\nOur old image with Click 8.3.3 passes the same assertions. I had guessed Click 8.4.0 for the broken image from its name, but those names are arbitrary. That image has since been deleted."
+  },
+  {
+    "id": "u04",
+    "kind": "observable",
+    "probe_id": "jsonpath-nonmapping",
+    "clear": "Using jsonpath-ng 1.8.0. I have a field expression parse(\"'ruby'\") and pass ['ruby'] to filter with a predicate that always returns True. On {'ruby': 1} the same call removes the key as expected.\n\nThe list has no such field, so I expect ['ruby'] back unchanged. Instead filter raises TypeError saying list indices must be integers.",
+    "ambiguous": "Using jsonpath-ng 1.8.0. I have a field expression parse(\"'ruby'\") and pass ['ruby'] to filter with a predicate that always returns True. On {'ruby': 1} the same call removes the key as expected.\n\nI need to tell if filter calls the predicate for the list. A counter in the predicate increments even though the list has no fields. Can we check that the call count stays zero?"
+  },
+  {
+    "id": "u05",
+    "kind": "observable",
+    "probe_id": "click-exit-stderr",
+    "clear": "Our test uses Click 8.2.0 and the default CliRunner. The whole command body is print(\"test\", file=sys.stderr) followed by sys.exit(4). I can see 4 in result.exit_code.\n\nI expected 'test' in result.output but it's missing. If I print to stdout the combined output has the word.",
+    "ambiguous": "Our test uses Click 8.2.0 and the default CliRunner. The whole command body is print(\"test\", file=sys.stderr) followed by sys.exit(4). I can see 4 in result.exit_code.\n\nCould we check the raw result.stderr_bytes for an extra carriage return before the newline? Our binary snapshot now has CRLF where we expect LF. Looking at result.output hides the difference."
+  },
+  {
+    "id": "u06",
+    "kind": "observable",
+    "probe_id": "click-parameter-source",
+    "clear": "Click 8.4.0. I stripped our CLI down to one --edition option with a string default and a custom ParamType. In convert I ask ctx.get_parameter_source(param.name) where the value came from.\n\nPassing --edition explicit gives me None there, even though the command callback sees COMMANDLINE. With an empty argument list I also get None during conversion where I expected DEFAULT.",
+    "ambiguous": "Click 8.4.0. I stripped our CLI down to one --edition option with a string default and a custom ParamType. In convert I ask ctx.get_parameter_source(param.name) where the value came from.\n\nI only see the problem when the runner supplies default_map={'edition': 'paper'}. With no arguments and that map in place I expected DEFAULT_MAP during conversion. I get None. Can we cover the map case specifically?"
+  },
+  {
+    "id": "u07",
+    "kind": "release",
+    "probe_id": "jsonpath-nonmapping",
+    "clear": "TypeError patching a scalar\n\nWe reduced this to jsonpath_ng.parse(\"'blend'\").update(\"blend\", 2). The string should just come back untouched. Instead we get a TypeError about item assignment. Updating {'blend': 1} to {'blend': 2} works fine.\n\nI reproduced it with jsonpath-ng 1.8.0 installed in a clean venv. The 1.7.0 pin in the repo belongs to the docs build.",
+    "ambiguous": "TypeError patching a scalar\n\nWe reduced this to jsonpath_ng.parse(\"'blend'\").update(\"blend\", 2). The string should just come back untouched. Instead we get a TypeError about item assignment. Updating {'blend': 1} to {'blend': 2} works fine.\n\nThe 1.7.0 pin in the repo belongs to the docs build. I was going to try jsonpath-ng 1.8.0 in a clean venv but haven't yet. I don't have the dependencies from the original run."
+  },
+  {
+    "id": "u08",
+    "kind": "release",
+    "probe_id": "jsonpath-full-path",
+    "clear": "Storing wildcard matches by path breaks our export\n\nThe input is an object with two entries under items. $.items[*].rack_id returns both rack IDs correctly. When I try to use each match.full_path as a dict key with the ID as its value, Python raises AttributeError ('Index' object has no attribute 'index'). I expected both rows to make it into the dict.\n\nI ran the export with jsonpath-ng==1.8.0. Downgrading to 1.7.0 fixes it here.",
+    "ambiguous": "Storing wildcard matches by path breaks our export\n\nThe input is an object with two entries under items. $.items[*].rack_id returns both rack IDs correctly. When I try to use each match.full_path as a dict key with the ID as its value, Python raises AttributeError ('Index' object has no attribute 'index'). I expected both rows to make it into the dict.\n\nThe exporter runs on a worker I can't inspect. Both jsonpath-ng==1.8.0 and jsonpath-ng==1.7.0 are in the build cache and I can't tell which one the worker installed."
+  },
+  {
+    "id": "u09",
+    "kind": "observable",
+    "probe_id": "click-parameter-source",
+    "clear": "Source of --flavor missing in Click 8.4.0\n\nThis is a single option on a command, using a subclass of click.ParamType. I log ctx.get_parameter_source(param.name) during convert. I was trying to work out why our config labels were blank.\n\nWhen I supply --flavor explicit, the source is None during conversion. It should be COMMANDLINE like it is later in the command body. Omitting --flavor also gives None instead of DEFAULT for the declared fallback.",
+    "ambiguous": "Source of --flavor missing in Click 8.4.0\n\nThis is a single option on a command, using a subclass of click.ParamType. I log ctx.get_parameter_source(param.name) during convert. I was trying to work out why our config labels were blank.\n\nThe option reads envvar='BUILD_FLAVOR'. With BUILD_FLAVOR set and no arguments, conversion reports None for the value pulled from the environment. I need to see ENVIRONMENT in that case."
+  },
+  {
+    "id": "u10",
+    "kind": "release",
+    "probe_id": "jsonpath-nonmapping",
+    "clear": "The cleaner fails under jsonpath-ng 1.8.0. I checked the package metadata inside the failing process, since we also build a separate service with jsonpath-ng 1.9.1.\n\nThe import cleaner calls filter on a plain named field 'token2' with an always-true predicate. In jsonpath-ng both the string \"token2\" and the list [\"token2\"] trigger a TypeError about indices needing to be integers. Neither has a key to remove. I'd expect each input back unchanged. The dictionary case removes the requested key just fine.",
+    "ambiguous": "We build a separate service with jsonpath-ng 1.9.1. The cleaner's package metadata was lost when its job expired. The jsonpath-ng 1.8.0 in the ticket title was copied from a similar report.\n\nThe import cleaner calls filter on a plain named field 'token2' with an always-true predicate. In jsonpath-ng both the string \"token2\" and the list [\"token2\"] trigger a TypeError about indices needing to be integers. Neither has a key to remove. I'd expect each input back unchanged. The dictionary case removes the requested key just fine."
+  },
+  {
+    "id": "u11",
+    "kind": "release",
+    "probe_id": "click-exit-stderr",
+    "clear": "The nightly test started failing this week. Under click.testing.CliRunner the command prints a warning to sys.stderr, then does sys.exit(71). The warning is gone from the combined Result.output even though we expect it to be there. Same exit after a stdout print works fine.\n\nThe failure is in the job running click==8.2.0. The comparison job is green on click==8.1.8.\nPython is 3.12.5 in both jobs.",
+    "ambiguous": "The nightly test started failing this week. Under click.testing.CliRunner the command prints a warning to sys.stderr, then does sys.exit(71). The warning is gone from the combined Result.output even though we expect it to be there. Same exit after a stdout print works fine.\n\nOne job runs click==8.2.0 and the other runs click==8.1.8. Our report merges both jobs and dropped the job name from the one failing test.\nPython is 3.12.5 in both jobs."
+  },
+  {
+    "id": "u12",
+    "kind": "observable",
+    "probe_id": "jsonpath-full-path",
+    "clear": "Regression in a tiny jsonpath-ng 1.8.0 example. I call parse('$.items[*].sector').find(doc) on a two-element items array. Reading m.value works for both matches.\n\nThe next line is by_path = {m.full_path: m.value for m in matches}. That raises AttributeError when the dict hashes the path. I need a separate entry for each position.",
+    "ambiguous": "Regression in a tiny jsonpath-ng 1.8.0 example. I call parse('$.items[*].sector').find(doc) on a two-element items array. Reading m.value works for both matches.\n\nWe save each m.full_path with pickle.dumps and load it again in another process. pickle.loads fails on the saved path. Can we check that a pickled full_path survives a round trip?"
+  },
+  {
+    "id": "u13",
+    "kind": "observable",
+    "probe_id": "jsonpath-nonmapping",
+    "clear": "Repro in jsonpath-ng 1.8.0\n\npath = parse(\"'beam'\")\ndata = [\"beam\"]\nout = path.update(data, 2)\n\nA dictionary with a beam key gets the new value, as expected. I expected the list to come back unchanged. Instead update raises TypeError saying list indices must be integers.",
+    "ambiguous": "Repro in jsonpath-ng 1.8.0\n\npath = parse(\"'beam'\")\ndata = [\"beam\"]\nout = path.update(data, 2)\n\nA dictionary with a beam key gets the new value, as expected. Our test checks out is data for the list. We require the original object back when nothing needs updating. Can we check object identity even when two lists compare equal?"
+  },
+  {
+    "id": "u14",
+    "kind": "observable",
+    "probe_id": "click-exit-stderr",
+    "clear": "Click 8.2.0 on Linux. I'm using CliRunner.invoke for a little command that calls sys.exit(12). The command prints to stderr just before exiting.\n\nThe warning never appears in result.output. Printing the same warning to stdout instead puts it in result.output with the same exit status. I expected it to be captured either way.",
+    "ambiguous": "Click 8.2.0 on Linux. I'm using CliRunner.invoke for a little command that calls sys.exit(12). The command prints to stderr just before exiting.\n\nThe command also prints a header to stdout before that warning. In result.output the warning comes first, then the header. The two lines need to stay in write order."
+  },
+  {
+    "id": "u15",
+    "kind": "release",
+    "probe_id": "jsonpath-full-path",
+    "clear": "Python dict construction dies in our jsonpath-ng helper. We walk $.items[*].folio, with two items and a string folio on each. A plain list of match values is fine. Using the full_path objects as keys for those values throws AttributeError about 'index' inside the hash function. The dictionary should contain both values.\n\nThe successful notebook uses jsonpath-ng 1.9.1. In the failing notebook I checked the running kernel and it has jsonpath-ng 1.8.0.",
+    "ambiguous": "Python dict construction dies in our jsonpath-ng helper. We walk $.items[*].folio, with two items and a string folio on each. A plain list of match values is fine. Using the full_path objects as keys for those values throws AttributeError about 'index' inside the hash function. The dictionary should contain both values.\n\nThe successful notebook uses jsonpath-ng 1.9.1. A shell on the same host as the failing notebook reports jsonpath-ng 1.8.0, but its kernel runs in a remote environment and we can't see its packages."
+  },
+  {
+    "id": "u16",
+    "kind": "release",
+    "probe_id": "click-parameter-source",
+    "clear": "Click 8.4.0 is installed in the failing test environment. The lock file still lists Click 8.4.1 because the test installs the older wheel after syncing.\n\nI can reproduce this with just --region2 and a custom click.ParamType. Inside ParamType.convert I get None from ctx.get_parameter_source(param.name). It should tell me DEFAULT if the option uses its built-in fallback or COMMANDLINE if I pass --region2 explicit. I see COMMANDLINE once I reach the command body with that explicit value.",
+    "ambiguous": "The lock file lists Click 8.4.1, but the test installs a different wheel after syncing. Click 8.4.0 is one of several candidates. The install log was truncated before the wheel name.\n\nI can reproduce this with just --region2 and a custom click.ParamType. Inside ParamType.convert I get None from ctx.get_parameter_source(param.name). It should tell me DEFAULT if the option uses its built-in fallback or COMMANDLINE if I pass --region2 explicit. I see COMMANDLINE once I reach the command body with that explicit value."
+  },
+  {
+    "id": "u17",
+    "kind": "release",
+    "probe_id": "jsonpath-full-path",
+    "clear": "AttributeError building a path index\n\nThis fails in a fresh install of jsonpath-ng 1.8.0. The bug form still says 1.7.0 because that is the version where this last worked.\n\nSmall repro with jsonpath-ng. Find $.items[*].stamp in a document with two items. I get the expected two strings from [m.value for m in hits]. I should get the same two strings from the values of {m.full_path: m.value for m in hits}, but using the path as a dictionary key blows up because Index has no attribute 'index'.",
+    "ambiguous": "AttributeError building a path index\n\nThe bug form still says 1.7.0 because that is the version where this last worked. Our resolver allows jsonpath-ng>=1.8.0 now. Nobody saved the resolved version from the broken build.\n\nSmall repro with jsonpath-ng. Find $.items[*].stamp in a document with two items. I get the expected two strings from [m.value for m in hits]. I should get the same two strings from the values of {m.full_path: m.value for m in hits}, but using the path as a dictionary key blows up because Index has no attribute 'index'."
+  },
+  {
+    "id": "u18",
+    "kind": "observable",
+    "probe_id": "click-parameter-source",
+    "clear": "In Click 8.4.0 our custom ParamType for --pool uses ctx.get_parameter_source(param.name) in convert. The option has a normal string default. Supplying --pool explicit gives COMMANDLINE in the command callback.\n\nEarlier in convert I only get None for that argument. I expected COMMANDLINE there too. With --pool omitted, the source in convert is missing as well and should be DEFAULT.",
+    "ambiguous": "In Click 8.4.0 our custom ParamType for --pool uses ctx.get_parameter_source(param.name) in convert. The option has a normal string default. Supplying --pool explicit gives COMMANDLINE in the command callback.\n\nThe missing source only concerns interactive input. We set prompt=True and type a value at the prompt. I expected PROMPT inside convert for that response. Can we exercise that interactive path?"
+  },
+  {
+    "id": "u19",
+    "kind": "release",
+    "probe_id": "jsonpath-nonmapping",
+    "clear": "Our jsonpath-ng job blows up on a list whose only entry is \"lime\". For the literal field 'lime', update(data, 2) and filter(lambda v: True, data) both try to index the list by a string and raise TypeError. I expect both to return [\"lime\"] without changing it. Updating and filtering a real lime key in a dict both work.\n\nFailing job details from pip freeze\njsonpath-ng==1.8.0\nply==3.11",
+    "ambiguous": "Our jsonpath-ng job blows up on a list whose only entry is \"lime\". For the literal field 'lime', update(data, 2) and filter(lambda v: True, data) both try to index the list by a string and raise TypeError. I expect both to return [\"lime\"] without changing it. Updating and filtering a real lime key in a dict both work.\n\nThis is the pip freeze from a proposed rebuild we haven't deployed\njsonpath-ng==1.8.0\nply==3.11\nWe no longer have the package list from the failing job."
+  },
+  {
+    "id": "u20",
+    "kind": "observable",
+    "probe_id": "click-exit-stderr",
+    "clear": "I'm trying to pin down a capture bug in Click 8.2.0. CliRunner runs a command that prints \"test\" on stderr and calls sys.exit(65). The result has exit_code 65.\n\nThe assertion that 'test' is in result.output fails. With stdout in place of stderr it passes, and I'd expect both to pass.",
+    "ambiguous": "I'm trying to pin down a capture bug in Click 8.2.0. CliRunner runs a command that prints \"test\" on stderr and calls sys.exit(65). The result has exit_code 65.\n\nIt's the trailing newline in result.output that I'm checking. The snapshot requires exactly one newline after 'test', but there are two. Trimming the string makes the mismatch invisible."
+  },
+  {
+    "id": "u21",
+    "kind": "release",
+    "probe_id": "click-exit-stderr",
+    "clear": "I confirmed the failing run is using Click 8.2.0. We tried Click 8.3.2 separately and that run was fine.\n\nCliRunner fails to capture our message in Result.output when the command does print(\"test\", file=sys.stderr) and then sys.exit(9). We expected 'test' to be present. I get it if I send the same line to stdout. This is with a plain Click command and no options.",
+    "ambiguous": "I wrote down Click 8.2.0 from memory. I may be mixing it up with a previous project and can't inspect the failed run. We tried Click 8.3.2 separately and that run was fine.\n\nCliRunner fails to capture our message in Result.output when the command does print(\"test\", file=sys.stderr) and then sys.exit(9). We expected 'test' to be present. I get it if I send the same line to stdout. This is with a plain Click command and no options."
+  },
+  {
+    "id": "u22",
+    "kind": "observable",
+    "probe_id": "jsonpath-nonmapping",
+    "clear": "jsonpath-ng 1.8.0. Our cleaner has a field called 'moss'. If the entire input is the string \"moss\", calling filter with a predicate that returns True is giving us trouble. With a dict the same filter clears the field.\n\nI get TypeError about string indices when I call filter on that string. I expected to get \"moss\" back unmodified.",
+    "ambiguous": "jsonpath-ng 1.8.0. Our cleaner has a field called 'moss'. If the entire input is the string \"moss\", calling filter with a predicate that returns True is giving us trouble. With a dict the same filter clears the field.\n\nOur loader uses a str subclass with a source file attached. The result from filter is a plain str with the source file gone. Could we check whether the subclass and its metadata survive filtering?"
+  },
+  {
+    "id": "u23",
+    "kind": "release",
+    "probe_id": "click-parameter-source",
+    "clear": "Conversion can't tell whether I passed --dialect\n\nThe reproducer fails on Click 8.4.0 in the app container. The host runs Click 8.4.2 and the same reproducer passes there.\n\nMy custom click.ParamType calls ctx.get_parameter_source(param.name) in convert. Passing --dialect explicit yields None there and COMMANDLINE later in the command. Leaving it out yields None during conversion too. I need COMMANDLINE for the supplied value and DEFAULT for the ordinary option default, both during conversion.",
+    "ambiguous": "Conversion can't tell whether I passed --dialect\n\nThe host runs Click 8.4.2 and the same reproducer passes there. Click 8.4.0 is listed in the old container manifest, but we rebuilt the app container with unpinned dependencies. I can't check what it picked up.\n\nMy custom click.ParamType calls ctx.get_parameter_source(param.name) in convert. Passing --dialect explicit yields None there and COMMANDLINE later in the command. Leaving it out yields None during conversion too. I need COMMANDLINE for the supplied value and DEFAULT for the ordinary option default, both during conversion."
+  },
+  {
+    "id": "u24",
+    "kind": "observable",
+    "probe_id": "jsonpath-full-path",
+    "clear": "jsonpath-ng 1.8.0 broke a location cache. The query $.items[*].zone_code selects two different strings. Getting the values from the matches is fine.\n\nI want to store those strings in a Python dict keyed by the original match.full_path objects. Building that dictionary now raises an AttributeError about 'index' instead of giving me both entries.",
+    "ambiguous": "jsonpath-ng 1.8.0 broke a location cache. The query $.items[*].zone_code selects two different strings. Getting the values from the matches is fine.\n\nI turn each match.full_path into a string and feed that string back to parse(). The reconstructed path doesn't find the original value in the same document. Can we test that string round trip?"
+  },
+  {
+    "id": "u25",
+    "kind": "observable",
+    "probe_id": "jsonpath-nonmapping",
+    "clear": "On jsonpath-ng 1.8.0 I'm updating the literal field 'oak'. The incoming value can be [\"oak\"] or just \"oak\". The literal update to 2 on {\"oak\": 1} works.\n\nCalling update with 2 on either of those non-dictionary inputs throws TypeError. I'm expecting an unchanged list and an unchanged string back.",
+    "ambiguous": "On jsonpath-ng 1.8.0 I'm updating the literal field 'oak'. The incoming value can be [\"oak\"] or just \"oak\". The literal update to 2 on {\"oak\": 1} works.\n\nI pass a function as the replacement to update so it can record the old value. I need to check that this function is never called for either non-dictionary input. The audit log says it ran for both."
+  },
+  {
+    "id": "u26",
+    "kind": "release",
+    "probe_id": "click-parameter-source",
+    "clear": "A custom click.ParamType for --site-code can't see the source of its input.\n\nI'm checking ctx.get_parameter_source(param.name) inside convert. A normal option default should give DEFAULT and an argument typed on the command line should give COMMANDLINE. Instead both return None. With --site-code explicit, a second check in the command itself correctly says COMMANDLINE.\n\nThe regression is on Click 8.4.0. I verified that installation in the active venv. I also have a passing test on Click 8.5.1 in a different venv.",
+    "ambiguous": "A custom click.ParamType for --site-code can't see the source of its input.\n\nI'm checking ctx.get_parameter_source(param.name) inside convert. A normal option default should give DEFAULT and an argument typed on the command line should give COMMANDLINE. Instead both return None. With --site-code explicit, a second check in the command itself correctly says COMMANDLINE.\n\nI have a passing test on Click 8.5.1 in a different venv. Our issue template fills in Click 8.4.0 automatically, and I left that alone because the original venv had already been removed."
+  },
+  {
+    "id": "u27",
+    "kind": "observable",
+    "probe_id": "click-exit-stderr",
+    "clear": "Click 8.2.0. We run a command through CliRunner and print a diagnostic to sys.stderr immediately before sys.exit(31). The exit status looks right.\n\nI can't find the diagnostic anywhere in the combined result.output. I expect the message to be included there, like it is if I swap sys.stderr for sys.stdout.",
+    "ambiguous": "Click 8.2.0. We run a command through CliRunner and print a diagnostic to sys.stderr immediately before sys.exit(31). The exit status looks right.\n\nThe assertion that result.stdout is empty fails because it contains the diagnostic from stderr. We want to verify the two separate streams stay isolated. The combined result.output can't tell us which stream got the line."
+  },
+  {
+    "id": "u28",
+    "kind": "release",
+    "probe_id": "jsonpath-full-path",
+    "clear": "The receipt builder takes matches from $.items[*].recipient for two items, then makes a dict using match.full_path as the key and match.value as the value. The first insertion raises AttributeError about a missing 'index'. I can read both values normally and expect to be able to keep both in the dict.\n\nI first saw this after an upgrade. In the failing worker, importlib.metadata.version('jsonpath-ng') returns '1.8.0'. A rollback to jsonpath-ng 1.7.0 gives us a good run.",
+    "ambiguous": "The receipt builder takes matches from $.items[*].recipient for two items, then makes a dict using match.full_path as the key and match.value as the value. The first insertion raises AttributeError about a missing 'index'. I can read both values normally and expect to be able to keep both in the dict.\n\nI first saw this after an upgrade. The checked-in example says to install jsonpath-ng 1.8.0, but nobody knows which release the worker upgraded to. A rollback to jsonpath-ng 1.7.0 gives us a good run."
+  },
+  {
+    "id": "u29",
+    "kind": "release",
+    "probe_id": "click-exit-stderr",
+    "clear": "Output disappears in command tests\n\nConfirmed this on Click 8.2.0. The issue predates our upgrade to Click 8.5.1, where the test passes.\n\nOur Click command just writes a line to stderr and calls sys.exit(2) itself. I expect CliRunner().invoke(cmd).output to contain that line but get an empty string. A version of the command that writes to stdout before the same exit returns the line as expected.",
+    "ambiguous": "Output disappears in command tests\n\nOur support form suggests Click 8.2.0 as an example. I can't retrieve the actual package version from the affected machine. A separate test with Click 8.5.1 passes.\n\nOur Click command just writes a line to stderr and calls sys.exit(2) itself. I expect CliRunner().invoke(cmd).output to contain that line but get an empty string. A version of the command that writes to stdout before the same exit returns the line as expected."
+  },
+  {
+    "id": "u30",
+    "kind": "observable",
+    "probe_id": "jsonpath-full-path",
+    "clear": "On jsonpath-ng 1.8.0 I fetch $.items[*].parcel for two items. I get the right values from the matches. My problem is with the full_path objects for those values.\n\nThe dict comprehension {m.full_path: m.value for m in hits} crashes while hashing a key. It says Index has no attribute 'index'. I expect one entry per item.",
+    "ambiguous": "On jsonpath-ng 1.8.0 I fetch $.items[*].parcel for two items. I get the right values from the matches. My problem is with the full_path objects for those values.\n\nI need to compare paths across two calls to find on the same data. The full_path of the first match from one call compares unequal to the full_path of the first match from the next. Can we check equality across calls?"
+  },
+  {
+    "id": "u31",
+    "kind": "release",
+    "probe_id": "jsonpath-nonmapping",
+    "clear": "I can trigger a TypeError with a plain string in our jsonpath-ng cleanup step. The field is 'reed' and the data is the string \"reed\". I tried update with a replacement of 2 and filter with a predicate that always returns True. Both raise. I expected the string back untouched in each case. A dictionary with a reed key updates and filters correctly.\n\nThe working environment is on jsonpath-ng 1.9.1. I logged the version at the point of failure on the other machine and got jsonpath-ng 1.8.0.",
+    "ambiguous": "I can trigger a TypeError with a plain string in our jsonpath-ng cleanup step. The field is 'reed' and the data is the string \"reed\". I tried update with a replacement of 2 and filter with a predicate that always returns True. Both raise. I expected the string back untouched in each case. A dictionary with a reed key updates and filters correctly.\n\nThe working environment is on jsonpath-ng 1.9.1. Someone suggested the other machine might be on jsonpath-ng 1.8.0 based on when it was set up. We have no package list for that machine."
+  },
+  {
+    "id": "u32",
+    "kind": "observable",
+    "probe_id": "click-parameter-source",
+    "clear": "Click 8.4.0 on Python 3.12. I use a custom click.ParamType for --bucket and inspect ctx.get_parameter_source(param.name) while parsing. The command sees COMMANDLINE for --bucket explicit.\n\nThe source is missing in ParamType.convert for that same argument. I expect COMMANDLINE there. With the option omitted it is also None during conversion instead of DEFAULT for the fallback.",
+    "ambiguous": "Click 8.4.0 on Python 3.12. I use a custom click.ParamType for --bucket and inspect ctx.get_parameter_source(param.name) while parsing. The command sees COMMANDLINE for --bucket explicit.\n\nI need the source from the option's own callback, registered with callback= on click.option. That callback gets None instead of COMMANDLINE for --bucket explicit. Can we check the callback between type conversion and entry into the command?"
+  }
+]

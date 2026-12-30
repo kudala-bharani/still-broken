@@ -1,0 +1,72 @@
+[
+  {
+    "repo": "tobymao/sqlglot",
+    "number": 9160,
+    "base": "fe09eb5c2c7269acb908af083539d0aaeca25b93"
+  },
+  {
+    "repo": "tobymao/sqlglot",
+    "number": 9146,
+    "base": "fccb2380b247f652e668d6508f1a3d2ff9a8eee2"
+  },
+  {
+    "repo": "petl-developers/petl",
+    "number": 821,
+    "base": "7a3e0e359c64ffcfe8b86f43d5b610fdefb8b2cb"
+  },
+  {
+    "repo": "kayak/pypika",
+    "number": 3526,
+    "base": "da6ea2a21bedb1bfb32f8f44822d05d42fe53f27"
+  },
+  {
+    "repo": "stefankoegl/python-json-patch",
+    "number": 190,
+    "base": "a70ec8446bba3d0647875705f30fd2f21f3feb87"
+  },
+  {
+    "repo": "pydantic/pydantic",
+    "number": 14056,
+    "base": "66d175c471f34404aabec5e223fb1791b3780ae9"
+  },
+  {
+    "repo": "macbre/sql-metadata",
+    "number": 693,
+    "base": "203a9104fcb292edc70974b5bb7aa89230931bca"
+  },
+  {
+    "repo": "macbre/sql-metadata",
+    "number": 688,
+    "base": "8c2ac4024f941edfd3212b82113e880cec02b551"
+  },
+  {
+    "repo": "pallets/jinja",
+    "number": 769,
+    "base": "59de6fbde98de6719758b773a77f0559756756b5"
+  },
+  {
+    "repo": "python-poetry/tomlkit",
+    "number": 136,
+    "base": "3c3f4695c376cfb74b50704f923b5f3144e57360"
+  },
+  {
+    "repo": "jpvanhal/inflection",
+    "number": 56,
+    "base": "f06593039c0675f8c44b7981ffe0d707062e29ae"
+  },
+  {
+    "repo": "python-humanize/humanize",
+    "number": 12,
+    "base": "5dc4b8270d4af43450029b6290209f4715f61957"
+  },
+  {
+    "repo": "python-humanize/humanize",
+    "number": 24,
+    "base": "29d37fb15945433d295b942bd839ae152770eca0"
+  },
+  {
+    "repo": "python-babel/babel",
+    "number": 931,
+    "base": "d425f86a08d5f459d7380d7c196ecb33af564f5c"
+  }
+]

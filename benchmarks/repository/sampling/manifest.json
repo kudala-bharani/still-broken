@@ -1,0 +1,1145 @@
+{
+  "schema": 1,
+  "cutoff": "2026-12-29T01:36:27Z",
+  "cutoff_inclusive": false,
+  "fingerprint": "sha256-utf8-stripped-title-body-v1",
+  "reference_clock": "UTC",
+  "source": "GitHub public repositories",
+  "groups": {
+    "A": {
+      "unit": "issue",
+      "quota_per_repository": 12,
+      "query": "repo:{repo} is:issue created:<2026-12-29T01:36:27Z",
+      "sort": "created desc, number desc",
+      "page_size": 100,
+      "source_sort_key": "issue",
+      "repositories": [
+        {
+          "repo": "more-itertools/more-itertools",
+          "canonical": "more-itertools/more-itertools",
+          "repository_id": 4144530,
+          "returned": 100,
+          "screened": 12,
+          "selected": 12,
+          "withheld": 0,
+          "shortfall": 0
+        },
+        {
+          "repo": "python-humanize/humanize",
+          "canonical": "python-humanize/humanize",
+          "repository_id": 466683324,
+          "returned": 100,
+          "screened": 12,
+          "selected": 12,
+          "withheld": 0,
+          "shortfall": 0
+        },
+        {
+          "repo": "pypa/packaging",
+          "canonical": "pypa/packaging",
+          "repository_id": 19837758,
+          "returned": 100,
+          "screened": 12,
+          "selected": 12,
+          "withheld": 1,
+          "shortfall": 0
+        },
+        {
+          "repo": "jquast/wcwidth",
+          "canonical": "jquast/wcwidth",
+          "repository_id": 18464187,
+          "returned": 73,
+          "screened": 12,
+          "selected": 12,
+          "withheld": 0,
+          "shortfall": 0
+        },
+        {
+          "repo": "mahmoud/boltons",
+          "canonical": "mahmoud/boltons",
+          "repository_id": 8307391,
+          "returned": 100,
+          "screened": 12,
+          "selected": 12,
+          "withheld": 1,
+          "shortfall": 0
+        },
+        {
+          "repo": "tartley/colorama",
+          "canonical": "tartley/colorama",
+          "repository_id": 18892209,
+          "returned": 100,
+          "screened": 12,
+          "selected": 12,
+          "withheld": 0,
+          "shortfall": 0
+        }
+      ],
+      "target": 72,
+      "selected": 72,
+      "shortfall": 0,
+      "withheld": 2,
+      "earliest_issue": "2024-04-18T17:41:05Z",
+      "latest_issue": "2026-12-27T09:17:57Z",
+      "selected_at": "2026-12-29T01:41:13Z",
+      "rows": [
+        {
+          "repo": "more-itertools/more-itertools",
+          "number": 1418,
+          "created_at": "2026-12-27T08:02:03Z",
+          "sha256": "3be27d334fcdf6e385753a4293a2e85cacb7cda817f722a820a0885c8be89b3a",
+          "skip": false,
+          "url": "https://github.com/more-itertools/more-itertools/issues/1418"
+        },
+        {
+          "repo": "more-itertools/more-itertools",
+          "number": 1416,
+          "created_at": "2026-12-25T18:33:06Z",
+          "sha256": "668e96fe3b304d4bc41bf1305c25758b0b40b01199ec3d36ab9a988cf3c93b46",
+          "skip": false,
+          "url": "https://github.com/more-itertools/more-itertools/issues/1416"
+        },
+        {
+          "repo": "more-itertools/more-itertools",
+          "number": 1411,
+          "created_at": "2026-12-21T06:34:52Z",
+          "sha256": "8cd1bab228d4d852d8c41031aa987ad8296799b882049d2efc9ab5e5cd739516",
+          "skip": false,
+          "url": "https://github.com/more-itertools/more-itertools/issues/1411"
+        },
+        {
+          "repo": "more-itertools/more-itertools",
+          "number": 1407,
+          "created_at": "2026-12-18T13:26:58Z",
+          "sha256": "5dd4c47cfd3b482c4afae5ef2843f12b898bb2bbe5b3225f69410c55b4452e69",
+          "skip": false,
+          "url": "https://github.com/more-itertools/more-itertools/issues/1407"
+        },
+        {
+          "repo": "more-itertools/more-itertools",
+          "number": 1405,
+          "created_at": "2026-12-14T22:45:45Z",
+          "sha256": "e14890b1deb1626d1a7ba4ddc5941f03b44252bcb04c7f9d427e8fe622b5ef32",
+          "skip": false,
+          "url": "https://github.com/more-itertools/more-itertools/issues/1405"
+        },
+        {
+          "repo": "more-itertools/more-itertools",
+          "number": 1402,
+          "created_at": "2026-12-13T10:03:50Z",
+          "sha256": "2183a91c4c595844e3ef0c0a71cbd7da7e08bd01effc71a4f020b5030e7d4685",
+          "skip": false,
+          "url": "https://github.com/more-itertools/more-itertools/issues/1402"
+        },
+        {
+          "repo": "more-itertools/more-itertools",
+          "number": 1396,
+          "created_at": "2026-12-08T12:09:37Z",
+          "sha256": "2e0bd1aba0e55fa1f3d0df9b5b822e25652c6b54ed2154656e423938bf66077d",
+          "skip": false,
+          "url": "https://github.com/more-itertools/more-itertools/issues/1396"
+        },
+        {
+          "repo": "more-itertools/more-itertools",
+          "number": 1394,
+          "created_at": "2026-12-07T21:36:07Z",
+          "sha256": "03ecdba20e78f3fa36097dfd74a84c12e6a80565f378a8c97c1037dcec218b4b",
+          "skip": false,
+          "url": "https://github.com/more-itertools/more-itertools/issues/1394"
+        },
+        {
+          "repo": "more-itertools/more-itertools",
+          "number": 1380,
+          "created_at": "2026-11-30T03:01:37Z",
+          "sha256": "50972aa146cc4d9c2c98087bc4209cfc4833cae2130a077825f9088ffb19fd9e",
+          "skip": false,
+          "url": "https://github.com/more-itertools/more-itertools/issues/1380"
+        },
+        {
+          "repo": "more-itertools/more-itertools",
+          "number": 1376,
+          "created_at": "2026-11-28T17:16:37Z",
+          "sha256": "5eed0531163d9c35dbfaa54c214f2dc8462a887b81e6aa326ea857712b5ffe2a",
+          "skip": false,
+          "url": "https://github.com/more-itertools/more-itertools/issues/1376"
+        },
+        {
+          "repo": "more-itertools/more-itertools",
+          "number": 1374,
+          "created_at": "2026-11-28T16:29:24Z",
+          "sha256": "a0efeb56ddf29af761c5396d032dfdf6f8d46152a0b4422199f5fb0ddb1736e2",
+          "skip": false,
+          "url": "https://github.com/more-itertools/more-itertools/issues/1374"
+        },
+        {
+          "repo": "more-itertools/more-itertools",
+          "number": 1371,
+          "created_at": "2026-11-25T22:31:51Z",
+          "sha256": "00539861deda28b209d05b0e76442c1db9fddcf06acceb3ac4ab62ae730cf537",
+          "skip": false,
+          "url": "https://github.com/more-itertools/more-itertools/issues/1371"
+        },
+        {
+          "repo": "python-humanize/humanize",
+          "number": 602,
+          "created_at": "2026-12-26T13:22:03Z",
+          "sha256": "d0475d7007d4f70cc152893f54c2cbbbd25c89f8732ad373fac26c657edee36f",
+          "skip": false,
+          "url": "https://github.com/python-humanize/humanize/issues/602"
+        },
+        {
+          "repo": "python-humanize/humanize",
+          "number": 601,
+          "created_at": "2026-12-26T10:12:40Z",
+          "sha256": "6112e4fc0568a6da0f8a23165acd47630280c6bb06d7ae7418aca2bcbdd31ea5",
+          "skip": false,
+          "url": "https://github.com/python-humanize/humanize/issues/601"
+        },
+        {
+          "repo": "python-humanize/humanize",
+          "number": 592,
+          "created_at": "2026-12-24T07:25:52Z",
+          "sha256": "7084269b0b2bef6380ef99f6949cca413085a165eca8b0c1e7d3ab70b562b882",
+          "skip": false,
+          "url": "https://github.com/python-humanize/humanize/issues/592"
+        },
+        {
+          "repo": "python-humanize/humanize",
+          "number": 582,
+          "created_at": "2026-12-21T20:46:24Z",
+          "sha256": "aa08f83c6792d1c97499ed8fdaef7eaa8cc88153cd9a88212b0b57df72fdd181",
+          "skip": false,
+          "url": "https://github.com/python-humanize/humanize/issues/582"
+        },
+        {
+          "repo": "python-humanize/humanize",
+          "number": 580,
+          "created_at": "2026-12-21T15:06:55Z",
+          "sha256": "f944efc42317c2f66ee23f549a6670311c31aada32c6f16f4cc77ef537c1c9b2",
+          "skip": false,
+          "url": "https://github.com/python-humanize/humanize/issues/580"
+        },
+        {
+          "repo": "python-humanize/humanize",
+          "number": 578,
+          "created_at": "2026-12-21T14:28:17Z",
+          "sha256": "3c38b383b92afcdd47491ff0add278690f65e5f0be7f5ab61d3ff0b63dde67e5",
+          "skip": false,
+          "url": "https://github.com/python-humanize/humanize/issues/578"
+        },
+        {
+          "repo": "python-humanize/humanize",
+          "number": 566,
+          "created_at": "2026-12-17T08:46:34Z",
+          "sha256": "f1e3ed2487dd9b5d15fc8e6ab853fa68042767c0986f4059e5082d43981d7aa5",
+          "skip": false,
+          "url": "https://github.com/python-humanize/humanize/issues/566"
+        },
+        {
+          "repo": "python-humanize/humanize",
+          "number": 559,
+          "created_at": "2026-12-16T06:46:51Z",
+          "sha256": "f27412b9081d6cebe2117747e8ed3dabcb17b70247612ac9311f16c2402dd899",
+          "skip": false,
+          "url": "https://github.com/python-humanize/humanize/issues/559"
+        },
+        {
+          "repo": "python-humanize/humanize",
+          "number": 557,
+          "created_at": "2026-12-15T11:08:03Z",
+          "sha256": "2d2e744b758f8e8790c38f0cf42d1f4c3c1c68e5246c2ecfc033ef2ee58e0693",
+          "skip": false,
+          "url": "https://github.com/python-humanize/humanize/issues/557"
+        },
+        {
+          "repo": "python-humanize/humanize",
+          "number": 556,
+          "created_at": "2026-12-14T21:32:59Z",
+          "sha256": "7f0c08813d797ff76f80fa9b4923b5786ba123c59b4b0c45263a4083a106cb71",
+          "skip": false,
+          "url": "https://github.com/python-humanize/humanize/issues/556"
+        },
+        {
+          "repo": "python-humanize/humanize",
+          "number": 538,
+          "created_at": "2026-12-02T14:31:46Z",
+          "sha256": "2a2ab0fbdd637f75a53ef61420038b3723985775ede0464c6fd2dc9829eab2f5",
+          "skip": false,
+          "url": "https://github.com/python-humanize/humanize/issues/538"
+        },
+        {
+          "repo": "python-humanize/humanize",
+          "number": 537,
+          "created_at": "2026-12-02T05:13:26Z",
+          "sha256": "5d08d97ad96c7e1f58951e82127f494e8d41d30c03cf6f1c79cca765b38c45ef",
+          "skip": false,
+          "url": "https://github.com/python-humanize/humanize/issues/537"
+        },
+        {
+          "repo": "pypa/packaging",
+          "number": 1661,
+          "created_at": "2026-12-27T09:17:57Z",
+          "sha256": "f7bd9f52197b9e127288dadc7688602657c6c2b93c5fc8a803f95a98ba0d6d06",
+          "skip": false,
+          "url": "https://github.com/pypa/packaging/issues/1661"
+        },
+        {
+          "repo": "pypa/packaging",
+          "number": 1654,
+          "created_at": "2026-12-25T21:09:01Z",
+          "sha256": "0cfe9cdba8b63009478ca5bcc554d7f2b38f6881a97f8a33ee0f6c24dd397f5f",
+          "skip": false,
+          "url": "https://github.com/pypa/packaging/issues/1654"
+        },
+        {
+          "repo": "pypa/packaging",
+          "number": 1644,
+          "created_at": "2026-12-17T09:38:21Z",
+          "sha256": "59574a5980e9cd7d42878dbec5ab2eaa9a4e7f71778b6f64d98f8c82accc99c2",
+          "skip": false,
+          "url": "https://github.com/pypa/packaging/issues/1644"
+        },
+        {
+          "repo": "pypa/packaging",
+          "number": 1641,
+          "created_at": "2026-12-15T20:35:22Z",
+          "sha256": "efb7d908856a718dd0042270a41dd7371268560c927c1d343f86e7ca3e204260",
+          "skip": false,
+          "url": "https://github.com/pypa/packaging/issues/1641"
+        },
+        {
+          "repo": "pypa/packaging",
+          "number": 1636,
+          "created_at": "2026-12-14T19:01:38Z",
+          "sha256": "c362162e72daaf308da0588701a9c59c4878528ed436c3754f2956c26131ad3c",
+          "skip": false,
+          "url": "https://github.com/pypa/packaging/issues/1636"
+        },
+        {
+          "repo": "pypa/packaging",
+          "number": 1591,
+          "created_at": "2026-11-29T06:55:33Z",
+          "sha256": "eb5b9adde1dd130095da288985fd12980d5766568269a47de8666232e98d0c80",
+          "skip": false,
+          "url": "https://github.com/pypa/packaging/issues/1591"
+        },
+        {
+          "repo": "pypa/packaging",
+          "number": 1587,
+          "created_at": "2026-11-26T19:55:20Z",
+          "sha256": "7b23edffbda439d2588d169b7dd5381b79cccd9b6fd9a334622c4cf54eb5de72",
+          "skip": true,
+          "url": "https://github.com/pypa/packaging/issues/1587"
+        },
+        {
+          "repo": "pypa/packaging",
+          "number": 1584,
+          "created_at": "2026-11-25T22:05:51Z",
+          "sha256": "2d5efb7978d04d4a93bf4c145cc3d46b04030828d2533c6cfad18023a9792b8c",
+          "skip": false,
+          "url": "https://github.com/pypa/packaging/issues/1584"
+        },
+        {
+          "repo": "pypa/packaging",
+          "number": 1546,
+          "created_at": "2026-11-16T21:09:38Z",
+          "sha256": "d98e48d363558f1edb965eb401beba03c7e44203e498df8a58160f29975a8805",
+          "skip": false,
+          "url": "https://github.com/pypa/packaging/issues/1546"
+        },
+        {
+          "repo": "pypa/packaging",
+          "number": 1503,
+          "created_at": "2026-11-08T13:58:10Z",
+          "sha256": "0895da7bc4a600580c15ced2785dc5357059610df4ac0b52898078b5e1f454d0",
+          "skip": false,
+          "url": "https://github.com/pypa/packaging/issues/1503"
+        },
+        {
+          "repo": "pypa/packaging",
+          "number": 1500,
+          "created_at": "2026-11-07T16:09:35Z",
+          "sha256": "10fe337da3f017ac4ec120dbfe49165a46d75c0afd7de50251c486faed727425",
+          "skip": false,
+          "url": "https://github.com/pypa/packaging/issues/1500"
+        },
+        {
+          "repo": "pypa/packaging",
+          "number": 1499,
+          "created_at": "2026-11-07T16:09:13Z",
+          "sha256": "0bbfa4eb812e623c19b80fd8fa77b7ecf608685dfe1236ee1ff8d3213c02d971",
+          "skip": false,
+          "url": "https://github.com/pypa/packaging/issues/1499"
+        },
+        {
+          "repo": "jquast/wcwidth",
+          "number": 345,
+          "created_at": "2026-12-20T14:43:44Z",
+          "sha256": "cce95f09be7a786f84da6e6831f9ec99e480acbc7af9a424b68efb0e58d7689d",
+          "skip": false,
+          "url": "https://github.com/jquast/wcwidth/issues/345"
+        },
+        {
+          "repo": "jquast/wcwidth",
+          "number": 332,
+          "created_at": "2026-11-25T22:25:07Z",
+          "sha256": "80d473180807187941c7ee782612ba15480ae7ca9b458f052d248dc0ff8b78f9",
+          "skip": false,
+          "url": "https://github.com/jquast/wcwidth/issues/332"
+        },
+        {
+          "repo": "jquast/wcwidth",
+          "number": 297,
+          "created_at": "2026-10-16T05:18:57Z",
+          "sha256": "db681a282e6b63b88c15d732af7ab12dfeff36126fcd336c1daf67f9d55385ae",
+          "skip": false,
+          "url": "https://github.com/jquast/wcwidth/issues/297"
+        },
+        {
+          "repo": "jquast/wcwidth",
+          "number": 276,
+          "created_at": "2026-09-27T09:11:51Z",
+          "sha256": "249b67ae96705d934a7090bf0adf5feca76bc1215baab7355f6776a6839888e2",
+          "skip": false,
+          "url": "https://github.com/jquast/wcwidth/issues/276"
+        },
+        {
+          "repo": "jquast/wcwidth",
+          "number": 275,
+          "created_at": "2026-09-27T09:05:15Z",
+          "sha256": "ee7ef590cc586cc39954817e3d66cc15a8bcf1e10d1e80f64dcf7c4aa344ada4",
+          "skip": false,
+          "url": "https://github.com/jquast/wcwidth/issues/275"
+        },
+        {
+          "repo": "jquast/wcwidth",
+          "number": 242,
+          "created_at": "2026-09-14T14:13:14Z",
+          "sha256": "faf9686248bb5dbbe90960582a2fa5708e331776784654536a8e60bf81d6c0b9",
+          "skip": false,
+          "url": "https://github.com/jquast/wcwidth/issues/242"
+        },
+        {
+          "repo": "jquast/wcwidth",
+          "number": 237,
+          "created_at": "2026-08-31T03:08:16Z",
+          "sha256": "6f5937c8d0eec5d0b84d04964f161680ec68a74f80a51c0800effbc0472f983d",
+          "skip": false,
+          "url": "https://github.com/jquast/wcwidth/issues/237"
+        },
+        {
+          "repo": "jquast/wcwidth",
+          "number": 211,
+          "created_at": "2026-03-28T22:02:39Z",
+          "sha256": "e7ea05fd8fb30b9623190ae5236f51885f1ec054c0873830f6599f13934270d8",
+          "skip": false,
+          "url": "https://github.com/jquast/wcwidth/issues/211"
+        },
+        {
+          "repo": "jquast/wcwidth",
+          "number": 208,
+          "created_at": "2026-03-03T03:14:01Z",
+          "sha256": "bedc2c9415e4ae0908bdb08e4e7e16677394ad5b39211c0925a48844415510a2",
+          "skip": false,
+          "url": "https://github.com/jquast/wcwidth/issues/208"
+        },
+        {
+          "repo": "jquast/wcwidth",
+          "number": 198,
+          "created_at": "2026-01-27T12:17:38Z",
+          "sha256": "9226f09c85e746ab780421c886341f08b129cc14a7d1283389f5038292421e5d",
+          "skip": false,
+          "url": "https://github.com/jquast/wcwidth/issues/198"
+        },
+        {
+          "repo": "jquast/wcwidth",
+          "number": 197,
+          "created_at": "2026-01-27T09:44:27Z",
+          "sha256": "ebad9680aa6f7488d8334173af73a56463e99a45306530556dc7a0f673b2b093",
+          "skip": false,
+          "url": "https://github.com/jquast/wcwidth/issues/197"
+        },
+        {
+          "repo": "jquast/wcwidth",
+          "number": 190,
+          "created_at": "2026-01-25T07:59:02Z",
+          "sha256": "ce670db15d36a32de1ea7d5a93ff77e36bbf52cdc7dc8a151150158f1786912c",
+          "skip": false,
+          "url": "https://github.com/jquast/wcwidth/issues/190"
+        },
+        {
+          "repo": "mahmoud/boltons",
+          "number": 928,
+          "created_at": "2026-12-25T01:16:35Z",
+          "sha256": "57166ec29d1dafeb0eadc4136cbcd315f1dc68223e15bf5999d035ed272f386f",
+          "skip": false,
+          "url": "https://github.com/mahmoud/boltons/issues/928"
+        },
+        {
+          "repo": "mahmoud/boltons",
+          "number": 921,
+          "created_at": "2026-12-24T02:17:09Z",
+          "sha256": "882f51f995fb03bf9484bbda7b42e6d7bbbb76fe02d5d44761efc5b6934598e6",
+          "skip": false,
+          "url": "https://github.com/mahmoud/boltons/issues/921"
+        },
+        {
+          "repo": "mahmoud/boltons",
+          "number": 916,
+          "created_at": "2026-12-21T10:08:35Z",
+          "sha256": "a4b05f4ccc4a2d556df464fbe43fcbfef8bf3eff994105cf9a1d8c19c0a88643",
+          "skip": false,
+          "url": "https://github.com/mahmoud/boltons/issues/916"
+        },
+        {
+          "repo": "mahmoud/boltons",
+          "number": 911,
+          "created_at": "2026-12-20T08:27:21Z",
+          "sha256": "4b1c5c44cbfe66754175f2b752d1cf8280a2e6c2faf15b1801b1e79c7cfe1ef3",
+          "skip": false,
+          "url": "https://github.com/mahmoud/boltons/issues/911"
+        },
+        {
+          "repo": "mahmoud/boltons",
+          "number": 908,
+          "created_at": "2026-12-20T03:40:50Z",
+          "sha256": "97d0fdc591b1e1dcd5c2eddeff9c288deb1383a06255f7f70b89d238ffd1a62e",
+          "skip": false,
+          "url": "https://github.com/mahmoud/boltons/issues/908"
+        },
+        {
+          "repo": "mahmoud/boltons",
+          "number": 904,
+          "created_at": "2026-12-19T16:51:02Z",
+          "sha256": "e19bce5b5c212cd9693c04fabdca0b1775e4c3860b61ba86279ca7b7018a5995",
+          "skip": false,
+          "url": "https://github.com/mahmoud/boltons/issues/904"
+        },
+        {
+          "repo": "mahmoud/boltons",
+          "number": 896,
+          "created_at": "2026-12-16T03:43:00Z",
+          "sha256": "6e1530dba245163a1b100f46b129803d16821005d72b2c89b8fc15b1e99000a9",
+          "skip": false,
+          "url": "https://github.com/mahmoud/boltons/issues/896"
+        },
+        {
+          "repo": "mahmoud/boltons",
+          "number": 893,
+          "created_at": "2026-12-16T00:25:19Z",
+          "sha256": "4f5f410491a52cb9368c8329ba67b1ed5bacc3f580d6c889cfe3e0672cac7a4c",
+          "skip": false,
+          "url": "https://github.com/mahmoud/boltons/issues/893"
+        },
+        {
+          "repo": "mahmoud/boltons",
+          "number": 892,
+          "created_at": "2026-12-16T00:18:23Z",
+          "sha256": "09ff888afc1100c8e3c71128b3b02870de66db4ca8a534b96329303f7fcbe8da",
+          "skip": true,
+          "url": "https://github.com/mahmoud/boltons/issues/892"
+        },
+        {
+          "repo": "mahmoud/boltons",
+          "number": 887,
+          "created_at": "2026-12-14T08:00:36Z",
+          "sha256": "978deaadf6a608d039f49fcb473e92c742aa6b815609d2e6f4870f8bf1c3ab61",
+          "skip": false,
+          "url": "https://github.com/mahmoud/boltons/issues/887"
+        },
+        {
+          "repo": "mahmoud/boltons",
+          "number": 885,
+          "created_at": "2026-12-13T00:23:52Z",
+          "sha256": "372b15cdfb97d15dda2489c556862b70c32f9a85d91f23184bea695a836ab866",
+          "skip": false,
+          "url": "https://github.com/mahmoud/boltons/issues/885"
+        },
+        {
+          "repo": "mahmoud/boltons",
+          "number": 880,
+          "created_at": "2026-12-12T02:39:10Z",
+          "sha256": "3e5127c4f876d951819aa94f3b239eb17f3fa9d29e30d172b6b32c96c7ae2d86",
+          "skip": false,
+          "url": "https://github.com/mahmoud/boltons/issues/880"
+        },
+        {
+          "repo": "tartley/colorama",
+          "number": 441,
+          "created_at": "2026-10-13T18:13:04Z",
+          "sha256": "f1cfbfd9fc9092afcd09dc36a097200acb806d6f15a18b8fc81b8f09f5c139b5",
+          "skip": false,
+          "url": "https://github.com/tartley/colorama/issues/441"
+        },
+        {
+          "repo": "tartley/colorama",
+          "number": 434,
+          "created_at": "2026-08-27T08:56:58Z",
+          "sha256": "eba163b8273fd3b6a60f766184808cc9ec3708790daaef6ff10e2cc5c41b54b5",
+          "skip": false,
+          "url": "https://github.com/tartley/colorama/issues/434"
+        },
+        {
+          "repo": "tartley/colorama",
+          "number": 415,
+          "created_at": "2025-10-30T11:12:31Z",
+          "sha256": "de1486b79ddce37fb168eb62a965c395cf6c0abf6dfec5c1daf2836ddd6aa573",
+          "skip": false,
+          "url": "https://github.com/tartley/colorama/issues/415"
+        },
+        {
+          "repo": "tartley/colorama",
+          "number": 413,
+          "created_at": "2025-08-10T20:26:07Z",
+          "sha256": "27c64cdc5882b78ea5488bab790207b779a590e3d47180dab82c76896fcc6e7f",
+          "skip": false,
+          "url": "https://github.com/tartley/colorama/issues/413"
+        },
+        {
+          "repo": "tartley/colorama",
+          "number": 407,
+          "created_at": "2025-06-11T15:19:35Z",
+          "sha256": "fb5c1127c4f9858f35d8f6aa77da480a94f8d1fd0eb93b68054006af5cf5c6dc",
+          "skip": false,
+          "url": "https://github.com/tartley/colorama/issues/407"
+        },
+        {
+          "repo": "tartley/colorama",
+          "number": 405,
+          "created_at": "2025-04-29T09:13:55Z",
+          "sha256": "3776d169b8aae5668c6b46b20d5b17291f509d784f632630141dcfcf0cc452ab",
+          "skip": false,
+          "url": "https://github.com/tartley/colorama/issues/405"
+        },
+        {
+          "repo": "tartley/colorama",
+          "number": 400,
+          "created_at": "2025-02-09T00:53:54Z",
+          "sha256": "2f6a6dead140c5265656291f5d73d7224b389187ab8ebc43a48b8c010963191c",
+          "skip": false,
+          "url": "https://github.com/tartley/colorama/issues/400"
+        },
+        {
+          "repo": "tartley/colorama",
+          "number": 399,
+          "created_at": "2025-01-22T11:15:05Z",
+          "sha256": "0a5f02e7c3eab2856f2b677457b6078d857144779e0749c642f24436f819bb34",
+          "skip": false,
+          "url": "https://github.com/tartley/colorama/issues/399"
+        },
+        {
+          "repo": "tartley/colorama",
+          "number": 396,
+          "created_at": "2024-10-29T15:52:36Z",
+          "sha256": "6fd771e3f27f0e06b0831b6ee36b6a6ede8b72d952dd578067a4426df7bc4994",
+          "skip": false,
+          "url": "https://github.com/tartley/colorama/issues/396"
+        },
+        {
+          "repo": "tartley/colorama",
+          "number": 392,
+          "created_at": "2024-06-17T14:34:34Z",
+          "sha256": "311974e2efd562ca741fd214760732cc851c1394872ee1f47320a9c81d577f4c",
+          "skip": false,
+          "url": "https://github.com/tartley/colorama/issues/392"
+        },
+        {
+          "repo": "tartley/colorama",
+          "number": 389,
+          "created_at": "2024-04-19T08:26:58Z",
+          "sha256": "023279653acc6d361d720fe9c5dd5c28422326cc8c85979df5157021b2996d90",
+          "skip": false,
+          "url": "https://github.com/tartley/colorama/issues/389"
+        },
+        {
+          "repo": "tartley/colorama",
+          "number": 388,
+          "created_at": "2024-04-18T17:41:05Z",
+          "sha256": "8f76007334a830bc0fafbe389ab2790a81dff5fca9b7a0429c7836a20c0a29de",
+          "skip": false,
+          "url": "https://github.com/tartley/colorama/issues/388"
+        }
+      ]
+    },
+    "B": {
+      "unit": "linked_issue",
+      "quota_per_repository": 3,
+      "query": "repo:{repo} is:pr is:merged merged:<2026-12-29T01:36:27Z",
+      "sort": "created desc, number desc",
+      "page_size": 100,
+      "source_sort_key": "pull_request",
+      "repositories": [
+        {
+          "repo": "more-itertools/more-itertools",
+          "canonical": "more-itertools/more-itertools",
+          "repository_id": 4144530,
+          "returned": 100,
+          "screened": 36,
+          "selected": 3,
+          "withheld": 0,
+          "shortfall": 0
+        },
+        {
+          "repo": "python-humanize/humanize",
+          "canonical": "python-humanize/humanize",
+          "repository_id": 466683324,
+          "returned": 100,
+          "screened": 92,
+          "selected": 3,
+          "withheld": 0,
+          "shortfall": 0
+        },
+        {
+          "repo": "pypa/packaging",
+          "canonical": "pypa/packaging",
+          "repository_id": 19837758,
+          "returned": 100,
+          "screened": 100,
+          "selected": 0,
+          "withheld": 0,
+          "shortfall": 3
+        },
+        {
+          "repo": "jquast/wcwidth",
+          "canonical": "jquast/wcwidth",
+          "repository_id": 18464187,
+          "returned": 100,
+          "screened": 100,
+          "selected": 0,
+          "withheld": 0,
+          "shortfall": 3
+        },
+        {
+          "repo": "mahmoud/boltons",
+          "canonical": "mahmoud/boltons",
+          "repository_id": 8307391,
+          "returned": 100,
+          "screened": 26,
+          "selected": 3,
+          "withheld": 0,
+          "shortfall": 0
+        },
+        {
+          "repo": "tartley/colorama",
+          "canonical": "tartley/colorama",
+          "repository_id": 18892209,
+          "returned": 89,
+          "screened": 89,
+          "selected": 1,
+          "withheld": 0,
+          "shortfall": 2
+        }
+      ],
+      "target": 18,
+      "selected": 10,
+      "shortfall": 8,
+      "withheld": 0,
+      "earliest_issue": "2018-09-07T12:33:34Z",
+      "latest_issue": "2026-11-11T17:52:55Z",
+      "selected_at": "2026-12-29T01:50:47Z",
+      "rows": [
+        {
+          "repo": "more-itertools/more-itertools",
+          "number": 1358,
+          "created_at": "2026-11-11T17:52:55Z",
+          "sha256": "164c8f6752495bb91eb5cc81666259d4ff8aca6ea544519b46663b651b1e5f5f",
+          "skip": false,
+          "url": "https://github.com/more-itertools/more-itertools/issues/1358"
+        },
+        {
+          "repo": "more-itertools/more-itertools",
+          "number": 1344,
+          "created_at": "2026-10-31T12:48:08Z",
+          "sha256": "79edc8caa1b0627a2189a0df5263c6313118281bcd6cb3156a60962351ea9f41",
+          "skip": false,
+          "url": "https://github.com/more-itertools/more-itertools/issues/1344"
+        },
+        {
+          "repo": "more-itertools/more-itertools",
+          "number": 1293,
+          "created_at": "2026-09-22T13:17:13Z",
+          "sha256": "e939d76e55d23758bb43a75d4e10a0ce6b5c966b19c5d8249042c0bc339a74a8",
+          "skip": false,
+          "url": "https://github.com/more-itertools/more-itertools/issues/1293"
+        },
+        {
+          "repo": "python-humanize/humanize",
+          "number": 333,
+          "created_at": "2026-06-28T21:11:07Z",
+          "sha256": "e4f4c44d96eb5a4f9d612208ec727376e54b30229255e022b94ebe8be0635462",
+          "skip": false,
+          "url": "https://github.com/python-humanize/humanize/issues/333"
+        },
+        {
+          "repo": "python-humanize/humanize",
+          "number": 205,
+          "created_at": "2024-09-25T14:58:29Z",
+          "sha256": "57d8111b4140b3c78acc62fe9206546068b8ed84bf51f977cd5a859e236445f2",
+          "skip": false,
+          "url": "https://github.com/python-humanize/humanize/issues/205"
+        },
+        {
+          "repo": "python-humanize/humanize",
+          "number": 152,
+          "created_at": "2023-10-16T05:40:34Z",
+          "sha256": "cb43678594caefbff9988d5c7818ccaefc7cd41d577e3ca4e99ebb2d9565f8d3",
+          "skip": false,
+          "url": "https://github.com/python-humanize/humanize/issues/152"
+        },
+        {
+          "repo": "mahmoud/boltons",
+          "number": 479,
+          "created_at": "2026-09-07T08:46:43Z",
+          "sha256": "57c7ac2ccb862cd35b6168609f42ba2236696e9180b311d7bdcd8088675ed103",
+          "skip": false,
+          "url": "https://github.com/mahmoud/boltons/issues/479"
+        },
+        {
+          "repo": "mahmoud/boltons",
+          "number": 261,
+          "created_at": "2020-07-07T22:34:33Z",
+          "sha256": "8170f58c65c6e95738d1fdc9df906b5e2a944b68a8a023ce9587d42fe8d258e0",
+          "skip": false,
+          "url": "https://github.com/mahmoud/boltons/issues/261"
+        },
+        {
+          "repo": "mahmoud/boltons",
+          "number": 439,
+          "created_at": "2026-07-29T10:49:41Z",
+          "sha256": "34a85084deb08ff7c0dc3717923bcf99efb1ca370bdfe4097ff554349bbd53fc",
+          "skip": false,
+          "url": "https://github.com/mahmoud/boltons/issues/439"
+        },
+        {
+          "repo": "tartley/colorama",
+          "number": 185,
+          "created_at": "2018-09-07T12:33:34Z",
+          "sha256": "405d4dc69796c6f58d04032f043416a5914869ebe19ad168e537cb90133f04a3",
+          "skip": false,
+          "url": "https://github.com/tartley/colorama/issues/185"
+        }
+      ],
+      "max_pull_requests_per_repository": 100
+    },
+    "C": {
+      "unit": "linked_issue",
+      "quota_per_repository": 3,
+      "query": "repo:{repo} is:pr is:merged merged:<2026-12-29T01:36:27Z",
+      "sort": "created desc, number desc",
+      "page_size": 100,
+      "source_sort_key": "pull_request",
+      "repositories": [
+        {
+          "repo": "pyparsing/pyparsing",
+          "canonical": "pyparsing/pyparsing",
+          "repository_id": 91262163,
+          "returned": 100,
+          "screened": 20,
+          "selected": 3,
+          "withheld": 0,
+          "shortfall": 0
+        },
+        {
+          "repo": "jmespath/jmespath.py",
+          "canonical": "jmespath/jmespath.py",
+          "repository_id": 8300763,
+          "returned": 100,
+          "screened": 100,
+          "selected": 2,
+          "withheld": 0,
+          "shortfall": 1
+        },
+        {
+          "repo": "python-semver/python-semver",
+          "canonical": "python-semver/python-semver",
+          "repository_id": 3375726,
+          "returned": 100,
+          "screened": 47,
+          "selected": 3,
+          "withheld": 0,
+          "shortfall": 0
+        },
+        {
+          "repo": "sethmmorton/natsort",
+          "canonical": "SethMMorton/natsort",
+          "repository_id": 4209988,
+          "returned": 78,
+          "screened": 20,
+          "selected": 3,
+          "withheld": 0,
+          "shortfall": 0
+        },
+        {
+          "repo": "yaml/pyyaml",
+          "canonical": "yaml/pyyaml",
+          "repository_id": 2700147,
+          "returned": 78,
+          "screened": 78,
+          "selected": 1,
+          "withheld": 0,
+          "shortfall": 2
+        },
+        {
+          "repo": "pytest-dev/pluggy",
+          "canonical": "pytest-dev/pluggy",
+          "repository_id": 34739117,
+          "returned": 100,
+          "screened": 32,
+          "selected": 3,
+          "withheld": 0,
+          "shortfall": 0
+        },
+        {
+          "repo": "jd/tenacity",
+          "canonical": "jd/tenacity",
+          "repository_id": 65468547,
+          "returned": 100,
+          "screened": 36,
+          "selected": 3,
+          "withheld": 0,
+          "shortfall": 0
+        },
+        {
+          "repo": "python-attrs/attrs",
+          "canonical": "python-attrs/attrs",
+          "repository_id": 29918975,
+          "returned": 100,
+          "screened": 98,
+          "selected": 3,
+          "withheld": 0,
+          "shortfall": 0
+        },
+        {
+          "repo": "pycqa/pyflakes",
+          "canonical": "PyCQA/pyflakes",
+          "repository_id": 18508013,
+          "returned": 100,
+          "screened": 52,
+          "selected": 3,
+          "withheld": 0,
+          "shortfall": 0
+        },
+        {
+          "repo": "pycqa/pycodestyle",
+          "canonical": "PyCQA/pycodestyle",
+          "repository_id": 324077,
+          "returned": 100,
+          "screened": 100,
+          "selected": 1,
+          "withheld": 0,
+          "shortfall": 2
+        }
+      ],
+      "target": 30,
+      "selected": 25,
+      "shortfall": 5,
+      "withheld": 0,
+      "earliest_issue": "2013-11-20T23:46:39Z",
+      "latest_issue": "2026-12-02T17:22:22Z",
+      "selected_at": "2026-12-29T02:03:25Z",
+      "rows": [
+        {
+          "repo": "pyparsing/pyparsing",
+          "number": 679,
+          "created_at": "2026-09-30T22:47:09Z",
+          "sha256": "1541987c285c13f193223868facb40a89304081c2e65fb5f957b3e9134f8b5ad",
+          "skip": false,
+          "url": "https://github.com/pyparsing/pyparsing/issues/679"
+        },
+        {
+          "repo": "pyparsing/pyparsing",
+          "number": 674,
+          "created_at": "2026-09-23T15:18:20Z",
+          "sha256": "351354b38d6508341b5cadb8a28fcbd403b80aa6c28065f3842518320b3f5911",
+          "skip": false,
+          "url": "https://github.com/pyparsing/pyparsing/issues/674"
+        },
+        {
+          "repo": "pyparsing/pyparsing",
+          "number": 560,
+          "created_at": "2024-06-05T16:31:05Z",
+          "sha256": "5a6f1ef3c51536317e3cee637eb8f4ab6bab89745affd1baaee18a967e561788",
+          "skip": false,
+          "url": "https://github.com/pyparsing/pyparsing/issues/560"
+        },
+        {
+          "repo": "jmespath/jmespath.py",
+          "number": 133,
+          "created_at": "2017-05-14T10:39:36Z",
+          "sha256": "cb6f1261c33539e76b939edd02fb5ee265ba1323e75b97e1b1ba76b82c35e5c7",
+          "skip": false,
+          "url": "https://github.com/jmespath/jmespath.py/issues/133"
+        },
+        {
+          "repo": "jmespath/jmespath.py",
+          "number": 19,
+          "created_at": "2013-11-20T23:46:39Z",
+          "sha256": "8051ead85a2c90fb05880c72a562ce62e572a3281aa23bd491504bc8f657dbfd",
+          "skip": false,
+          "url": "https://github.com/jmespath/jmespath.py/issues/19"
+        },
+        {
+          "repo": "python-semver/python-semver",
+          "number": 529,
+          "created_at": "2026-12-02T17:22:22Z",
+          "sha256": "8ddc06b4b0c06e382224bfa3625cb2afd1bd0a38f7e16c0421910770586b563c",
+          "skip": false,
+          "url": "https://github.com/python-semver/python-semver/issues/529"
+        },
+        {
+          "repo": "python-semver/python-semver",
+          "number": 515,
+          "created_at": "2026-11-16T20:03:47Z",
+          "sha256": "920d200e93807b2df26c7b1b54310b15432420d8e6f78ab091b7cc633d390e19",
+          "skip": false,
+          "url": "https://github.com/python-semver/python-semver/issues/515"
+        },
+        {
+          "repo": "python-semver/python-semver",
+          "number": 499,
+          "created_at": "2026-10-19T16:38:08Z",
+          "sha256": "70b96d1e60c2db89031ed22a77f2e0ba36231fecab49f9a5b114e8106d77dd5f",
+          "skip": false,
+          "url": "https://github.com/python-semver/python-semver/issues/499"
+        },
+        {
+          "repo": "sethmmorton/natsort",
+          "number": 145,
+          "created_at": "2022-01-29T09:23:11Z",
+          "sha256": "38a4ffffc1bfea1434f0e750f913e3bc761e844f33befb1cbb678bc5010b74f5",
+          "skip": false,
+          "url": "https://github.com/SethMMorton/natsort/issues/145"
+        },
+        {
+          "repo": "sethmmorton/natsort",
+          "number": 142,
+          "created_at": "2021-12-14T12:58:22Z",
+          "sha256": "b00f11cd8032359d5756ecca8757852e1b9290229770ca0770af389656b1f58d",
+          "skip": false,
+          "url": "https://github.com/SethMMorton/natsort/issues/142"
+        },
+        {
+          "repo": "sethmmorton/natsort",
+          "number": 140,
+          "created_at": "2021-12-01T16:47:58Z",
+          "sha256": "a5e5c3671d4bd305f22ef0305ebb93a58aad47af12c683e92b9bb2371d4b5266",
+          "skip": false,
+          "url": "https://github.com/SethMMorton/natsort/issues/140"
+        },
+        {
+          "repo": "yaml/pyyaml",
+          "number": 1013,
+          "created_at": "2026-11-23T08:46:47Z",
+          "sha256": "8b843a6c2fcf76eeda20bf67e00de94d8e7be405338ce4d873e2463d45a46615",
+          "skip": false,
+          "url": "https://github.com/yaml/pyyaml/issues/1013"
+        },
+        {
+          "repo": "pytest-dev/pluggy",
+          "number": 807,
+          "created_at": "2026-10-20T18:12:16Z",
+          "sha256": "4f05b87077e7726257cd3efe16431311f915ee7c3d590bb39af01e346694d2e1",
+          "skip": false,
+          "url": "https://github.com/pytest-dev/pluggy/issues/807"
+        },
+        {
+          "repo": "pytest-dev/pluggy",
+          "number": 792,
+          "created_at": "2026-10-15T10:13:37Z",
+          "sha256": "8bd86f62e911e366f0a1ee21cc5b06d6468e5337db63fb2bb39f57fed40d5fec",
+          "skip": false,
+          "url": "https://github.com/pytest-dev/pluggy/issues/792"
+        },
+        {
+          "repo": "pytest-dev/pluggy",
+          "number": 762,
+          "created_at": "2026-10-08T09:16:57Z",
+          "sha256": "b648fc71f023787041cb555dec8b38a38ee0e28ddfbcdbca1fa3ab7b4c6fdce3",
+          "skip": false,
+          "url": "https://github.com/pytest-dev/pluggy/issues/762"
+        },
+        {
+          "repo": "jd/tenacity",
+          "number": 658,
+          "created_at": "2026-07-19T19:55:29Z",
+          "sha256": "4b18b0caecda7737a705880a02d572d1ae9a7d8291fe18157436e6b159062887",
+          "skip": false,
+          "url": "https://github.com/jd/tenacity/issues/658"
+        },
+        {
+          "repo": "jd/tenacity",
+          "number": 526,
+          "created_at": "2025-05-30T18:33:34Z",
+          "sha256": "31ccea6f2238b43410f31664a1fa792489f2e4cbdacade8cb96312893b54f0e8",
+          "skip": false,
+          "url": "https://github.com/jd/tenacity/issues/526"
+        },
+        {
+          "repo": "jd/tenacity",
+          "number": 519,
+          "created_at": "2025-03-10T17:09:19Z",
+          "sha256": "57195ca00e1207f2a3a06a86531f4ff7af1da49d3c3cf5a814b49d3862525377",
+          "skip": false,
+          "url": "https://github.com/jd/tenacity/issues/519"
+        },
+        {
+          "repo": "python-attrs/attrs",
+          "number": 1575,
+          "created_at": "2026-06-28T23:45:08Z",
+          "sha256": "0d60cf66587bce10b871fd6a737bd5c28c19d2de8805cd1908a3e98b15a51a45",
+          "skip": false,
+          "url": "https://github.com/python-attrs/attrs/issues/1575"
+        },
+        {
+          "repo": "python-attrs/attrs",
+          "number": 1479,
+          "created_at": "2025-10-13T19:30:05Z",
+          "sha256": "eda97c6eb1cbf7666432c3096b1cadf0d329bb49f1612c61ba104b1acf011ba4",
+          "skip": false,
+          "url": "https://github.com/python-attrs/attrs/issues/1479"
+        },
+        {
+          "repo": "python-attrs/attrs",
+          "number": 1243,
+          "created_at": "2024-02-21T15:33:53Z",
+          "sha256": "ca62d38a66513dc9311de003658833fde0a3b79be6dc25b0e5039c624a1cc5e9",
+          "skip": false,
+          "url": "https://github.com/python-attrs/attrs/issues/1243"
+        },
+        {
+          "repo": "pycqa/pyflakes",
+          "number": 911,
+          "created_at": "2026-10-22T09:23:08Z",
+          "sha256": "b7dea3d15194fb43627894e86241baac03a193f61ea1eb00ba00cb560ed9ecd6",
+          "skip": false,
+          "url": "https://github.com/PyCQA/pyflakes/issues/911"
+        },
+        {
+          "repo": "pycqa/pyflakes",
+          "number": 906,
+          "created_at": "2026-10-07T17:24:13Z",
+          "sha256": "db40877e0c978b23355017ffc5e2c5161e65e3cb69d36d9140af9c368dd81e29",
+          "skip": false,
+          "url": "https://github.com/PyCQA/pyflakes/issues/906"
+        },
+        {
+          "repo": "pycqa/pyflakes",
+          "number": 834,
+          "created_at": "2025-03-31T03:56:34Z",
+          "sha256": "716db643882151cc15649b6c3d9244e272da1f4a3b0f5020fa4ac61ed2562c37",
+          "skip": false,
+          "url": "https://github.com/PyCQA/pyflakes/issues/834"
+        },
+        {
+          "repo": "pycqa/pycodestyle",
+          "number": 1206,
+          "created_at": "2023-10-12T11:01:05Z",
+          "sha256": "ae69baf5645b5ee5fec155b2345ae0b023143eff78a6e47a46e79bf1e88f33f8",
+          "skip": false,
+          "url": "https://github.com/PyCQA/pycodestyle/issues/1206"
+        }
+      ],
+      "max_pull_requests_per_repository": 100
+    }
+  }
+}

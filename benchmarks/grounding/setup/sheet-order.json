@@ -1,0 +1,469 @@
+{
+  "schema": "still-broken.wheel-recovery/1",
+  "strict_credit": false,
+  "strict": {
+    "schema": "still-broken.repository/1",
+    "spec": {
+      "module": "pyexcel",
+      "function": "Book",
+      "args": [
+        {
+          "Stuff": [
+            [
+              "some",
+              "data",
+              "I",
+              "can't",
+              "parse"
+            ]
+          ],
+          "Records": [
+            [
+              "record_id"
+            ],
+            [
+              "a"
+            ],
+            [
+              "b"
+            ],
+            [
+              "c"
+            ]
+          ],
+          "Quarters": [
+            [
+              "id",
+              "quarter"
+            ],
+            [
+              "one",
+              "2021Q1"
+            ],
+            [
+              "two",
+              "2021Q2"
+            ]
+          ]
+        }
+      ],
+      "kwargs": {},
+      "method": "sheet_names",
+      "method_args": [],
+      "method_kwargs": {},
+      "observe": "list"
+    },
+    "expected": {
+      "status": "ok",
+      "value": [
+        "Stuff",
+        "Records",
+        "Quarters"
+      ]
+    },
+    "verdict": "inconclusive",
+    "snapshots": [
+      {
+        "digest": "c279ea54d8c46941722358785628c9ecc69c4ab0e76045d3365b0b8b39240386",
+        "outcome": null,
+        "stable": false,
+        "runs": 2,
+        "test": null,
+        "backend": "macos"
+      },
+      {
+        "digest": "35f9d74760522a2a4f98f3e704fd5e8b5083eacc168ad779a643f3f306d8fa49",
+        "outcome": null,
+        "stable": false,
+        "runs": 2,
+        "test": null,
+        "backend": "macos"
+      }
+    ],
+    "test_sha256": null,
+    "sha256": "70fc9eac27f9d973488fb4713dbb2c2b72450b74df9717c8beea42e2c811cb0f"
+  },
+  "records": [
+    {
+      "id": "K08-2-wheels",
+      "case": "K08",
+      "base": "c839be364c2de16d594d970486ab8d193c2e10f6",
+      "merge": "597df8f6dd8e6334149f2c21d04033cbdc13057a",
+      "mode": "wheels",
+      "reported": false,
+      "primary": true,
+      "strict_decision": "8651971da6ca4234882f55b981823fe17157f21c02531fa1f1f8ed260c884283",
+      "strict_receipt": "70fc9eac27f9d973488fb4713dbb2c2b72450b74df9717c8beea42e2c811cb0f",
+      "call": "list(pyexcel.Book({'Stuff': [['some', 'data', 'I', \"can't\", 'parse']], 'Records': [['record_id'], ['a'], ['b'], ['c']], 'Quarters': [['id', 'quarter'], ['one', '2021Q1'], ['two', '2021Q2']]}).sheet_names())",
+      "expected": "['Stuff', 'Records', 'Quarters']",
+      "test": {
+        "filename": "test_regression_4281c2f72758.py",
+        "sha256": "4281c2f72758c2041fb863d2f562c926658a52d79048ca034a25fd9a572b3c6d",
+        "source": "\"\"\"Regression check 8b7ae9ac620e2d0d. Run with the intended package installed.\"\"\"\n\nimport unittest\n\nfrom pyexcel import Book as subject\n\n\nclass RegressionTest(unittest.TestCase):\n    def test_reported_behavior(self):\n        instance = subject({'Stuff': [['some', 'data', 'I', \"can't\", 'parse']], 'Records': [['record_id'], ['a'], ['b'], ['c']], 'Quarters': [['id', 'quarter'], ['one', '2021Q1'], ['two', '2021Q2']]})\n        actual = list(instance.sheet_names())\n        def assert_same(got, wanted):\n            self.assertIs(type(got), type(wanted))\n            if type(wanted) is dict:\n                assert_same(list(got.items()), list(wanted.items()))\n            elif type(wanted) in (tuple, list):\n                self.assertEqual(len(got), len(wanted))\n                for left, right in zip(got, wanted):\n                    assert_same(left, right)\n            elif type(wanted) is float:\n                self.assertEqual(got.hex(), wanted.hex())\n            else:\n                self.assertEqual(got, wanted)\n\n        assert_same(actual, ['Stuff', 'Records', 'Quarters'])\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+      },
+      "receipt": {
+        "schema": "still-broken.exploratory/1",
+        "compatibility": {
+          "base": {
+            "mode": "strict",
+            "original_digest": "c279ea54d8c46941722358785628c9ecc69c4ab0e76045d3365b0b8b39240386",
+            "digest": "3fd9867fc8fdcdaec8f55629f429cdd628bd3a85008dd651b6727b58623fa6d4",
+            "added": [],
+            "diagnostics": [],
+            "caveated": true,
+            "wheels": [
+              {
+                "filename": "lml-0.0.9-py2.py3-none-any.whl",
+                "sha256": "b1bef669dc077a1075fa64b99229b6341085b3b3a98d29c66df1853cc14e6c1a",
+                "files": 5,
+                "bytes": 19478
+              },
+              {
+                "filename": "pyexcel_io-0.5.20-py2.py3-none-any.whl",
+                "sha256": "2cba956814e72b66072d97b00ede4a084ad881ce72129088eb0dc3c7f3d670cd",
+                "files": 30,
+                "bytes": 85943
+              }
+            ]
+          },
+          "target": {
+            "mode": "strict",
+            "original_digest": "35f9d74760522a2a4f98f3e704fd5e8b5083eacc168ad779a643f3f306d8fa49",
+            "digest": "a5070f9043af99fccc621d4c2ea64d8c480401573f8f5631fc7b848ca0776690",
+            "added": [],
+            "diagnostics": [],
+            "caveated": true,
+            "wheels": [
+              {
+                "filename": "lml-0.0.9-py2.py3-none-any.whl",
+                "sha256": "b1bef669dc077a1075fa64b99229b6341085b3b3a98d29c66df1853cc14e6c1a",
+                "files": 5,
+                "bytes": 19478
+              },
+              {
+                "filename": "pyexcel_io-0.5.20-py2.py3-none-any.whl",
+                "sha256": "2cba956814e72b66072d97b00ede4a084ad881ce72129088eb0dc3c7f3d670cd",
+                "files": 30,
+                "bytes": 85943
+              }
+            ]
+          }
+        },
+        "measurement": {
+          "schema": "still-broken.repository/1",
+          "spec": {
+            "module": "pyexcel",
+            "function": "Book",
+            "args": [
+              {
+                "Stuff": [
+                  [
+                    "some",
+                    "data",
+                    "I",
+                    "can't",
+                    "parse"
+                  ]
+                ],
+                "Records": [
+                  [
+                    "record_id"
+                  ],
+                  [
+                    "a"
+                  ],
+                  [
+                    "b"
+                  ],
+                  [
+                    "c"
+                  ]
+                ],
+                "Quarters": [
+                  [
+                    "id",
+                    "quarter"
+                  ],
+                  [
+                    "one",
+                    "2021Q1"
+                  ],
+                  [
+                    "two",
+                    "2021Q2"
+                  ]
+                ]
+              }
+            ],
+            "kwargs": {},
+            "method": "sheet_names",
+            "method_args": [],
+            "method_kwargs": {},
+            "observe": "list"
+          },
+          "expected": {
+            "status": "ok",
+            "value": [
+              "Stuff",
+              "Records",
+              "Quarters"
+            ]
+          },
+          "verdict": "changed_to_expected",
+          "snapshots": [
+            {
+              "digest": "3fd9867fc8fdcdaec8f55629f429cdd628bd3a85008dd651b6727b58623fa6d4",
+              "outcome": {
+                "status": "ok",
+                "value": [
+                  "Quarters",
+                  "Records",
+                  "Stuff"
+                ]
+              },
+              "stable": true,
+              "runs": 2,
+              "test": "fail",
+              "backend": "macos"
+            },
+            {
+              "digest": "a5070f9043af99fccc621d4c2ea64d8c480401573f8f5631fc7b848ca0776690",
+              "outcome": {
+                "status": "ok",
+                "value": [
+                  "Stuff",
+                  "Records",
+                  "Quarters"
+                ]
+              },
+              "stable": true,
+              "runs": 2,
+              "test": "pass",
+              "backend": "macos"
+            }
+          ],
+          "test_sha256": "4281c2f72758c2041fb863d2f562c926658a52d79048ca034a25fd9a572b3c6d",
+          "sha256": "f876c3f473ca13b39ed3873b6408e04543449bb04c13802d64294fde6759f7dc"
+        },
+        "sha256": "9d4cb2360139d421144e961f738935bba97085b9609dbb1514ba5ef2ef9751ba"
+      }
+    },
+    {
+      "id": "K08-3-wheels",
+      "case": "K08",
+      "base": "c839be364c2de16d594d970486ab8d193c2e10f6",
+      "merge": "597df8f6dd8e6334149f2c21d04033cbdc13057a",
+      "mode": "wheels",
+      "reported": false,
+      "primary": false,
+      "strict_decision": "8651971da6ca4234882f55b981823fe17157f21c02531fa1f1f8ed260c884283",
+      "strict_receipt": "70fc9eac27f9d973488fb4713dbb2c2b72450b74df9717c8beea42e2c811cb0f",
+      "call": "list(pyexcel.Book({'Stuff': [['some', 'data', 'I', \"can't\", 'parse']], 'Records': [['record_id'], ['a'], ['b'], ['c']], 'Quarters': [['id', 'quarter'], ['one', '2021Q1'], ['two', '2021Q2']]}).sheet_names())",
+      "expected": "['Stuff', 'Records', 'Quarters']",
+      "test": {
+        "filename": "test_regression_4281c2f72758.py",
+        "sha256": "4281c2f72758c2041fb863d2f562c926658a52d79048ca034a25fd9a572b3c6d",
+        "source": "\"\"\"Regression check 8b7ae9ac620e2d0d. Run with the intended package installed.\"\"\"\n\nimport unittest\n\nfrom pyexcel import Book as subject\n\n\nclass RegressionTest(unittest.TestCase):\n    def test_reported_behavior(self):\n        instance = subject({'Stuff': [['some', 'data', 'I', \"can't\", 'parse']], 'Records': [['record_id'], ['a'], ['b'], ['c']], 'Quarters': [['id', 'quarter'], ['one', '2021Q1'], ['two', '2021Q2']]})\n        actual = list(instance.sheet_names())\n        def assert_same(got, wanted):\n            self.assertIs(type(got), type(wanted))\n            if type(wanted) is dict:\n                assert_same(list(got.items()), list(wanted.items()))\n            elif type(wanted) in (tuple, list):\n                self.assertEqual(len(got), len(wanted))\n                for left, right in zip(got, wanted):\n                    assert_same(left, right)\n            elif type(wanted) is float:\n                self.assertEqual(got.hex(), wanted.hex())\n            else:\n                self.assertEqual(got, wanted)\n\n        assert_same(actual, ['Stuff', 'Records', 'Quarters'])\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+      },
+      "receipt": {
+        "schema": "still-broken.exploratory/1",
+        "compatibility": {
+          "base": {
+            "mode": "strict",
+            "original_digest": "c279ea54d8c46941722358785628c9ecc69c4ab0e76045d3365b0b8b39240386",
+            "digest": "ecb7137ab9e414a7f7ee7bc855d879d80c65b44172b4cace948c155d7d97a8d7",
+            "added": [],
+            "diagnostics": [],
+            "caveated": true,
+            "wheels": [
+              {
+                "filename": "lml-0.0.9-py2.py3-none-any.whl",
+                "sha256": "b1bef669dc077a1075fa64b99229b6341085b3b3a98d29c66df1853cc14e6c1a",
+                "files": 5,
+                "bytes": 19478
+              },
+              {
+                "filename": "pyexcel_io-0.5.20-py2.py3-none-any.whl",
+                "sha256": "2cba956814e72b66072d97b00ede4a084ad881ce72129088eb0dc3c7f3d670cd",
+                "files": 30,
+                "bytes": 85943
+              },
+              {
+                "filename": "texttable-1.6.2-py2.py3-none-any.whl",
+                "sha256": "7dc282a5b22564fe0fdc1c771382d5dd9a54742047c61558e071c8cd595add86",
+                "files": 1,
+                "bytes": 22553
+              }
+            ]
+          },
+          "target": {
+            "mode": "strict",
+            "original_digest": "35f9d74760522a2a4f98f3e704fd5e8b5083eacc168ad779a643f3f306d8fa49",
+            "digest": "af474b1bd3671645b1c105ebebf555887c5fe4f542d7bc381def84a56caec1c0",
+            "added": [],
+            "diagnostics": [],
+            "caveated": true,
+            "wheels": [
+              {
+                "filename": "lml-0.0.9-py2.py3-none-any.whl",
+                "sha256": "b1bef669dc077a1075fa64b99229b6341085b3b3a98d29c66df1853cc14e6c1a",
+                "files": 5,
+                "bytes": 19478
+              },
+              {
+                "filename": "pyexcel_io-0.5.20-py2.py3-none-any.whl",
+                "sha256": "2cba956814e72b66072d97b00ede4a084ad881ce72129088eb0dc3c7f3d670cd",
+                "files": 30,
+                "bytes": 85943
+              },
+              {
+                "filename": "texttable-1.6.2-py2.py3-none-any.whl",
+                "sha256": "7dc282a5b22564fe0fdc1c771382d5dd9a54742047c61558e071c8cd595add86",
+                "files": 1,
+                "bytes": 22553
+              }
+            ]
+          }
+        },
+        "measurement": {
+          "schema": "still-broken.repository/1",
+          "spec": {
+            "module": "pyexcel",
+            "function": "Book",
+            "args": [
+              {
+                "Stuff": [
+                  [
+                    "some",
+                    "data",
+                    "I",
+                    "can't",
+                    "parse"
+                  ]
+                ],
+                "Records": [
+                  [
+                    "record_id"
+                  ],
+                  [
+                    "a"
+                  ],
+                  [
+                    "b"
+                  ],
+                  [
+                    "c"
+                  ]
+                ],
+                "Quarters": [
+                  [
+                    "id",
+                    "quarter"
+                  ],
+                  [
+                    "one",
+                    "2021Q1"
+                  ],
+                  [
+                    "two",
+                    "2021Q2"
+                  ]
+                ]
+              }
+            ],
+            "kwargs": {},
+            "method": "sheet_names",
+            "method_args": [],
+            "method_kwargs": {},
+            "observe": "list"
+          },
+          "expected": {
+            "status": "ok",
+            "value": [
+              "Stuff",
+              "Records",
+              "Quarters"
+            ]
+          },
+          "verdict": "changed_to_expected",
+          "snapshots": [
+            {
+              "digest": "ecb7137ab9e414a7f7ee7bc855d879d80c65b44172b4cace948c155d7d97a8d7",
+              "outcome": {
+                "status": "ok",
+                "value": [
+                  "Quarters",
+                  "Records",
+                  "Stuff"
+                ]
+              },
+              "stable": true,
+              "runs": 2,
+              "test": "fail",
+              "backend": "macos"
+            },
+            {
+              "digest": "af474b1bd3671645b1c105ebebf555887c5fe4f542d7bc381def84a56caec1c0",
+              "outcome": {
+                "status": "ok",
+                "value": [
+                  "Stuff",
+                  "Records",
+                  "Quarters"
+                ]
+              },
+              "stable": true,
+              "runs": 2,
+              "test": "pass",
+              "backend": "macos"
+            }
+          ],
+          "test_sha256": "4281c2f72758c2041fb863d2f562c926658a52d79048ca034a25fd9a572b3c6d",
+          "sha256": "c0a85cb2d89f5af3757004a8d1414fd8cc021da255b81ffe176d4a0fab090afb"
+        },
+        "sha256": "4ba653de6d542620c515d24e20e3814c5ee6dd24867ace899568780366c5272e"
+      }
+    }
+  ],
+  "controls": [
+    {
+      "omitted": "lml-0.0.9-py2.py3-none-any.whl",
+      "imports": [
+        "missing lml",
+        "missing lml"
+      ],
+      "verdict": "inconclusive",
+      "replay": [
+        null,
+        null
+      ],
+      "receipt": "762f1fe7a261f058a8440cc5453966074275a9e55a099631e53b3e67445161d6"
+    },
+    {
+      "omitted": "pyexcel_io-0.5.20-py2.py3-none-any.whl",
+      "imports": [
+        "missing pyexcel_io",
+        "missing pyexcel_io"
+      ],
+      "verdict": "inconclusive",
+      "replay": [
+        null,
+        null
+      ],
+      "receipt": "3966756ba7943803a18ff6025ebb6ca53137d8f77b3f1d7a9bc83101817fb7b0"
+    },
+    {
+      "omitted": "texttable-1.6.2-py2.py3-none-any.whl",
+      "imports": [
+        "import ok",
+        "import ok"
+      ],
+      "verdict": "changed_to_expected",
+      "replay": [
+        "fail",
+        "pass"
+      ],
+      "receipt": "9d4cb2360139d421144e961f738935bba97085b9609dbb1514ba5ef2ef9751ba"
+    }
+  ]
+}

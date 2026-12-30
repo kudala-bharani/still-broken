@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "group": "M",
+  "cutoff": "2026-12-29T01:36:27Z",
+  "K_precommit": "28101582d1e771b425aa4d38c529505bd2ff264ae3eb28df454f9b52306a7583",
+  "quota": 1,
+  "target": 32,
+  "nominations": 192,
+  "requests": 640,
+  "minimum_interval_seconds": 1.0,
+  "backoff_seconds": [
+    60,
+    120
+  ],
+  "start_reserve": 20,
+  "method": {
+    ".work/improve/sampling-M/protocol.md": "25ca2c9bb71c0b1ac4bd414db77cb323e1ca2b4dc45c8d145e54f53e3e9ae942",
+    ".work/improve/sampling-M/plan.py": "836946c1cc45d8277a1686cc6c9ce3d28e025dc0328022e70424a29c1e2bdf72",
+    ".work/improve/sampling-M/prior.py": "448c587641b3310ee9f60aaf6c1676858a55f410f7171d859ade53b936c0cec9",
+    ".work/improve/sampling-M/screening.py": "97486e3ce1fc62f47acc53ad605cdcfa14a1e3a7802f2daf7d8ffe5ea6234f18",
+    ".work/improve/sampling-M/client.py": "d2d483d5bd1cdf09f58cab721845d485e40dab20f8b87dc7e051d0cf961f492b",
+    ".work/improve/sampling-M/evidence.py": "6de30af0169dd5dd101e8554e0cd4415fcba7b9c622fd80ae890a239ac81e361",
+    ".work/improve/sampling-M/review.py": "c78f073a59b5fc8c4138cf20033a4ed29120153f309795174d78b5444bc9be9f",
+    ".work/improve/sampling-M/audit.py": "37c1d1db94220e10daa19e459b8cb0706fe111b198e429881e76e74d8bc92430",
+    ".work/improve/sampling-M/crosscheck.py": "0884a5330e895182c3ff48562d43e53fc561fd00074d8ba8216c2be582f31d06",
+    ".work/improve/sampling-M/test_design.py": "6cb5087984c469919524d8bd69c0631be72ac15669cf571629fa0582aa8e45db",
+    ".work/improve/sampling-K/preregister.py": "dd535a930dd8fbb20dc570ab8a16f1c01210799fbf1b8c8e08cf87ce26622001",
+    ".work/improve/sampling-K/schedule.py": "496b661939ff1e8801083d8f9f9b66726dff9aa3b71492120c5165c14e9bab7d",
+    ".work/improve/sampling-K/links.py": "065ed48b2ef0ec3df126af9796ba8fc03904f45c24c24f194c3741aaa9dc240f",
+    ".work/improve/sampling-K/api.py": "bfacb243bf1306c97d7f107e62d1f2f2adb8a4bf4b7c045f2662f46b26792fde",
+    ".work/improve/sampling-K/protocol.md": "8a82201e9938fa157b18f18dd4ea7709f9ab3252467bf50c3e5b6053c6f3bd72",
+    "benchmarks/repository/sampling/screen.py": "71e98f1471c1c77a3a4b1c3052b93146507454c564a634fefbe6497665b8b49a",
+    "benchmarks/repository/sampling/verify.py": "08ed6beef6795347f15c4683cd8dd3057514d0e917fe3a42c50c38dde0010eae",
+    "benchmarks/followup/measure.py": "a585e6c8b172a5ae3e161a279deeb3cb92e3a93880973cba6d80fa0e85fbb56c",
+    "benchmarks/grounding/study.py": "27f8e5fe7015eae841b0e686129fce69778c31f696d591d969b84132ca9711a9",
+    ".work/improve/sampling-L/protocol.md": "ed56ee709ffdc7d68d18044fdb2df4a33a2ce7e47e1a25baa2fde7992688fd16"
+  },
+  "sealed_at": "2026-12-29T22:00:27Z"
+}

@@ -1,0 +1,245 @@
+{
+  "cutoff": "2026-12-28",
+  "target": 40,
+  "selected": 28,
+  "shortfall": 12,
+  "projects_screened": 16,
+  "projects_contributing": 10,
+  "returned": 1146,
+  "screened": 1007,
+  "dispositions": {
+    "withheld": 593,
+    "withheld_on_review": 24,
+    "no_literal_call_found": 111,
+    "no_pertinent_call": 10,
+    "ambiguous_or_requires_setup": 95,
+    "too_long": 119,
+    "empty_or_malformed": 2,
+    "selected": 28,
+    "artificial_or_bot": 13,
+    "no_substantive_unexpected_behavior": 11,
+    "duplicate_report": 1
+  },
+  "per_project": [
+    {
+      "project_index": 1,
+      "frame_status": "fewer_than_80_returned",
+      "returned": 0,
+      "screened": 0,
+      "dispositions": {}
+    },
+    {
+      "project_index": 2,
+      "frame_status": "fewer_than_80_returned",
+      "returned": 68,
+      "screened": 68,
+      "dispositions": {
+        "withheld": 42,
+        "withheld_on_review": 3,
+        "no_literal_call_found": 7,
+        "no_pertinent_call": 2,
+        "ambiguous_or_requires_setup": 4,
+        "too_long": 4,
+        "empty_or_malformed": 1,
+        "selected": 2,
+        "artificial_or_bot": 1,
+        "no_substantive_unexpected_behavior": 2
+      }
+    },
+    {
+      "project_index": 3,
+      "frame_status": "fewer_than_80_returned",
+      "returned": 38,
+      "screened": 34,
+      "dispositions": {
+        "withheld": 20,
+        "no_literal_call_found": 8,
+        "too_long": 1,
+        "selected": 4,
+        "no_pertinent_call": 1
+      }
+    },
+    {
+      "project_index": 4,
+      "frame_status": "window",
+      "returned": 80,
+      "screened": 80,
+      "dispositions": {
+        "withheld": 51,
+        "ambiguous_or_requires_setup": 11,
+        "withheld_on_review": 1,
+        "no_pertinent_call": 1,
+        "no_literal_call_found": 9,
+        "too_long": 6,
+        "no_substantive_unexpected_behavior": 1
+      }
+    },
+    {
+      "project_index": 5,
+      "frame_status": "window",
+      "returned": 80,
+      "screened": 46,
+      "dispositions": {
+        "no_literal_call_found": 10,
+        "withheld": 23,
+        "selected": 4,
+        "ambiguous_or_requires_setup": 5,
+        "artificial_or_bot": 1,
+        "too_long": 3
+      }
+    },
+    {
+      "project_index": 6,
+      "frame_status": "window",
+      "returned": 80,
+      "screened": 80,
+      "dispositions": {
+        "withheld": 62,
+        "ambiguous_or_requires_setup": 3,
+        "selected": 2,
+        "too_long": 6,
+        "no_literal_call_found": 6,
+        "no_substantive_unexpected_behavior": 1
+      }
+    },
+    {
+      "project_index": 7,
+      "frame_status": "window",
+      "returned": 80,
+      "screened": 51,
+      "dispositions": {
+        "withheld": 23,
+        "no_literal_call_found": 20,
+        "too_long": 1,
+        "empty_or_malformed": 1,
+        "selected": 4,
+        "duplicate_report": 1,
+        "no_substantive_unexpected_behavior": 1
+      }
+    },
+    {
+      "project_index": 8,
+      "frame_status": "window",
+      "returned": 80,
+      "screened": 8,
+      "dispositions": {
+        "withheld": 2,
+        "withheld_on_review": 2,
+        "selected": 4
+      }
+    },
+    {
+      "project_index": 9,
+      "frame_status": "window",
+      "returned": 80,
+      "screened": 80,
+      "dispositions": {
+        "withheld": 56,
+        "no_literal_call_found": 11,
+        "ambiguous_or_requires_setup": 5,
+        "withheld_on_review": 2,
+        "too_long": 5,
+        "selected": 1
+      }
+    },
+    {
+      "project_index": 10,
+      "frame_status": "window",
+      "returned": 80,
+      "screened": 80,
+      "dispositions": {
+        "ambiguous_or_requires_setup": 12,
+        "withheld": 44,
+        "too_long": 13,
+        "no_literal_call_found": 10,
+        "withheld_on_review": 1
+      }
+    },
+    {
+      "project_index": 11,
+      "frame_status": "window",
+      "returned": 80,
+      "screened": 80,
+      "dispositions": {
+        "ambiguous_or_requires_setup": 20,
+        "too_long": 10,
+        "selected": 3,
+        "withheld_on_review": 3,
+        "withheld": 36,
+        "no_literal_call_found": 7,
+        "no_substantive_unexpected_behavior": 1
+      }
+    },
+    {
+      "project_index": 12,
+      "frame_status": "window",
+      "returned": 80,
+      "screened": 80,
+      "dispositions": {
+        "withheld": 52,
+        "too_long": 5,
+        "no_substantive_unexpected_behavior": 1,
+        "no_literal_call_found": 9,
+        "withheld_on_review": 4,
+        "ambiguous_or_requires_setup": 7,
+        "no_pertinent_call": 2
+      }
+    },
+    {
+      "project_index": 13,
+      "frame_status": "window",
+      "returned": 80,
+      "screened": 80,
+      "dispositions": {
+        "ambiguous_or_requires_setup": 8,
+        "withheld": 42,
+        "too_long": 23,
+        "no_literal_call_found": 4,
+        "no_pertinent_call": 1,
+        "selected": 2
+      }
+    },
+    {
+      "project_index": 14,
+      "frame_status": "window",
+      "returned": 80,
+      "screened": 80,
+      "dispositions": {
+        "no_literal_call_found": 4,
+        "withheld": 55,
+        "too_long": 7,
+        "artificial_or_bot": 11,
+        "no_substantive_unexpected_behavior": 1,
+        "ambiguous_or_requires_setup": 2
+      }
+    },
+    {
+      "project_index": 15,
+      "frame_status": "window",
+      "returned": 80,
+      "screened": 80,
+      "dispositions": {
+        "withheld": 53,
+        "too_long": 14,
+        "ambiguous_or_requires_setup": 6,
+        "no_substantive_unexpected_behavior": 3,
+        "withheld_on_review": 4
+      }
+    },
+    {
+      "project_index": 16,
+      "frame_status": "window",
+      "returned": 80,
+      "screened": 80,
+      "dispositions": {
+        "withheld": 32,
+        "too_long": 21,
+        "selected": 2,
+        "no_literal_call_found": 6,
+        "withheld_on_review": 4,
+        "ambiguous_or_requires_setup": 12,
+        "no_pertinent_call": 3
+      }
+    }
+  ]
+}

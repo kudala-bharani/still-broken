@@ -1,0 +1,102 @@
+[
+  {
+    "repo": "more-itertools/more-itertools",
+    "number": 1275,
+    "base": "3ea9b009b19db0e01a83d51cee43e9935c0d657f"
+  },
+  {
+    "repo": "more-itertools/more-itertools",
+    "number": 1284,
+    "base": "b2f3aff7633057d234ec9186c18a53f4df306d08"
+  },
+  {
+    "repo": "more-itertools/more-itertools",
+    "number": 1277,
+    "base": "9ed3dbb0ae527230cd156d91d0af305478558fba"
+  },
+  {
+    "repo": "python-semver/python-semver",
+    "number": 484,
+    "base": "f53d13d13814a180a464763d6363bacb8a9f6c7f"
+  },
+  {
+    "repo": "python-semver/python-semver",
+    "number": 426,
+    "base": "757ada63d134b9b414b1df35d0b9a890e52f4fab"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 1074,
+    "base": "6e1864c7c309f4d905e8b337864ca8b5d3ff9d34"
+  },
+  {
+    "repo": "dateutil/dateutil",
+    "number": 926,
+    "base": "4a50ff7c8ead9cb4c02080d9f8f302e2ea7b34bd"
+  },
+  {
+    "repo": "python-babel/babel",
+    "number": 1429,
+    "base": "b15eb7bd3af46d93d568d41cd46812eb7338c856"
+  },
+  {
+    "repo": "python-babel/babel",
+    "number": 417,
+    "base": "5471e67ab438664154e26cab86d5686060c69d16"
+  },
+  {
+    "repo": "python-babel/babel",
+    "number": 1413,
+    "base": "8517068c6d09228dcfa10756738069252200ab89"
+  },
+  {
+    "repo": "marshmallow-code/marshmallow",
+    "number": 2869,
+    "base": "070dde08bad456e743a0d2e1842c142a799a9568"
+  },
+  {
+    "repo": "marshmallow-code/marshmallow",
+    "number": 2891,
+    "base": "78a94ea0e7ee9f35f8322318064232fe6147f190"
+  },
+  {
+    "repo": "delgan/loguru",
+    "number": 1608,
+    "base": "894d538395bf40aa0514e41ec2d80b87a07e46a8"
+  },
+  {
+    "repo": "delgan/loguru",
+    "number": 1550,
+    "base": "54a8986954c0d611606e7ce10f22a9c07192daeb"
+  },
+  {
+    "repo": "delgan/loguru",
+    "number": 1542,
+    "base": "2a8da3cac0267e7ab57f2b1940043c9a2cf335b3"
+  },
+  {
+    "repo": "pycqa/pycodestyle",
+    "number": 1277,
+    "base": "b852994a89639577d86070f513a9c186a74479b6"
+  },
+  {
+    "repo": "pycqa/pycodestyle",
+    "number": 1084,
+    "base": "9a0da24c4eab1a290f8c63db4df962e9721061e1"
+  },
+  {
+    "repo": "python-pillow/pillow",
+    "number": 10930,
+    "base": "3c49135a8bce1921c14ff5ef32a02adfdd2e241a"
+  },
+  {
+    "repo": "pydata/numexpr",
+    "number": 558,
+    "base": "ffc084ff5d77ec1fc9f0b231fe6b4b15c4697926"
+  },
+  {
+    "repo": "pydata/numexpr",
+    "number": 310,
+    "base": "54fc031d1abb71240f113df8319cc8dc37528350"
+  }
+]

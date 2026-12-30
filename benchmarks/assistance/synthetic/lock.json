@@ -1,0 +1,16 @@
+{
+  "schema": "still-broken.assist-blind/1",
+  "counts": {
+    "reports": 60,
+    "labels": 60,
+    "supported": 30,
+    "value": 25,
+    "abstain": 30,
+    "exception": 5
+  },
+  "sha256": {
+    "reports.json": "c6a1de880a13199fd0406e4db9c0237ab32073b4d1e7d30377c6371608405797",
+    "labels.json": "dc29ac790d9ac35e23eb5fb8e3a22e81bd3cdb2a20c894e92233adc0002910ed",
+    "method.md": "88c320a84bc5a75161e7e327f5edc8a5ed2c9552cba54e07ce156339fdb72f5d"
+  }
+}

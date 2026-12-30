@@ -1,0 +1,89 @@
+{
+  "sealed_at": "2026-12-29T20:17:26Z",
+  "plan": {
+    "protocol.md": "ed56ee709ffdc7d68d18044fdb2df4a33a2ce7e47e1a25baa2fde7992688fd16",
+    "schedule.json": "974b818928b1ae275a1616fe64f531246a339a43d76c9838da5914cfaf7fbcae",
+    "repositories.json": "76f9ed6b6a074ca81d9b594492c0777fe2b2bf3deb28688c366002a128d9fe3f",
+    "preregister.py": "ebf04e7270179e073186b76963077c89c2787f62fd15dc01fd75f03fc2efe3a2",
+    "api.py": "a9be6c8d56a05f1536f40ffbcf8219c07fe8c397cacc9e6854e1f6c41c2e43da",
+    "collect.py": "2806ef00cb05a673882e3ff8ad71b02f0f1de1f8e0a3262d71e968ec6d80d6f7",
+    "prior_windows.py": "a7e038973fe199fe37d59373043e18167fa0913fb048728b2ac691c2b674692b",
+    "order.py": "5048f42ae8f795dc407f7e766c2b1297221220af591d8df844393169984b5d30",
+    "private/history.json": "164deee43808177813ff2429bb5fd14c7928b55945614a632852efd9132ca776",
+    "census.md": "b22836ba95b34d806576ebee6dc99f62290344533dfada6ab3d2c704861c0ad5",
+    "census_lock.json": "184d691645496331c5293d91ec189ef6a70e51e6353e463cb32c56b51877e539",
+    "shortlist.txt": "305c6c6869a324ca5efcccb8ade3ad18d5a938d5daebf46892cb409cb2be8111",
+    "popularity.json": "680658ae86374ae16580ee4ba9f88855be13a90d78537b05139b5ec3ddbab349",
+    "census.py": "1e84a189bc29e6b9be79b07f7cf5afd6c39665d50a380273a01deba0558b5096",
+    "summary.json": "7f67feaee0cd6d5664ce4de133b6dafded476f955015a46b93255a17e892d21a",
+    "overlap.py": "96fa85de9f154c5a0f8c903737cf706dc9729371d4e2e46c0b0b18774991e199",
+    "overlap.json": "1c92c7132c6dff144ea5b1272cf685eaddda414e629573764d2108568f79f60f",
+    "metadata.py": "222278ea3775ab09d460db27b03ab7f7d0ab4b6ee46d71d0890681555723b00c",
+    "metadata_lock.json": "9ebeb5553cba600c1001478f06200d0b12ed82f24f4bafe535029a4386957461",
+    "metadata_result.json": "44d3886e2b422984642a2a08c1722f9b9f700ec221d60194fbddffda3b171524",
+    "extension.md": "dce58303a1e2ca3f9e77b04b32ea8b55a6dab100d3c13356d6a1087aa9163baa",
+    "extension.py": "0ddb8c779e8dccb4df196f2beaee519971b8b1efe73587081ea72367c5c862ae",
+    "extension_lock.json": "6aa92ff07b973ee57e1869e339c158d4295fd0cad811e449d423901a47447f41",
+    "extension_result.json": "767f8993318cf00997445c180c1adc2caa70662b9364060150d712660b8487f6",
+    "identity.py": "274fd0b99d8d950e647c728d816ab46e2b864affd164f3003d8e1f8688f9a393",
+    "identities.json": "79ed0ca1a72a53af6a46c9379bd08e57352022d38d04ce8f407b55770329b395",
+    "roster-hashes.json": "12f93d3f82a4c93851b478e4913e298faccbca0d23e0c53c7206e4088a6f7a21"
+  },
+  "prior": {
+    "prior.json": "aff985f689466af67f054a43ceb3f582107d70e69c886f19fbf5b0040250955f",
+    "manifest.json": "bbb31c24324349ee632e63dee83434f7aa78189d314c169ab9c61a3647ffd9b0",
+    "verify.py": "08ed6beef6795347f15c4683cd8dd3057514d0e917fe3a42c50c38dde0010eae",
+    "screen.py": "71e98f1471c1c77a3a4b1c3052b93146507454c564a634fefbe6497665b8b49a",
+    "freeze.json": "6813f245791943ee9dd0f4cb17be75a097e43b94f251aa91b78d7c134b4703c3"
+  },
+  "sampling": {
+    "manifest.json": "ce8715272f72219cf9bba150e0230887d92ebecf842eecadf4159023f7d9910c",
+    "precommit.json": "267d294203478c8b97fa7c4ac4605f9cafa6268d1e848f3b6219744c2e2f57f7",
+    "freeze.json": "865fc576ab6b73888dfe606ba0d0ec460bc2f1ded5d006247e1db3099c25d2eb"
+  },
+  "oracle": {
+    "manifest.json": "6156d90834a7415d445d60a216b6f7fd89e5d7ec34508684377bb060d9428c34",
+    "precommit.json": "100f3c8b0dc6d17f79a99d78bd536d653ea8fb9c63823a2be07d50e42bc9f847",
+    "freeze.json": "65414a0da1b58cb4638e0d57bda04551a89e952e0761b485e5e9c066fc770cfb"
+  },
+  "precise": {
+    "manifest.json": "4277df1ed2318dcc6ccb4468c62175a04c8b316199a6a485b92e24aed2827800",
+    "precommit.json": "923918fc44db077a2b87402cc6ec3e8ea81aa4e97478d28ed23a12b71c9b456b",
+    "freeze.json": "2aef70ae3164d66bc4c13211b1793222858061237565fb012d456963bacb2b54"
+  },
+  "structured": {
+    "manifest.json": "1ac4918f911bed6666d3a1193f78571f730a91ab08c35a1f3e034070cca8705b",
+    "precommit.json": "c5303851e35992d081d31a5aeb8becbda1dd170279f81697262c7b2d054a84c4",
+    "freeze.json": "aa6a4957fa2a0439412a71c7162696e3829d0022ebbe673fb57a5eea1c5011b0"
+  },
+  "K_precommit": "28101582d1e771b425aa4d38c529505bd2ff264ae3eb28df454f9b52306a7583",
+  "sampling-H": {
+    "manifest.json": "feb38687ef2ff71c61fffde92bfa82b3e77fe3d5d960bfe53b157ee777ce9e5f",
+    "precommit.json": "2af408b205b897fce9ae831772ac6872af88ecc6a56b4f717445a479239070b5",
+    "freeze.json": "f3ccd860ec41aa0eba8a4fbf2af7abe91114a5c50a24754a7727c5c5ea476760",
+    "repositories.json": "ad853fe5b332400413eab54bfd3cfe7a3abb344b2afd843c415a3d27e34b86b3"
+  },
+  "sampling-I": {
+    "manifest.json": "e4b1af87f82dffd26d451fd8f020512f6087c0d29fcab40650460e63eb4e976a",
+    "precommit.json": "b22795ea5b592ceab33dfc9c8c04a682e0f31352fa97ebf2b76474f8063f28f5",
+    "freeze.json": "531e524a17201baedcf64e59270420dc94f0aa9d8919fcda4e668e7e0b40789d",
+    "repositories.json": "ae29a5848311c9500de5aa4287e77a4926f54b1f89a2743406533febb1b91d57"
+  },
+  "sampling-J": {
+    "manifest.json": "06c7af27edd905f82dca2309a27cb65871e36f2c40a4e643d50f6f9e335604cc",
+    "precommit.json": "86c4f39a32cba8cf0a5a1e07d7c0fb4c422b43ec03796b84be568e91ef931b24",
+    "freeze.json": "545900d0ec4344d0e7ee649d28bad6d3a1755e61518fa3840ba3fb91c0e93783",
+    "repositories.json": "d72fb3529377e7e48a1f947eb05eedc610f2c181901cd5e042e2b89da426f070"
+  },
+  "assistance/issues.json": "8496058e7e317049c4ab95ca07b61f15cf6743ebb4749e35ac11b6d1e9fe083a",
+  "assistance/field/manifest.json": "4d032c5d4dc2c6e702dcc819fec4faa8b9ff930643ed2942c158afbfad597cf9",
+  "prior_body_hashes": 6871,
+  "ranked_or_seen_prs": 69648,
+  "prior_references": 12571,
+  "prior_exclusions": {
+    "identities": 85172,
+    "fingerprints": 19717,
+    "previous_repository_ids": 268,
+    "sha256": "d7d0a8cb1b591cbfc4889b822a9e968df4fec305065e055734f7c6e030f8693c"
+  }
+}

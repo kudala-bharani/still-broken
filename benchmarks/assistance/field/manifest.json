@@ -1,0 +1,262 @@
+[
+  {
+    "id": "W01",
+    "repo": "ultrajson/ultrajson",
+    "number": 653,
+    "sha256": "9a8b3e0cb4bbe164e19605ba2127559269e5b8db88f39c231ab21dc58f6b435a",
+    "input": [
+      5
+    ]
+  },
+  {
+    "id": "W02",
+    "repo": "ultrajson/ultrajson",
+    "number": 613,
+    "sha256": "0c86e05d59a781417ddb76aab42bc2fd3b1042073428f02cc58a65215b943813",
+    "input": [
+      7
+    ]
+  },
+  {
+    "id": "W03",
+    "repo": "python-rapidjson/python-rapidjson",
+    "number": 229,
+    "sha256": "265ec2f1ff73040b003d887f2cef95e16083029ceb6716c7aab7c1685ae21e11",
+    "input": [
+      6,
+      7
+    ]
+  },
+  {
+    "id": "W04",
+    "repo": "python-rapidjson/python-rapidjson",
+    "number": 228,
+    "sha256": "c3d0aebe6a9f7830b68a29aadea043b7e355351a31eb747d3279496eb116d1bf",
+    "input": [
+      12
+    ]
+  },
+  {
+    "id": "W05",
+    "repo": "python-rapidjson/python-rapidjson",
+    "number": 213,
+    "sha256": "57fbe1312e1c0b61bc3ad7d8d15f36a5d1dd751a9c40defcd0b45a5ff1b4d731",
+    "input": [
+      7
+    ]
+  },
+  {
+    "id": "W06",
+    "repo": "python-rapidjson/python-rapidjson",
+    "number": 168,
+    "sha256": "3b145585c9feace39fd06ad2708089435b7c7e4ade94ab822e48beacd7be75a4",
+    "input": [
+      4
+    ]
+  },
+  {
+    "id": "W07",
+    "repo": "scrapinghub/dateparser",
+    "number": 1672,
+    "sha256": "dcdb422f65d1fa4300b06619917032965493b268f30abcc9eaf5a9e65a62b55c",
+    "input": [
+      7
+    ]
+  },
+  {
+    "id": "W08",
+    "repo": "scrapinghub/dateparser",
+    "number": 1512,
+    "sha256": "2ceb1908e384226359a5554047ca8a18dae42eeab77336b1a5f0f5b76c1c4987",
+    "input": [
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  {
+    "id": "W09",
+    "repo": "scrapinghub/dateparser",
+    "number": 1372,
+    "sha256": "bbedd4ac27af20f0a50ea311fb4f00d5ffefc0b440204b3bb8356bf73dd01782",
+    "input": [
+      9
+    ]
+  },
+  {
+    "id": "W10",
+    "repo": "scrapinghub/dateparser",
+    "number": 1285,
+    "sha256": "4749ee4d1f425c01f66b2b58666708baba8d9238e4a2aae41fa8d97b82c59930",
+    "input": [
+      14
+    ]
+  },
+  {
+    "id": "W11",
+    "repo": "python-pendulum/pendulum",
+    "number": 1076,
+    "sha256": "a17d21b6df84991323e5f8f103e4d8d98545115b966b9a103fd063cba9735dbb",
+    "input": [
+      13
+    ]
+  },
+  {
+    "id": "W12",
+    "repo": "python-pendulum/pendulum",
+    "number": 1074,
+    "sha256": "27fe642838d5311d95a14ad640fbb840c0fb454bfdb95e82f567b73f56643b20",
+    "input": [
+      12
+    ]
+  },
+  {
+    "id": "W13",
+    "repo": "rapidfuzz/RapidFuzz",
+    "number": 515,
+    "sha256": "6c8743083303f66e24bdfea7372e9d309849bc55d31287c6748d80aaacad6648",
+    "input": [
+      8
+    ]
+  },
+  {
+    "id": "W14",
+    "repo": "rapidfuzz/RapidFuzz",
+    "number": 511,
+    "sha256": "9a47eb3fc413d989cb10918d892804247c3913e71e44feea7a12055ca18d6f01",
+    "input": [
+      11
+    ]
+  },
+  {
+    "id": "W15",
+    "repo": "rapidfuzz/RapidFuzz",
+    "number": 509,
+    "sha256": "c0c7babcdfdedb3602fb1734fc799ef8697ff7dd65f37f81a6c3e3570a826d43",
+    "input": [
+      8
+    ]
+  },
+  {
+    "id": "W16",
+    "repo": "rapidfuzz/RapidFuzz",
+    "number": 387,
+    "sha256": "66f56f076da6fa3b80159d4256c0fa9733e3aaba20ecb1a2c52d009e723b5bce",
+    "input": [
+      6
+    ]
+  },
+  {
+    "id": "W17",
+    "repo": "mrabarnett/mrab-regex",
+    "number": 705,
+    "sha256": "02913b1031f53a8b7ad92af30e3be7f4a6c4561b79d798179348f9f181c9bf02",
+    "input": [
+      10
+    ]
+  },
+  {
+    "id": "W18",
+    "repo": "mrabarnett/mrab-regex",
+    "number": 703,
+    "sha256": "a3fbd60dbf216bdb897465aaeb6f58d43bf12dc80c7cb1cdac838e896b825736",
+    "input": [
+      10
+    ]
+  },
+  {
+    "id": "W19",
+    "repo": "mrabarnett/mrab-regex",
+    "number": 701,
+    "sha256": "83e21a2c542a652eb1a0acb1815d4efcd37f4386fb2cd0837395a94f2f55d79f",
+    "input": [
+      10
+    ]
+  },
+  {
+    "id": "W20",
+    "repo": "mrabarnett/mrab-regex",
+    "number": 698,
+    "sha256": "91313fac18a44eee2817472e92d87fbd5c07cedf57903b5c434f1b4bd10968b4",
+    "input": [
+      10
+    ]
+  },
+  {
+    "id": "W21",
+    "repo": "nltk/nltk",
+    "number": 3555,
+    "sha256": "de939db1b85c18298bebd1371ac6d43d3a24ffe471ccb92504929e782818b8a2",
+    "input": [
+      13
+    ]
+  },
+  {
+    "id": "W22",
+    "repo": "shapely/shapely",
+    "number": 2593,
+    "sha256": "64cc717039fcdf567a574bc0ab893993ce0b8b759c01e1cc1c5260ba603d84c0",
+    "input": [
+      17
+    ]
+  },
+  {
+    "id": "W23",
+    "repo": "shapely/shapely",
+    "number": 2549,
+    "sha256": "2fe1d8ed2f050e0108bc99b4c0e542de9b8d157f126e2f5cf909372ccd51855a",
+    "input": [
+      11,
+      12,
+      13,
+      14
+    ]
+  },
+  {
+    "id": "W24",
+    "repo": "shapely/shapely",
+    "number": 2440,
+    "sha256": "f6b44e9b77afe4200e5ac6b9bc4d51b2223836b1b08861f0ca962218fa650fc9",
+    "input": [
+      14
+    ]
+  },
+  {
+    "id": "W25",
+    "repo": "scipy/scipy",
+    "number": 27307,
+    "sha256": "a7e14147f4b8a24c67ea02f0002d1b39d0689104ed4949542b30b3508149a5b9",
+    "input": [
+      33
+    ]
+  },
+  {
+    "id": "W26",
+    "repo": "scipy/scipy",
+    "number": 27244,
+    "sha256": "05e8b9371cbe1062a5b2623f4fb0c3bbc63913dc55ad5581fc95fb95c9a5dd3a",
+    "input": [
+      18
+    ]
+  },
+  {
+    "id": "W27",
+    "repo": "sympy/sympy",
+    "number": 32074,
+    "sha256": "a72c4ec0f7d36a983438b4bd2ccb214b799a96b604d9e6bbfbe00152aa4916e9",
+    "input": [
+      13
+    ]
+  },
+  {
+    "id": "W28",
+    "repo": "sympy/sympy",
+    "number": 31791,
+    "sha256": "22849ae84b57c44aa5e4d2a0392e9c0330c2e6fafa8d384093e0f93705431dc7",
+    "input": [
+      11
+    ]
+  }
+]

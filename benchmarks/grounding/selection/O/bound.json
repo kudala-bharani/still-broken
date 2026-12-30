@@ -1,0 +1,22 @@
+{
+  "sealed_at": "2026-12-30T03:17:52Z",
+  "precommit": "cc084326e2d39237c47a8046fcf3cabe99495d591c27bfb678598f87c2e62a78",
+  "method": "64bcf6a5d0adf90168946f083e16a24ad24ee27e43ff9f685609cc54e87fc412",
+  "N_freeze": "1c2a3d7196a3d64264ba2da6d82c1b7496bc7743db47c103bf0cb582e6e9ba01",
+  "reader": ".work/improve/O-planner.json",
+  "reader_sha256": "65f1dc7f624f4759f6c9afebd8a8884c76f35e27603d6c3a84d1efbfe4379d52",
+  "omissions": [],
+  "prior_exclusions": {
+    "sha256": "c6a4f1dd48e5fbc0889470455a7b7075ceba1b3e2439e890599ea22cadacf5ad",
+    "names": 956,
+    "projects": 478,
+    "identities": 219390,
+    "digests": 57311,
+    "ledgers": {
+      "M": 16,
+      "N": 384
+    },
+    "supplemental_bodies": 237
+  },
+  "source_sha256": "4cc5387c237e7ad5ad0f99fac34ded415fe6aea6929060804cee2ed50fdff7ba"
+}

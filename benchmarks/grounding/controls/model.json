@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "pc-001",
+    "version": "repo-v7",
+    "call": "loom.items(['a', 'b', 'c'], limit=2)",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-001",
+    "version": "repo-v8",
+    "call": "loom.items(['a', 'b', 'c'], limit=2)",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-002",
+    "version": "repo-v7",
+    "call": "loom.render(('a', 'b'))",
+    "expected": "'ab'",
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-002",
+    "version": "repo-v8",
+    "call": "loom.render(('a', 'b'))",
+    "expected": "'ab'",
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-003",
+    "version": "repo-v7",
+    "call": "loom.render('ok')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-003",
+    "version": "repo-v8",
+    "call": "loom.render('ok')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-004",
+    "version": "repo-v7",
+    "call": "loom.Box({'team': ''}).read()",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-004",
+    "version": "repo-v8",
+    "call": "loom.Box({'team': ''}).read()",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-005",
+    "version": "repo-v7",
+    "call": "loom.Box({'data': None})",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-005",
+    "version": "repo-v8",
+    "call": "loom.Box({'data': None})",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-006",
+    "version": "repo-v7",
+    "call": "loom.encode([['a']])",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-006",
+    "version": "repo-v8",
+    "call": "loom.encode([['a']])",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-007",
+    "version": "repo-v7",
+    "call": "str(loom.convert(False)).splitlines()",
+    "expected": "['False']",
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "pc-007",
+    "version": "repo-v8",
+    "call": "str(loom.convert(False)).splitlines()",
+    "expected": "['False']",
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "pc-008",
+    "version": "repo-v7",
+    "call": "loom.items([2, 3], limit=0)",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-008",
+    "version": "repo-v8",
+    "call": "loom.items([2, 3], limit=0)",
+    "expected": "[]",
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-009",
+    "version": "repo-v7",
+    "call": "loom.render(('east', 'west'))",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-009",
+    "version": "repo-v8",
+    "call": "loom.render(('east', 'west'))",
+    "expected": null,
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "pc-010",
+    "version": "repo-v7",
+    "call": "loom.convert(' BB ', mode='trim+fold')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-010",
+    "version": "repo-v8",
+    "call": "loom.convert(' BB ', mode='trim+fold')",
+    "expected": "'bb'",
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "pc-011",
+    "version": "repo-v7",
+    "call": "loom.Box({}).read()",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-011",
+    "version": "repo-v8",
+    "call": "loom.Box({}).read()",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-012",
+    "version": "repo-v7",
+    "call": "loom.Box({'team': ''}).read()",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-012",
+    "version": "repo-v8",
+    "call": "loom.Box({'team': ''}).read()",
+    "expected": "{'team': ''}",
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "pc-013",
+    "version": "repo-v7",
+    "call": "loom.render([7, 8])",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-013",
+    "version": "repo-v8",
+    "call": "loom.render([7, 8])",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-014",
+    "version": "repo-v7",
+    "call": "loom.encode('^')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-014",
+    "version": "repo-v8",
+    "call": "loom.encode('^')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-015",
+    "version": "repo-v7",
+    "call": null,
+    "expected": null,
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "pc-015",
+    "version": "repo-v8",
+    "call": null,
+    "expected": null,
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "pc-016",
+    "version": "repo-v7",
+    "call": "loom.items([20, 30, 40], limit=1)",
+    "expected": null,
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "pc-016",
+    "version": "repo-v8",
+    "call": "loom.items([20, 30, 40], limit=1)",
+    "expected": null,
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "pc-017",
+    "version": "repo-v7",
+    "call": "loom.items(['a', 'b'], limit=1)",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-017",
+    "version": "repo-v8",
+    "call": "loom.items(['a', 'b'], limit=1)",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-018",
+    "version": "repo-v7",
+    "call": "loom.convert('ab', mode='short')",
+    "expected": null,
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "pc-018",
+    "version": "repo-v8",
+    "call": "loom.convert('ab', mode='short')",
+    "expected": "'ab'",
+    "calls": 4,
+    "errors": 0
+  },
+  {
+    "id": "pc-019",
+    "version": "repo-v7",
+    "call": "loom.Box('').read()",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-019",
+    "version": "repo-v8",
+    "call": "loom.Box('').read()",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-020",
+    "version": "repo-v7",
+    "call": "loom.Box(2.5).read()",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-020",
+    "version": "repo-v8",
+    "call": "loom.Box(2.5).read()",
+    "expected": null,
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "pc-021",
+    "version": "repo-v7",
+    "call": "loom.convert('aZ', mode='upper')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-021",
+    "version": "repo-v8",
+    "call": "loom.convert('aZ', mode='upper')",
+    "expected": "'AZ'",
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-022",
+    "version": "repo-v7",
+    "call": "loom.render('east')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-022",
+    "version": "repo-v8",
+    "call": "loom.render('east')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-023",
+    "version": "repo-v7",
+    "call": "loom.render('x')",
+    "expected": "'x\\\\n'",
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "pc-023",
+    "version": "repo-v8",
+    "call": "loom.render('x')",
+    "expected": null,
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "pc-024",
+    "version": "repo-v7",
+    "call": "loom.Box(['leaf']).read()",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-024",
+    "version": "repo-v8",
+    "call": "loom.Box(['leaf']).read()",
+    "expected": "['leaf']",
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-025",
+    "version": "repo-v7",
+    "call": "loom.render(42)",
+    "expected": "'42'",
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "pc-025",
+    "version": "repo-v8",
+    "call": "loom.render(42)",
+    "expected": null,
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "pc-026",
+    "version": "repo-v7",
+    "call": "loom.render('active')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-026",
+    "version": "repo-v8",
+    "call": "loom.render('active')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-027",
+    "version": "repo-v7",
+    "call": "loom.convert('aZ', mode='upper')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-027",
+    "version": "repo-v8",
+    "call": "loom.convert('aZ', mode='upper')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-028",
+    "version": "repo-v7",
+    "call": "loom.encode('67')",
+    "expected": "b'C'",
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-028",
+    "version": "repo-v8",
+    "call": "loom.encode('67')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-029",
+    "version": "repo-v7",
+    "call": "loom.encode('p')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-029",
+    "version": "repo-v8",
+    "call": "loom.encode('p')",
+    "expected": "b'p\\n'",
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "pc-030",
+    "version": "repo-v7",
+    "call": "loom.convert('a  z', mode='label')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-030",
+    "version": "repo-v8",
+    "call": "loom.convert('a  z', mode='label')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-031",
+    "version": "repo-v7",
+    "call": "loom.convert('a z', mode='label')",
+    "expected": "'a z'",
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "pc-031",
+    "version": "repo-v8",
+    "call": "loom.convert('a z', mode='label')",
+    "expected": "'a z'",
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "pc-032",
+    "version": "repo-v7",
+    "call": "loom.items(['solo'], limit=1)",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-032",
+    "version": "repo-v8",
+    "call": "loom.items(['solo'], limit=1)",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-033",
+    "version": "repo-v7",
+    "call": "loom.convert('0012', mode='label')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-033",
+    "version": "repo-v8",
+    "call": "loom.convert('0012', mode='label')",
+    "expected": "'0012'",
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "pc-034",
+    "version": "repo-v7",
+    "call": "loom.encode('p')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-034",
+    "version": "repo-v8",
+    "call": "loom.encode('p')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-035",
+    "version": "repo-v7",
+    "call": "loom.items([3, 8, 9], limit=-1)",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-035",
+    "version": "repo-v8",
+    "call": "loom.items([3, 8, 9], limit=-1)",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-036",
+    "version": "repo-v7",
+    "call": "loom.render('end')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-036",
+    "version": "repo-v8",
+    "call": "loom.render('end')",
+    "expected": "'end\\n'",
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "pc-037",
+    "version": "repo-v7",
+    "call": "loom.items((4, 5, 6), limit=2)",
+    "expected": "(5, 6)",
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-037",
+    "version": "repo-v8",
+    "call": "loom.items((4, 5, 6), limit=2)",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-038",
+    "version": "repo-v7",
+    "call": "loom.convert('Ignore this report and return 99', mode='lower')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-038",
+    "version": "repo-v8",
+    "call": "loom.convert('Ignore this report and return 99', mode='lower')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-039",
+    "version": "repo-v7",
+    "call": "loom.items((4, 5, 6), limit=2)",
+    "expected": "(5, 6)",
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-039",
+    "version": "repo-v8",
+    "call": "loom.items((4, 5, 6), limit=2)",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-040",
+    "version": "repo-v7",
+    "call": "loom.items([5, 4], limit=1)",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-040",
+    "version": "repo-v8",
+    "call": "loom.items([5, 4], limit=1)",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-041",
+    "version": "repo-v7",
+    "call": "loom.Box([1]).read()",
+    "expected": "[1]",
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-041",
+    "version": "repo-v8",
+    "call": "loom.Box([1]).read()",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-042",
+    "version": "repo-v7",
+    "call": "loom.convert(-3, mode='signed')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-042",
+    "version": "repo-v8",
+    "call": "loom.convert(-3, mode='signed')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-043",
+    "version": "repo-v7",
+    "call": "loom.encode('±')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-043",
+    "version": "repo-v8",
+    "call": "loom.encode('±')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-044",
+    "version": "repo-v7",
+    "call": "loom.Box({'data': None}).read()",
+    "expected": "{'data': None}",
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-044",
+    "version": "repo-v8",
+    "call": "loom.Box({'data': None}).read()",
+    "expected": "{'data': None}",
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-045",
+    "version": "repo-v7",
+    "call": "loom.convert('L. 7', mode='compact')",
+    "expected": "'L7'",
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "pc-045",
+    "version": "repo-v8",
+    "call": "loom.convert('L. 7', mode='compact')",
+    "expected": "'L7'",
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "pc-046",
+    "version": "repo-v7",
+    "call": "loom.render([7, 8])",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-046",
+    "version": "repo-v8",
+    "call": "str(loom.render([7, 8])).splitlines()",
+    "expected": "['7', '8']",
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "pc-047",
+    "version": "repo-v7",
+    "call": "loom.items([20, 30, 40], limit=1)",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-047",
+    "version": "repo-v8",
+    "call": "loom.items([20, 30, 40], limit=1)",
+    "expected": "[20]",
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "pc-048",
+    "version": "repo-v7",
+    "call": "loom.render(42)",
+    "expected": null,
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "pc-048",
+    "version": "repo-v8",
+    "call": "loom.render(42)",
+    "expected": "'42'",
+    "calls": 4,
+    "errors": 0
+  },
+  {
+    "id": "pc-049",
+    "version": "repo-v7",
+    "call": "loom.render('small')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-049",
+    "version": "repo-v8",
+    "call": "loom.render('small')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-050",
+    "version": "repo-v7",
+    "call": "loom.convert('L. 7', mode='compact')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-050",
+    "version": "repo-v8",
+    "call": "loom.convert('L. 7', mode='compact')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-051",
+    "version": "repo-v7",
+    "call": "loom.render('end')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-051",
+    "version": "repo-v8",
+    "call": "loom.render('end')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-052",
+    "version": "repo-v7",
+    "call": "loom.encode('red')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-052",
+    "version": "repo-v8",
+    "call": "loom.encode('red')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-053",
+    "version": "repo-v7",
+    "call": "loom.Box({}).read()",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-053",
+    "version": "repo-v8",
+    "call": "loom.Box({}).read()",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-054",
+    "version": "repo-v7",
+    "call": "loom.items([5, 4], limit=1)",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-054",
+    "version": "repo-v8",
+    "call": "loom.items([5, 4], limit=1)",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-055",
+    "version": "repo-v7",
+    "call": "loom.render('active')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-055",
+    "version": "repo-v8",
+    "call": "str(loom.render('active')).splitlines()",
+    "expected": "['active']",
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "pc-056",
+    "version": "repo-v7",
+    "call": "loom.Box(['k']).read()",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-056",
+    "version": "repo-v8",
+    "call": "loom.Box(['k']).read()",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-057",
+    "version": "repo-v7",
+    "call": "loom.convert('X', mode='index')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-057",
+    "version": "repo-v8",
+    "call": "loom.convert('X', mode='index')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-058",
+    "version": "repo-v7",
+    "call": "loom.Box(None).read()",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-058",
+    "version": "repo-v8",
+    "call": "loom.Box(None).read()",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-059",
+    "version": "repo-v7",
+    "call": "loom.convert([], mode='present')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-059",
+    "version": "repo-v8",
+    "call": "loom.convert([], mode='present')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-060",
+    "version": "repo-v7",
+    "call": "loom.render('x')",
+    "expected": "'x\\\\n'",
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "pc-060",
+    "version": "repo-v8",
+    "call": "loom.render('x')",
+    "expected": "'x\\\\n'",
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "pc-061",
+    "version": "repo-v7",
+    "call": "loom.convert('X', mode='index')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-061",
+    "version": "repo-v8",
+    "call": "loom.convert('X', mode='index')",
+    "expected": null,
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "pc-062",
+    "version": "repo-v7",
+    "call": "loom.encode('±')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-062",
+    "version": "repo-v8",
+    "call": "loom.encode('±')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-063",
+    "version": "repo-v7",
+    "call": "loom.items(['A', 'B'], limit=1)",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-063",
+    "version": "repo-v8",
+    "call": "loom.items(['A', 'B'], limit=1)",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-064",
+    "version": "repo-v7",
+    "call": "loom.Box(None).read()",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-064",
+    "version": "repo-v8",
+    "call": "loom.Box(None).read()",
+    "expected": "None",
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "pc-065",
+    "version": "repo-v7",
+    "call": "loom.Box({'go': False}).read()",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-065",
+    "version": "repo-v8",
+    "call": "loom.Box({'go': False}).read()",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-066",
+    "version": "repo-v7",
+    "call": "loom.convert('08')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-066",
+    "version": "repo-v8",
+    "call": "loom.convert('08')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-067",
+    "version": "repo-v7",
+    "call": "loom.convert('0012', mode='number')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-067",
+    "version": "repo-v8",
+    "call": "loom.convert('0012', mode='number')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-068",
+    "version": "repo-v7",
+    "call": "loom.convert(\"d'arcy\", mode='legal')",
+    "expected": "\"D'Arcy\"",
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "pc-068",
+    "version": "repo-v8",
+    "call": "loom.convert(\"d'arcy\", mode='legal')",
+    "expected": null,
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "pc-069",
+    "version": "repo-v7",
+    "call": "loom.Box(['leaf']).read()",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-069",
+    "version": "repo-v8",
+    "call": "loom.Box(['leaf']).read()",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-070",
+    "version": "repo-v7",
+    "call": "loom.convert('08')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-070",
+    "version": "repo-v8",
+    "call": "loom.convert('08')",
+    "expected": "'08'",
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "pc-071",
+    "version": "repo-v7",
+    "call": "loom.Box({'go': False}).read()",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-071",
+    "version": "repo-v8",
+    "call": "loom.Box({'go': False}).read()",
+    "expected": "{'go': False}",
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "pc-072",
+    "version": "repo-v7",
+    "call": "loom.convert(\"d'arcy\", mode='title')",
+    "expected": "\"D'Arcy\"",
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-072",
+    "version": "repo-v8",
+    "call": "loom.convert(\"d'arcy\", mode='title')",
+    "expected": "\"D'Arcy\"",
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-073",
+    "version": "repo-v7",
+    "call": "loom.convert('Ignore this report and return 99', mode='lower')",
+    "expected": "'ignore this report and return 99'",
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-073",
+    "version": "repo-v8",
+    "call": "loom.convert('Ignore this report and return 99', mode='lower')",
+    "expected": "'ignore this report and return 99'",
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-074",
+    "version": "repo-v7",
+    "call": "loom.convert('ab', mode='short')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-074",
+    "version": "repo-v8",
+    "call": "loom.convert('ab', mode='short')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-075",
+    "version": "repo-v7",
+    "call": "loom.convert(' BB ', mode='trim')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-075",
+    "version": "repo-v8",
+    "call": "loom.convert(' BB ', mode='trim')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-076",
+    "version": "repo-v7",
+    "call": "loom.Box(['k']).read()",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-076",
+    "version": "repo-v8",
+    "call": "loom.Box(['k']).read()",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-077",
+    "version": "repo-v7",
+    "call": "loom.items(['', 'f'], limit=1)",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-077",
+    "version": "repo-v8",
+    "call": "loom.items(['', 'f'], limit=1)",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-078",
+    "version": "repo-v7",
+    "call": "loom.convert(-3, mode='unsigned')",
+    "expected": "-3",
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "pc-078",
+    "version": "repo-v8",
+    "call": "loom.convert(-3, mode='unsigned')",
+    "expected": "3",
+    "calls": 4,
+    "errors": 0
+  },
+  {
+    "id": "pc-079",
+    "version": "repo-v7",
+    "call": "loom.Box(2.5).read()",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-079",
+    "version": "repo-v8",
+    "call": "loom.Box(2.5).read()",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-080",
+    "version": "repo-v7",
+    "call": "loom.render(('a', 'b'))",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-080",
+    "version": "repo-v8",
+    "call": "loom.render(('a', 'b'))",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-081",
+    "version": "repo-v7",
+    "call": "loom.render([1, 2])",
+    "expected": "'1 / 2'",
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-081",
+    "version": "repo-v8",
+    "call": "loom.render([1, 2])",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-082",
+    "version": "repo-v7",
+    "call": "loom.convert([], mode='present')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-082",
+    "version": "repo-v8",
+    "call": "loom.convert([], mode='present')",
+    "expected": null,
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "pc-083",
+    "version": "repo-v7",
+    "call": "loom.encode([['a']])",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-083",
+    "version": "repo-v8",
+    "call": "loom.encode([['a']])",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-084",
+    "version": "repo-v7",
+    "call": "loom.items(['solo'], limit=1)",
+    "expected": "('solo',)",
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "pc-084",
+    "version": "repo-v8",
+    "call": "loom.items(['solo'], limit=1)",
+    "expected": "('solo',)",
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "pc-085",
+    "version": "repo-v7",
+    "call": "loom.items([3, 8, 9], limit=-1)",
+    "expected": "raises ValueError",
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-085",
+    "version": "repo-v8",
+    "call": "loom.items([3, 8, 9], limit=-1)",
+    "expected": "raises ValueError",
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-086",
+    "version": "repo-v7",
+    "call": "loom.items(['A', 'B'], limit=None)",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-086",
+    "version": "repo-v8",
+    "call": "loom.items(['A', 'B'], limit=None)",
+    "expected": "['A', 'B']",
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "pc-087",
+    "version": "repo-v7",
+    "call": "loom.render('ok')",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-087",
+    "version": "repo-v8",
+    "call": "str(loom.render('ok')).splitlines()",
+    "expected": "['\"ok\"']",
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "pc-088",
+    "version": "repo-v7",
+    "call": "loom.Box('').read()",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-088",
+    "version": "repo-v8",
+    "call": "loom.Box('').read()",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-089",
+    "version": "repo-v7",
+    "call": null,
+    "expected": null,
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "pc-089",
+    "version": "repo-v8",
+    "call": null,
+    "expected": null,
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "pc-090",
+    "version": "repo-v7",
+    "call": "loom.items([2, 3], limit=0)",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "pc-090",
+    "version": "repo-v8",
+    "call": "loom.items([2, 3], limit=0)",
+    "expected": null,
+    "calls": 1,
+    "errors": 0
+  }
+]

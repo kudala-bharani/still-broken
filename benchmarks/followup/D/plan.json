@@ -1,0 +1,476 @@
+{
+  "policy": {
+    "format": 1,
+    "group": "D",
+    "sources": {
+      "benchmarks/followup/inputs.py": "752e7c3cef939753f0bb4f981a5dcb93535d20f4e7425a688b107b700814c233",
+      "benchmarks/followup/predict.py": "8a4e273b1b20704c66c276d60847e14c58bc8ab31af2cfd0c4295961c1985961",
+      "benchmarks/repository/adapters.py": "5c5e70608fba0dfe4a70d7fe0c4aea25f5c12ba0e1bf9c6b77e1b03cff84e0c7",
+      "benchmarks/repository/aider-chat.lock.txt": "f729864249f25033d166890a75dd1f22b3c5ae8add6f3d654cdbf1f1b92db51c",
+      "benchmarks/repository/bridge.py": "482e51ee78080e1b065feecf4a6de8edc5e97645a7f08b8bb0e10a95ea34e490",
+      "benchmarks/repository/heads.json": "d8fe08d9e5b9ce07c5ec3217ff71949f77de5311afe8950960cc9f2573d44d67",
+      "benchmarks/repository/mini-swe-agent.lock.txt": "e23ab02eaf96cbfe22565094e51dcdf9951971e5c47650858edd0f094e5ce20f",
+      "benchmarks/repository/replication.json": "14c0a8d8679f916b1a2dc1716901bc7efab8d4576fdb7dfcfdf7c1de4f4bf3cf",
+      "benchmarks/repository/sampling/freeze.json": "6813f245791943ee9dd0f4cb17be75a097e43b94f251aa91b78d7c134b4703c3",
+      "benchmarks/repository/snapshots.py": "d1ded5cbeba455fceb85470f429bc437e6820414826f90b528b1edf479ded085",
+      "benchmarks/repository/trial.py": "acbf84096831b7b2480fbd7e33e35f931f2f78b8cc164cba8b9b10d451dd5819",
+      "docs/observation-trial-plan.md": "e70e73369ba6daaaa5bbebda0a4f9a84ebfe04cb2207f4167010ade339bb6e47",
+      "docs/repository-trial-plan.md": "18c01c2e8177ea65dfcedcaff8fcf7df214729c2921aa1f226e2619a198eb735",
+      "stillbroken/embeddings.py": "c8bbb01ea658995a3bb13aba783f3278adf85f3a6c2daa35896e8036c943429a",
+      "stillbroken/intake.py": "dcfd9da23c098e3fc8635cdf4229887784d3a8f2b90240b4954d974b24b09b6b",
+      "stillbroken/json_input.py": "78542593b8a03c60706958acc63cf8726f95b1a10dc10423eb57c724a4010f32",
+      "stillbroken/potion-int8.bin": "d361ff840d898b2bc4d10d239b628cbcdf63b08d3e7cab54f63072996db3f7da",
+      "workbench/agent.py": "023ea9984f1c9fad0bfa6ec6a7fcb1f72fead85dc5c8d0b52f6c63c2af09d131",
+      "workbench/checks.py": "c4ee128121b9c8f3f29f582e4116580020024cd7896c810b4775199c4e857e43",
+      "workbench/compose.py": "8132e7b68a19b0294eda35f64ba5851e0e544bb11099b1d2e60010408af7b8ab",
+      "workbench/contract.py": "b24bbf7dc617a839c5a5712df4bd0a9a2521c9ba430f2d3146a7b0788c64e342",
+      "workbench/evidence.py": "813b003eb1b025ca2a5dc22b1b128c0f8fe11b39aa9b1877a3a2bcfea6d7c6ff",
+      "workbench/experiment.py": "889b57309dfe873c228f1b200c04e449e14a996cc9a5de40edfa03c8c821b9bb",
+      "workbench/expressions.py": "2347560d50453f5c0128a2c44ee86b7529a6159c6d5ccc2ad4d41dfbf8b14783",
+      "workbench/guide.py": "f5df25c1d7d5bbe8acb2a8fc564af17689f134c548a051f82993406f9e8ea736",
+      "workbench/index.py": "17d8caf6822a4fc5422cd3d24dbef4a61ff31a16286399c781f64912cb794cd6",
+      "workbench/intent.py": "84c735c814317d36c30dbcc9de937fc3d8d303fc4819d4276f3b10d1db18098d",
+      "workbench/isolate.py": "21858fb321022db990205b7701a93c26579fdd42b1bb0c97c652a2556c01d2b7",
+      "workbench/mlx.lock.txt": "0adf9ce52fbaf9cedbec811307edd433e0bf246a6c73cb757f095160baa70c4c",
+      "workbench/mlx_worker.py": "0e2de6df4524b3cd593961d42c970194bb7cf19ee977982e243df871199b52af",
+      "workbench/model.lock.json": "51aed94d5e6ff29781685ae7fd2dd45b60f1e693f6f547a0ba882d4b28d435d0",
+      "workbench/model.py": "4eac50cd1248dae48e24c496f6b560affe671f5bd8c24b6f1ef9e401f3cfa59b",
+      "workbench/notation.py": "5ed97f5056b20c6b37eb780fa5db56d141cc918e00b3debbc299a870fe84db7a",
+      "workbench/probe_worker.py": "0e50332db49298f4189b0b7eb176f7ff89d1800ea364f56bdf33f127ca79f0e6",
+      "workbench/rank.py": "ff653a7efe1da6261e74c58e24f15e3518af7c2fc1b4493721d1cdfa2821e06d",
+      "workbench/rank_ast.py": "c96684fa12a228d80bbc90836ef3004ef2d526e7b0d76ba15b9a06ea853859c6",
+      "workbench/regression.py": "76605d663471d5ff915264f87a06f949d2d3e7def7c2bd259e3e1aee2b63e56e",
+      "workbench/tools.py": "31b5b79e78d177498e0551fae2e139f9cac2e243accfa503a98f3b858c4f619b"
+    },
+    "sampling": {
+      "manifest.json": "ce8715272f72219cf9bba150e0230887d92ebecf842eecadf4159023f7d9910c",
+      "bases.json": "871367ba5c65bc3d930192ca0c90f4cca840d63c7d43c0ea78c48be690e223bc",
+      "freeze.json": "865fc576ab6b73888dfe606ba0d0ec460bc2f1ded5d006247e1db3099c25d2eb",
+      "precommit.json": "267d294203478c8b97fa7c4ac4605f9cafa6268d1e848f3b6219744c2e2f57f7"
+    },
+    "loader": "752e7c3cef939753f0bb4f981a5dcb93535d20f4e7425a688b107b700814c233",
+    "reports": "8089b00373c8e58742e029179845c4d21a04589fc1d0cfb7edf05ebeddf08438",
+    "arms": [
+      "workbench",
+      "v1",
+      "literal",
+      "mini",
+      "aider"
+    ],
+    "versions": {
+      "aider": "0.86.2",
+      "mini": "3.1.0"
+    },
+    "model": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+    "revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+    "steps": 4,
+    "tokens": 384,
+    "seconds": 90,
+    "planner": "repo-v2",
+    "prior": "e0cf11e5547ab7fabe086cc0ac19d75b1a0af1677d2837626213963993a52fcd"
+  },
+  "frozen_at": "2026-12-29T03:15:26+00:00",
+  "python": "3.12.14",
+  "machine": "arm64",
+  "system": "Darwin",
+  "rows": [
+    {
+      "case": "D01",
+      "repo": "lepture/mistune",
+      "number": 366,
+      "url": "https://github.com/lepture/mistune/issues/366",
+      "created_at": "2023-11-20T16:41:51Z",
+      "sha256": "ef372338536946a050dbb8e94ffd74cff63987ed71050aaf064f3f7df75d0b90",
+      "skip": false,
+      "base": "e9975d4693c4a95b7f63671f8ff2dfe5a60d2cee"
+    },
+    {
+      "case": "D02",
+      "repo": "lepture/mistune",
+      "number": 489,
+      "url": "https://github.com/lepture/mistune/issues/489",
+      "created_at": "2026-09-18T16:15:51Z",
+      "sha256": "26ec0ea71b30ea3d324d1239b4e93cefba67cec2daacb16f2754e0bf523c46e7",
+      "skip": false,
+      "base": "f20f4402b042bc07f4660a791384808c45a65358"
+    },
+    {
+      "case": "D03",
+      "repo": "lepture/mistune",
+      "number": 420,
+      "url": "https://github.com/lepture/mistune/issues/420",
+      "created_at": "2025-07-20T16:12:46Z",
+      "sha256": "1289beb419278590975b9505e025368cb907c7e0c208755c40cb20582642865f",
+      "skip": false,
+      "base": "b5dd9949baf3729a709ef8ae591eab86e72a9e46"
+    },
+    {
+      "case": "D04",
+      "repo": "martinblech/xmltodict",
+      "number": 440,
+      "url": "https://github.com/martinblech/xmltodict/issues/440",
+      "created_at": "2026-11-16T11:47:58Z",
+      "sha256": "800ec7ae18a6e5e12ae0e95db92cd2e2b6c5b2a93119b0dac07b5f7f5f3af08b",
+      "skip": false,
+      "base": "9957c2c9c993ab333896f0390bfcd6040c16ac5c"
+    },
+    {
+      "case": "D05",
+      "repo": "simplejson/simplejson",
+      "number": 206,
+      "url": "https://github.com/simplejson/simplejson/issues/206",
+      "created_at": "2018-03-23T15:53:21Z",
+      "sha256": "cc87d8da95958ce2da6852b9cce0679f1bc6a4d0ba2a595432fbafa03f0702c4",
+      "skip": false,
+      "base": "0406430cbcb0e31d27bd064db57837b94ed05294"
+    },
+    {
+      "case": "D06",
+      "repo": "python-validators/validators",
+      "number": 522,
+      "url": "https://github.com/python-validators/validators/issues/522",
+      "created_at": "2026-10-20T12:33:12Z",
+      "sha256": "e316776e910eb27152d2df452a54b066ee97276989d388c279c54e26f8d88c92",
+      "skip": false,
+      "base": "aa1986b90e5109fd8dc53ab0ed0418ab198eebdd"
+    },
+    {
+      "case": "D07",
+      "repo": "python-validators/validators",
+      "number": 484,
+      "url": "https://github.com/python-validators/validators/issues/484",
+      "created_at": "2026-10-01T11:23:11Z",
+      "sha256": "3cc0aaac53367aedd22b7245ee239a27dcbb6bff90cc926fafeeac626651d37b",
+      "skip": false,
+      "base": "3038f780ea3ec9092fe5693cbf3675d2ec3bfd1c"
+    },
+    {
+      "case": "D08",
+      "repo": "python-validators/validators",
+      "number": 373,
+      "url": "https://github.com/python-validators/validators/issues/373",
+      "created_at": "2024-05-09T01:28:27Z",
+      "sha256": "b008d6b00b9a6d2169107c8ffbc45dc5358e50803894f4deffe83549b9669b38",
+      "skip": false,
+      "base": "d46cd586bdd6b9946d5d421f009794a25650f72e"
+    },
+    {
+      "case": "D09",
+      "repo": "scrapy/w3lib",
+      "number": 346,
+      "url": "https://github.com/scrapy/w3lib/issues/346",
+      "created_at": "2026-09-23T06:51:37Z",
+      "sha256": "2bab73b796ed26743a7413cf53fc6129b36a6e877a98e489630dd6146c6018ca",
+      "skip": false,
+      "base": "5922dca5b22d9b84adef70f4f928ce2e1702e73e"
+    },
+    {
+      "case": "D10",
+      "repo": "scrapy/w3lib",
+      "number": 155,
+      "url": "https://github.com/scrapy/w3lib/issues/155",
+      "created_at": "2020-03-05T09:09:52Z",
+      "sha256": "969209e62d406bf2e91d0d41e71dc659b3dd023d5b2f6b5c7296ad79a5f84220",
+      "skip": false,
+      "base": "a0aebb95edff638ae1538851c46b00b2a2144400"
+    },
+    {
+      "case": "D11",
+      "repo": "python-attrs/cattrs",
+      "number": 238,
+      "url": "https://github.com/python-attrs/cattrs/issues/238",
+      "created_at": "2022-03-24T19:50:17Z",
+      "sha256": "48bd9521f47489d3d4fa27fc6138e4479ad03e1ec854749af56576271f808329",
+      "skip": false,
+      "base": "b3fb197563bd784adcbe7a385bf7d414a9c82829"
+    },
+    {
+      "case": "D12",
+      "repo": "python-attrs/cattrs",
+      "number": 230,
+      "url": "https://github.com/python-attrs/cattrs/issues/230",
+      "created_at": "2022-02-15T16:03:24Z",
+      "sha256": "3d6ec8e0ff8eac14a6ce731ad4c14f7c818d2e64cd3fb6c19e77d593c330ddd3",
+      "skip": false,
+      "base": "eddffc415ce8429a02fc8e1d701f085d7b832ac0"
+    },
+    {
+      "case": "D13",
+      "repo": "python-attrs/cattrs",
+      "number": 721,
+      "url": "https://github.com/python-attrs/cattrs/issues/721",
+      "created_at": "2026-02-18T16:36:59Z",
+      "sha256": "f362a4a346be73f85958806e8fb2ca7f37343f314bd209e7b8cbc794db545823",
+      "skip": false,
+      "base": "a4230d150242a7d21f465c0f029624de71c716c4"
+    },
+    {
+      "case": "D14",
+      "repo": "carpedm20/emoji",
+      "number": 184,
+      "url": "https://github.com/carpedm20/emoji/issues/184",
+      "created_at": "2021-09-23T12:51:21Z",
+      "sha256": "f82d90159a8ac9415702f607f27bd3209b33b68cd91e8ae66c08a85de91b2c73",
+      "skip": false,
+      "base": "2a757849d841ac2b1eb39534f350535db1e1537b"
+    },
+    {
+      "case": "D15",
+      "repo": "dbader/schedule",
+      "number": 608,
+      "url": "https://github.com/dbader/schedule/issues/608",
+      "created_at": "2023-11-23T04:43:37Z",
+      "sha256": "b2d69b1a0f414857717ee6d3e0853505fd3574942b6d40c29dfa1e1c0d712f0b",
+      "skip": false,
+      "base": "4386f4562df3ed24fd198324e279d215db2154d6"
+    },
+    {
+      "case": "D16",
+      "repo": "dbader/schedule",
+      "number": 485,
+      "url": "https://github.com/dbader/schedule/issues/485",
+      "created_at": "2021-09-16T16:05:35Z",
+      "sha256": "26263e35d1180a79870c4f3a36ef1aa4e0d3a30296361d6cb99b7cf2b409ee05",
+      "skip": false,
+      "base": "a3ecd3548aff70bef15a61baee0d2d7f22f57992"
+    },
+    {
+      "case": "D17",
+      "repo": "jaraco/inflect",
+      "number": 217,
+      "url": "https://github.com/jaraco/inflect/issues/217",
+      "created_at": "2024-07-03T20:40:12Z",
+      "sha256": "f2bdadd9f6662191dc8a852e1a9d09d2637ccedc3a58e18a4607c296210d4c0b",
+      "skip": false,
+      "base": "e9662932b62e32334b01bc1bafb4e3c5a290d971"
+    },
+    {
+      "case": "D18",
+      "repo": "jaraco/inflect",
+      "number": 231,
+      "url": "https://github.com/jaraco/inflect/issues/231",
+      "created_at": "2025-09-18T21:30:50Z",
+      "sha256": "6b44e8f475c246c67e4bafc776cd38046b0d7f277cb2c59653c65980cda02c53",
+      "skip": false,
+      "base": "a58a8a3571f2f3595e59faa1644002fda328713d"
+    },
+    {
+      "case": "D19",
+      "repo": "jaraco/inflect",
+      "number": 172,
+      "url": "https://github.com/jaraco/inflect/issues/172",
+      "created_at": "2023-01-07T12:49:12Z",
+      "sha256": "18cf8376ae161dd6e7d63bd4fc797585afc3b378bb2d4f8f85bf91de91b443d8",
+      "skip": false,
+      "base": "99596854bd296af1557db2015cfa98c8104ec155"
+    },
+    {
+      "case": "D20",
+      "repo": "pallets/markupsafe",
+      "number": 417,
+      "url": "https://github.com/pallets/markupsafe/issues/417",
+      "created_at": "2024-01-24T15:34:43Z",
+      "sha256": "577b10ededebc7bdf129888e7b98b224b6c9a363b75440dd43a3f91351ac25e1",
+      "skip": false,
+      "base": "73e6a4886564a554c4a19983d29c97f9fc95457d"
+    },
+    {
+      "case": "D21",
+      "repo": "chardet/chardet",
+      "number": 486,
+      "url": "https://github.com/chardet/chardet/issues/486",
+      "created_at": "2026-12-23T09:00:08Z",
+      "sha256": "117d8f34c0be033627b3c52a5a19dc1f6b8d567b25aeb9b3bff132261d758efe",
+      "skip": false,
+      "base": "67d3216957ac96c9069749cfd219ad37d7bf2ffc"
+    },
+    {
+      "case": "D22",
+      "repo": "chardet/chardet",
+      "number": 484,
+      "url": "https://github.com/chardet/chardet/issues/484",
+      "created_at": "2026-12-23T06:00:35Z",
+      "sha256": "69c7ef7327d1c90ddccf1f96c4fc4077f803e7b01b6039408bd1a4bd4259eb0d",
+      "skip": false,
+      "base": "14e77d3b5b77342494f51b0f46adffdad9db8ee1"
+    }
+  ],
+  "trees": {
+    "D01": {
+      "digest": "8eb452a01beb2165c0e8162b52ef7c4b7f681cb505f68a1064f35ca04914b1fd",
+      "files": 37,
+      "symbols": 300,
+      "tests": 160,
+      "test_files": 21,
+      "truncated": false
+    },
+    "D02": {
+      "digest": "f531c93d1d41b12bfd9e2b877a6bdde9361838373083c66d18741dbcdd130c82",
+      "files": 37,
+      "symbols": 300,
+      "tests": 157,
+      "test_files": 21,
+      "truncated": false
+    },
+    "D03": {
+      "digest": "948cf909860880b7e7c861b17f6d38af7e9604b07dd7f9823600abeade23f28e",
+      "files": 37,
+      "symbols": 293,
+      "tests": 111,
+      "test_files": 18,
+      "truncated": false
+    },
+    "D04": {
+      "digest": "20800402b06a03c4961a3743f4c421b3371edf757f2f28a38b5af577756c5737",
+      "files": 1,
+      "symbols": 3,
+      "tests": 155,
+      "test_files": 4,
+      "truncated": false
+    },
+    "D05": {
+      "digest": "84d2a1fcf6e08f238968fa4c1ffeae3fb23983d0f6416b37a330d103961ef088",
+      "files": 10,
+      "symbols": 32,
+      "tests": 133,
+      "test_files": 31,
+      "truncated": false
+    },
+    "D06": {
+      "digest": "bd9e8273cba12866d9edc1161d05054a2afd7726cf6af4de41c0b614a7be6a14",
+      "files": 34,
+      "symbols": 58,
+      "tests": 177,
+      "test_files": 31,
+      "truncated": true
+    },
+    "D07": {
+      "digest": "8d883ab72f59bf201b12db98cfea553cad5eb09aabe9d551190226ca83e092b2",
+      "files": 34,
+      "symbols": 58,
+      "tests": 135,
+      "test_files": 28,
+      "truncated": true
+    },
+    "D08": {
+      "digest": "17d5e8ce735ba91104088f3436f79c4386916635b19f9d8dacb51d7c7dd04437",
+      "files": 28,
+      "symbols": 50,
+      "tests": 111,
+      "test_files": 24,
+      "truncated": true
+    },
+    "D09": {
+      "digest": "03412e8955f8736420f15a70fbd7c7f2535d17a335e3b7c401158ee507c64aab",
+      "files": 10,
+      "symbols": 39,
+      "tests": 308,
+      "test_files": 6,
+      "truncated": false
+    },
+    "D10": {
+      "digest": "5eb25cb29b3df161b1697dd76595943892d0e6c75219885304350639982a3506",
+      "files": 9,
+      "symbols": 37,
+      "tests": 203,
+      "test_files": 6,
+      "truncated": false
+    },
+    "D11": {
+      "digest": "698c3e7ed4807acc60f90e3ff6956cb62dd57f883a080a33558bee4e5867d5fe",
+      "files": 51,
+      "symbols": 195,
+      "tests": 451,
+      "test_files": 70,
+      "truncated": false
+    },
+    "D12": {
+      "digest": "ecafee563476a27992daee9baea1527253d764d772547c85c6d951e372ef1140",
+      "files": 51,
+      "symbols": 194,
+      "tests": 433,
+      "test_files": 69,
+      "truncated": false
+    },
+    "D13": {
+      "digest": "d648badf0405485b27b8fdf4427d53896680fd5c36183556f03e5d792c96bcaf",
+      "files": 51,
+      "symbols": 191,
+      "tests": 419,
+      "test_files": 65,
+      "truncated": false
+    },
+    "D14": {
+      "digest": "4033ab0ab562b94e1b4b31a6317efa3c85f85a3ec68ea63dbc0140b475289c27",
+      "files": 10,
+      "symbols": 9,
+      "tests": 13,
+      "test_files": 3,
+      "truncated": false
+    },
+    "D15": {
+      "digest": "7dec0fa6a1e768f790b343b9d75282d6d926bae30d51192dfbeb507c5c709103",
+      "files": 1,
+      "symbols": 28,
+      "tests": 42,
+      "test_files": 1,
+      "truncated": false
+    },
+    "D16": {
+      "digest": "c780e25618221d2c06d87db4ac624225705f2bbbf8edf5c32d87edc2b690b934",
+      "files": 1,
+      "symbols": 28,
+      "tests": 38,
+      "test_files": 1,
+      "truncated": false
+    },
+    "D17": {
+      "digest": "f8fd413a7c404716f8d8f72be2877cdc82e39fa5eef6534d4bbd6beb4077fdf8",
+      "files": 2,
+      "symbols": 56,
+      "tests": 99,
+      "test_files": 17,
+      "truncated": false
+    },
+    "D18": {
+      "digest": "9f52bb6c11db4ceacf4289c6ba0ff3526417f36d811e3791e5993d3e8661dd2c",
+      "files": 2,
+      "symbols": 56,
+      "tests": 98,
+      "test_files": 17,
+      "truncated": false
+    },
+    "D19": {
+      "digest": "cbb76d53161884ddb7582c21f401efaa0804978f79e9b478368e52292d61a621",
+      "files": 2,
+      "symbols": 56,
+      "tests": 97,
+      "test_files": 17,
+      "truncated": false
+    },
+    "D20": {
+      "digest": "093eb0f496b63d7ac9c7ac96d7846b7a1d31b351eb2d4cf216baf1e8fcb9e208",
+      "files": 8,
+      "symbols": 25,
+      "tests": 23,
+      "test_files": 4,
+      "truncated": false
+    },
+    "D21": {
+      "digest": "d614d74bd37ac94dc539b1bf119331dc9f15f7e10fe3661623ece743500352a4",
+      "files": 32,
+      "symbols": 94,
+      "tests": 1211,
+      "test_files": 49,
+      "truncated": false
+    },
+    "D22": {
+      "digest": "11ca36b6fb668dfa0ff73e233e929438b3d7e5e1c14af51a70d333b4fa0054d8",
+      "files": 32,
+      "symbols": 93,
+      "tests": 1208,
+      "test_files": 49,
+      "truncated": false
+    }
+  }
+}

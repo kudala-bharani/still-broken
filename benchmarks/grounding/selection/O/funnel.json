@@ -1,0 +1,32 @@
+{
+  "initial": 1000,
+  "calls": 1230,
+  "statuses": {
+    "attribution": 81,
+    "dependencies": 238,
+    "candidate": 205,
+    "stale": 95,
+    "default": 19,
+    "core_dynamic": 25,
+    "python": 203,
+    "no_wheel": 133,
+    "http_404": 1
+  },
+  "profiled": 205,
+  "prior_names": 26,
+  "same_slug": 1,
+  "distinct_candidates": 178,
+  "identity_omissions": {
+    "empty": 6
+  },
+  "unique_new_nonempty": 172,
+  "scheduled": 172,
+  "nominal": 14875,
+  "skipped_at_capacity": 0,
+  "capacity_left": 45125,
+  "bands": {
+    "1": 7,
+    "2": 37,
+    "3": 128
+  }
+}

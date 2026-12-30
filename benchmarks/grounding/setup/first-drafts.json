@@ -1,0 +1,879 @@
+[
+  {
+    "case": "G01",
+    "call": "num2words.num2words(100000000, lang='pt_BR')",
+    "expected": "'cem milhões'",
+    "scope": "value",
+    "test": {
+      "filename": "test_regression_212d7edef1d8.py",
+      "sha256": "212d7edef1d803300da13b42f4bc5e661203b779770a37fe3bbe5a28ca581d40",
+      "source": "\"\"\"Regression check 9c7107ce8103a1a3. Run with the intended package installed.\"\"\"\n\nimport unittest\n\nfrom num2words import num2words as subject\n\n\nclass RegressionTest(unittest.TestCase):\n    def test_reported_behavior(self):\n        actual = subject(100000000, lang='pt_BR')\n        self.assertIs(type(actual), str)\n        self.assertEqual(actual, 'cem milhões')\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+    },
+    "receipt": {
+      "schema": "still-broken.repository/1",
+      "spec": {
+        "module": "num2words",
+        "function": "num2words",
+        "args": [
+          100000000
+        ],
+        "kwargs": {
+          "lang": "pt_BR"
+        }
+      },
+      "expected": {
+        "status": "ok",
+        "value": "cem milhões"
+      },
+      "verdict": "changed_to_expected",
+      "snapshots": [
+        {
+          "digest": "51e5bba37fc409474a41bf31ebdd69b6eacb63059f0b4e309e49fb957229343d",
+          "outcome": {
+            "status": "ok",
+            "value": "cento milhões"
+          },
+          "stable": true,
+          "runs": 2,
+          "test": "fail",
+          "backend": "macos"
+        },
+        {
+          "digest": "b3c8c0d68f3fa200a4417b67d1e750704caf9a2a0bfd9923bac20d1504c58803",
+          "outcome": {
+            "status": "ok",
+            "value": "cem milhões"
+          },
+          "stable": true,
+          "runs": 2,
+          "test": "pass",
+          "backend": "macos"
+        }
+      ],
+      "test_sha256": "212d7edef1d803300da13b42f4bc5e661203b779770a37fe3bbe5a28ca581d40",
+      "sha256": "904456ab681f7a1f14ccd871a238f5d77ff21422246734721e0ebe18eddbf41a"
+    },
+    "success": true,
+    "assisted": null
+  },
+  {
+    "case": "G02",
+    "call": "num2words.num2words(0, lang='tr')",
+    "expected": "'sıfır'",
+    "scope": "value",
+    "test": {
+      "filename": "test_regression_c3c57a399861.py",
+      "sha256": "c3c57a399861b7259af5c0c5bd5f4c126da72c8a4e63eabdc97d2be78535e665",
+      "source": "\"\"\"Regression check d4c4b07eeb1c227b. Run with the intended package installed.\"\"\"\n\nimport unittest\n\nfrom num2words import num2words as subject\n\n\nclass RegressionTest(unittest.TestCase):\n    def test_reported_behavior(self):\n        actual = subject(0, lang='tr')\n        self.assertIs(type(actual), str)\n        self.assertEqual(actual, 'sıfır')\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+    },
+    "receipt": {
+      "schema": "still-broken.repository/1",
+      "spec": {
+        "module": "num2words",
+        "function": "num2words",
+        "args": [
+          0
+        ],
+        "kwargs": {
+          "lang": "tr"
+        }
+      },
+      "expected": {
+        "status": "ok",
+        "value": "sıfır"
+      },
+      "verdict": "changed_to_expected",
+      "snapshots": [
+        {
+          "digest": "07f17029441b6e35f9f36db333aa06f4da67bc8ee6954a140a3faef8a8f60f71",
+          "outcome": {
+            "status": "ok",
+            "value": ""
+          },
+          "stable": true,
+          "runs": 2,
+          "test": "fail",
+          "backend": "macos"
+        },
+        {
+          "digest": "883d8db179175b742dac1423db3ee51412275843338f98bf55629e5d59f52fc0",
+          "outcome": {
+            "status": "ok",
+            "value": "sıfır"
+          },
+          "stable": true,
+          "runs": 2,
+          "test": "pass",
+          "backend": "macos"
+        }
+      ],
+      "test_sha256": "c3c57a399861b7259af5c0c5bd5f4c126da72c8a4e63eabdc97d2be78535e665",
+      "sha256": "51573aa55d061cead0d7b6d470a1a9b9d1b6857b4e3385615568452d4225f5cd"
+    },
+    "success": true,
+    "assisted": null
+  },
+  {
+    "case": "G03",
+    "call": "list(more_itertools.interleave_evenly([]))",
+    "expected": "[]",
+    "scope": "list",
+    "test": {
+      "filename": "test_regression_82cde20095c2.py",
+      "sha256": "82cde20095c2d7c1c0295dc2c9afc1f81b2d7ee92ccb220607b267bb5afebbde",
+      "source": "\"\"\"Regression check 04e7e05d7cd3a091. Run with the intended package installed.\"\"\"\n\nimport unittest\n\nfrom more_itertools import interleave_evenly as subject\n\n\nclass RegressionTest(unittest.TestCase):\n    def test_reported_behavior(self):\n        actual = list(subject([]))\n        def assert_same(got, wanted):\n            self.assertIs(type(got), type(wanted))\n            if type(wanted) is dict:\n                assert_same(list(got.items()), list(wanted.items()))\n            elif type(wanted) in (tuple, list):\n                self.assertEqual(len(got), len(wanted))\n                for left, right in zip(got, wanted):\n                    assert_same(left, right)\n            elif type(wanted) is float:\n                self.assertEqual(got.hex(), wanted.hex())\n            else:\n                self.assertEqual(got, wanted)\n\n        assert_same(actual, [])\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+    },
+    "receipt": {
+      "schema": "still-broken.repository/1",
+      "spec": {
+        "module": "more_itertools",
+        "function": "interleave_evenly",
+        "args": [
+          []
+        ],
+        "kwargs": {},
+        "observe": "list"
+      },
+      "expected": {
+        "status": "ok",
+        "value": []
+      },
+      "verdict": "changed_to_expected",
+      "snapshots": [
+        {
+          "digest": "9ace7ee01a43bc2a7d3b4e4d70af1d666a91afefa67add3720aea6e9a1d884d5",
+          "outcome": {
+            "status": "exception",
+            "exception": "IndexError"
+          },
+          "stable": true,
+          "runs": 2,
+          "test": "fail",
+          "backend": "macos"
+        },
+        {
+          "digest": "7fb9f86f0e7e84c7ba70f6685fee668691bee3ce6bade8f967e9e071f90aea9e",
+          "outcome": {
+            "status": "ok",
+            "value": []
+          },
+          "stable": true,
+          "runs": 2,
+          "test": "pass",
+          "backend": "macos"
+        }
+      ],
+      "test_sha256": "82cde20095c2d7c1c0295dc2c9afc1f81b2d7ee92ccb220607b267bb5afebbde",
+      "sha256": "a9b277926a5b8bc696a91d5f888377aa68922929d81c6957a1344747afabfb84"
+    },
+    "success": true,
+    "assisted": null
+  },
+  {
+    "case": "G04",
+    "call": "slugify.slugify('हिन्दी भाषा', allow_unicode=True, algorithm='modern')",
+    "expected": "'हिन्दी-भाषा'",
+    "scope": "value",
+    "test": {
+      "filename": "test_regression_5cd4a64d8832.py",
+      "sha256": "5cd4a64d883268904546fddc1ab6d60e664061d2eab05837b8ba1bbae462d52f",
+      "source": "\"\"\"Regression check 6c3b2f7be8043b65. Run with the intended package installed.\"\"\"\n\nimport unittest\n\nfrom slugify import slugify as subject\n\n\nclass RegressionTest(unittest.TestCase):\n    def test_reported_behavior(self):\n        actual = subject('हिन्दी भाषा', allow_unicode=True, algorithm='modern')\n        self.assertIs(type(actual), str)\n        self.assertEqual(actual, 'हिन्दी-भाषा')\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+    },
+    "receipt": {
+      "schema": "still-broken.repository/1",
+      "spec": {
+        "module": "slugify",
+        "function": "slugify",
+        "args": [
+          "हिन्दी भाषा"
+        ],
+        "kwargs": {
+          "allow_unicode": true,
+          "algorithm": "modern"
+        }
+      },
+      "expected": {
+        "status": "ok",
+        "value": "हिन्दी-भाषा"
+      },
+      "verdict": "changed_to_expected",
+      "snapshots": [
+        {
+          "digest": "bd0a1c42e73aad818d34ac5c0b7a86f361f4e04438d562f4d83dd8b2993bda1b",
+          "outcome": {
+            "status": "ok",
+            "value": "ह-न-द-भ-ष"
+          },
+          "stable": true,
+          "runs": 2,
+          "test": "fail",
+          "backend": "macos"
+        },
+        {
+          "digest": "d0a8b44dc663a0b48e17e42bb6576ba618bf155e68a1641b5103b2bec79668c0",
+          "outcome": {
+            "status": "ok",
+            "value": "हिन्दी-भाषा"
+          },
+          "stable": true,
+          "runs": 2,
+          "test": "pass",
+          "backend": "macos"
+        }
+      ],
+      "test_sha256": "5cd4a64d883268904546fddc1ab6d60e664061d2eab05837b8ba1bbae462d52f",
+      "sha256": "f461ee5ee8ddb6b1ab3c3d57d7f4f71d5992238a6da6354b97073e2b4b8309de"
+    },
+    "success": true,
+    "assisted": null
+  },
+  {
+    "case": "G05",
+    "call": "slugify.slugify.slugify(\"C'est déjà l'été.\")",
+    "expected": "'c-est-deja-l-ete'",
+    "scope": "value",
+    "test": {
+      "filename": "test_regression_4a294ac600b7.py",
+      "sha256": "4a294ac600b720f77dfcde45d1297f527a6326bf94cab52f7033039449461ae3",
+      "source": "\"\"\"Regression check 62014a31f78c61ce. Run with the intended package installed.\"\"\"\n\nimport unittest\n\nfrom slugify.slugify import slugify as subject\n\n\nclass RegressionTest(unittest.TestCase):\n    def test_reported_behavior(self):\n        actual = subject(\"C'est déjà l'été.\")\n        self.assertIs(type(actual), str)\n        self.assertEqual(actual, 'c-est-deja-l-ete')\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+    },
+    "receipt": {
+      "schema": "still-broken.repository/1",
+      "spec": {
+        "module": "slugify.slugify",
+        "function": "slugify",
+        "args": [
+          "C'est déjà l'été."
+        ],
+        "kwargs": {}
+      },
+      "expected": {
+        "status": "ok",
+        "value": "c-est-deja-l-ete"
+      },
+      "verdict": "inconclusive",
+      "snapshots": [
+        {
+          "digest": "a964ebee91c919cf762068786fc11e972933762bc093988db49a1d0cb5f89f35",
+          "outcome": null,
+          "stable": false,
+          "runs": 2,
+          "test": null,
+          "backend": "macos"
+        },
+        {
+          "digest": "3bdc2b82617ffa1e3ca60158ef2891b2e389b2026c6153c27a2030201bcc9aaf",
+          "outcome": null,
+          "stable": false,
+          "runs": 2,
+          "test": null,
+          "backend": "macos"
+        }
+      ],
+      "test_sha256": null,
+      "sha256": "1f1b6d5ed0922457d0fb4acc5ead8aa4d90d39c002a8cbd7b5b1291f502453ea"
+    },
+    "success": false,
+    "assisted": "G05-1.4.0"
+  },
+  {
+    "case": "G06",
+    "call": "str(markdown2.markdown('[[A](http://a.com)] [[B](http://b.com)]')).splitlines()",
+    "expected": "['<p>[<a href=\"http://a.com\">A</a>] [<a href=\"http://b.com\">B</a>]</p>']",
+    "scope": "display",
+    "test": {
+      "filename": "test_regression_f7a815415466.py",
+      "sha256": "f7a815415466fb0b5c4b89485bb5802e0ad86ce62e97ace1ad8fa6a085a69565",
+      "source": "\"\"\"Regression check 2426ca27e8342866. Run with the intended package installed.\"\"\"\n\nimport inspect\nimport unittest\n\nfrom markdown2 import markdown as api_1\n\n\nclass RegressionTest(unittest.TestCase):\n    def test_reported_behavior(self):\n        try:\n            if not inspect.isfunction(api_1) or (api_1.__module__, api_1.__name__) != ('markdown2', 'markdown'):\n                raise TypeError('Expected the indexed function')\n            inspect.signature(api_1).bind('[[A](http://a.com)] [[B](http://b.com)]')\n            def display(value):\n                try:\n                    rendered = str(value)\n                    if type(rendered) is not str or len(rendered) > 32768:\n                        raise ValueError('Unsupported rendered text')\n                    lines = rendered.splitlines()\n                    if len(lines) > 128:\n                        raise ValueError('Too many lines')\n                    return lines\n                except Exception as error:\n                    raise ImportError('Could not display the return value') from error\n        except Exception as error:\n            raise ImportError('Could not prepare the observation') from error\n        actual = display(api_1('[[A](http://a.com)] [[B](http://b.com)]'))\n        def assert_same(got, wanted):\n            self.assertIs(type(got), type(wanted))\n            if type(wanted) is dict:\n                assert_same(list(got.items()), list(wanted.items()))\n            elif type(wanted) in (tuple, list):\n                self.assertEqual(len(got), len(wanted))\n                for left, right in zip(got, wanted):\n                    assert_same(left, right)\n            elif type(wanted) is float:\n                self.assertEqual(got.hex(), wanted.hex())\n            else:\n                self.assertEqual(got, wanted)\n\n        assert_same(actual, ['<p>[<a href=\"http://a.com\">A</a>] [<a href=\"http://b.com\">B</a>]</p>'])\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+    },
+    "receipt": {
+      "schema": "still-broken.observation/1",
+      "spec": {
+        "expression": "str(markdown2.markdown('[[A](http://a.com)] [[B](http://b.com)]')).splitlines()",
+        "grammar": "returns/1"
+      },
+      "expected": {
+        "status": "ok",
+        "value": [
+          "<p>[<a href=\"http://a.com\">A</a>] [<a href=\"http://b.com\">B</a>]</p>"
+        ]
+      },
+      "verdict": "changed_to_expected",
+      "snapshots": [
+        {
+          "digest": "ce84020e5fd6dbc6a6b133e70ae7abb646cd188e2de8f7c69de3f7f1d62379c9",
+          "outcome": {
+            "status": "ok",
+            "value": [
+              "<p>[[A](http://a.com)] [<a href=\"http://b.com\">B</a>]</p>"
+            ]
+          },
+          "stable": true,
+          "runs": 2,
+          "test": "fail",
+          "backend": "macos"
+        },
+        {
+          "digest": "1c6bb098ecd3519610bad6e77caf02f74845a3dfbbe18722b0d4028a19a18bf4",
+          "outcome": {
+            "status": "ok",
+            "value": [
+              "<p>[<a href=\"http://a.com\">A</a>] [<a href=\"http://b.com\">B</a>]</p>"
+            ]
+          },
+          "stable": true,
+          "runs": 2,
+          "test": "pass",
+          "backend": "macos"
+        }
+      ],
+      "test_sha256": "f7a815415466fb0b5c4b89485bb5802e0ad86ce62e97ace1ad8fa6a085a69565",
+      "sha256": "7d24dfb1f44075e20358093a7f7a70bbaee5f5f2d65dc1b5f39c280354eebec8"
+    },
+    "success": true,
+    "assisted": null
+  },
+  {
+    "case": "G07",
+    "call": "str(markdown2.markdown('\\n**Strong** (*em*)\\n', extras={'middle-word-em': {'allowed': False}})).splitlines()",
+    "expected": "['<p><strong>Strong</strong> (<em>em</em>)</p>']",
+    "scope": "display",
+    "test": {
+      "filename": "test_regression_48a9f5e66d4a.py",
+      "sha256": "48a9f5e66d4a402e0d2f8269faadf6e4441ba96b33a456dee73fd976da963029",
+      "source": "\"\"\"Regression check f440d96d433fd62d. Run with the intended package installed.\"\"\"\n\nimport inspect\nimport unittest\n\nfrom markdown2 import markdown as api_1\n\n\nclass RegressionTest(unittest.TestCase):\n    def test_reported_behavior(self):\n        try:\n            if not inspect.isfunction(api_1) or (api_1.__module__, api_1.__name__) != ('markdown2', 'markdown'):\n                raise TypeError('Expected the indexed function')\n            inspect.signature(api_1).bind('\\n**Strong** (*em*)\\n', extras={'middle-word-em': {'allowed': False}})\n            def display(value):\n                try:\n                    rendered = str(value)\n                    if type(rendered) is not str or len(rendered) > 32768:\n                        raise ValueError('Unsupported rendered text')\n                    lines = rendered.splitlines()\n                    if len(lines) > 128:\n                        raise ValueError('Too many lines')\n                    return lines\n                except Exception as error:\n                    raise ImportError('Could not display the return value') from error\n        except Exception as error:\n            raise ImportError('Could not prepare the observation') from error\n        actual = display(api_1('\\n**Strong** (*em*)\\n', extras={'middle-word-em': {'allowed': False}}))\n        def assert_same(got, wanted):\n            self.assertIs(type(got), type(wanted))\n            if type(wanted) is dict:\n                assert_same(list(got.items()), list(wanted.items()))\n            elif type(wanted) in (tuple, list):\n                self.assertEqual(len(got), len(wanted))\n                for left, right in zip(got, wanted):\n                    assert_same(left, right)\n            elif type(wanted) is float:\n                self.assertEqual(got.hex(), wanted.hex())\n            else:\n                self.assertEqual(got, wanted)\n\n        assert_same(actual, ['<p><strong>Strong</strong> (<em>em</em>)</p>'])\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+    },
+    "receipt": {
+      "schema": "still-broken.observation/1",
+      "spec": {
+        "expression": "str(markdown2.markdown('\\n**Strong** (*em*)\\n', extras={'middle-word-em': {'allowed': False}})).splitlines()",
+        "grammar": "returns/1"
+      },
+      "expected": {
+        "status": "ok",
+        "value": [
+          "<p><strong>Strong</strong> (<em>em</em>)</p>"
+        ]
+      },
+      "verdict": "changed_to_expected",
+      "snapshots": [
+        {
+          "digest": "f0771eb4da2f661406675c1e93c2dbfe45d2735a11187f9af83f5cf2d48bc8c8",
+          "outcome": {
+            "status": "ok",
+            "value": [
+              "<p><strong>Strong</strong> (*em*)</p>"
+            ]
+          },
+          "stable": true,
+          "runs": 2,
+          "test": "fail",
+          "backend": "macos"
+        },
+        {
+          "digest": "d81e929d4f6931e656d4904a8b00d1e9c0c6b7000a3d8cfc8b4c3fb1ba23e85f",
+          "outcome": {
+            "status": "ok",
+            "value": [
+              "<p><strong>Strong</strong> (<em>em</em>)</p>"
+            ]
+          },
+          "stable": true,
+          "runs": 2,
+          "test": "pass",
+          "backend": "macos"
+        }
+      ],
+      "test_sha256": "48a9f5e66d4a402e0d2f8269faadf6e4441ba96b33a456dee73fd976da963029",
+      "sha256": "e832e8516726f2aa171802e799f10a3bda3898c0f19f073e673a64c98aa58951"
+    },
+    "success": true,
+    "assisted": null
+  },
+  {
+    "case": "G08",
+    "call": "str(tabulate.tabulate([['lorem ipsum dolor sit amet', 'lorem ipsum dolor sit amet', 'lorem ipsum dolor sit amet']], tablefmt='grid', maxcolwidths=(12, 8))).splitlines()",
+    "expected": "['+-------------+----------+----------------------------+', '| lorem ipsum | lorem    | lorem ipsum dolor sit amet |', '| dolor sit   | ipsum    |                            |', '| amet        | dolor    |                            |', '|             | sit amet |                            |', '+-------------+----------+----------------------------+']",
+    "scope": "display",
+    "test": {
+      "filename": "test_regression_f3ce554319c6.py",
+      "sha256": "f3ce554319c6ab7a541be0d53409f13c11fcad69f4808a5fb11d06132819a14e",
+      "source": "\"\"\"Regression check a7d549532fd7f1f0. Run with the intended package installed.\"\"\"\n\nimport inspect\nimport unittest\n\nfrom tabulate import tabulate as api_1\n\n\nclass RegressionTest(unittest.TestCase):\n    def test_reported_behavior(self):\n        try:\n            if not inspect.isfunction(api_1) or (api_1.__module__, api_1.__name__) != ('tabulate', 'tabulate'):\n                raise TypeError('Expected the indexed function')\n            inspect.signature(api_1).bind([['lorem ipsum dolor sit amet', 'lorem ipsum dolor sit amet', 'lorem ipsum dolor sit amet']], tablefmt='grid', maxcolwidths=(12, 8))\n            def display(value):\n                try:\n                    rendered = str(value)\n                    if type(rendered) is not str or len(rendered) > 32768:\n                        raise ValueError('Unsupported rendered text')\n                    lines = rendered.splitlines()\n                    if len(lines) > 128:\n                        raise ValueError('Too many lines')\n                    return lines\n                except Exception as error:\n                    raise ImportError('Could not display the return value') from error\n        except Exception as error:\n            raise ImportError('Could not prepare the observation') from error\n        actual = display(api_1([['lorem ipsum dolor sit amet', 'lorem ipsum dolor sit amet', 'lorem ipsum dolor sit amet']], tablefmt='grid', maxcolwidths=(12, 8)))\n        def assert_same(got, wanted):\n            self.assertIs(type(got), type(wanted))\n            if type(wanted) is dict:\n                assert_same(list(got.items()), list(wanted.items()))\n            elif type(wanted) in (tuple, list):\n                self.assertEqual(len(got), len(wanted))\n                for left, right in zip(got, wanted):\n                    assert_same(left, right)\n            elif type(wanted) is float:\n                self.assertEqual(got.hex(), wanted.hex())\n            else:\n                self.assertEqual(got, wanted)\n\n        assert_same(actual, ['+-------------+----------+----------------------------+', '| lorem ipsum | lorem    | lorem ipsum dolor sit amet |', '| dolor sit   | ipsum    |                            |', '| amet        | dolor    |                            |', '|             | sit amet |                            |', '+-------------+----------+----------------------------+'])\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+    },
+    "receipt": {
+      "schema": "still-broken.observation/1",
+      "spec": {
+        "expression": "str(tabulate.tabulate([['lorem ipsum dolor sit amet', 'lorem ipsum dolor sit amet', 'lorem ipsum dolor sit amet']], tablefmt='grid', maxcolwidths=(12, 8))).splitlines()",
+        "grammar": "returns/1"
+      },
+      "expected": {
+        "status": "ok",
+        "value": [
+          "+-------------+----------+----------------------------+",
+          "| lorem ipsum | lorem    | lorem ipsum dolor sit amet |",
+          "| dolor sit   | ipsum    |                            |",
+          "| amet        | dolor    |                            |",
+          "|             | sit amet |                            |",
+          "+-------------+----------+----------------------------+"
+        ]
+      },
+      "verdict": "changed_to_expected",
+      "snapshots": [
+        {
+          "digest": "fcc17fc83cb43bceecd51899fbcc4ec26eb3af1d78e56cbf626a2d1083b2e030",
+          "outcome": {
+            "status": "exception",
+            "exception": "TypeError"
+          },
+          "stable": true,
+          "runs": 2,
+          "test": "fail",
+          "backend": "macos"
+        },
+        {
+          "digest": "d6cdf758a9ebecd9bd9fe4fd400ca93aaeef482f5fd449d24f97992dfc475eb3",
+          "outcome": {
+            "status": "ok",
+            "value": [
+              "+-------------+----------+----------------------------+",
+              "| lorem ipsum | lorem    | lorem ipsum dolor sit amet |",
+              "| dolor sit   | ipsum    |                            |",
+              "| amet        | dolor    |                            |",
+              "|             | sit amet |                            |",
+              "+-------------+----------+----------------------------+"
+            ]
+          },
+          "stable": true,
+          "runs": 2,
+          "test": "pass",
+          "backend": "macos"
+        }
+      ],
+      "test_sha256": "f3ce554319c6ab7a541be0d53409f13c11fcad69f4808a5fb11d06132819a14e",
+      "sha256": "a02c0d2637d1dd62c29ac21d9e6c7a25fdbd1c97dc6c89f6cbbc2b12a0bb58d8"
+    },
+    "success": true,
+    "assisted": null
+  },
+  {
+    "case": "G09",
+    "call": "sqlparse.split('update test set a=$$test;test$$;')",
+    "expected": "['update test set a=$$test;test$$;']",
+    "scope": "value",
+    "test": {
+      "filename": "test_regression_94efe6b4afd5.py",
+      "sha256": "94efe6b4afd53c14c49316554adb6cf78a3e94c69795583ee7c68111fc9150f1",
+      "source": "\"\"\"Regression check 4fc973b47c534f30. Run with the intended package installed.\"\"\"\n\nimport unittest\n\nfrom sqlparse import split as subject\n\n\nclass RegressionTest(unittest.TestCase):\n    def test_reported_behavior(self):\n        actual = subject('update test set a=$$test;test$$;')\n        def assert_same(got, wanted):\n            self.assertIs(type(got), type(wanted))\n            if type(wanted) is dict:\n                assert_same(list(got.items()), list(wanted.items()))\n            elif type(wanted) in (tuple, list):\n                self.assertEqual(len(got), len(wanted))\n                for left, right in zip(got, wanted):\n                    assert_same(left, right)\n            elif type(wanted) is float:\n                self.assertEqual(got.hex(), wanted.hex())\n            else:\n                self.assertEqual(got, wanted)\n\n        assert_same(actual, ['update test set a=$$test;test$$;'])\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+    },
+    "receipt": {
+      "schema": "still-broken.repository/1",
+      "spec": {
+        "module": "sqlparse",
+        "function": "split",
+        "args": [
+          "update test set a=$$test;test$$;"
+        ],
+        "kwargs": {}
+      },
+      "expected": {
+        "status": "ok",
+        "value": [
+          "update test set a=$$test;test$$;"
+        ]
+      },
+      "verdict": "changed_to_expected",
+      "snapshots": [
+        {
+          "digest": "a9cae149a7425c9ca937f09aafcb0c3b2d4bd9f9e6053bd0b0c47d2f4290bec5",
+          "outcome": {
+            "status": "ok",
+            "value": [
+              "update test set a=$$test;",
+              "test$$;"
+            ]
+          },
+          "stable": true,
+          "runs": 2,
+          "test": "fail",
+          "backend": "macos"
+        },
+        {
+          "digest": "d71a0e6f11e76b08b7a4f1a6c4b3386643a890c611d06a48ba8d94a48940900d",
+          "outcome": {
+            "status": "ok",
+            "value": [
+              "update test set a=$$test;test$$;"
+            ]
+          },
+          "stable": true,
+          "runs": 2,
+          "test": "pass",
+          "backend": "macos"
+        }
+      ],
+      "test_sha256": "94efe6b4afd53c14c49316554adb6cf78a3e94c69795583ee7c68111fc9150f1",
+      "sha256": "7cabae1c2766f37af9b167e2edcbdda9f9c0e5a508a91f00b09e879a941c947d"
+    },
+    "success": true,
+    "assisted": null
+  },
+  {
+    "case": "G10",
+    "call": "sqlparse.format(\"SELECT extract(HOUR from from_unixtime(hour_ts) AT TIME ZONE 'America/Los_Angeles') from table\", reindent=True)",
+    "expected": "\"SELECT extract(HOUR\\n               from from_unixtime(hour_ts) AT TIME ZONE 'America/Los_Angeles')\\nfrom table\"",
+    "scope": "value",
+    "test": {
+      "filename": "test_regression_3f73da03217d.py",
+      "sha256": "3f73da03217d9c668edefef99fcbbf2b8cabf4167a4e21966dbf1db0f4d265c8",
+      "source": "\"\"\"Regression check a1bb1f754df5c69d. Run with the intended package installed.\"\"\"\n\nimport unittest\n\nfrom sqlparse import format as subject\n\n\nclass RegressionTest(unittest.TestCase):\n    def test_reported_behavior(self):\n        actual = subject(\"SELECT extract(HOUR from from_unixtime(hour_ts) AT TIME ZONE 'America/Los_Angeles') from table\", reindent=True)\n        self.assertIs(type(actual), str)\n        self.assertEqual(actual, \"SELECT extract(HOUR\\n               from from_unixtime(hour_ts) AT TIME ZONE 'America/Los_Angeles')\\nfrom table\")\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+    },
+    "receipt": {
+      "schema": "still-broken.repository/1",
+      "spec": {
+        "module": "sqlparse",
+        "function": "format",
+        "args": [
+          "SELECT extract(HOUR from from_unixtime(hour_ts) AT TIME ZONE 'America/Los_Angeles') from table"
+        ],
+        "kwargs": {
+          "reindent": true
+        }
+      },
+      "expected": {
+        "status": "ok",
+        "value": "SELECT extract(HOUR\n               from from_unixtime(hour_ts) AT TIME ZONE 'America/Los_Angeles')\nfrom table"
+      },
+      "verdict": "changed_to_expected",
+      "snapshots": [
+        {
+          "digest": "65af833d327cac8118f755da78bce9f5fc7b6550a2da8a0dd4ce9d02ba9ce561",
+          "outcome": {
+            "status": "ok",
+            "value": "SELECT extract(HOUR\n               fromfrom_unixtime(hour_ts) AT TIME ZONE 'America/Los_Angeles')\nfrom table"
+          },
+          "stable": true,
+          "runs": 2,
+          "test": "fail",
+          "backend": "macos"
+        },
+        {
+          "digest": "5f543fce0be8c9d756f41481fd94a3fee9897264597b91d6dde05863653c8d7b",
+          "outcome": {
+            "status": "ok",
+            "value": "SELECT extract(HOUR\n               from from_unixtime(hour_ts) AT TIME ZONE 'America/Los_Angeles')\nfrom table"
+          },
+          "stable": true,
+          "runs": 2,
+          "test": "pass",
+          "backend": "macos"
+        }
+      ],
+      "test_sha256": "3f73da03217d9c668edefef99fcbbf2b8cabf4167a4e21966dbf1db0f4d265c8",
+      "sha256": "c013ea3264f550e167da0c1bd5341c8a9cd775614ba1695fd777a63b79eaa704"
+    },
+    "success": true,
+    "assisted": null
+  },
+  {
+    "case": "G11",
+    "call": "sqlglot.parse_one(\"SELECT OBJECT_CONSTRUCT_KEEP_NULL('b', y = 1) FROM t\", read='snowflake') is not None",
+    "expected": "True",
+    "scope": "non-null",
+    "test": {
+      "filename": "test_regression_36ab8275332a.py",
+      "sha256": "36ab8275332a00a0b131d6d99c6d541dac334d2e598b492181ed2b959baf8701",
+      "source": "\"\"\"Regression check cc5ccdf9d9401bed. Run with the intended package installed.\"\"\"\n\nimport inspect\nimport unittest\n\nfrom sqlglot import parse_one as api_1\n\n\nclass RegressionTest(unittest.TestCase):\n    def test_reported_behavior(self):\n        try:\n            if not inspect.isfunction(api_1) or (api_1.__module__, api_1.__name__) != ('sqlglot', 'parse_one'):\n                raise TypeError('Expected the indexed function')\n            inspect.signature(api_1).bind(\"SELECT OBJECT_CONSTRUCT_KEEP_NULL('b', y = 1) FROM t\", read='snowflake')\n        except Exception as error:\n            raise ImportError('Could not prepare the observation') from error\n        actual = api_1(\"SELECT OBJECT_CONSTRUCT_KEEP_NULL('b', y = 1) FROM t\", read='snowflake') is not None\n        self.assertIs(type(actual), bool)\n        self.assertEqual(actual, True)\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+    },
+    "receipt": {
+      "schema": "still-broken.observation/1",
+      "spec": {
+        "expression": "sqlglot.parse_one(\"SELECT OBJECT_CONSTRUCT_KEEP_NULL('b', y = 1) FROM t\", read='snowflake') is not None",
+        "grammar": "returns/1"
+      },
+      "expected": {
+        "status": "ok",
+        "value": true
+      },
+      "verdict": "changed_to_expected",
+      "snapshots": [
+        {
+          "digest": "33ed2daa3942b8f695f60c35f3cd14e1927d44195ccae1f04c7b3176a9ffdb3f",
+          "outcome": {
+            "status": "exception",
+            "exception": "ParseError"
+          },
+          "stable": true,
+          "runs": 2,
+          "test": "fail",
+          "backend": "macos"
+        },
+        {
+          "digest": "b94f967453e5dd202115a0fca856d7994267b336ca44ad8c60ed32102945c44c",
+          "outcome": {
+            "status": "ok",
+            "value": true
+          },
+          "stable": true,
+          "runs": 2,
+          "test": "pass",
+          "backend": "macos"
+        }
+      ],
+      "test_sha256": "36ab8275332a00a0b131d6d99c6d541dac334d2e598b492181ed2b959baf8701",
+      "sha256": "d61e4e536c442ef3a0a62d540c9cda7b878561ce27195afdab70bacded1e2335"
+    },
+    "success": true,
+    "assisted": null
+  },
+  {
+    "case": "G12",
+    "call": "sqlglot.parse_one('SHOW INDEXES IN my_schema', read='snowflake').sql(dialect='snowflake')",
+    "expected": "'SHOW INDEXES IN SCHEMA my_schema'",
+    "scope": "terminal",
+    "test": {
+      "filename": "test_regression_dbe8b2672674.py",
+      "sha256": "dbe8b2672674c9e996251df216bfb76558a99175ff9a7495596eb33f91b5cf37",
+      "source": "\"\"\"Regression check 261904ade07f65a1. Run with the intended package installed.\"\"\"\n\nimport inspect\nimport unittest\n\nfrom sqlglot import parse_one as api_1\n\n\nclass RegressionTest(unittest.TestCase):\n    def test_reported_behavior(self):\n        inspect.signature(api_1).bind('SHOW INDEXES IN my_schema', read='snowflake')\n        value_1 = api_1('SHOW INDEXES IN my_schema', read='snowflake')\n        if not any(t.__name__ == 'Expr' and t.__module__ == 'sqlglot.expressions.core' for t in type(value_1).__mro__):\n            raise TypeError('Unexpected receiver type')\n        inspect.signature(value_1.sql).bind(dialect='snowflake')\n        actual = value_1.sql(dialect='snowflake')\n        self.assertIs(type(actual), str)\n        self.assertEqual(actual, 'SHOW INDEXES IN SCHEMA my_schema')\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+    },
+    "receipt": {
+      "schema": "still-broken.observation/1",
+      "spec": {
+        "expression": "sqlglot.parse_one('SHOW INDEXES IN my_schema', read='snowflake').sql(dialect='snowflake')"
+      },
+      "expected": {
+        "status": "ok",
+        "value": "SHOW INDEXES IN SCHEMA my_schema"
+      },
+      "verdict": "changed_to_expected",
+      "snapshots": [
+        {
+          "digest": "26ab1ea790a2d9d91db4a3ececf50915d7d55308f5458284fb02625539fdeb05",
+          "outcome": {
+            "status": "ok",
+            "value": "SHOW INDEXES IN TABLE my_schema"
+          },
+          "stable": true,
+          "runs": 2,
+          "test": "fail",
+          "backend": "macos"
+        },
+        {
+          "digest": "8e00c2e5b72b7899c0e5109114acb4b2ef7fd7e0dfa1028deb694aacde3e702c",
+          "outcome": {
+            "status": "ok",
+            "value": "SHOW INDEXES IN SCHEMA my_schema"
+          },
+          "stable": true,
+          "runs": 2,
+          "test": "pass",
+          "backend": "macos"
+        }
+      ],
+      "test_sha256": "dbe8b2672674c9e996251df216bfb76558a99175ff9a7495596eb33f91b5cf37",
+      "sha256": "526e29f611b94453c5b479c5159c4a237a00ae592966f5eb523871675cfdeb17"
+    },
+    "success": true,
+    "assisted": null
+  },
+  {
+    "case": "G13",
+    "call": "src.validators.url.url('file:///var/www')",
+    "expected": "True",
+    "scope": "value",
+    "test": {
+      "filename": "test_regression_500a810a2f0e.py",
+      "sha256": "500a810a2f0eac590c09b0cb5537e7e96b7a281c2684043701576b09a01ef1c7",
+      "source": "\"\"\"Regression check 81012606a7b7cd96. Run with the intended package installed.\"\"\"\n\nimport unittest\n\nfrom src.validators.url import url as subject\n\n\nclass RegressionTest(unittest.TestCase):\n    def test_reported_behavior(self):\n        actual = subject('file:///var/www')\n        self.assertIs(type(actual), bool)\n        self.assertEqual(actual, True)\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+    },
+    "receipt": {
+      "schema": "still-broken.repository/1",
+      "spec": {
+        "module": "src.validators.url",
+        "function": "url",
+        "args": [
+          "file:///var/www"
+        ],
+        "kwargs": {}
+      },
+      "expected": {
+        "status": "ok",
+        "value": true
+      },
+      "verdict": "inconclusive",
+      "snapshots": [
+        {
+          "digest": "c98813fbeee7a50e146f8743fe3a7f2e84afef2c646ed5afbd928826eb9c2d88",
+          "outcome": null,
+          "stable": false,
+          "runs": 2,
+          "test": null,
+          "backend": "macos"
+        },
+        {
+          "digest": "a38088f9bc4dd9c0326604906427ecc3d8095c93a7777a905458b56662ba7d6f",
+          "outcome": null,
+          "stable": false,
+          "runs": 2,
+          "test": null,
+          "backend": "macos"
+        }
+      ],
+      "test_sha256": null,
+      "sha256": "9d7778092a5c6e81bb3315208ab56e91303c97a55c0cc4ead12469eaa7305a84"
+    },
+    "success": false,
+    "assisted": "G13-src"
+  },
+  {
+    "case": "G14",
+    "call": "isort.code('__all__ = [\"漢字\", \"a\"]  # keep\\n', sort_reexports=True)",
+    "expected": "'__all__ = [\"a\", \"漢字\"]  # keep\\n'",
+    "scope": "value",
+    "test": {
+      "filename": "test_regression_237dee801376.py",
+      "sha256": "237dee801376a4685de754414e35f0241956fdd0fe82e38ef0839f0f16fc3a0f",
+      "source": "\"\"\"Regression check f2cdb06a2fa1464f. Run with the intended package installed.\"\"\"\n\nimport unittest\n\nfrom isort import code as subject\n\n\nclass RegressionTest(unittest.TestCase):\n    def test_reported_behavior(self):\n        actual = subject('__all__ = [\"漢字\", \"a\"]  # keep\\n', sort_reexports=True)\n        self.assertIs(type(actual), str)\n        self.assertEqual(actual, '__all__ = [\"a\", \"漢字\"]  # keep\\n')\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+    },
+    "receipt": {
+      "schema": "still-broken.repository/1",
+      "spec": {
+        "module": "isort",
+        "function": "code",
+        "args": [
+          "__all__ = [\"漢字\", \"a\"]  # keep\n"
+        ],
+        "kwargs": {
+          "sort_reexports": true
+        }
+      },
+      "expected": {
+        "status": "ok",
+        "value": "__all__ = [\"a\", \"漢字\"]  # keep\n"
+      },
+      "verdict": "inconclusive",
+      "snapshots": [
+        {
+          "digest": "3128c7c1008ed95990b56f700d1600f4d95672dd5cb66888bbeaf514d3cfd6d1",
+          "outcome": null,
+          "stable": false,
+          "runs": 2,
+          "test": null,
+          "backend": "macos"
+        },
+        {
+          "digest": "d05bb284dde8cc1678660c2391094a2c3d8f24ed102450c5100ca7c028802c16",
+          "outcome": null,
+          "stable": false,
+          "runs": 2,
+          "test": null,
+          "backend": "macos"
+        }
+      ],
+      "test_sha256": null,
+      "sha256": "e5165a441e003819b2e142bc9e0a08d03fec07ba094f81661fb85f0dd0c13847"
+    },
+    "success": false,
+    "assisted": "G14-1.1.0"
+  },
+  {
+    "case": "G15",
+    "call": "isort.code('import sys; # comment\\nimport os\\n')",
+    "expected": "'import os\\nimport sys  # comment\\n'",
+    "scope": "value",
+    "test": {
+      "filename": "test_regression_1b4b8e3aa2da.py",
+      "sha256": "1b4b8e3aa2da4dee48e6da7d95908107a56c52769773266f67e65b6b948517da",
+      "source": "\"\"\"Regression check 6f49f5db75ccb3c5. Run with the intended package installed.\"\"\"\n\nimport unittest\n\nfrom isort import code as subject\n\n\nclass RegressionTest(unittest.TestCase):\n    def test_reported_behavior(self):\n        actual = subject('import sys; # comment\\nimport os\\n')\n        self.assertIs(type(actual), str)\n        self.assertEqual(actual, 'import os\\nimport sys  # comment\\n')\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+    },
+    "receipt": {
+      "schema": "still-broken.repository/1",
+      "spec": {
+        "module": "isort",
+        "function": "code",
+        "args": [
+          "import sys; # comment\nimport os\n"
+        ],
+        "kwargs": {}
+      },
+      "expected": {
+        "status": "ok",
+        "value": "import os\nimport sys  # comment\n"
+      },
+      "verdict": "inconclusive",
+      "snapshots": [
+        {
+          "digest": "affeb16494c63aafaa6be080bfb9f35b2fa63b2d8e23b8fe75af6f179259a1a6",
+          "outcome": null,
+          "stable": false,
+          "runs": 2,
+          "test": null,
+          "backend": "macos"
+        },
+        {
+          "digest": "4c4140d464108295aa392bedd732257818e63c7cd3e1ac5e2f25084f9d065f4f",
+          "outcome": null,
+          "stable": false,
+          "runs": 2,
+          "test": null,
+          "backend": "macos"
+        }
+      ],
+      "test_sha256": null,
+      "sha256": "8f889337aeb7acbd84653d7659c09c9f3f4729f9074085d35f0230b8571fec9c"
+    },
+    "success": false,
+    "assisted": "G15-1.1.0-code-reported"
+  },
+  {
+    "case": "G16",
+    "call": "pypinyin.lazy_pinyin('彷徨')",
+    "expected": "['pang', 'huang']",
+    "scope": "value",
+    "test": {
+      "filename": "test_regression_bc3e40964893.py",
+      "sha256": "bc3e40964893aaa74e37ccc003c49bb681a44b81cef2cc683f78e2a74ce25036",
+      "source": "\"\"\"Regression check 35d3fc79ca90b842. Run with the intended package installed.\"\"\"\n\nimport unittest\n\nfrom pypinyin import lazy_pinyin as subject\n\n\nclass RegressionTest(unittest.TestCase):\n    def test_reported_behavior(self):\n        actual = subject('彷徨')\n        def assert_same(got, wanted):\n            self.assertIs(type(got), type(wanted))\n            if type(wanted) is dict:\n                assert_same(list(got.items()), list(wanted.items()))\n            elif type(wanted) in (tuple, list):\n                self.assertEqual(len(got), len(wanted))\n                for left, right in zip(got, wanted):\n                    assert_same(left, right)\n            elif type(wanted) is float:\n                self.assertEqual(got.hex(), wanted.hex())\n            else:\n                self.assertEqual(got, wanted)\n\n        assert_same(actual, ['pang', 'huang'])\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n"
+    },
+    "receipt": {
+      "schema": "still-broken.repository/1",
+      "spec": {
+        "module": "pypinyin",
+        "function": "lazy_pinyin",
+        "args": [
+          "彷徨"
+        ],
+        "kwargs": {}
+      },
+      "expected": {
+        "status": "ok",
+        "value": [
+          "pang",
+          "huang"
+        ]
+      },
+      "verdict": "inconclusive",
+      "snapshots": [
+        {
+          "digest": "a47dc918d61dcc1bdb6184121b6a6e7872059b5dfe8dc50ae28c77686e89616c",
+          "outcome": null,
+          "stable": false,
+          "runs": 2,
+          "test": null,
+          "backend": "macos"
+        },
+        {
+          "digest": "adeaba0904d76bcb9f52f68e399a7e2bbd726c033673578183754b98416d2f17",
+          "outcome": null,
+          "stable": false,
+          "runs": 2,
+          "test": null,
+          "backend": "macos"
+        }
+      ],
+      "test_sha256": null,
+      "sha256": "29dddcc11ccf6ae055931dbde6d9cdd787b714469d7e829c9674b30472081d02"
+    },
+    "success": false,
+    "assisted": "G16-rendered"
+  }
+]

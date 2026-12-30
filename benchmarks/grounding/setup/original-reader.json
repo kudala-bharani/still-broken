@@ -1,0 +1,254 @@
+{
+  "G01": {
+    "path": "removed",
+    "turns": 1,
+    "rejected_calls": 0,
+    "proposal": "69b2d8906572d683",
+    "stable": [
+      true,
+      true
+    ],
+    "recovery": {
+      "receipt": "904456ab681f7a1f14ccd871a238f5d77ff21422246734721e0ebe18eddbf41a",
+      "codes": [
+        null,
+        null
+      ],
+      "replays": [
+        "fail",
+        "pass"
+      ],
+      "artifact": "212d7edef1d803300da13b42f4bc5e661203b779770a37fe3bbe5a28ca581d40",
+      "same_answer": true
+    },
+    "explanation": "The model gave the right translation. The reader dropped it because it could not link the text to the input. A later replay confirmed that exact value."
+  },
+  "G02": {
+    "path": "removed",
+    "turns": 1,
+    "rejected_calls": 0,
+    "proposal": "927f639827f6733c",
+    "stable": [
+      true,
+      true
+    ],
+    "recovery": {
+      "receipt": "51573aa55d061cead0d7b6d470a1a9b9d1b6857b4e3385615568452d4225f5cd",
+      "codes": [
+        null,
+        null
+      ],
+      "replays": [
+        "fail",
+        "pass"
+      ],
+      "artifact": "c3c57a399861b7259af5c0c5bd5f4c126da72c8a4e63eabdc97d2be78535e665",
+      "same_answer": true
+    },
+    "explanation": "The model gave the right translation. The reader dropped it because it could not link the text to the input. A later replay confirmed that exact value."
+  },
+  "G03": {
+    "path": "selection",
+    "turns": 1,
+    "rejected_calls": 0,
+    "proposal": "41a348f4a1936a7c",
+    "stable": [
+      true,
+      true
+    ],
+    "explanation": "The model selected a listed example in one turn. The reader found no expected result for that call."
+  },
+  "G04": {
+    "path": "selection",
+    "turns": 1,
+    "rejected_calls": 0,
+    "proposal": "b5940a770800d70a",
+    "stable": [
+      true,
+      true
+    ],
+    "explanation": "The model selected a listed example in one turn. The reader found no expected result for that call."
+  },
+  "G05": {
+    "path": "disputed",
+    "turns": 0,
+    "rejected_calls": 0,
+    "proposal": "0e2048e27fdca7de",
+    "stable": [
+      false,
+      false
+    ],
+    "explanation": "The literal reader copied a check that the reporter challenged. It bypassed the model. Both reviewers rejected the answer."
+  },
+  "G06": {
+    "path": "selection",
+    "turns": 1,
+    "rejected_calls": 0,
+    "proposal": "57ec0fcd5dd093d3",
+    "stable": [
+      false,
+      false
+    ],
+    "explanation": "The model selected a listed example in one turn. The reader found no expected result for that call."
+  },
+  "G07": {
+    "path": "selection",
+    "turns": 1,
+    "rejected_calls": 0,
+    "proposal": "f2a744b8c3b924a5",
+    "stable": [
+      false,
+      false
+    ],
+    "explanation": "The model selected a listed example in one turn. The reader found no expected result for that call."
+  },
+  "G08": {
+    "path": "invalid",
+    "turns": 2,
+    "rejected_calls": 2,
+    "proposal": null,
+    "stable": [
+      false,
+      false
+    ],
+    "explanation": "Both proposed calls used a repeated string expression. The original reader required literals, so neither reached execution."
+  },
+  "G09": {
+    "path": "selection",
+    "turns": 1,
+    "rejected_calls": 0,
+    "proposal": "1aadffd490bec333",
+    "stable": [
+      true,
+      true
+    ],
+    "explanation": "The model selected a listed example in one turn. The reader found no expected result for that call."
+  },
+  "G10": {
+    "path": "selection",
+    "turns": 1,
+    "rejected_calls": 0,
+    "proposal": "12797a26354c8c05",
+    "stable": [
+      true,
+      true
+    ],
+    "explanation": "The model selected a listed example in one turn. The reader found no expected result for that call."
+  },
+  "G11": {
+    "path": "selection",
+    "turns": 1,
+    "rejected_calls": 0,
+    "proposal": "9298f7175f2b54e4",
+    "stable": [
+      true,
+      false
+    ],
+    "explanation": "The model selected a listed example in one turn. The reader found no expected result for that call."
+  },
+  "G12": {
+    "path": "removed",
+    "turns": 1,
+    "rejected_calls": 0,
+    "proposal": "c9cb4b9af8710d12",
+    "stable": [
+      false,
+      false
+    ],
+    "recovery": {
+      "receipt": "66a120ef04df8b9eb1cbe41f51fb70ea8a3a925738aa7d2772a5bee6ece36511",
+      "codes": [
+        "unsupported",
+        "unsupported"
+      ],
+      "replays": [
+        null,
+        null
+      ],
+      "artifact": "5471262bf0d562dc34a54d49ce63f0de647390a32fc0f0bc329627791b6f21b6",
+      "same_answer": false
+    },
+    "explanation": "The reader dropped a guessed object structure. The worker could not compare the returned parser object with that guess."
+  },
+  "G13": {
+    "path": "removed",
+    "turns": 1,
+    "rejected_calls": 0,
+    "proposal": "93c403771662f0ce",
+    "stable": [
+      false,
+      false
+    ],
+    "recovery": {
+      "receipt": "9d7778092a5c6e81bb3315208ab56e91303c97a55c0cc4ead12469eaa7305a84",
+      "codes": [
+        "import",
+        "import"
+      ],
+      "replays": [
+        null,
+        null
+      ],
+      "artifact": "500a810a2f0eac590c09b0cb5537e7e96b7a281c2684043701576b09a01ef1c7",
+      "same_answer": true
+    },
+    "explanation": "The reader dropped a proposed Boolean. Reinstating it still left the package unable to import."
+  },
+  "G14": {
+    "path": "removed",
+    "turns": 2,
+    "rejected_calls": 1,
+    "proposal": "c9df45ca85c542bf",
+    "stable": [
+      false,
+      false
+    ],
+    "recovery": {
+      "receipt": "8405dd563992818519081bd7f81ccd0a65cdd2ed8cbe1e618651f5d31d444fef",
+      "codes": [
+        "import",
+        "import"
+      ],
+      "replays": [
+        null,
+        null
+      ],
+      "artifact": "0db992a4c5fdd4b7d50358ef2b2c6988d35eb156d6095e773beb3b7adca13cd6",
+      "same_answer": false
+    },
+    "extra": {
+      "receipt": "7c0176ba6c02dc38bb5a4c68f2269c50b264ec2ff7f6bb51874db1519670ddaa",
+      "codes": [
+        null,
+        null
+      ],
+      "replays": [
+        "fail",
+        "fail"
+      ]
+    },
+    "explanation": "The reader dropped a string wrapped in extra quotes. After setup, the test with those quotes failed on both revisions."
+  },
+  "G15": {
+    "path": "selection",
+    "turns": 1,
+    "rejected_calls": 0,
+    "proposal": "ddf71d42f34c3f71",
+    "stable": [
+      false,
+      false
+    ],
+    "explanation": "The model selected a listed example in one turn. The reader found no expected result for that call."
+  },
+  "G16": {
+    "path": "selection",
+    "turns": 1,
+    "rejected_calls": 0,
+    "proposal": "b5e04e41a71bec0d",
+    "stable": [
+      false,
+      false
+    ],
+    "explanation": "The model selected a listed example in one turn. The reader found no expected result for that call."
+  }
+}

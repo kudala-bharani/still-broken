@@ -1,0 +1,902 @@
+[
+  {
+    "case": "B01",
+    "repo": "more-itertools/more-itertools",
+    "number": 1358,
+    "base": "b5cbdc3cf01246f15f3f491c33072919acf22bec",
+    "merge": "89a867c5191f53519d1823f595bc3081247fa256",
+    "pr": 1359,
+    "runtime": [
+      "more_itertools/recipes.py"
+    ],
+    "tests": [
+      "tests/test_recipes.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_recipes.py",
+        560
+      ]
+    ],
+    "context": [],
+    "file_sha256": {
+      "tests/test_recipes.py": "7daf32d165f3c71ff2ea0d7ae5c36d30f3a35e9155b5b90b2d667c206de364b3"
+    }
+  },
+  {
+    "case": "B02",
+    "repo": "more-itertools/more-itertools",
+    "number": 1344,
+    "base": "08dca284ba5446a026afdc34067b658f9da989eb",
+    "merge": "f42daddf205f335fea6e200dad46049f33e71221",
+    "pr": 1345,
+    "runtime": [
+      "more_itertools/more.py"
+    ],
+    "tests": [
+      "tests/test_more.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_more.py",
+        3040
+      ]
+    ],
+    "context": [],
+    "file_sha256": {
+      "tests/test_more.py": "7ed775cb9dd3e2cfdd82d83b025026d82ff6268d667e3866ab9bc6655e5b7307"
+    }
+  },
+  {
+    "case": "B03",
+    "repo": "more-itertools/more-itertools",
+    "number": 1293,
+    "base": "670b715b307adfe5d2fca08a87ca562cb8bfea2c",
+    "merge": "1dd480a08bc2a4c399c84bf21cb1558f8b5fc838",
+    "pr": 1294,
+    "runtime": [
+      "more_itertools/more.py"
+    ],
+    "tests": [
+      "tests/test_more.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_more.py",
+        3819
+      ]
+    ],
+    "context": [],
+    "file_sha256": {
+      "tests/test_more.py": "38047ab828e629e51312340084f1a2f6ee07505e037c54a4651ed05606724510"
+    }
+  },
+  {
+    "case": "B04",
+    "repo": "python-humanize/humanize",
+    "number": 333,
+    "base": "08cf2c3026cfd7c553e397e1d91ea069eb2a4978",
+    "merge": "b48b37b187682ccc55b28ed1b7cfaa853dbca72f",
+    "pr": 334,
+    "runtime": [
+      "src/humanize/time.py"
+    ],
+    "tests": [
+      "tests/test_time.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_time.py",
+        151
+      ]
+    ],
+    "context": [],
+    "file_sha256": {
+      "tests/test_time.py": "7fddd80336d59e9637a0ddad7ae99f6d31d7618227c9e73098d212ec3abeb449"
+    }
+  },
+  {
+    "case": "B05",
+    "repo": "python-humanize/humanize",
+    "number": 205,
+    "base": "7574e0cc377d80db0d2756fc2c5e0b8799a6f8b4",
+    "merge": "823ad6096e1e5ba82ea876ce761fc2efebd76157",
+    "pr": 329,
+    "runtime": [
+      "src/humanize/filesize.py"
+    ],
+    "tests": [
+      "tests/test_filesize.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_filesize.py",
+        97
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_filesize.py",
+        88
+      ]
+    ],
+    "file_sha256": {
+      "tests/test_filesize.py": "9771e9dc4f14bd733f636fbb518255cc5590b9b11c6a6208dfbb068b7172e46e"
+    }
+  },
+  {
+    "case": "B06",
+    "repo": "python-humanize/humanize",
+    "number": 152,
+    "base": "b172d67eac6a623db14020653cb311d29338d01f",
+    "merge": "a47a89ea9111a5eaba138c391e8a564134a15c60",
+    "pr": 297,
+    "runtime": [
+      "src/humanize/time.py"
+    ],
+    "tests": [
+      "tests/test_time.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_time.py",
+        317
+      ]
+    ],
+    "context": [],
+    "file_sha256": {
+      "tests/test_time.py": "d45601c98293265ba7618153603161f78d8cd8a1322a9dcc3763925d0f981532"
+    }
+  },
+  {
+    "case": "B07",
+    "repo": "mahmoud/boltons",
+    "number": 479,
+    "base": "fe1ce8bcc4df6f76cba8fbcd1559fa774c34b334",
+    "merge": "d31d821d56c8f7756af9c30a864077f2e5855321",
+    "pr": 610,
+    "runtime": [
+      "boltons/dictutils.py",
+      "boltons/fileutils.py",
+      "boltons/ioutils.py",
+      "boltons/timeutils.py",
+      "boltons/urlutils.py"
+    ],
+    "tests": [
+      "tests/test_dictutils.py",
+      "tests/test_fileutils.py",
+      "tests/test_ioutils.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_fileutils.py",
+        182
+      ]
+    ],
+    "context": [],
+    "file_sha256": {
+      "tests/test_fileutils.py": "0f1454dde4e0bb214ed8780742f2a95a6591eb01ba0337f2cfb0ec1493bbd88c"
+    }
+  },
+  {
+    "case": "B08",
+    "repo": "mahmoud/boltons",
+    "number": 261,
+    "base": "78e8638e695d78ccc2dc641ef87e38fa51185840",
+    "merge": "b5c495bec206741ec25cd82ecc869e0b59bb0d10",
+    "pr": 445,
+    "runtime": [
+      "boltons/funcutils.py"
+    ],
+    "tests": [
+      "tests/test_funcutils_fb_py3.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_funcutils_fb_py3.py",
+        345
+      ]
+    ],
+    "context": [],
+    "file_sha256": {
+      "tests/test_funcutils_fb_py3.py": "3c9ba54104aa3804170aae3ac03f684641f48e29072714edf9600ce4e522a005"
+    }
+  },
+  {
+    "case": "B09",
+    "repo": "mahmoud/boltons",
+    "number": 439,
+    "base": "efff866a3b66fdafc817894390742e1d8bc025e5",
+    "merge": "e00c10a809525027b8167fbb7ac233cfc25a01f5",
+    "pr": 440,
+    "runtime": [
+      "boltons/listutils.py",
+      "boltons/setutils.py"
+    ],
+    "tests": [
+      "tests/test_listutils.py",
+      "tests/test_setutils.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_setutils.py",
+        307
+      ]
+    ],
+    "context": [],
+    "file_sha256": {
+      "tests/test_setutils.py": "de267d9af87611e19438d2f4afe878c523f6f225506a6d558f5bd3bd7436ead0"
+    }
+  },
+  {
+    "case": "B10",
+    "repo": "tartley/colorama",
+    "number": 185,
+    "base": "2b7f7a70fe8233d3ce64854073883bd5a1758e5f",
+    "merge": "a76955fa9ee49472e5a4f9e23d474a24fe3b9ca4",
+    "pr": 186,
+    "runtime": [
+      "colorama/ansitowin32.py"
+    ],
+    "tests": [
+      "colorama/tests/ansitowin32_test.py"
+    ],
+    "assertions": [
+      [
+        "colorama/tests/ansitowin32_test.py",
+        36
+      ]
+    ],
+    "context": [],
+    "file_sha256": {
+      "colorama/tests/ansitowin32_test.py": "602adf5c58aeb22dda9c3b6e71232fad8de2387e66a9bc28650e7d24f8761bc3"
+    }
+  },
+  {
+    "case": "C01",
+    "repo": "pyparsing/pyparsing",
+    "number": 679,
+    "base": "d979037e1851d3535884989f00dd45f9ad6f28fd",
+    "merge": "cd15b715182d2f8eb31ea1d511c3f755209ef35f",
+    "pr": 696,
+    "runtime": [
+      "pyparsing/core.py"
+    ],
+    "tests": [
+      "tests/test_unit.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_unit.py",
+        6646
+      ]
+    ],
+    "context": [],
+    "file_sha256": {
+      "tests/test_unit.py": "f5c4535b940e2fa55c1014589741f53bb9707eb02289f8b7cd2419b7e572d443"
+    }
+  },
+  {
+    "case": "C02",
+    "repo": "pyparsing/pyparsing",
+    "number": 674,
+    "base": "683f428cbff45b4d5751abb9d78ee71039f00cb6",
+    "merge": "850e787a59e6fe6b23ce541e5e163fbff674f64f",
+    "pr": 682,
+    "runtime": [
+      "pyparsing/core.py"
+    ],
+    "tests": [
+      "tests/test_unit.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_unit.py",
+        3692
+      ]
+    ],
+    "context": [],
+    "file_sha256": {
+      "tests/test_unit.py": "dce895ffdc1b032216744f929698a99b09464ed3356e9453f0d4ffa96bee2549"
+    }
+  },
+  {
+    "case": "C03",
+    "repo": "pyparsing/pyparsing",
+    "number": 560,
+    "base": "038ff39cbc29b77a74ac21674206d5bf170ca769",
+    "merge": "efd56db4e59f36b1673ce0eb0823e3afaa9d1201",
+    "pr": 653,
+    "runtime": [
+      "pyparsing/helpers.py"
+    ],
+    "tests": [
+      "tests/test_unit.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_unit.py",
+        2590
+      ]
+    ],
+    "context": [],
+    "file_sha256": {
+      "tests/test_unit.py": "22330fc17b6aac7f3ee51fcb4dfcc0190eaff36260de97d1b06b83628fcfdd53"
+    }
+  },
+  {
+    "case": "C04",
+    "repo": "jmespath/jmespath.py",
+    "number": 133,
+    "base": "71f44854a35c5abcdb8fbd84e25d185d0ca53f92",
+    "merge": "03cef163a3082fee40c3dafe44cd62594aae8e36",
+    "pr": 135,
+    "runtime": [
+      "jmespath/functions.py"
+    ],
+    "tests": [
+      "tests/test_search.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_search.py",
+        43
+      ]
+    ],
+    "context": [],
+    "file_sha256": {
+      "tests/test_search.py": "0d9b48a7b7e8ec94a1975c2acc478445b7493533ec9bdac3c4878b2b4e68c917"
+    }
+  },
+  {
+    "case": "C05",
+    "repo": "jmespath/jmespath.py",
+    "number": 19,
+    "base": "46525d69fe487c4196f887bf93040e5e393bfbef",
+    "merge": "bdd74e16ba39109f0b7852cb293008371b0c4891",
+    "pr": 24,
+    "runtime": [
+      "jmespath/ast.py"
+    ],
+    "tests": [
+      "tests/test_ast.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_ast.py",
+        144
+      ]
+    ],
+    "context": [],
+    "file_sha256": {
+      "tests/test_ast.py": "514e4956aee55884daa12e92232d8aaeced9a505d0ca8410d110ed2af78757ab"
+    }
+  },
+  {
+    "case": "C06",
+    "repo": "python-semver/python-semver",
+    "number": 529,
+    "base": "72aba3e5f24239a1e7e6494d4a0845c59e33559e",
+    "merge": "011d37aced80bd24b6744717132b0126aa537967",
+    "pr": 535,
+    "runtime": [
+      "src/semver/version.py"
+    ],
+    "tests": [
+      "tests/test_index.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_index.py",
+        96
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_index.py",
+        81
+      ]
+    ],
+    "file_sha256": {
+      "tests/test_index.py": "484656bc3984e4e1e6a64a615dbd12bd2cd477b81a2411f6efcc138d98c2404f"
+    }
+  },
+  {
+    "case": "C07",
+    "repo": "python-semver/python-semver",
+    "number": 515,
+    "base": "49a14e0872c877ae20fdcaa207a25975173ad14b",
+    "merge": "a4b7d337b1eb699ad4bad532a4b3fc68f8ec2408",
+    "pr": 516,
+    "runtime": [
+      "src/semver/version.py"
+    ],
+    "tests": [
+      "tests/test_compare.py",
+      "tests/test_parsing.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_parsing.py",
+        183
+      ]
+    ],
+    "context": [],
+    "file_sha256": {
+      "tests/test_parsing.py": "9a2ac170b92371183176e02fe50646559d595bd590143152e1ae6c06873888f9"
+    }
+  },
+  {
+    "case": "C08",
+    "repo": "python-semver/python-semver",
+    "number": 499,
+    "base": "bcd151fa63df3053b9f30e698e9ae1020187be1a",
+    "merge": "9ef41316dbe85f7d0fae6e396c45a1bbf69ebb29",
+    "pr": 500,
+    "runtime": [
+      "src/semver/version.py"
+    ],
+    "tests": [
+      "tests/test_issue484.py",
+      "tests/test_next_version_legacy_order.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_next_version_legacy_order.py",
+        31
+      ]
+    ],
+    "context": [],
+    "file_sha256": {
+      "tests/test_next_version_legacy_order.py": "4eac2a5784c2408d5fa09e5696ef349e453228d206c514e0b608c6ec87ea1351"
+    }
+  },
+  {
+    "case": "C09",
+    "repo": "sethmmorton/natsort",
+    "number": 145,
+    "base": "4f0b3a8b005a0a43d2c21cf0b1e11c89186603b3",
+    "merge": "24d7a4c73d655a72baae1acd8a988837a6cc8cac",
+    "pr": 146,
+    "runtime": [
+      "natsort/utils.py"
+    ],
+    "tests": [
+      "tests/test_natsorted.py",
+      "tests/test_utils.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_natsorted.py",
+        197
+      ]
+    ],
+    "context": [],
+    "file_sha256": {
+      "tests/test_natsorted.py": "23a34dd2fa841da61a2cf8d22cd1e2e557cf9abc74a2178d92ad3ffaa02bd5b1"
+    }
+  },
+  {
+    "case": "C10",
+    "repo": "sethmmorton/natsort",
+    "number": 142,
+    "base": "e76935512110ab03b06ec173273217438a450fb7",
+    "merge": "0fd9c6d529cfe962b9591fc35ca092187ce7fef5",
+    "pr": 143,
+    "runtime": [
+      "natsort/utils.py"
+    ],
+    "tests": [
+      "tests/test_utils.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_utils.py",
+        148
+      ]
+    ],
+    "context": [],
+    "file_sha256": {
+      "tests/test_utils.py": "35edf3afc262af18b395f25ebf7480605177579d523a540a725cdafdb71de9d0"
+    }
+  },
+  {
+    "case": "C11",
+    "repo": "sethmmorton/natsort",
+    "number": 140,
+    "base": "40a3f6c625e5e58d4c303c4366e7df2448852943",
+    "merge": "16933694aa6dc70cea5a765bc85641bbc5592bdb",
+    "pr": 141,
+    "runtime": [
+      "natsort/compat/locale.py",
+      "natsort/natsort.py",
+      "natsort/utils.py"
+    ],
+    "tests": [
+      "tests/conftest.py",
+      "tests/test_natsorted.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_natsorted.py",
+        259
+      ]
+    ],
+    "context": [],
+    "file_sha256": {
+      "tests/test_natsorted.py": "509920704d01d7e0730868702cf08bba62998bb542a9e60e3b02dfa6970d2271"
+    }
+  },
+  {
+    "case": "C12",
+    "repo": "yaml/pyyaml",
+    "number": 1013,
+    "base": "29d7735966c3dbb9043bb3975a372d12f3e2fe75",
+    "merge": "d0794251dd15ae87c71b90daef8bb19ad9ec0ea7",
+    "pr": 1018,
+    "runtime": [
+      "lib/yaml/constructor.py",
+      "lib/yaml/nodes.py"
+    ],
+    "tests": [
+      "tests/test_merge.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_merge.py",
+        118
+      ]
+    ],
+    "context": [],
+    "file_sha256": {
+      "tests/test_merge.py": "8a743777cd73746e1dfa9247cd6dfddef56edef6a34d9c2169637d32fdc0ee34"
+    }
+  },
+  {
+    "case": "C13",
+    "repo": "pytest-dev/pluggy",
+    "number": 807,
+    "base": "0224f79fc75efadaafe24dbab9deee2ff616ecd7",
+    "merge": "49c07369faedfbf8689dc2d86c3330d48ea286ad",
+    "pr": 809,
+    "runtime": [
+      "src/pluggy/_manager.py"
+    ],
+    "tests": [
+      "testing/test_pluginmanager.py"
+    ],
+    "assertions": [
+      [
+        "testing/test_pluginmanager.py",
+        1030
+      ]
+    ],
+    "context": [],
+    "file_sha256": {
+      "testing/test_pluginmanager.py": "3685e68a2e1c929e8531020476ca4ffbf0bebac3cddb11d9e417549d42b1b08c"
+    }
+  },
+  {
+    "case": "C14",
+    "repo": "pytest-dev/pluggy",
+    "number": 792,
+    "base": "09fabb162b8f84af0292b827c94e0149b82d448a",
+    "merge": "20950ae1a494ce2f0bfce5d821e10a0b1cc2b82b",
+    "pr": 799,
+    "runtime": [
+      "src/pluggy/_manager.py",
+      "src/pluggy/_tracing.py"
+    ],
+    "tests": [
+      "testing/test_tracer.py"
+    ],
+    "assertions": [
+      [
+        "testing/test_tracer.py",
+        207
+      ]
+    ],
+    "context": [],
+    "file_sha256": {
+      "testing/test_tracer.py": "1d992e82b1aef041fe962e3b9f149d6274a8ba0215684a4e292f4a40f7b10030"
+    }
+  },
+  {
+    "case": "C15",
+    "repo": "pytest-dev/pluggy",
+    "number": 762,
+    "base": "cd05478c8ead668f969cc0da17d85baf46bf413f",
+    "merge": "93de545c3a31880feaf0f6bb8870b30d602cf681",
+    "pr": 772,
+    "runtime": [
+      "src/pluggy/_manager.py"
+    ],
+    "tests": [
+      "testing/test_pluginmanager.py"
+    ],
+    "assertions": [
+      [
+        "testing/test_pluginmanager.py",
+        478
+      ]
+    ],
+    "context": [],
+    "file_sha256": {
+      "testing/test_pluginmanager.py": "6bfdda2d8b23abf96b6a037f23afbf39b1412042c0bb843c39b55bd4c87fb65c"
+    }
+  },
+  {
+    "case": "C16",
+    "repo": "jd/tenacity",
+    "number": 658,
+    "base": "c650fb45204635f07910948d5fc59a8c551ffdda",
+    "merge": "b3c5a9f9212187aaf96353378daa9a9ebd800742",
+    "pr": 660,
+    "runtime": [
+      "tenacity/retry.py"
+    ],
+    "tests": [
+      "tests/test_tenacity.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_tenacity.py",
+        1466
+      ]
+    ],
+    "context": [],
+    "file_sha256": {
+      "tests/test_tenacity.py": "4919a52ad028693f9c8f16d51db9f8e8fdad81ff9a4e6906984fb9200624f42a"
+    }
+  },
+  {
+    "case": "C17",
+    "repo": "jd/tenacity",
+    "number": 526,
+    "base": "4213bad9560479e71ce294b52501765068e38f80",
+    "merge": "29d398bd21af492abeecd9fc9d33c48dc4d5fc08",
+    "pr": 654,
+    "runtime": [
+      "tenacity/wait.py"
+    ],
+    "tests": [
+      "tests/test_tenacity.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_tenacity.py",
+        368
+      ]
+    ],
+    "context": [],
+    "file_sha256": {
+      "tests/test_tenacity.py": "9b11c54b344bcea17a1823f01596370f1c37fdb12a54994b532f42d3f9a83364"
+    }
+  },
+  {
+    "case": "C18",
+    "repo": "jd/tenacity",
+    "number": 519,
+    "base": "b2cd0274c67610d615019ab4745f521504a0576d",
+    "merge": "4213bad9560479e71ce294b52501765068e38f80",
+    "pr": 653,
+    "runtime": [
+      "tenacity/__init__.py",
+      "tenacity/asyncio/__init__.py"
+    ],
+    "tests": [
+      "tests/test_asyncio.py",
+      "tests/test_tenacity.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_tenacity.py",
+        1535
+      ]
+    ],
+    "context": [],
+    "file_sha256": {
+      "tests/test_tenacity.py": "f1d82d1cb19ae6625b1ee531e954a90bb41886cfb747d7359fe53eb32be57e68"
+    }
+  },
+  {
+    "case": "C19",
+    "repo": "python-attrs/attrs",
+    "number": 1575,
+    "base": "6851ab593cd25f3c14393e9355d57d22bec2a074",
+    "merge": "97f8d175656bc03c373a1c9038048a4d312c307c",
+    "pr": 1593,
+    "runtime": [
+      "src/attr/_make.py"
+    ],
+    "tests": [
+      "tests/test_annotations.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_annotations.py",
+        451
+      ]
+    ],
+    "context": [],
+    "file_sha256": {
+      "tests/test_annotations.py": "d2ec51d825e182d320edb5e0ca59ccdfa07711508025cf495203b4d4227ae990"
+    }
+  },
+  {
+    "case": "C20",
+    "repo": "python-attrs/attrs",
+    "number": 1479,
+    "base": "f3bcc37c3d2dc3199715f825a86b748c3b3805f9",
+    "merge": "862696afb52fb7c0d47d45e05ec4feb844c11001",
+    "pr": 1509,
+    "runtime": [
+      "src/attr/_make.py"
+    ],
+    "tests": [
+      "tests/test_functional.py",
+      "tests/test_hooks.py",
+      "tests/test_make.py",
+      "tests/utils.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_hooks.py",
+        377
+      ]
+    ],
+    "context": [],
+    "file_sha256": {
+      "tests/test_hooks.py": "64c296a8fe6cb0d8a8919c5e3803406bcd24523411259c300e09e1df73117dff"
+    }
+  },
+  {
+    "case": "C21",
+    "repo": "python-attrs/attrs",
+    "number": 1243,
+    "base": "000c563473400aa086f6486a9c38ace0e77ea219",
+    "merge": "5bab46deb916520b153892d73400978ccb08ef96",
+    "pr": 1449,
+    "runtime": [
+      "src/attr/validators.py"
+    ],
+    "tests": [
+      "tests/test_validators.py",
+      "tests/typing_example.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_validators.py",
+        634
+      ]
+    ],
+    "context": [],
+    "file_sha256": {
+      "tests/test_validators.py": "38a0acf953517b194d249b07a185a689d7e9db7a92c9a9f759531a0f39bf277c"
+    }
+  },
+  {
+    "case": "C22",
+    "repo": "pycqa/pyflakes",
+    "number": 911,
+    "base": "f0a8b98156ba1645a45bc7d77dcfe79dbbf11f10",
+    "merge": "32947c54918fdb1f8d068a3f7a37d47090331f46",
+    "pr": 912,
+    "runtime": [
+      "pyflakes/checker.py"
+    ],
+    "tests": [
+      "pyflakes/test/test_lazy_imports.py"
+    ],
+    "assertions": [
+      [
+        "pyflakes/test/test_lazy_imports.py",
+        109
+      ]
+    ],
+    "context": [
+      [
+        "pyflakes/test/harness.py",
+        27
+      ]
+    ],
+    "file_sha256": {
+      "pyflakes/test/test_lazy_imports.py": "ff7b08fcfd76fcc0501c7ba0f8b8358038ec0e0fe874e321133ca1f57c8f9fb8",
+      "pyflakes/test/harness.py": "2e8dcec271b1ffac4f92f9c7dbdb6aff49ff59511fa2898a409dd10b2b131ea3"
+    }
+  },
+  {
+    "case": "C23",
+    "repo": "pycqa/pyflakes",
+    "number": 906,
+    "base": "9f0a7f9c8feb4d086a918a708bb778b38ce7a248",
+    "merge": "5f2af952d81a8bead32d3ab91a60f7efbc6d8aea",
+    "pr": 907,
+    "runtime": [
+      "pyflakes/checker.py"
+    ],
+    "tests": [
+      "pyflakes/test/test_type_annotations.py"
+    ],
+    "assertions": [
+      [
+        "pyflakes/test/test_type_annotations.py",
+        801
+      ]
+    ],
+    "context": [
+      [
+        "pyflakes/test/harness.py",
+        27
+      ]
+    ],
+    "file_sha256": {
+      "pyflakes/test/test_type_annotations.py": "3c5512b760c3d620273ac0540eccec5661fb441fb8d77a17346ed43de3f54553",
+      "pyflakes/test/harness.py": "2e8dcec271b1ffac4f92f9c7dbdb6aff49ff59511fa2898a409dd10b2b131ea3"
+    }
+  },
+  {
+    "case": "C24",
+    "repo": "pycqa/pyflakes",
+    "number": 834,
+    "base": "2441e9cc3caf1976938596c26ec4890c99c244d7",
+    "merge": "9228d609b3fc827216ae64533108ca35de3322fb",
+    "pr": 836,
+    "runtime": [
+      "pyflakes/checker.py"
+    ],
+    "tests": [
+      "pyflakes/test/test_other.py"
+    ],
+    "assertions": [
+      [
+        "pyflakes/test/test_other.py",
+        1125
+      ]
+    ],
+    "context": [
+      [
+        "pyflakes/test/harness.py",
+        27
+      ]
+    ],
+    "file_sha256": {
+      "pyflakes/test/test_other.py": "99f83fad8d19a3015a67923ace0616c62970483695f45efa1767203cd9b90a94",
+      "pyflakes/test/harness.py": "2e8dcec271b1ffac4f92f9c7dbdb6aff49ff59511fa2898a409dd10b2b131ea3"
+    }
+  },
+  {
+    "case": "C25",
+    "repo": "pycqa/pycodestyle",
+    "number": 1206,
+    "base": "8394fa213feb144eb7ccb3ae38371cf3a53e8e71",
+    "merge": "73b2700bb9e2a8b210230b5a50174e18bfabf7ea",
+    "pr": 1207,
+    "runtime": [
+      "pycodestyle.py"
+    ],
+    "tests": [
+      "testing/data/python36.py"
+    ],
+    "assertions": [
+      [
+        "testing/data/python36.py",
+        3
+      ]
+    ],
+    "context": [
+      [
+        "testing/data/python36.py",
+        1
+      ],
+      [
+        "tests/test_data.py",
+        94
+      ]
+    ],
+    "file_sha256": {
+      "testing/data/python36.py": "427baa1faf2b3f93291e385126f4bd3cb053faa8c18aa0491cfe9f3cfa7713c6",
+      "tests/test_data.py": "f1972a7fd1e497e2ae4db5f31c1507d1b8a46a9d67cd610d9f8d91772e0de825"
+    }
+  }
+]

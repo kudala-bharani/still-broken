@@ -1,0 +1,483 @@
+{
+  "schema_version": 1,
+  "python": "3.12.14",
+  "dataset_sha256": "85ae2d0f6f540f4a94fe87f7e9e1f1e43ffb27a5ed957df53da9378a85acbe7d",
+  "reference_sha256": "e2f691d6edd6c9d50483f20de54d53e8fde5012279bfde66dcde88aea847b9f7",
+  "release_rows": 100,
+  "controls": 151,
+  "symptoms": 140,
+  "splits": {
+    "eval": {
+      "supported": 20,
+      "evidence_matches": 20,
+      "end_to_end": {
+        "guard": 20,
+        "local": 19,
+        "rules": 18
+      }
+    }
+  },
+  "policy_controls": [],
+  "cases": [
+    {
+      "id": "bare-retry",
+      "split": "eval",
+      "probe_id": "click-optional-value",
+      "versions": {
+        "8.2.1": "pass",
+        "8.3.0": "fail",
+        "8.3.1": "fail",
+        "8.3.2": "pass",
+        "8.5.1": "pass"
+      },
+      "symptoms": 5,
+      "controls": 10,
+      "code": "verified",
+      "candidate": "8.3.2",
+      "evidence_matches": true,
+      "end_to_end": {
+        "guard": true,
+        "local": true,
+        "rules": true
+      },
+      "errors": []
+    },
+    {
+      "id": "convert-inside",
+      "split": "eval",
+      "probe_id": "click-parameter-source",
+      "versions": {
+        "8.3.3": "pass",
+        "8.4.0": "fail",
+        "8.4.1": "pass",
+        "8.4.2": "pass",
+        "8.5.0": "pass",
+        "8.5.1": "pass"
+      },
+      "symptoms": 12,
+      "controls": 6,
+      "code": "verified",
+      "candidate": "8.4.1",
+      "evidence_matches": true,
+      "end_to_end": {
+        "guard": true,
+        "local": true,
+        "rules": true
+      },
+      "errors": []
+    },
+    {
+      "id": "converter-provenance",
+      "split": "eval",
+      "probe_id": "click-parameter-source",
+      "versions": {
+        "8.3.3": "pass",
+        "8.4.0": "fail",
+        "8.4.1": "pass",
+        "8.4.2": "pass",
+        "8.5.0": "pass",
+        "8.5.1": "pass"
+      },
+      "symptoms": 12,
+      "controls": 6,
+      "code": "verified",
+      "candidate": "8.4.1",
+      "evidence_matches": true,
+      "end_to_end": {
+        "guard": true,
+        "local": true,
+        "rules": true
+      },
+      "errors": []
+    },
+    {
+      "id": "dict-by-handle",
+      "split": "eval",
+      "probe_id": "jsonpath-full-path",
+      "versions": {
+        "1.7.0": "pass",
+        "1.8.0": "fail",
+        "1.9.0": "pass",
+        "1.9.1": "pass",
+        "1.18.0": "pass"
+      },
+      "symptoms": 5,
+      "controls": 5,
+      "code": "verified",
+      "candidate": "1.9.1",
+      "evidence_matches": true,
+      "end_to_end": {
+        "guard": true,
+        "local": true,
+        "rules": true
+      },
+      "errors": []
+    },
+    {
+      "id": "early-return",
+      "split": "eval",
+      "probe_id": "click-exit-stderr",
+      "versions": {
+        "8.1.8": "pass",
+        "8.2.0": "fail",
+        "8.2.1": "pass",
+        "8.3.2": "pass",
+        "8.5.1": "pass"
+      },
+      "symptoms": 5,
+      "controls": 5,
+      "code": "verified",
+      "candidate": "8.2.1",
+      "evidence_matches": true,
+      "end_to_end": {
+        "guard": true,
+        "local": true,
+        "rules": false
+      },
+      "errors": []
+    },
+    {
+      "id": "exit-three",
+      "split": "eval",
+      "probe_id": "click-exit-stderr",
+      "versions": {
+        "8.1.8": "pass",
+        "8.2.0": "fail",
+        "8.2.1": "pass",
+        "8.3.2": "pass",
+        "8.5.1": "pass"
+      },
+      "symptoms": 5,
+      "controls": 5,
+      "code": "verified",
+      "candidate": "8.2.1",
+      "evidence_matches": true,
+      "end_to_end": {
+        "guard": true,
+        "local": true,
+        "rules": true
+      },
+      "errors": []
+    },
+    {
+      "id": "float-port",
+      "split": "eval",
+      "probe_id": "click-float-clamp",
+      "versions": {
+        "8.3.3": "fail",
+        "8.4.0": "fail",
+        "8.4.1": "fail",
+        "8.4.2": "fail",
+        "8.5.0": "fail",
+        "8.5.1": "fail"
+      },
+      "symptoms": 12,
+      "controls": 6,
+      "code": "reproduced",
+      "candidate": null,
+      "evidence_matches": true,
+      "end_to_end": {
+        "guard": true,
+        "local": true,
+        "rules": true
+      },
+      "errors": []
+    },
+    {
+      "id": "force-rebuild",
+      "split": "eval",
+      "probe_id": "click-typed-flag",
+      "versions": {
+        "8.1.8": "pass",
+        "8.2.0": "fail",
+        "8.2.1": "pass",
+        "8.3.2": "pass",
+        "8.5.1": "pass"
+      },
+      "symptoms": 5,
+      "controls": 10,
+      "code": "verified",
+      "candidate": "8.2.1",
+      "evidence_matches": true,
+      "end_to_end": {
+        "guard": true,
+        "local": true,
+        "rules": true
+      },
+      "errors": []
+    },
+    {
+      "id": "hash-key",
+      "split": "eval",
+      "probe_id": "jsonpath-full-path",
+      "versions": {
+        "1.7.0": "pass",
+        "1.8.0": "fail",
+        "1.9.0": "pass",
+        "1.9.1": "pass",
+        "1.18.0": "pass"
+      },
+      "symptoms": 5,
+      "controls": 5,
+      "code": "verified",
+      "candidate": "1.9.1",
+      "evidence_matches": true,
+      "end_to_end": {
+        "guard": true,
+        "local": true,
+        "rules": true
+      },
+      "errors": []
+    },
+    {
+      "id": "infer-switch",
+      "split": "eval",
+      "probe_id": "click-typed-flag",
+      "versions": {
+        "8.1.8": "pass",
+        "8.2.0": "pass",
+        "8.2.1": "pass",
+        "8.3.2": "pass",
+        "8.5.1": "pass"
+      },
+      "symptoms": 5,
+      "controls": 5,
+      "code": "not_reproduced",
+      "candidate": null,
+      "evidence_matches": true,
+      "end_to_end": {
+        "guard": true,
+        "local": true,
+        "rules": true
+      },
+      "errors": []
+    },
+    {
+      "id": "legacy-optional",
+      "split": "eval",
+      "probe_id": "click-optional-value",
+      "versions": {
+        "8.2.1": "pass",
+        "8.3.0": "fail",
+        "8.3.1": "fail",
+        "8.3.2": "pass",
+        "8.5.1": "pass"
+      },
+      "symptoms": 5,
+      "controls": 10,
+      "code": "inconclusive",
+      "candidate": null,
+      "evidence_matches": true,
+      "end_to_end": {
+        "guard": true,
+        "local": true,
+        "rules": true
+      },
+      "errors": []
+    },
+    {
+      "id": "negative-limit",
+      "split": "eval",
+      "probe_id": "jsonpath-negative-index",
+      "versions": {
+        "1.7.0": "fail",
+        "1.8.0": "fail",
+        "1.9.0": "pass",
+        "1.9.1": "pass",
+        "1.18.0": "pass"
+      },
+      "symptoms": 5,
+      "controls": 15,
+      "code": "verified",
+      "candidate": "1.9.1",
+      "evidence_matches": true,
+      "end_to_end": {
+        "guard": true,
+        "local": false,
+        "rules": false
+      },
+      "errors": []
+    },
+    {
+      "id": "no-tickets",
+      "split": "eval",
+      "probe_id": "pydash-sample-size",
+      "versions": {
+        "8.0.4": "fail",
+        "8.0.5": "fail",
+        "8.0.6": "fail",
+        "8.1.0": "fail"
+      },
+      "symptoms": 8,
+      "controls": 8,
+      "code": "reproduced",
+      "candidate": null,
+      "evidence_matches": true,
+      "end_to_end": {
+        "guard": true,
+        "local": true,
+        "rules": true
+      },
+      "errors": []
+    },
+    {
+      "id": "one-element",
+      "split": "eval",
+      "probe_id": "jsonpath-negative-index",
+      "versions": {
+        "1.7.0": "fail",
+        "1.8.0": "fail",
+        "1.9.0": "pass",
+        "1.9.1": "pass",
+        "1.18.0": "pass"
+      },
+      "symptoms": 5,
+      "controls": 15,
+      "code": "verified",
+      "candidate": "1.9.1",
+      "evidence_matches": true,
+      "end_to_end": {
+        "guard": true,
+        "local": true,
+        "rules": true
+      },
+      "errors": []
+    },
+    {
+      "id": "oversubscribed",
+      "split": "eval",
+      "probe_id": "pydash-sample-size",
+      "versions": {
+        "8.0.4": "pass",
+        "8.0.5": "pass",
+        "8.0.6": "pass",
+        "8.1.0": "pass"
+      },
+      "symptoms": 8,
+      "controls": 8,
+      "code": "not_reproduced",
+      "candidate": null,
+      "evidence_matches": true,
+      "end_to_end": {
+        "guard": true,
+        "local": true,
+        "rules": true
+      },
+      "errors": []
+    },
+    {
+      "id": "past-target",
+      "split": "eval",
+      "probe_id": "pydash-range-index",
+      "versions": {
+        "8.0.4": "fail",
+        "8.0.5": "fail",
+        "8.0.6": "fail",
+        "8.1.0": "fail"
+      },
+      "symptoms": 8,
+      "controls": 8,
+      "code": "reproduced",
+      "candidate": null,
+      "evidence_matches": true,
+      "end_to_end": {
+        "guard": true,
+        "local": true,
+        "rules": true
+      },
+      "errors": []
+    },
+    {
+      "id": "remove-tag",
+      "split": "eval",
+      "probe_id": "jsonpath-nonmapping",
+      "versions": {
+        "1.7.0": "fail",
+        "1.8.0": "pass",
+        "1.9.0": "pass",
+        "1.9.1": "pass",
+        "1.18.0": "pass"
+      },
+      "symptoms": 5,
+      "controls": 5,
+      "code": "verified",
+      "candidate": "1.8.0",
+      "evidence_matches": true,
+      "end_to_end": {
+        "guard": true,
+        "local": true,
+        "rules": true
+      },
+      "errors": []
+    },
+    {
+      "id": "signed-clamp",
+      "split": "eval",
+      "probe_id": "click-float-clamp",
+      "versions": {
+        "8.3.3": "fail",
+        "8.4.0": "fail",
+        "8.4.1": "fail",
+        "8.4.2": "fail",
+        "8.5.0": "fail",
+        "8.5.1": "fail"
+      },
+      "symptoms": 12,
+      "controls": 6,
+      "code": "reproduced",
+      "candidate": null,
+      "evidence_matches": true,
+      "end_to_end": {
+        "guard": true,
+        "local": true,
+        "rules": true
+      },
+      "errors": []
+    },
+    {
+      "id": "stepped-search",
+      "split": "eval",
+      "probe_id": "pydash-range-index",
+      "versions": {
+        "8.0.4": "fail",
+        "8.0.5": "fail",
+        "8.0.6": "fail",
+        "8.1.0": "fail"
+      },
+      "symptoms": 8,
+      "controls": 8,
+      "code": "reproduced",
+      "candidate": null,
+      "evidence_matches": true,
+      "end_to_end": {
+        "guard": true,
+        "local": true,
+        "rules": true
+      },
+      "errors": []
+    },
+    {
+      "id": "update-text",
+      "split": "eval",
+      "probe_id": "jsonpath-nonmapping",
+      "versions": {
+        "1.7.0": "fail",
+        "1.8.0": "fail",
+        "1.9.0": "pass",
+        "1.9.1": "pass",
+        "1.18.0": "pass"
+      },
+      "symptoms": 5,
+      "controls": 5,
+      "code": "verified",
+      "candidate": "1.9.1",
+      "evidence_matches": true,
+      "end_to_end": {
+        "guard": true,
+        "local": true,
+        "rules": true
+      },
+      "errors": []
+    }
+  ]
+}

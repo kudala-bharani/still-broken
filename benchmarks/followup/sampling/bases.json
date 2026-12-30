@@ -1,0 +1,112 @@
+[
+  {
+    "repo": "lepture/mistune",
+    "number": 366,
+    "base": "e9975d4693c4a95b7f63671f8ff2dfe5a60d2cee"
+  },
+  {
+    "repo": "lepture/mistune",
+    "number": 489,
+    "base": "f20f4402b042bc07f4660a791384808c45a65358"
+  },
+  {
+    "repo": "lepture/mistune",
+    "number": 420,
+    "base": "b5dd9949baf3729a709ef8ae591eab86e72a9e46"
+  },
+  {
+    "repo": "martinblech/xmltodict",
+    "number": 440,
+    "base": "9957c2c9c993ab333896f0390bfcd6040c16ac5c"
+  },
+  {
+    "repo": "simplejson/simplejson",
+    "number": 206,
+    "base": "0406430cbcb0e31d27bd064db57837b94ed05294"
+  },
+  {
+    "repo": "python-validators/validators",
+    "number": 522,
+    "base": "aa1986b90e5109fd8dc53ab0ed0418ab198eebdd"
+  },
+  {
+    "repo": "python-validators/validators",
+    "number": 484,
+    "base": "3038f780ea3ec9092fe5693cbf3675d2ec3bfd1c"
+  },
+  {
+    "repo": "python-validators/validators",
+    "number": 373,
+    "base": "d46cd586bdd6b9946d5d421f009794a25650f72e"
+  },
+  {
+    "repo": "scrapy/w3lib",
+    "number": 346,
+    "base": "5922dca5b22d9b84adef70f4f928ce2e1702e73e"
+  },
+  {
+    "repo": "scrapy/w3lib",
+    "number": 155,
+    "base": "a0aebb95edff638ae1538851c46b00b2a2144400"
+  },
+  {
+    "repo": "python-attrs/cattrs",
+    "number": 238,
+    "base": "b3fb197563bd784adcbe7a385bf7d414a9c82829"
+  },
+  {
+    "repo": "python-attrs/cattrs",
+    "number": 230,
+    "base": "eddffc415ce8429a02fc8e1d701f085d7b832ac0"
+  },
+  {
+    "repo": "python-attrs/cattrs",
+    "number": 721,
+    "base": "a4230d150242a7d21f465c0f029624de71c716c4"
+  },
+  {
+    "repo": "carpedm20/emoji",
+    "number": 184,
+    "base": "2a757849d841ac2b1eb39534f350535db1e1537b"
+  },
+  {
+    "repo": "dbader/schedule",
+    "number": 608,
+    "base": "4386f4562df3ed24fd198324e279d215db2154d6"
+  },
+  {
+    "repo": "dbader/schedule",
+    "number": 485,
+    "base": "a3ecd3548aff70bef15a61baee0d2d7f22f57992"
+  },
+  {
+    "repo": "jaraco/inflect",
+    "number": 217,
+    "base": "e9662932b62e32334b01bc1bafb4e3c5a290d971"
+  },
+  {
+    "repo": "jaraco/inflect",
+    "number": 231,
+    "base": "a58a8a3571f2f3595e59faa1644002fda328713d"
+  },
+  {
+    "repo": "jaraco/inflect",
+    "number": 172,
+    "base": "99596854bd296af1557db2015cfa98c8104ec155"
+  },
+  {
+    "repo": "pallets/markupsafe",
+    "number": 417,
+    "base": "73e6a4886564a554c4a19983d29c97f9fc95457d"
+  },
+  {
+    "repo": "chardet/chardet",
+    "number": 486,
+    "base": "67d3216957ac96c9069749cfd219ad37d7bf2ffc"
+  },
+  {
+    "repo": "chardet/chardet",
+    "number": 484,
+    "base": "14e77d3b5b77342494f51b0f46adffdad9db8ee1"
+  }
+]

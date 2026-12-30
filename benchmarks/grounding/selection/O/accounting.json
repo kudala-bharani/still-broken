@@ -1,0 +1,103 @@
+{
+  "funnel": {
+    "initial": 1000,
+    "calls": 1230,
+    "statuses": {
+      "attribution": 81,
+      "dependencies": 238,
+      "candidate": 205,
+      "stale": 95,
+      "default": 19,
+      "core_dynamic": 25,
+      "python": 203,
+      "no_wheel": 133,
+      "http_404": 1
+    },
+    "profiled": 205,
+    "prior_names": 26,
+    "same_slug": 1,
+    "distinct_candidates": 178,
+    "identity_omissions": {
+      "empty": 6
+    },
+    "unique_new_nonempty": 172,
+    "scheduled": 172,
+    "nominal": 14875,
+    "skipped_at_capacity": 0,
+    "capacity_left": 45125,
+    "bands": {
+      "1": 7,
+      "2": 37,
+      "3": 128
+    }
+  },
+  "evidence": {
+    "retained": 172,
+    "pages": 287,
+    "metadata": 17154,
+    "empty": 0,
+    "inversions": 6,
+    "exhausted": 172,
+    "ranked": 14859,
+    "links_seen": 1517,
+    "screened": 12532,
+    "no_link": 7014,
+    "protective": 4438,
+    "linked": 1080,
+    "links": 1141,
+    "projects": 13,
+    "paired_projects": 7,
+    "before_patch": 30,
+    "admitted": 20,
+    "shortfall": 0,
+    "read_ahead_prs": 2327,
+    "read_ahead_references": 376,
+    "confirmation_checks": 20,
+    "reviewed_hashes": 1041,
+    "distinct_link_targets": 1128,
+    "reviewed_projects": 101,
+    "reviewed_projects_without_admission": 88
+  },
+  "skips": {},
+  "reasons": {
+    "scope": 239,
+    "new": 177,
+    "excluded": 205,
+    "setup": 308,
+    "not_failure": 19,
+    "omitted": 44,
+    "not_issue": 37,
+    "selected": 20,
+    "ambiguous": 8,
+    "no_input": 15,
+    "no_expectation": 50,
+    "after_fix": 6,
+    "no_assertion": 2,
+    "not_earlier": 11
+  },
+  "post_diff_rejections": {
+    "omitted": 8,
+    "no_assertion": 2
+  },
+  "admissions_by_band": {
+    "1": 7,
+    "2": 4,
+    "3": 9
+  },
+  "types": {
+    "value": 10,
+    "assertion": 5,
+    "output": 2,
+    "exception": 3
+  },
+  "release_status": {
+    "confirmed": 16,
+    "unknown": 4
+  },
+  "release_reasons": {
+    "candidate": 16,
+    "python": 2,
+    "no_compatible_wheel": 1,
+    "dynamic": 1
+  }
+}

@@ -1,0 +1,2340 @@
+[
+  {
+    "case": "G05",
+    "decision": "41b0fa9b081a09be2ee21ba5331be9cba8b10116ca01e4c0366dbc8300c78c1a",
+    "strict_receipt": "1f1b6d5ed0922457d0fb4acc5ead8aa4d90d39c002a8cbd7b5b1291f502453ea",
+    "accepted": true,
+    "receipt": {
+      "schema": "still-broken.exploratory/1",
+      "compatibility": {
+        "base": {
+          "mode": "strict",
+          "original_digest": "a964ebee91c919cf762068786fc11e972933762bc093988db49a1d0cb5f89f35",
+          "digest": "46c5ff9ee7a686480ab7f02a39250a27905c9598a9b94549fa8d67dc2721997d",
+          "added": [],
+          "diagnostics": [],
+          "caveated": true,
+          "wheels": [
+            {
+              "filename": "Unidecode-0.04.20-py2.py3-none-any.whl",
+              "sha256": "eedac7bfd886f43484787206f6a141b232e2b2a58652c54d06499b187fd84660",
+              "files": 191,
+              "bytes": 853220,
+              "modules_only": true,
+              "omitted": 1,
+              "omissions": {
+                "entry_points": 1,
+                "authors": 0,
+                "package_main": 0,
+                "script": 0
+              }
+            }
+          ]
+        },
+        "target": {
+          "mode": "strict",
+          "original_digest": "3bdc2b82617ffa1e3ca60158ef2891b2e389b2026c6153c27a2030201bcc9aaf",
+          "digest": "ea0c445d593d3f6534d1bf248ce3503f2ba073a964c04902a153b26fd03f0986",
+          "added": [],
+          "diagnostics": [],
+          "caveated": true,
+          "wheels": [
+            {
+              "filename": "Unidecode-0.04.20-py2.py3-none-any.whl",
+              "sha256": "eedac7bfd886f43484787206f6a141b232e2b2a58652c54d06499b187fd84660",
+              "files": 191,
+              "bytes": 853220,
+              "modules_only": true,
+              "omitted": 1,
+              "omissions": {
+                "entry_points": 1,
+                "authors": 0,
+                "package_main": 0,
+                "script": 0
+              }
+            }
+          ]
+        }
+      },
+      "measurement": {
+        "schema": "still-broken.repository/1",
+        "spec": {
+          "module": "slugify.slugify",
+          "function": "slugify",
+          "args": [
+            "C'est déjà l'été."
+          ],
+          "kwargs": {}
+        },
+        "expected": {
+          "status": "ok",
+          "value": "c-est-deja-l-ete"
+        },
+        "verdict": "changed_to_expected",
+        "snapshots": [
+          {
+            "digest": "46c5ff9ee7a686480ab7f02a39250a27905c9598a9b94549fa8d67dc2721997d",
+            "outcome": {
+              "status": "ok",
+              "value": "cest-deja-lete"
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "fail",
+            "backend": "macos"
+          },
+          {
+            "digest": "ea0c445d593d3f6534d1bf248ce3503f2ba073a964c04902a153b26fd03f0986",
+            "outcome": {
+              "status": "ok",
+              "value": "c-est-deja-l-ete"
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "pass",
+            "backend": "macos"
+          }
+        ],
+        "test_sha256": "4a294ac600b720f77dfcde45d1297f527a6326bf94cab52f7033039449461ae3",
+        "sha256": "dac490be2f3ca444b6863ff70a7091bacb99da9a20d95de09676a83ec73ae3d5"
+      },
+      "sha256": "25a9b8e9cf1007a9dd823be5282b40a6d09ca1681f1330e10ddf62ac1b5d79fd"
+    }
+  },
+  {
+    "case": "G05",
+    "decision": "41b0fa9b081a09be2ee21ba5331be9cba8b10116ca01e4c0366dbc8300c78c1a",
+    "strict_receipt": "1f1b6d5ed0922457d0fb4acc5ead8aa4d90d39c002a8cbd7b5b1291f502453ea",
+    "accepted": true,
+    "receipt": {
+      "schema": "still-broken.exploratory/1",
+      "compatibility": {
+        "base": {
+          "mode": "strict",
+          "original_digest": "a964ebee91c919cf762068786fc11e972933762bc093988db49a1d0cb5f89f35",
+          "digest": "9242c0c63ac6b9006c99ac991b1d9ea2a80bb2c92a6adc9743d90abb8b0ef215",
+          "added": [],
+          "diagnostics": [],
+          "caveated": true,
+          "wheels": [
+            {
+              "filename": "Unidecode-1.4.0-py3-none-any.whl",
+              "sha256": "c3c7606c27503ad8d501270406e345ddb480a7b5f38827eafe4fa82a137f0021",
+              "files": 192,
+              "bytes": 856617,
+              "modules_only": true,
+              "omitted": 2,
+              "omissions": {
+                "entry_points": 1,
+                "authors": 0,
+                "package_main": 1,
+                "script": 0
+              }
+            }
+          ]
+        },
+        "target": {
+          "mode": "strict",
+          "original_digest": "3bdc2b82617ffa1e3ca60158ef2891b2e389b2026c6153c27a2030201bcc9aaf",
+          "digest": "fea46049530d8ab41755867883ce701b94d038b0d319dc4d879dba08867a6d2a",
+          "added": [],
+          "diagnostics": [],
+          "caveated": true,
+          "wheels": [
+            {
+              "filename": "Unidecode-1.4.0-py3-none-any.whl",
+              "sha256": "c3c7606c27503ad8d501270406e345ddb480a7b5f38827eafe4fa82a137f0021",
+              "files": 192,
+              "bytes": 856617,
+              "modules_only": true,
+              "omitted": 2,
+              "omissions": {
+                "entry_points": 1,
+                "authors": 0,
+                "package_main": 1,
+                "script": 0
+              }
+            }
+          ]
+        }
+      },
+      "measurement": {
+        "schema": "still-broken.repository/1",
+        "spec": {
+          "module": "slugify.slugify",
+          "function": "slugify",
+          "args": [
+            "C'est déjà l'été."
+          ],
+          "kwargs": {}
+        },
+        "expected": {
+          "status": "ok",
+          "value": "c-est-deja-l-ete"
+        },
+        "verdict": "changed_to_expected",
+        "snapshots": [
+          {
+            "digest": "9242c0c63ac6b9006c99ac991b1d9ea2a80bb2c92a6adc9743d90abb8b0ef215",
+            "outcome": {
+              "status": "ok",
+              "value": "cest-deja-lete"
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "fail",
+            "backend": "macos"
+          },
+          {
+            "digest": "fea46049530d8ab41755867883ce701b94d038b0d319dc4d879dba08867a6d2a",
+            "outcome": {
+              "status": "ok",
+              "value": "c-est-deja-l-ete"
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "pass",
+            "backend": "macos"
+          }
+        ],
+        "test_sha256": "4a294ac600b720f77dfcde45d1297f527a6326bf94cab52f7033039449461ae3",
+        "sha256": "53dfa4cf3bd98fe40510f97cdc7dca52240826b1a78d002464b8219a5f7cd15b"
+      },
+      "sha256": "a37eebff000d0f56ffd62b213e0a45551c2a661b1afb4e13f4d04b76738c140e"
+    }
+  },
+  {
+    "case": "H03",
+    "decision": "f016a229c60c4c3b2822f6c73937c0147f3a7227f9f29bb0f085fa29ca28393b",
+    "strict_receipt": "ef547b51436593eac5a305dda8286445ba2ddb936644d57051146c463ae05073",
+    "accepted": true,
+    "receipt": {
+      "schema": "still-broken.exploratory/1",
+      "compatibility": {
+        "base": {
+          "mode": "version_files",
+          "original_digest": "3f0e7239f9cf1c3d440c1781270902758a404c7ecc7a7d3c11bf69c6b68dbbff",
+          "digest": "98077ab7d245d5ff2de5604d3327bf56849e8e9f4d646a6d0cb7827a02aaace0",
+          "added": [
+            "humanize/_version.py"
+          ],
+          "diagnostics": [
+            "Compatibility only. Added humanize/_version.py with synthetic __version__ = 0+unknown for this run."
+          ],
+          "caveated": true
+        },
+        "target": {
+          "mode": "version_files",
+          "original_digest": "7922470fafd43e69d18e64e72a2dbc0351d3eb162cc6b4eef78371e9b51ecef6",
+          "digest": "ee60fdec7621cbb3857a3cced133053696a9cd13a1128e859885404560ad0955",
+          "added": [
+            "humanize/_version.py"
+          ],
+          "diagnostics": [
+            "Compatibility only. Added humanize/_version.py with synthetic __version__ = 0+unknown for this run."
+          ],
+          "caveated": true
+        }
+      },
+      "measurement": {
+        "schema": "still-broken.observation/1",
+        "spec": {
+          "expression": "str(humanize.naturaldelta(10799)).splitlines()",
+          "grammar": "returns/1"
+        },
+        "expected": {
+          "status": "ok",
+          "value": [
+            "3 hours"
+          ]
+        },
+        "verdict": "changed_to_expected",
+        "snapshots": [
+          {
+            "digest": "98077ab7d245d5ff2de5604d3327bf56849e8e9f4d646a6d0cb7827a02aaace0",
+            "outcome": {
+              "status": "ok",
+              "value": [
+                "2 hours"
+              ]
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "fail",
+            "backend": "macos"
+          },
+          {
+            "digest": "ee60fdec7621cbb3857a3cced133053696a9cd13a1128e859885404560ad0955",
+            "outcome": {
+              "status": "ok",
+              "value": [
+                "3 hours"
+              ]
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "pass",
+            "backend": "macos"
+          }
+        ],
+        "test_sha256": "d22128a6e0d3c16a08973ec4ec464e792fb1c82eac324a0885f9accb646b4892",
+        "sha256": "3ca9cd7dc97e20e34f65f1846eb6f7de1603f2c14c388fff67e0f78f9b8d203b"
+      },
+      "sha256": "36deb1e226f79899b8900de844978a8e1d662cba7c4cfbf06d83f3b1275e4da5"
+    }
+  },
+  {
+    "case": "H04",
+    "decision": "8851df525dd9392ce4db2eafce0ab84be5516cd5b8f59c3f08ed4d947ecd20fc",
+    "strict_receipt": "d5f27b2ad41411fed099ced8ae0ad132ca76eb7fcfb925cdb1ea832e2a118658",
+    "accepted": true,
+    "receipt": {
+      "schema": "still-broken.exploratory/1",
+      "compatibility": {
+        "base": {
+          "mode": "version_files",
+          "original_digest": "60064126c663e11bc1dd79265730ed20616ca727294f6efcfd151101afbab266",
+          "digest": "dd9f8f5da71de6c22ffd1d990fee985b54405e2f2473afe435e189f03e341bf6",
+          "added": [
+            "humanize/_version.py"
+          ],
+          "diagnostics": [
+            "Compatibility only. Added humanize/_version.py with synthetic __version__ = 0+unknown for this run."
+          ],
+          "caveated": true
+        },
+        "target": {
+          "mode": "version_files",
+          "original_digest": "8accf5809cc03d4e4cd878e1077e68272098421fd37236ddc291e77464918899",
+          "digest": "c9f2ae6166665cdaf3021d7be7301389b25147364ccca760f80cad1700307437",
+          "added": [
+            "humanize/_version.py"
+          ],
+          "diagnostics": [
+            "Compatibility only. Added humanize/_version.py with synthetic __version__ = 0+unknown for this run."
+          ],
+          "caveated": true
+        }
+      },
+      "measurement": {
+        "schema": "still-broken.repository/1",
+        "spec": {
+          "module": "humanize",
+          "function": "precisedelta",
+          "args": [
+            32399
+          ],
+          "kwargs": {
+            "minimum_unit": "minutes",
+            "format": "%0.0f"
+          }
+        },
+        "expected": {
+          "status": "ok",
+          "value": "9 hours"
+        },
+        "verdict": "changed_to_expected",
+        "snapshots": [
+          {
+            "digest": "dd9f8f5da71de6c22ffd1d990fee985b54405e2f2473afe435e189f03e341bf6",
+            "outcome": {
+              "status": "ok",
+              "value": "8 hours and 60 minutes"
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "fail",
+            "backend": "macos"
+          },
+          {
+            "digest": "c9f2ae6166665cdaf3021d7be7301389b25147364ccca760f80cad1700307437",
+            "outcome": {
+              "status": "ok",
+              "value": "9 hours"
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "pass",
+            "backend": "macos"
+          }
+        ],
+        "test_sha256": "156d685cd33da6e95cc9226e2fa90349734143f5760290bbc99c8316ff8f85ce",
+        "sha256": "9afb96575ba5e966d588f8156555fc738038f7474ef3ded0d5cb587690e8eeee"
+      },
+      "sha256": "c00fd9223c573980b40b66f5b4caad28cf7a93ce5235f2edfb7eb43cc37052c9"
+    }
+  },
+  {
+    "case": "H08",
+    "decision": "b334c206840889184967488377e32319f09400cadac85fd6df9e2f37ef3957b3",
+    "strict_receipt": "315ff7e71942f0e39c7cf97cfa4003b91068a6b0ca0be46b0c3d396959e8f2d4",
+    "accepted": true,
+    "receipt": {
+      "schema": "still-broken.exploratory/1",
+      "compatibility": {
+        "base": {
+          "mode": "strict",
+          "original_digest": "2b0294bc8b780da76a56c4a6a48345db97ba2b7e428c5f8ece7de90f803387b0",
+          "digest": "b81951a330c9837207449c987351f2a7e5a40ed8cf5059a0aa5aaeef19c67f67",
+          "added": [],
+          "diagnostics": [],
+          "caveated": true,
+          "wheels": [
+            {
+              "filename": "six-1.17.0-py2.py3-none-any.whl",
+              "sha256": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274",
+              "files": 1,
+              "bytes": 34703
+            }
+          ]
+        },
+        "target": {
+          "mode": "strict",
+          "original_digest": "88b6caad7686ab8914eebf94b8281882bacfbd3923c652bd3a7dd2e115fc30fa",
+          "digest": "62b2821ed3be7d12bded0905ee9ca9e7fcee2cf99a5aeebb454d678154864f01",
+          "added": [],
+          "diagnostics": [],
+          "caveated": true,
+          "wheels": [
+            {
+              "filename": "six-1.17.0-py2.py3-none-any.whl",
+              "sha256": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274",
+              "files": 1,
+              "bytes": 34703
+            }
+          ]
+        }
+      },
+      "measurement": {
+        "schema": "still-broken.repository/1",
+        "spec": {
+          "module": "w3lib.url",
+          "function": "add_or_replace_parameter",
+          "args": [
+            "http://example.com/?a=1&a=2",
+            "b",
+            1
+          ],
+          "kwargs": {}
+        },
+        "expected": {
+          "status": "ok",
+          "value": "http://example.com/?a=1&a=2&b=1"
+        },
+        "verdict": "changed_to_expected",
+        "snapshots": [
+          {
+            "digest": "b81951a330c9837207449c987351f2a7e5a40ed8cf5059a0aa5aaeef19c67f67",
+            "outcome": {
+              "status": "ok",
+              "value": "http://example.com/?a=2&b=1"
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "fail",
+            "backend": "macos"
+          },
+          {
+            "digest": "62b2821ed3be7d12bded0905ee9ca9e7fcee2cf99a5aeebb454d678154864f01",
+            "outcome": {
+              "status": "ok",
+              "value": "http://example.com/?a=1&a=2&b=1"
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "pass",
+            "backend": "macos"
+          }
+        ],
+        "test_sha256": "d72fbbbf31dd937e7b8a6894852ad8d12aff9d6931e4dfce61deef00138478ff",
+        "sha256": "4c0d638b13131cc31cc6885596a8d57023b2c65353e2c890ca575f0274a5e9e6"
+      },
+      "sha256": "f94903f08af6208bacd3ce2ed019a96e9e9d1050c14a1dde747c6340910fbe72"
+    }
+  },
+  {
+    "case": "H15",
+    "decision": "e1ccb7d38c448181e29f5fe292eac1f37b3a3392cb4b0cc174c3fc0283ee6f8f",
+    "strict_receipt": "9ba292102273f028092f4090a9d3e3d6d4f7ef91d9c560a0803bae4357ea6056",
+    "accepted": false,
+    "receipt": {
+      "schema": "still-broken.exploratory/1",
+      "compatibility": {
+        "base": {
+          "mode": "strict",
+          "original_digest": "8a61f09f48d1aed77559569697e83f68be0ed00184d4e1fb3dffab5fe16dc9a5",
+          "digest": "7276186b0461e2f821a0e3d5c0e837fd888ab72df783dc6bf5d3a399eb7906aa",
+          "added": [],
+          "diagnostics": [],
+          "caveated": true,
+          "wheels": [
+            {
+              "filename": "six-1.17.0-py2.py3-none-any.whl",
+              "sha256": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274",
+              "files": 1,
+              "bytes": 34703
+            }
+          ]
+        },
+        "target": {
+          "mode": "strict",
+          "original_digest": "0c0bc4dc3ffe42016cc72f14f747a85532bb2fcd0f7306f1c2c849261b773bef",
+          "digest": "debb8fd705c416cbdc0b09e66ec10d79c999bdbd365f333b1cf435be49999b90",
+          "added": [],
+          "diagnostics": [],
+          "caveated": true,
+          "wheels": [
+            {
+              "filename": "six-1.17.0-py2.py3-none-any.whl",
+              "sha256": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274",
+              "files": 1,
+              "bytes": 34703
+            }
+          ]
+        }
+      },
+      "measurement": {
+        "schema": "still-broken.repository/1",
+        "spec": {
+          "module": "dateutil.parser",
+          "function": "ParserError",
+          "args": [
+            "Hi"
+          ],
+          "kwargs": {}
+        },
+        "expected": null,
+        "verdict": "inconclusive",
+        "snapshots": [
+          {
+            "digest": "7276186b0461e2f821a0e3d5c0e837fd888ab72df783dc6bf5d3a399eb7906aa",
+            "outcome": null,
+            "stable": false,
+            "runs": 2,
+            "test": null,
+            "backend": "macos"
+          },
+          {
+            "digest": "debb8fd705c416cbdc0b09e66ec10d79c999bdbd365f333b1cf435be49999b90",
+            "outcome": null,
+            "stable": false,
+            "runs": 2,
+            "test": null,
+            "backend": "macos"
+          }
+        ],
+        "test_sha256": null,
+        "sha256": "550e3cddfb892cea56f2b87ee2018087042279b70ae6fe567a0cf81cd31ee474"
+      },
+      "sha256": "0126b468b6b93e9a06c6942470a31ebcb519324a4aa8b46b7b0f8c6e4191b1e9"
+    }
+  },
+  {
+    "case": "H18",
+    "decision": "1fbd75344f2e0f995b697ccc48c815ce90d5fcc3f8ca7c8db8aada53388c645e",
+    "strict_receipt": "661d417306ae35445621d35244767eba8775b965ca5c245f066376612c82ac5d",
+    "accepted": false,
+    "receipt": {
+      "schema": "still-broken.exploratory/1",
+      "compatibility": {
+        "base": {
+          "mode": "strict",
+          "original_digest": "2cfab519195082cd1ece78cc85309083235c11e6e844d01aee4108a61fa3ff11",
+          "digest": "4270144ae83da8a11e3690bbb499ccffc67e6ec02f0b8755e21c7db18274083b",
+          "added": [],
+          "diagnostics": [],
+          "caveated": true,
+          "wheels": [
+            {
+              "filename": "python_dateutil-4.0.0-py3-none-any.whl",
+              "sha256": "a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c",
+              "files": 21,
+              "bytes": 304845
+            },
+            {
+              "filename": "six-1.17.0-py2.py3-none-any.whl",
+              "sha256": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274",
+              "files": 1,
+              "bytes": 34703
+            }
+          ]
+        },
+        "target": {
+          "mode": "strict",
+          "original_digest": "813c024553ef2a0e30a8adb9b7153f25991bcb20a461dcdcc02beb7194a0e26e",
+          "digest": "466ff262507e079ee148dcd965b3d3d779e4d381eae53e4e3d006cb3bccdce9c",
+          "added": [],
+          "diagnostics": [],
+          "caveated": true,
+          "wheels": [
+            {
+              "filename": "python_dateutil-4.0.0-py3-none-any.whl",
+              "sha256": "a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c",
+              "files": 21,
+              "bytes": 304845
+            },
+            {
+              "filename": "six-1.17.0-py2.py3-none-any.whl",
+              "sha256": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274",
+              "files": 1,
+              "bytes": 34703
+            }
+          ]
+        }
+      },
+      "measurement": {
+        "schema": "still-broken.repository/1",
+        "spec": {
+          "module": "pendulum",
+          "function": "parse",
+          "args": [
+            ""
+          ],
+          "kwargs": {}
+        },
+        "expected": null,
+        "verdict": "inconclusive",
+        "snapshots": [
+          {
+            "digest": "4270144ae83da8a11e3690bbb499ccffc67e6ec02f0b8755e21c7db18274083b",
+            "outcome": null,
+            "stable": false,
+            "runs": 2,
+            "test": null,
+            "backend": "macos"
+          },
+          {
+            "digest": "466ff262507e079ee148dcd965b3d3d779e4d381eae53e4e3d006cb3bccdce9c",
+            "outcome": null,
+            "stable": false,
+            "runs": 2,
+            "test": null,
+            "backend": "macos"
+          }
+        ],
+        "test_sha256": null,
+        "sha256": "47d275e58cc4efc87a75307d1ca0ff8595d41c178bb4d8ff2588b6126bd34655"
+      },
+      "sha256": "da9c3e783b8143c5d5f658d4b27fab21c835487aac646ce6d3184405a8d2885c"
+    }
+  },
+  {
+    "case": "H19",
+    "decision": "153b42ab70ac037d05dd0dc8fbcca75cae684f05a6610299d9c98f44a78233bd",
+    "strict_receipt": "7438705e5467a5e5f120ca7f7e3013cdf6d0755aa78779b451d332ed4c0fb580",
+    "accepted": true,
+    "receipt": {
+      "schema": "still-broken.exploratory/1",
+      "compatibility": {
+        "base": {
+          "mode": "strict",
+          "original_digest": "8e290edd2e168de79f0f2c940296668bcb6ea98adea7894cf0ff19d2512ddcb9",
+          "digest": "9fea04fdab85ad027540a179931fc5db4b7f64e7074b98d47474ad15858382dd",
+          "added": [],
+          "diagnostics": [],
+          "caveated": true,
+          "wheels": [
+            {
+              "filename": "beautifulsoup4-4.11.2-py3-none-any.whl",
+              "sha256": "0e79446b10b3ecb499c1556f7e228a53e64a2bfcebd455f370d8927cb5b59e39",
+              "files": 24,
+              "bytes": 457063,
+              "modules_only": true,
+              "omitted": 1,
+              "omissions": {
+                "entry_points": 0,
+                "authors": 1,
+                "package_main": 0,
+                "script": 0
+              }
+            },
+            {
+              "filename": "six-1.17.0-py2.py3-none-any.whl",
+              "sha256": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274",
+              "files": 1,
+              "bytes": 34703,
+              "modules_only": true,
+              "omitted": 0,
+              "omissions": {
+                "entry_points": 0,
+                "authors": 0,
+                "package_main": 0,
+                "script": 0
+              }
+            },
+            {
+              "filename": "soupsieve-2.7-py3-none-any.whl",
+              "sha256": "6e60cc5c1ffaf1cebcc12e8188320b72071e922c2e897f737cadce79ad5d30c4",
+              "files": 7,
+              "bytes": 136941,
+              "modules_only": true,
+              "omitted": 0,
+              "omissions": {
+                "entry_points": 0,
+                "authors": 0,
+                "package_main": 0,
+                "script": 0
+              }
+            },
+            {
+              "filename": "typing_extensions-4.15.0-py3-none-any.whl",
+              "sha256": "f0fa19c6845758ab08074a0cfa8b7aecb71c999ca73d62883bc25cc018c4e548",
+              "files": 1,
+              "bytes": 160429,
+              "modules_only": true,
+              "omitted": 0,
+              "omissions": {
+                "entry_points": 0,
+                "authors": 0,
+                "package_main": 0,
+                "script": 0
+              }
+            }
+          ]
+        },
+        "target": {
+          "mode": "strict",
+          "original_digest": "3f414cb7872dcdf1dd490679edf63a9e75eb557b8f87d264a93500d7560888b7",
+          "digest": "4d52376ba3db2cc59fabe9b7d99cac4309f610aeac48bd02b99abb2f9511c41f",
+          "added": [],
+          "diagnostics": [],
+          "caveated": true,
+          "wheels": [
+            {
+              "filename": "beautifulsoup4-4.11.2-py3-none-any.whl",
+              "sha256": "0e79446b10b3ecb499c1556f7e228a53e64a2bfcebd455f370d8927cb5b59e39",
+              "files": 24,
+              "bytes": 457063,
+              "modules_only": true,
+              "omitted": 1,
+              "omissions": {
+                "entry_points": 0,
+                "authors": 1,
+                "package_main": 0,
+                "script": 0
+              }
+            },
+            {
+              "filename": "six-1.17.0-py2.py3-none-any.whl",
+              "sha256": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274",
+              "files": 1,
+              "bytes": 34703,
+              "modules_only": true,
+              "omitted": 0,
+              "omissions": {
+                "entry_points": 0,
+                "authors": 0,
+                "package_main": 0,
+                "script": 0
+              }
+            },
+            {
+              "filename": "soupsieve-2.7-py3-none-any.whl",
+              "sha256": "6e60cc5c1ffaf1cebcc12e8188320b72071e922c2e897f737cadce79ad5d30c4",
+              "files": 7,
+              "bytes": 136941,
+              "modules_only": true,
+              "omitted": 0,
+              "omissions": {
+                "entry_points": 0,
+                "authors": 0,
+                "package_main": 0,
+                "script": 0
+              }
+            },
+            {
+              "filename": "typing_extensions-4.15.0-py3-none-any.whl",
+              "sha256": "f0fa19c6845758ab08074a0cfa8b7aecb71c999ca73d62883bc25cc018c4e548",
+              "files": 1,
+              "bytes": 160429,
+              "modules_only": true,
+              "omitted": 0,
+              "omissions": {
+                "entry_points": 0,
+                "authors": 0,
+                "package_main": 0,
+                "script": 0
+              }
+            }
+          ]
+        }
+      },
+      "measurement": {
+        "schema": "still-broken.observation/1",
+        "spec": {
+          "expression": "str(markdownify.markdownify('<code>We have to `manage` this.</code>')).splitlines()",
+          "grammar": "returns/1"
+        },
+        "expected": {
+          "status": "ok",
+          "value": [
+            "``We have to `manage` this.``"
+          ]
+        },
+        "verdict": "different",
+        "snapshots": [
+          {
+            "digest": "9fea04fdab85ad027540a179931fc5db4b7f64e7074b98d47474ad15858382dd",
+            "outcome": {
+              "status": "ok",
+              "value": [
+                "`We have to `manage` this.`"
+              ]
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "fail",
+            "backend": "macos"
+          },
+          {
+            "digest": "4d52376ba3db2cc59fabe9b7d99cac4309f610aeac48bd02b99abb2f9511c41f",
+            "outcome": {
+              "status": "ok",
+              "value": [
+                "`` We have to `manage` this. ``"
+              ]
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "fail",
+            "backend": "macos"
+          }
+        ],
+        "test_sha256": "b92fd80fa059f4b94c652bb50ffd32542610760c5648cb51a71f071009939b23",
+        "sha256": "f54fb75c6953c566393698d9ad96e0c445a1daf2a181d009903216b326c3d14d"
+      },
+      "sha256": "36b92d91941feab0e0812ec843956c620f814bdd09f9f5549430fa92170444c8"
+    }
+  },
+  {
+    "case": "H20",
+    "decision": "7511c9d187b989b9d45d5536d54175401d6655f862212f9753d4140defcbce43",
+    "strict_receipt": "2e64fa10855140a26c047f46888bd4766788298039b12ce152d30048a9dbe79c",
+    "accepted": true,
+    "receipt": {
+      "schema": "still-broken.exploratory/1",
+      "compatibility": {
+        "base": {
+          "mode": "strict",
+          "original_digest": "e80e309a7bc84e62412c327b7e2783fcaa891cbf3e350705e30be99026ee66c9",
+          "digest": "e111a4bfd717b0c7c6b2bedebe22d5a514f3284ddb44998682e01c4ed08f0f7b",
+          "added": [],
+          "diagnostics": [],
+          "caveated": true,
+          "wheels": [
+            {
+              "filename": "beautifulsoup4-4.11.2-py3-none-any.whl",
+              "sha256": "0e79446b10b3ecb499c1556f7e228a53e64a2bfcebd455f370d8927cb5b59e39",
+              "files": 24,
+              "bytes": 457063,
+              "modules_only": true,
+              "omitted": 1,
+              "omissions": {
+                "entry_points": 0,
+                "authors": 1,
+                "package_main": 0,
+                "script": 0
+              }
+            },
+            {
+              "filename": "six-1.17.0-py2.py3-none-any.whl",
+              "sha256": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274",
+              "files": 1,
+              "bytes": 34703,
+              "modules_only": true,
+              "omitted": 0,
+              "omissions": {
+                "entry_points": 0,
+                "authors": 0,
+                "package_main": 0,
+                "script": 0
+              }
+            },
+            {
+              "filename": "soupsieve-2.7-py3-none-any.whl",
+              "sha256": "6e60cc5c1ffaf1cebcc12e8188320b72071e922c2e897f737cadce79ad5d30c4",
+              "files": 7,
+              "bytes": 136941,
+              "modules_only": true,
+              "omitted": 0,
+              "omissions": {
+                "entry_points": 0,
+                "authors": 0,
+                "package_main": 0,
+                "script": 0
+              }
+            },
+            {
+              "filename": "typing_extensions-4.15.0-py3-none-any.whl",
+              "sha256": "f0fa19c6845758ab08074a0cfa8b7aecb71c999ca73d62883bc25cc018c4e548",
+              "files": 1,
+              "bytes": 160429,
+              "modules_only": true,
+              "omitted": 0,
+              "omissions": {
+                "entry_points": 0,
+                "authors": 0,
+                "package_main": 0,
+                "script": 0
+              }
+            }
+          ]
+        },
+        "target": {
+          "mode": "strict",
+          "original_digest": "c7bed134316b798be2e15babd172cb5305a8e4745cb3ba987db27ef1069846ee",
+          "digest": "ee5e989dfde1b7487e38572787e271914612936c2e0c8b66705909665df97680",
+          "added": [],
+          "diagnostics": [],
+          "caveated": true,
+          "wheels": [
+            {
+              "filename": "beautifulsoup4-4.11.2-py3-none-any.whl",
+              "sha256": "0e79446b10b3ecb499c1556f7e228a53e64a2bfcebd455f370d8927cb5b59e39",
+              "files": 24,
+              "bytes": 457063,
+              "modules_only": true,
+              "omitted": 1,
+              "omissions": {
+                "entry_points": 0,
+                "authors": 1,
+                "package_main": 0,
+                "script": 0
+              }
+            },
+            {
+              "filename": "six-1.17.0-py2.py3-none-any.whl",
+              "sha256": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274",
+              "files": 1,
+              "bytes": 34703,
+              "modules_only": true,
+              "omitted": 0,
+              "omissions": {
+                "entry_points": 0,
+                "authors": 0,
+                "package_main": 0,
+                "script": 0
+              }
+            },
+            {
+              "filename": "soupsieve-2.7-py3-none-any.whl",
+              "sha256": "6e60cc5c1ffaf1cebcc12e8188320b72071e922c2e897f737cadce79ad5d30c4",
+              "files": 7,
+              "bytes": 136941,
+              "modules_only": true,
+              "omitted": 0,
+              "omissions": {
+                "entry_points": 0,
+                "authors": 0,
+                "package_main": 0,
+                "script": 0
+              }
+            },
+            {
+              "filename": "typing_extensions-4.15.0-py3-none-any.whl",
+              "sha256": "f0fa19c6845758ab08074a0cfa8b7aecb71c999ca73d62883bc25cc018c4e548",
+              "files": 1,
+              "bytes": 160429,
+              "modules_only": true,
+              "omitted": 0,
+              "omissions": {
+                "entry_points": 0,
+                "authors": 0,
+                "package_main": 0,
+                "script": 0
+              }
+            }
+          ]
+        }
+      },
+      "measurement": {
+        "schema": "still-broken.repository/1",
+        "spec": {
+          "module": "markdownify",
+          "function": "markdownify",
+          "args": [
+            "<h2>\n\tHeadline 2 on new line\n</h2>"
+          ],
+          "kwargs": {
+            "heading_style": "ATX"
+          }
+        },
+        "expected": {
+          "status": "ok",
+          "value": "## Headline 2 on new line\n\n"
+        },
+        "verdict": "missed",
+        "snapshots": [
+          {
+            "digest": "e111a4bfd717b0c7c6b2bedebe22d5a514f3284ddb44998682e01c4ed08f0f7b",
+            "outcome": {
+              "status": "ok",
+              "value": "\n## Headline 2 on new line\n\n"
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "fail",
+            "backend": "macos"
+          },
+          {
+            "digest": "ee5e989dfde1b7487e38572787e271914612936c2e0c8b66705909665df97680",
+            "outcome": {
+              "status": "ok",
+              "value": "\n## Headline 2 on new line\n\n"
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "fail",
+            "backend": "macos"
+          }
+        ],
+        "test_sha256": "bc2197c28a7888e1b7ac351732ce21e7aff4bfc9329fc34156ef03c4d5618a2e",
+        "sha256": "f2ae623e7dc43ce2f0a716c43e6ba3ca95223e02327db4c8726192f0108b78a8"
+      },
+      "sha256": "fa1122f81ad427d44e3a062494bfd194b31eab654014a0238d6e7519c81139cf"
+    }
+  },
+  {
+    "case": "H26",
+    "decision": "42f1239999faf48a185d0edaf7676b786a964bfb78ec021a23db95923644c523",
+    "strict_receipt": "a410554f16690ee2fa3ac30fb1532b6b5a16eb264f52c35dc23821299be8f93c",
+    "accepted": false,
+    "receipt": {
+      "schema": "still-broken.exploratory/1",
+      "compatibility": {
+        "base": {
+          "mode": "strict",
+          "original_digest": "18c77cd0d9b16a70a9c96e0c39e92a7f7ad517c1a5b09e2f3fdbe9a2e1a4d40e",
+          "digest": "3c030d7ad403fdc10c32c3439a09e6f3807aedf1007dec240cc3c7e52b6e48bb",
+          "added": [],
+          "diagnostics": [],
+          "caveated": true,
+          "wheels": [
+            {
+              "filename": "Unidecode-1.4.0-py3-none-any.whl",
+              "sha256": "c3c7606c27503ad8d501270406e345ddb480a7b5f38827eafe4fa82a137f0021",
+              "files": 192,
+              "bytes": 856617,
+              "modules_only": true,
+              "omitted": 2,
+              "omissions": {
+                "entry_points": 1,
+                "authors": 0,
+                "package_main": 1,
+                "script": 0
+              }
+            },
+            {
+              "filename": "python_slugify-8.0.4-py2.py3-none-any.whl",
+              "sha256": "276540b79961052b66b7d116620b36518847f52d5fd9e3a70164fc8c50faa6b8",
+              "files": 4,
+              "bytes": 8073,
+              "modules_only": true,
+              "omitted": 2,
+              "omissions": {
+                "entry_points": 1,
+                "authors": 0,
+                "package_main": 1,
+                "script": 0
+              }
+            },
+            {
+              "filename": "typing_extensions-4.15.0-py3-none-any.whl",
+              "sha256": "f0fa19c6845758ab08074a0cfa8b7aecb71c999ca73d62883bc25cc018c4e548",
+              "files": 1,
+              "bytes": 160429,
+              "modules_only": true,
+              "omitted": 0,
+              "omissions": {
+                "entry_points": 0,
+                "authors": 0,
+                "package_main": 0,
+                "script": 0
+              }
+            }
+          ]
+        },
+        "target": {
+          "mode": "strict",
+          "original_digest": "7ff3172997244c7f524a739f58dfb01ad9cb674293e3fa3068ba5e527bd17218",
+          "digest": "f7370e70ea2ec5cf62d8ed1843a0303fadac68095275bf45a98dcb57f4eb00ce",
+          "added": [],
+          "diagnostics": [],
+          "caveated": true,
+          "wheels": [
+            {
+              "filename": "Unidecode-1.4.0-py3-none-any.whl",
+              "sha256": "c3c7606c27503ad8d501270406e345ddb480a7b5f38827eafe4fa82a137f0021",
+              "files": 192,
+              "bytes": 856617,
+              "modules_only": true,
+              "omitted": 2,
+              "omissions": {
+                "entry_points": 1,
+                "authors": 0,
+                "package_main": 1,
+                "script": 0
+              }
+            },
+            {
+              "filename": "python_slugify-8.0.4-py2.py3-none-any.whl",
+              "sha256": "276540b79961052b66b7d116620b36518847f52d5fd9e3a70164fc8c50faa6b8",
+              "files": 4,
+              "bytes": 8073,
+              "modules_only": true,
+              "omitted": 2,
+              "omissions": {
+                "entry_points": 1,
+                "authors": 0,
+                "package_main": 1,
+                "script": 0
+              }
+            },
+            {
+              "filename": "typing_extensions-4.15.0-py3-none-any.whl",
+              "sha256": "f0fa19c6845758ab08074a0cfa8b7aecb71c999ca73d62883bc25cc018c4e548",
+              "files": 1,
+              "bytes": 160429,
+              "modules_only": true,
+              "omitted": 0,
+              "omissions": {
+                "entry_points": 0,
+                "authors": 0,
+                "package_main": 0,
+                "script": 0
+              }
+            }
+          ]
+        }
+      },
+      "measurement": {
+        "schema": "still-broken.repository/1",
+        "spec": {
+          "module": "benedict",
+          "function": "benedict",
+          "args": [
+            {
+              "a": [
+                {},
+                1,
+                [],
+                2
+              ]
+            }
+          ],
+          "kwargs": {},
+          "method": "flatten",
+          "method_args": [],
+          "method_kwargs": {
+            "indexes": true
+          }
+        },
+        "expected": null,
+        "verdict": "inconclusive",
+        "snapshots": [
+          {
+            "digest": "3c030d7ad403fdc10c32c3439a09e6f3807aedf1007dec240cc3c7e52b6e48bb",
+            "outcome": null,
+            "stable": false,
+            "runs": 2,
+            "test": null,
+            "backend": "macos"
+          },
+          {
+            "digest": "f7370e70ea2ec5cf62d8ed1843a0303fadac68095275bf45a98dcb57f4eb00ce",
+            "outcome": null,
+            "stable": false,
+            "runs": 2,
+            "test": null,
+            "backend": "macos"
+          }
+        ],
+        "test_sha256": null,
+        "sha256": "28e4cd7542317981f9c8e816707bba0a6b5d1ca8aa1acc832c2e0cd982baacaa"
+      },
+      "sha256": "3a931116812a5fdaa783369e23958b154fea85de3bc120cc5eb24a6506f96337"
+    }
+  },
+  {
+    "case": "H27",
+    "decision": "922481d8ccf53a820284bf7e7d5fd8fe440cc5f94fa2c4322c67ea6ed4627c22",
+    "strict_receipt": "7f623732c16a0af5b3994f563826e6c5f9be19ae81414474fa44f823a558c49e",
+    "accepted": true,
+    "receipt": {
+      "schema": "still-broken.exploratory/1",
+      "compatibility": {
+        "base": {
+          "mode": "strict",
+          "original_digest": "e68c8e7971d5555519429d4c3ce26e51054a2c23927276fccb1d6d143b746c9c",
+          "digest": "5090e208d3b3aa1a2c0971a07c9feeaea5e16d6c6b902cd7efd7abfc8babf891",
+          "added": [],
+          "diagnostics": [],
+          "caveated": true,
+          "wheels": [
+            {
+              "filename": "Unidecode-1.4.0-py3-none-any.whl",
+              "sha256": "c3c7606c27503ad8d501270406e345ddb480a7b5f38827eafe4fa82a137f0021",
+              "files": 192,
+              "bytes": 856617,
+              "modules_only": true,
+              "omitted": 2,
+              "omissions": {
+                "entry_points": 1,
+                "authors": 0,
+                "package_main": 1,
+                "script": 0
+              }
+            },
+            {
+              "filename": "python_slugify-8.0.4-py2.py3-none-any.whl",
+              "sha256": "276540b79961052b66b7d116620b36518847f52d5fd9e3a70164fc8c50faa6b8",
+              "files": 4,
+              "bytes": 8073,
+              "modules_only": true,
+              "omitted": 2,
+              "omissions": {
+                "entry_points": 1,
+                "authors": 0,
+                "package_main": 1,
+                "script": 0
+              }
+            },
+            {
+              "filename": "typing_extensions-4.15.0-py3-none-any.whl",
+              "sha256": "f0fa19c6845758ab08074a0cfa8b7aecb71c999ca73d62883bc25cc018c4e548",
+              "files": 1,
+              "bytes": 160429,
+              "modules_only": true,
+              "omitted": 0,
+              "omissions": {
+                "entry_points": 0,
+                "authors": 0,
+                "package_main": 0,
+                "script": 0
+              }
+            }
+          ]
+        },
+        "target": {
+          "mode": "strict",
+          "original_digest": "a767563e1ddc20c06b211aadfbc25652211f3f4397190b7a5212973176204cca",
+          "digest": "7ac49a8591f140bb7ae2edea9e6e82e74918190afb073d7e728387a28d413e99",
+          "added": [],
+          "diagnostics": [],
+          "caveated": true,
+          "wheels": [
+            {
+              "filename": "Unidecode-1.4.0-py3-none-any.whl",
+              "sha256": "c3c7606c27503ad8d501270406e345ddb480a7b5f38827eafe4fa82a137f0021",
+              "files": 192,
+              "bytes": 856617,
+              "modules_only": true,
+              "omitted": 2,
+              "omissions": {
+                "entry_points": 1,
+                "authors": 0,
+                "package_main": 1,
+                "script": 0
+              }
+            },
+            {
+              "filename": "python_slugify-8.0.4-py2.py3-none-any.whl",
+              "sha256": "276540b79961052b66b7d116620b36518847f52d5fd9e3a70164fc8c50faa6b8",
+              "files": 4,
+              "bytes": 8073,
+              "modules_only": true,
+              "omitted": 2,
+              "omissions": {
+                "entry_points": 1,
+                "authors": 0,
+                "package_main": 1,
+                "script": 0
+              }
+            },
+            {
+              "filename": "typing_extensions-4.15.0-py3-none-any.whl",
+              "sha256": "f0fa19c6845758ab08074a0cfa8b7aecb71c999ca73d62883bc25cc018c4e548",
+              "files": 1,
+              "bytes": 160429,
+              "modules_only": true,
+              "omitted": 0,
+              "omissions": {
+                "entry_points": 0,
+                "authors": 0,
+                "package_main": 0,
+                "script": 0
+              }
+            }
+          ]
+        }
+      },
+      "measurement": {
+        "schema": "still-broken.observation/1",
+        "spec": {
+          "expression": "benedict.dicts.benedict({'rows[0]': 'a', 'keep': 1})['rows[0]']"
+        },
+        "expected": {
+          "status": "ok",
+          "value": "a"
+        },
+        "verdict": "changed_to_expected",
+        "snapshots": [
+          {
+            "digest": "5090e208d3b3aa1a2c0971a07c9feeaea5e16d6c6b902cd7efd7abfc8babf891",
+            "outcome": {
+              "status": "exception",
+              "exception": "KeyError"
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "fail",
+            "backend": "macos"
+          },
+          {
+            "digest": "7ac49a8591f140bb7ae2edea9e6e82e74918190afb073d7e728387a28d413e99",
+            "outcome": {
+              "status": "ok",
+              "value": "a"
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "pass",
+            "backend": "macos"
+          }
+        ],
+        "test_sha256": "1cbf9c969974397f76745104f8975554decb87165efc1a804ac1be7ac2d94746",
+        "sha256": "bf5a236a3da3b73c24dfa3e590641aa3a394f485514f531102f4ef7bd533dd03"
+      },
+      "sha256": "ce12770eb095ecb6282e2955979820847944a800075544179226cf1bac1ac761"
+    }
+  },
+  {
+    "case": "I05",
+    "decision": "c5b88a348503c4c3fad567fcf315c5658c48f263530c6b8d9212150cae83120c",
+    "strict_receipt": "53c27261ca67bb63504aac0fb6baca8d3d08bb7d383256cd6c1366664978d74a",
+    "accepted": false,
+    "receipt": {
+      "schema": "still-broken.exploratory/1",
+      "compatibility": {
+        "base": {
+          "mode": "strict",
+          "original_digest": "c6075c5875449556365b1fe6560c5b7c08d50b5f2391cda7ee42fdf15d5059f4",
+          "digest": "ff924723f174c77a6708b7b207eaa15e59fdfa389e5668ac89775a78baca91a9",
+          "added": [],
+          "diagnostics": [],
+          "caveated": true,
+          "wheels": [
+            {
+              "filename": "jsonpointer-3.1.1-py3-none-any.whl",
+              "sha256": "8ff8b95779d071ba472cf5bc913028df06031797532f08a7d5b602d8b2a488ca",
+              "files": 1,
+              "bytes": 10551,
+              "modules_only": true,
+              "omitted": 1,
+              "omissions": {
+                "entry_points": 0,
+                "authors": 0,
+                "package_main": 0,
+                "script": 1
+              }
+            }
+          ]
+        },
+        "target": {
+          "mode": "strict",
+          "original_digest": "c06ae85b49b92bad5bab15d55d3ea3e07e45b91e89c8514a8365981a39c61d3f",
+          "digest": "3bc517a7c7afcfcb8e403658ca0cbe6e4c86f849d01165bf4e2ac948e034ce65",
+          "added": [],
+          "diagnostics": [],
+          "caveated": true,
+          "wheels": [
+            {
+              "filename": "jsonpointer-3.1.1-py3-none-any.whl",
+              "sha256": "8ff8b95779d071ba472cf5bc913028df06031797532f08a7d5b602d8b2a488ca",
+              "files": 1,
+              "bytes": 10551,
+              "modules_only": true,
+              "omitted": 1,
+              "omissions": {
+                "entry_points": 0,
+                "authors": 0,
+                "package_main": 0,
+                "script": 1
+              }
+            }
+          ]
+        }
+      },
+      "measurement": {
+        "schema": "still-broken.repository/1",
+        "spec": {
+          "module": "jsonpatch",
+          "function": "apply_patch",
+          "args": [
+            [
+              "foo",
+              "bar"
+            ],
+            [
+              {
+                "op": "add",
+                "path": "",
+                "value": {
+                  "replaced": true
+                }
+              }
+            ]
+          ],
+          "kwargs": {}
+        },
+        "expected": null,
+        "verdict": "different",
+        "snapshots": [
+          {
+            "digest": "ff924723f174c77a6708b7b207eaa15e59fdfa389e5668ac89775a78baca91a9",
+            "outcome": {
+              "status": "exception",
+              "exception": "TypeError"
+            },
+            "stable": true,
+            "runs": 2,
+            "test": null,
+            "backend": "macos"
+          },
+          {
+            "digest": "3bc517a7c7afcfcb8e403658ca0cbe6e4c86f849d01165bf4e2ac948e034ce65",
+            "outcome": {
+              "status": "ok",
+              "value": {
+                "replaced": true
+              }
+            },
+            "stable": true,
+            "runs": 2,
+            "test": null,
+            "backend": "macos"
+          }
+        ],
+        "test_sha256": null,
+        "sha256": "5fce88a82d7ba904423a97117e9bb268345a4bcb0934288e7cd5ddf2fc38861f"
+      },
+      "sha256": "9854b747adedc424bc0b8f30b8ff03e88b90cac5370361d8a68569a4768aaca7"
+    }
+  },
+  {
+    "case": "I07",
+    "decision": "08c8595eb53e4f5dc9ae31e7510c1dd89131102e066c71de5ddb41fd879508c7",
+    "strict_receipt": "9dd435a9a246a270672b3d2ffac1edcf164c774b4a8af699f6c8b1f283888ceb",
+    "accepted": false,
+    "receipt": {
+      "schema": "still-broken.exploratory/1",
+      "compatibility": {
+        "base": {
+          "mode": "strict",
+          "original_digest": "67a6fd886a15508172922f12745b7af1c96f91d6402c69a4eb37515172302715",
+          "digest": "24a58430e5f933e36553d0e93b15a6952c8e5c868fe6dd79138996af9cfde170",
+          "added": [],
+          "diagnostics": [],
+          "caveated": true,
+          "wheels": [
+            {
+              "filename": "sqlglot-30.20.0-py3-none-any.whl",
+              "sha256": "886fd92eba9bf944dee97164b16760f21576a7f55ef4a9211337903442e8aded",
+              "files": 183,
+              "bytes": 2890606,
+              "modules_only": true,
+              "omitted": 1,
+              "omissions": {
+                "entry_points": 0,
+                "authors": 0,
+                "package_main": 1,
+                "script": 0
+              }
+            }
+          ]
+        },
+        "target": {
+          "mode": "strict",
+          "original_digest": "a943bf4c3a54ecac6dcd5a004ba066afa2e473365d49754e296529a6a84b85e9",
+          "digest": "2b703b833b14c6357627ba2b018fd08acd851dc8d361c981514b9a1b1ca71dbb",
+          "added": [],
+          "diagnostics": [],
+          "caveated": true,
+          "wheels": [
+            {
+              "filename": "sqlglot-30.20.0-py3-none-any.whl",
+              "sha256": "886fd92eba9bf944dee97164b16760f21576a7f55ef4a9211337903442e8aded",
+              "files": 183,
+              "bytes": 2890606,
+              "modules_only": true,
+              "omitted": 1,
+              "omissions": {
+                "entry_points": 0,
+                "authors": 0,
+                "package_main": 1,
+                "script": 0
+              }
+            }
+          ]
+        }
+      },
+      "measurement": {
+        "schema": "still-broken.repository/1",
+        "spec": {
+          "module": "sql_metadata.parser",
+          "function": "Parser",
+          "args": [
+            "DROP TABLE IF EXISTS #HistRaw; SELECT 1"
+          ],
+          "kwargs": {}
+        },
+        "expected": null,
+        "verdict": "inconclusive",
+        "snapshots": [
+          {
+            "digest": "24a58430e5f933e36553d0e93b15a6952c8e5c868fe6dd79138996af9cfde170",
+            "outcome": null,
+            "stable": false,
+            "runs": 2,
+            "test": null,
+            "backend": "macos"
+          },
+          {
+            "digest": "2b703b833b14c6357627ba2b018fd08acd851dc8d361c981514b9a1b1ca71dbb",
+            "outcome": null,
+            "stable": false,
+            "runs": 2,
+            "test": null,
+            "backend": "macos"
+          }
+        ],
+        "test_sha256": null,
+        "sha256": "0d22986f3efb5c6e26590c51fb91f030ef20d93c4464b84a10c5adace93db7a3"
+      },
+      "sha256": "0866dbc6f915857989545888293f83dd65b413596205cf6f6eec405aecc62853"
+    }
+  },
+  {
+    "case": "I08",
+    "decision": "2a4636f05eeda1ea3741de72d8681291ff9e95588dd20d65ab864de2158c5096",
+    "strict_receipt": "126009e0ac70fa3d1aa60bc29e6e7dff1eebb4fb63368ba8924076715cae7527",
+    "accepted": false,
+    "receipt": {
+      "schema": "still-broken.exploratory/1",
+      "compatibility": {
+        "base": {
+          "mode": "strict",
+          "original_digest": "2ac67786f1dd00c849c3726ebf7b9004cbbc0e1f325bf9bdb74cd12e3b85ea68",
+          "digest": "28482c1a683e86d12259c033cdd52ae1d4a933ebdc16478ee633fee4e8c2e385",
+          "added": [],
+          "diagnostics": [],
+          "caveated": true,
+          "wheels": [
+            {
+              "filename": "sqlglot-30.20.0-py3-none-any.whl",
+              "sha256": "886fd92eba9bf944dee97164b16760f21576a7f55ef4a9211337903442e8aded",
+              "files": 183,
+              "bytes": 2890606,
+              "modules_only": true,
+              "omitted": 1,
+              "omissions": {
+                "entry_points": 0,
+                "authors": 0,
+                "package_main": 1,
+                "script": 0
+              }
+            }
+          ]
+        },
+        "target": {
+          "mode": "strict",
+          "original_digest": "67a6fd886a15508172922f12745b7af1c96f91d6402c69a4eb37515172302715",
+          "digest": "24a58430e5f933e36553d0e93b15a6952c8e5c868fe6dd79138996af9cfde170",
+          "added": [],
+          "diagnostics": [],
+          "caveated": true,
+          "wheels": [
+            {
+              "filename": "sqlglot-30.20.0-py3-none-any.whl",
+              "sha256": "886fd92eba9bf944dee97164b16760f21576a7f55ef4a9211337903442e8aded",
+              "files": 183,
+              "bytes": 2890606,
+              "modules_only": true,
+              "omitted": 1,
+              "omissions": {
+                "entry_points": 0,
+                "authors": 0,
+                "package_main": 1,
+                "script": 0
+              }
+            }
+          ]
+        }
+      },
+      "measurement": {
+        "schema": "still-broken.repository/1",
+        "spec": {
+          "module": "sql_metadata",
+          "function": "Parser",
+          "args": [
+            "SELECT date_trunc('DAY', \"timezone\"('UTC', tbl.data_timestamp)) FROM tbl"
+          ],
+          "kwargs": {},
+          "observe": "attr:columns"
+        },
+        "expected": null,
+        "verdict": "inconclusive",
+        "snapshots": [
+          {
+            "digest": "28482c1a683e86d12259c033cdd52ae1d4a933ebdc16478ee633fee4e8c2e385",
+            "outcome": null,
+            "stable": false,
+            "runs": 2,
+            "test": null,
+            "backend": "macos"
+          },
+          {
+            "digest": "24a58430e5f933e36553d0e93b15a6952c8e5c868fe6dd79138996af9cfde170",
+            "outcome": null,
+            "stable": false,
+            "runs": 2,
+            "test": null,
+            "backend": "macos"
+          }
+        ],
+        "test_sha256": null,
+        "sha256": "1a3daf93f9bf9812eec2d5d23466ccf320a3822fd0fd03069160c8d08ba208d4"
+      },
+      "sha256": "f07f4553256a74c7ec994273e56e19061056531f8c03886a4b3520357596347e"
+    }
+  },
+  {
+    "case": "I12",
+    "decision": "ab1efbf202efec6a0abb099c243228920770f489c699a4f23f70996395505a0d",
+    "strict_receipt": "94c9c93b235815275df931539d75d6ba51057abf7d9a28167f727a86ce32310b",
+    "accepted": true,
+    "receipt": {
+      "schema": "still-broken.exploratory/1",
+      "compatibility": {
+        "base": {
+          "mode": "distribution_metadata",
+          "original_digest": "f89a1311c9a039b0017c6d38a921ff54b8262a6fafa56f65efcc2f4ca98fd3c9",
+          "digest": "1a3e0e284a3583dac3c020e1fac486b2eabbfd010508dc99514e486662ff4bc9",
+          "added": [
+            "humanize-0+unknown.dist-info/METADATA"
+          ],
+          "diagnostics": [
+            "Exploratory only. Supplied humanize with synthetic installed version 0+unknown. Version-dependent behavior may differ."
+          ],
+          "caveated": true,
+          "distribution": "humanize",
+          "version": "0+unknown",
+          "metadata_sha256": "cc60fdf7e260d04d6e7affacf09f59f97ac7ff4834bd29200fdf2d9a4ace47bb"
+        },
+        "target": {
+          "mode": "distribution_metadata",
+          "original_digest": "fb4c5f74e727f449e75e4810354a7b9a7990e3ff9757a5d13b5a2224e56def51",
+          "digest": "8254edfd6c0d919f8ab0922a5801bcf208715a6d0689fe14edbbe88e5f717484",
+          "added": [
+            "humanize-0+unknown.dist-info/METADATA"
+          ],
+          "diagnostics": [
+            "Exploratory only. Supplied humanize with synthetic installed version 0+unknown. Version-dependent behavior may differ."
+          ],
+          "caveated": true,
+          "distribution": "humanize",
+          "version": "0+unknown",
+          "metadata_sha256": "cc60fdf7e260d04d6e7affacf09f59f97ac7ff4834bd29200fdf2d9a4ace47bb"
+        }
+      },
+      "measurement": {
+        "schema": "still-broken.observation/1",
+        "spec": {
+          "expression": "str(humanize.intword(-1000000000)).splitlines()",
+          "grammar": "returns/1"
+        },
+        "expected": {
+          "status": "ok",
+          "value": [
+            "-1.0 billion"
+          ]
+        },
+        "verdict": "changed_to_expected",
+        "snapshots": [
+          {
+            "digest": "1a3e0e284a3583dac3c020e1fac486b2eabbfd010508dc99514e486662ff4bc9",
+            "outcome": {
+              "status": "ok",
+              "value": [
+                "-1000000000"
+              ]
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "fail",
+            "backend": "macos"
+          },
+          {
+            "digest": "8254edfd6c0d919f8ab0922a5801bcf208715a6d0689fe14edbbe88e5f717484",
+            "outcome": {
+              "status": "ok",
+              "value": [
+                "-1.0 billion"
+              ]
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "pass",
+            "backend": "macos"
+          }
+        ],
+        "test_sha256": "ac852c800ae7bf196d4fe57d60c9aa59140fc836472bc780f634468734455d5b",
+        "sha256": "c86c56df3ad9b4861e8bb3aeca457cc80a6790fd0afc8c3626d6581b8f326b20"
+      },
+      "sha256": "6a4351007e7a009eff66c5d2ce074ea9d80336b525b90c20d74b03000050b11f"
+    }
+  },
+  {
+    "case": "I13",
+    "decision": "b3d66928b85ea7572267921fb21b04a7a7ac7eb359793f4e0ba6c33678c14b2b",
+    "strict_receipt": "85329f238eb18c04995f744baf0903e12017e2f7b15ef976a6dc144fc2f3db8b",
+    "accepted": true,
+    "receipt": {
+      "schema": "still-broken.exploratory/1",
+      "compatibility": {
+        "base": {
+          "mode": "distribution_metadata",
+          "original_digest": "01039fb2c5b4a971b10cc9aced9c9ae96a4677943f354f473fc5bb5d85104340",
+          "digest": "ebc316fa816f3c8fc7a74aa0839ec76fbce341a2432c72575ff956ed153b309e",
+          "added": [
+            "humanize-0+unknown.dist-info/METADATA"
+          ],
+          "diagnostics": [
+            "Exploratory only. Supplied humanize with synthetic installed version 0+unknown. Version-dependent behavior may differ."
+          ],
+          "caveated": true,
+          "distribution": "humanize",
+          "version": "0+unknown",
+          "metadata_sha256": "cc60fdf7e260d04d6e7affacf09f59f97ac7ff4834bd29200fdf2d9a4ace47bb"
+        },
+        "target": {
+          "mode": "distribution_metadata",
+          "original_digest": "32909e5b45a67faecf043d05f3d1386be163f51b454f770e4719806120c06c46",
+          "digest": "84f1d5b5d44d328b0097209245f564edcc35c5556f2eae26701095c9e86f8598",
+          "added": [
+            "humanize-0+unknown.dist-info/METADATA"
+          ],
+          "diagnostics": [
+            "Exploratory only. Supplied humanize with synthetic installed version 0+unknown. Version-dependent behavior may differ."
+          ],
+          "caveated": true,
+          "distribution": "humanize",
+          "version": "0+unknown",
+          "metadata_sha256": "cc60fdf7e260d04d6e7affacf09f59f97ac7ff4834bd29200fdf2d9a4ace47bb"
+        }
+      },
+      "measurement": {
+        "schema": "still-broken.repository/1",
+        "spec": {
+          "module": "humanize",
+          "function": "intcomma",
+          "args": [
+            12345.111
+          ],
+          "kwargs": {
+            "ndigits": 0
+          }
+        },
+        "expected": {
+          "status": "ok",
+          "value": "12,345"
+        },
+        "verdict": "changed_to_expected",
+        "snapshots": [
+          {
+            "digest": "ebc316fa816f3c8fc7a74aa0839ec76fbce341a2432c72575ff956ed153b309e",
+            "outcome": {
+              "status": "ok",
+              "value": "12,345.111"
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "fail",
+            "backend": "macos"
+          },
+          {
+            "digest": "84f1d5b5d44d328b0097209245f564edcc35c5556f2eae26701095c9e86f8598",
+            "outcome": {
+              "status": "ok",
+              "value": "12,345"
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "pass",
+            "backend": "macos"
+          }
+        ],
+        "test_sha256": "56c644559f032da5021b8efa744b640ec4528c2dce21fb6c036b2b799358de81",
+        "sha256": "4c126965dafa64713df0d794431e48159d7331da618fd4f36255cf6e51a8cad6"
+      },
+      "sha256": "da2f863a851dfbf2d398429466622afb03b80b580105a39890eb55c1987d70c4"
+    }
+  },
+  {
+    "case": "J11",
+    "decision": "0070f0cfd79583055c76ab270a4fad74ca98025b9925a66eb5bc34ef6bf68959",
+    "strict_receipt": "6f587c4ba5b21b4e40f66f2f157f7c4c7b66416127886a9b87a6b60e43613dd4",
+    "accepted": true,
+    "receipt": {
+      "schema": "still-broken.exploratory/1",
+      "compatibility": {
+        "base": {
+          "mode": "strict",
+          "original_digest": "8853aa1895c71ba796d27c484beb88289d9f3e105c434f165ede94cace86b274",
+          "digest": "632b9ef3fc94b5865dc4d58b2473d27352ab5ae9a87aaff1443024657a37b19d",
+          "added": [],
+          "diagnostics": [],
+          "caveated": true,
+          "wheels": [
+            {
+              "filename": "sqlparse-0.4.4-py3-none-any.whl",
+              "sha256": "5430a4fe2ac7d0f93e66f1efc6e1338a41884b7ddf2a350cedd20ccc4d9d28f3",
+              "files": 20,
+              "bytes": 123941,
+              "modules_only": true,
+              "omitted": 2,
+              "omissions": {
+                "entry_points": 1,
+                "authors": 0,
+                "package_main": 1,
+                "script": 0
+              }
+            }
+          ]
+        },
+        "target": {
+          "mode": "strict",
+          "original_digest": "07d855347b4c8ff2c4429b75c7a1be5ee1725faf3199a6102927197204ae7a67",
+          "digest": "c201e498ff24a44d561c510b17c3e453adc17014302387e82b9000a74eb57500",
+          "added": [],
+          "diagnostics": [],
+          "caveated": true,
+          "wheels": [
+            {
+              "filename": "sqlparse-0.4.4-py3-none-any.whl",
+              "sha256": "5430a4fe2ac7d0f93e66f1efc6e1338a41884b7ddf2a350cedd20ccc4d9d28f3",
+              "files": 20,
+              "bytes": 123941,
+              "modules_only": true,
+              "omitted": 2,
+              "omissions": {
+                "entry_points": 1,
+                "authors": 0,
+                "package_main": 1,
+                "script": 0
+              }
+            }
+          ]
+        }
+      },
+      "measurement": {
+        "schema": "still-broken.repository/1",
+        "spec": {
+          "module": "sql_metadata.parser",
+          "function": "Parser",
+          "args": [
+            "SELECT count(*) FROM aa WHERE grad = 88038 AND userid in(222,333) AND type = 1 AND checkable = 'sea'  LIMIT 50 OFFSET 1000"
+          ],
+          "kwargs": {},
+          "observe": "attr:limit_and_offset"
+        },
+        "expected": {
+          "status": "ok",
+          "value": {
+            "$kind": "tuple",
+            "items": [
+              50,
+              1000
+            ]
+          }
+        },
+        "verdict": "changed_to_expected",
+        "snapshots": [
+          {
+            "digest": "632b9ef3fc94b5865dc4d58b2473d27352ab5ae9a87aaff1443024657a37b19d",
+            "outcome": {
+              "status": "ok",
+              "value": {
+                "$kind": "tuple",
+                "items": [
+                  333,
+                  1000
+                ]
+              }
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "fail",
+            "backend": "macos"
+          },
+          {
+            "digest": "c201e498ff24a44d561c510b17c3e453adc17014302387e82b9000a74eb57500",
+            "outcome": {
+              "status": "ok",
+              "value": {
+                "$kind": "tuple",
+                "items": [
+                  50,
+                  1000
+                ]
+              }
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "pass",
+            "backend": "macos"
+          }
+        ],
+        "test_sha256": "96d489e4cf2b4aafc43526f72e8600027c8f819377544eafe3d7178dbeaa0bf6",
+        "sha256": "d1b5b2d86dd4f7f074372c8888b76f3bf32efa2cb4dcbb8334bb73c47a3666cc"
+      },
+      "sha256": "57e25206bda1afe5c3b7a313daf20b03417cc0425c24142964430d740d35e3ff"
+    }
+  },
+  {
+    "case": "J11",
+    "decision": "0070f0cfd79583055c76ab270a4fad74ca98025b9925a66eb5bc34ef6bf68959",
+    "strict_receipt": "6f587c4ba5b21b4e40f66f2f157f7c4c7b66416127886a9b87a6b60e43613dd4",
+    "accepted": true,
+    "receipt": {
+      "schema": "still-broken.exploratory/1",
+      "compatibility": {
+        "base": {
+          "mode": "strict",
+          "original_digest": "8853aa1895c71ba796d27c484beb88289d9f3e105c434f165ede94cace86b274",
+          "digest": "229024240c916bd93328a04a86a4cb9b369c4f0a4da9fe961cee8e33104fcb27",
+          "added": [],
+          "diagnostics": [],
+          "caveated": true,
+          "wheels": [
+            {
+              "filename": "sqlparse-0.5.3-py3-none-any.whl",
+              "sha256": "cf2196ed3418f3ba5de6af7e82c694a9fbdbfecccdfc72e281548517081f16ca",
+              "files": 20,
+              "bytes": 129814,
+              "modules_only": true,
+              "omitted": 2,
+              "omissions": {
+                "entry_points": 1,
+                "authors": 0,
+                "package_main": 1,
+                "script": 0
+              }
+            }
+          ]
+        },
+        "target": {
+          "mode": "strict",
+          "original_digest": "07d855347b4c8ff2c4429b75c7a1be5ee1725faf3199a6102927197204ae7a67",
+          "digest": "6fc286286e39be3a23a138e8263b95320dbfaca044b1480f520e7ed85a73b461",
+          "added": [],
+          "diagnostics": [],
+          "caveated": true,
+          "wheels": [
+            {
+              "filename": "sqlparse-0.5.3-py3-none-any.whl",
+              "sha256": "cf2196ed3418f3ba5de6af7e82c694a9fbdbfecccdfc72e281548517081f16ca",
+              "files": 20,
+              "bytes": 129814,
+              "modules_only": true,
+              "omitted": 2,
+              "omissions": {
+                "entry_points": 1,
+                "authors": 0,
+                "package_main": 1,
+                "script": 0
+              }
+            }
+          ]
+        }
+      },
+      "measurement": {
+        "schema": "still-broken.repository/1",
+        "spec": {
+          "module": "sql_metadata.parser",
+          "function": "Parser",
+          "args": [
+            "SELECT count(*) FROM aa WHERE grad = 88038 AND userid in(222,333) AND type = 1 AND checkable = 'sea'  LIMIT 50 OFFSET 1000"
+          ],
+          "kwargs": {},
+          "observe": "attr:limit_and_offset"
+        },
+        "expected": {
+          "status": "ok",
+          "value": {
+            "$kind": "tuple",
+            "items": [
+              50,
+              1000
+            ]
+          }
+        },
+        "verdict": "changed_to_expected",
+        "snapshots": [
+          {
+            "digest": "229024240c916bd93328a04a86a4cb9b369c4f0a4da9fe961cee8e33104fcb27",
+            "outcome": {
+              "status": "ok",
+              "value": {
+                "$kind": "tuple",
+                "items": [
+                  333,
+                  1000
+                ]
+              }
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "fail",
+            "backend": "macos"
+          },
+          {
+            "digest": "6fc286286e39be3a23a138e8263b95320dbfaca044b1480f520e7ed85a73b461",
+            "outcome": {
+              "status": "ok",
+              "value": {
+                "$kind": "tuple",
+                "items": [
+                  50,
+                  1000
+                ]
+              }
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "pass",
+            "backend": "macos"
+          }
+        ],
+        "test_sha256": "96d489e4cf2b4aafc43526f72e8600027c8f819377544eafe3d7178dbeaa0bf6",
+        "sha256": "e194fc765fd0043ada4c0efaf7f181e076621d0cc44d9aef0867d8144ac4416e"
+      },
+      "sha256": "cec0d83d6f09dc0bf56dc786bbfe2bc2475aa05f778d1ae8297389957891ced4"
+    }
+  },
+  {
+    "case": "J20",
+    "decision": "acb3cdb490180892cbaaba94cc2658d3f83e8aff380186564514434d28c5c12b",
+    "strict_receipt": "b547451d59b06ee6e2afa35381f001ee7953d3beb2c222d75bb376312156cbff",
+    "accepted": true,
+    "receipt": {
+      "schema": "still-broken.exploratory/1",
+      "compatibility": {
+        "base": {
+          "mode": "strict",
+          "original_digest": "fec6697e3958a5f637180f943b5897f80db616580d77f7a487c6ab66a55c4bd3",
+          "digest": "b1347c28c34e0d8a320bdf77c28ab220a1bf2390a49d5b9a88a6a0a99016cb7d",
+          "added": [],
+          "diagnostics": [],
+          "caveated": true,
+          "wheels": [
+            {
+              "filename": "aenum-2.0.10-py3-none-any.whl",
+              "sha256": "5a39fb726a4b5611f74fbce89384abfbeb217882722e5ec5d7247156d80a3241",
+              "files": 2,
+              "bytes": 140126,
+              "modules_only": true,
+              "omitted": 3,
+              "omissions": {
+                "entry_points": 0,
+                "authors": 0,
+                "package_main": 0,
+                "script": 0,
+                "documentation": 3
+              }
+            }
+          ]
+        },
+        "target": {
+          "mode": "strict",
+          "original_digest": "da160f2bad005da36a605c934ad5a63e517416a62a6a8a7f7a324595e2627a4d",
+          "digest": "7bca9250f883637877ab7a71dc7801800ac793225d1960b0de6022d49b7de5d8",
+          "added": [],
+          "diagnostics": [],
+          "caveated": true,
+          "wheels": [
+            {
+              "filename": "aenum-2.0.10-py3-none-any.whl",
+              "sha256": "5a39fb726a4b5611f74fbce89384abfbeb217882722e5ec5d7247156d80a3241",
+              "files": 2,
+              "bytes": 140126,
+              "modules_only": true,
+              "omitted": 3,
+              "omissions": {
+                "entry_points": 0,
+                "authors": 0,
+                "package_main": 0,
+                "script": 0,
+                "documentation": 3
+              }
+            }
+          ]
+        }
+      },
+      "measurement": {
+        "schema": "still-broken.repository/1",
+        "spec": {
+          "module": "pypika",
+          "function": "Interval",
+          "args": [],
+          "kwargs": {
+            "seconds": 100
+          },
+          "method": "get_sql",
+          "method_args": [],
+          "method_kwargs": {}
+        },
+        "expected": {
+          "status": "ok",
+          "value": "INTERVAL '100 SECOND'"
+        },
+        "verdict": "inconclusive",
+        "snapshots": [
+          {
+            "digest": "b1347c28c34e0d8a320bdf77c28ab220a1bf2390a49d5b9a88a6a0a99016cb7d",
+            "outcome": null,
+            "stable": false,
+            "runs": 2,
+            "test": null,
+            "backend": "macos"
+          },
+          {
+            "digest": "7bca9250f883637877ab7a71dc7801800ac793225d1960b0de6022d49b7de5d8",
+            "outcome": null,
+            "stable": false,
+            "runs": 2,
+            "test": null,
+            "backend": "macos"
+          }
+        ],
+        "test_sha256": null,
+        "sha256": "769197fab16ebf703955a1600cc9aa2e885d0908528029e55347124d70c7227f"
+      },
+      "sha256": "b92f7653eb6ac4fa88e27a0a1d6d3b14f2364c7fc34739d5bbfc6c91c106d092"
+    }
+  },
+  {
+    "case": "J20",
+    "decision": "acb3cdb490180892cbaaba94cc2658d3f83e8aff380186564514434d28c5c12b",
+    "strict_receipt": "b547451d59b06ee6e2afa35381f001ee7953d3beb2c222d75bb376312156cbff",
+    "accepted": true,
+    "receipt": {
+      "schema": "still-broken.exploratory/1",
+      "compatibility": {
+        "base": {
+          "mode": "strict",
+          "original_digest": "fec6697e3958a5f637180f943b5897f80db616580d77f7a487c6ab66a55c4bd3",
+          "digest": "70dac14bed575000c0f4fad706eee2085073fd231b115d85b2d4e8995cfb0b22",
+          "added": [],
+          "diagnostics": [],
+          "caveated": true,
+          "wheels": [
+            {
+              "filename": "aenum-2.2.6-py3-none-any.whl",
+              "sha256": "f9d20f7302ce3dc3639b3f75c3b3e146f3b22409a6b4513c1f0bd6dbdfcbd8c1",
+              "files": 2,
+              "bytes": 170993,
+              "modules_only": true,
+              "omitted": 3,
+              "omissions": {
+                "entry_points": 0,
+                "authors": 0,
+                "package_main": 0,
+                "script": 0,
+                "documentation": 3
+              }
+            }
+          ]
+        },
+        "target": {
+          "mode": "strict",
+          "original_digest": "da160f2bad005da36a605c934ad5a63e517416a62a6a8a7f7a324595e2627a4d",
+          "digest": "6a829ed9a2cfb61cc7f82e8690e359c3ca0444735e840bc9ad1baf551c24ef30",
+          "added": [],
+          "diagnostics": [],
+          "caveated": true,
+          "wheels": [
+            {
+              "filename": "aenum-2.2.6-py3-none-any.whl",
+              "sha256": "f9d20f7302ce3dc3639b3f75c3b3e146f3b22409a6b4513c1f0bd6dbdfcbd8c1",
+              "files": 2,
+              "bytes": 170993,
+              "modules_only": true,
+              "omitted": 3,
+              "omissions": {
+                "entry_points": 0,
+                "authors": 0,
+                "package_main": 0,
+                "script": 0,
+                "documentation": 3
+              }
+            }
+          ]
+        }
+      },
+      "measurement": {
+        "schema": "still-broken.repository/1",
+        "spec": {
+          "module": "pypika",
+          "function": "Interval",
+          "args": [],
+          "kwargs": {
+            "seconds": 100
+          },
+          "method": "get_sql",
+          "method_args": [],
+          "method_kwargs": {}
+        },
+        "expected": {
+          "status": "ok",
+          "value": "INTERVAL '100 SECOND'"
+        },
+        "verdict": "changed_to_expected",
+        "snapshots": [
+          {
+            "digest": "70dac14bed575000c0f4fad706eee2085073fd231b115d85b2d4e8995cfb0b22",
+            "outcome": {
+              "status": "ok",
+              "value": "INTERVAL '1 SECOND'"
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "fail",
+            "backend": "macos"
+          },
+          {
+            "digest": "6a829ed9a2cfb61cc7f82e8690e359c3ca0444735e840bc9ad1baf551c24ef30",
+            "outcome": {
+              "status": "ok",
+              "value": "INTERVAL '100 SECOND'"
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "pass",
+            "backend": "macos"
+          }
+        ],
+        "test_sha256": "177b547ad5a4c5c0fe155ed04659bf9768c8b8b1546ffb521184184cf18522f6",
+        "sha256": "93c063a1efd96b13f050b5e63b327da29363c1b2384f7472d85f73aaff525ce4"
+      },
+      "sha256": "ebc28c00d23d20f5b561dd99f38bcf2aa174b96fefa02b59986592e1d63f6e1e"
+    }
+  },
+  {
+    "case": "J20",
+    "decision": "acb3cdb490180892cbaaba94cc2658d3f83e8aff380186564514434d28c5c12b",
+    "strict_receipt": "b547451d59b06ee6e2afa35381f001ee7953d3beb2c222d75bb376312156cbff",
+    "accepted": true,
+    "receipt": {
+      "schema": "still-broken.exploratory/1",
+      "compatibility": {
+        "base": {
+          "mode": "strict",
+          "original_digest": "fec6697e3958a5f637180f943b5897f80db616580d77f7a487c6ab66a55c4bd3",
+          "digest": "2807511fb6947e5668f4ca415a5b31b0cec09adefb50f0be405730aea35a534a",
+          "added": [],
+          "diagnostics": [],
+          "caveated": true,
+          "wheels": [
+            {
+              "filename": "aenum-3.0.0-py3-none-any.whl",
+              "sha256": "58b899111b3fa9f9569e30c6305b07308f5b0dfdbbd2a9b9f01e8e08def7fdbb",
+              "files": 2,
+              "bytes": 184173,
+              "modules_only": true,
+              "omitted": 3,
+              "omissions": {
+                "entry_points": 0,
+                "authors": 0,
+                "package_main": 0,
+                "script": 0,
+                "documentation": 3
+              }
+            }
+          ]
+        },
+        "target": {
+          "mode": "strict",
+          "original_digest": "da160f2bad005da36a605c934ad5a63e517416a62a6a8a7f7a324595e2627a4d",
+          "digest": "2f0fe04694e742f4e471fa4e7db893576e157cb895201c71e7b8145049159aac",
+          "added": [],
+          "diagnostics": [],
+          "caveated": true,
+          "wheels": [
+            {
+              "filename": "aenum-3.0.0-py3-none-any.whl",
+              "sha256": "58b899111b3fa9f9569e30c6305b07308f5b0dfdbbd2a9b9f01e8e08def7fdbb",
+              "files": 2,
+              "bytes": 184173,
+              "modules_only": true,
+              "omitted": 3,
+              "omissions": {
+                "entry_points": 0,
+                "authors": 0,
+                "package_main": 0,
+                "script": 0,
+                "documentation": 3
+              }
+            }
+          ]
+        }
+      },
+      "measurement": {
+        "schema": "still-broken.repository/1",
+        "spec": {
+          "module": "pypika",
+          "function": "Interval",
+          "args": [],
+          "kwargs": {
+            "seconds": 100
+          },
+          "method": "get_sql",
+          "method_args": [],
+          "method_kwargs": {}
+        },
+        "expected": {
+          "status": "ok",
+          "value": "INTERVAL '100 SECOND'"
+        },
+        "verdict": "changed_to_expected",
+        "snapshots": [
+          {
+            "digest": "2807511fb6947e5668f4ca415a5b31b0cec09adefb50f0be405730aea35a534a",
+            "outcome": {
+              "status": "ok",
+              "value": "INTERVAL '1 SECOND'"
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "fail",
+            "backend": "macos"
+          },
+          {
+            "digest": "2f0fe04694e742f4e471fa4e7db893576e157cb895201c71e7b8145049159aac",
+            "outcome": {
+              "status": "ok",
+              "value": "INTERVAL '100 SECOND'"
+            },
+            "stable": true,
+            "runs": 2,
+            "test": "pass",
+            "backend": "macos"
+          }
+        ],
+        "test_sha256": "177b547ad5a4c5c0fe155ed04659bf9768c8b8b1546ffb521184184cf18522f6",
+        "sha256": "880d9ae707a8f012b3d95c3312cd3ba87516136f76b52a51e539d210a3b00c05"
+      },
+      "sha256": "752a8ef61754853e9c70573bdf0e0a182cd36c3229c8e014313238e13807d15f"
+    }
+  }
+]

@@ -1,0 +1,456 @@
+[
+  {
+    "id": "rep-001",
+    "positives": [
+      [
+        "loom.items(['red', 'red', 'blue'], limit=2)",
+        "['red', 'red']"
+      ]
+    ],
+    "notes": "The expected list retains both copies in order."
+  },
+  {
+    "id": "rep-002",
+    "positives": [],
+    "notes": "The current printout is exact but the proposed layout is unsettled."
+  },
+  {
+    "id": "rep-003",
+    "positives": [
+      [
+        "loom.Box(('x', 9)).read()",
+        "('x', 9)"
+      ]
+    ],
+    "notes": "The expected tuple and observed list differ in type."
+  },
+  {
+    "id": "rep-004",
+    "positives": [
+      [
+        "loom.convert(None, mode='count')",
+        "raises TypeError"
+      ]
+    ],
+    "notes": "The intended exception and the triggering call are both explicit."
+  },
+  {
+    "id": "rep-005",
+    "positives": [
+      [
+        "loom.encode('a/b')",
+        "b'a/b'"
+      ]
+    ],
+    "notes": "The desired assertion concerns the encoder directly."
+  },
+  {
+    "id": "rep-006",
+    "positives": [
+      [
+        "loom.Box(0).read()",
+        "0"
+      ]
+    ],
+    "notes": "Construction and first read are explicit and the expected value is an integer."
+  },
+  {
+    "id": "rep-007",
+    "positives": [
+      [
+        "str(loom.render([\"ash\", \"sage\"])).splitlines()",
+        "[\"ash\", \"sage\"]"
+      ]
+    ],
+    "notes": "The printout fixes the two display lines but leaves the underlying type open."
+  },
+  {
+    "id": "rep-008",
+    "positives": [
+      [
+        "loom.render({'west', 'east'})",
+        "raises TypeError"
+      ]
+    ],
+    "notes": "The request specifies a literal set and an exact exception class."
+  },
+  {
+    "id": "rep-009",
+    "positives": [],
+    "notes": "The integer is an observation and the reporter asks which behavior applies."
+  },
+  {
+    "id": "rep-010",
+    "positives": [
+      [
+        "loom.items([4, 8, 12], -1)",
+        "raises ValueError"
+      ]
+    ],
+    "notes": "The report states the intended exception for a positional negative limit."
+  },
+  {
+    "id": "rep-011",
+    "positives": [],
+    "notes": "The final status belongs to a selector whose input contract is unclear."
+  },
+  {
+    "id": "rep-012",
+    "positives": [],
+    "notes": "An empty grid cell does not determine the reader's return value."
+  },
+  {
+    "id": "rep-013",
+    "positives": [
+      [
+        "loom.render('')",
+        "''"
+      ]
+    ],
+    "notes": "The empty string is explicitly required as a return value."
+  },
+  {
+    "id": "rep-014",
+    "positives": [
+      [
+        "loom.convert('oak,elm,', 'fields')",
+        "('oak', 'elm', '')"
+      ]
+    ],
+    "notes": "The stated target is a tuple containing a final empty string."
+  },
+  {
+    "id": "rep-015",
+    "positives": [],
+    "notes": "The performance concern specifies no exact output or exception."
+  },
+  {
+    "id": "rep-016",
+    "positives": [
+      [
+        "loom.encode(0)",
+        "b'0'"
+      ],
+      [
+        "loom.encode(False)",
+        "b'false'"
+      ]
+    ],
+    "notes": "Separate assertions define the encodings of an integer and a boolean."
+  },
+  {
+    "id": "rep-017",
+    "positives": [
+      [
+        "loom.convert([['row', 4], ['tag', 'a']], 'record')",
+        "{'row': 4, 'tag': 'a'}"
+      ]
+    ],
+    "notes": "The imported function and exact result mapping are unambiguous."
+  },
+  {
+    "id": "rep-018",
+    "positives": [
+      [
+        "loom.Box(value={\"tags\": [], \"count\": 1}).read()",
+        "{'tags': [], 'count': 1}"
+      ]
+    ],
+    "notes": "The desired doctest returns the entire mapping including the list."
+  },
+  {
+    "id": "rep-019",
+    "positives": [],
+    "notes": "The desired bytes are given but the input value and type are unknown."
+  },
+  {
+    "id": "rep-020",
+    "positives": [
+      [
+        "loom.Box('<gone>').read()",
+        "raises LookupError"
+      ]
+    ],
+    "notes": "The requested exception is tied specifically to reading the marked box."
+  },
+  {
+    "id": "rep-021",
+    "positives": [],
+    "notes": "Both transcripts document current behavior and ask about intent."
+  },
+  {
+    "id": "rep-022",
+    "positives": [],
+    "notes": "The reporter asks about identity and does not establish any required value."
+  },
+  {
+    "id": "rep-023",
+    "positives": [
+      [
+        "loom.items(limit=1, value=\"tea\")",
+        "[\"tea\"]"
+      ]
+    ],
+    "notes": "The desired list contains a single whole label and the limit keyword comes first."
+  },
+  {
+    "id": "rep-024",
+    "positives": [],
+    "notes": "The error is only observed in a larger job and no intended result is specified."
+  },
+  {
+    "id": "rep-025",
+    "positives": [
+      [
+        "loom.convert(mode='flag', value='off')",
+        "False"
+      ]
+    ],
+    "notes": "The assertion requests a boolean with the mode keyword first."
+  },
+  {
+    "id": "rep-026",
+    "positives": [
+      [
+        "loom.encode('☃')",
+        "b'\\xe2\\x98\\x83'"
+      ]
+    ],
+    "notes": "The byte escapes define an exact target for the Unicode input."
+  },
+  {
+    "id": "rep-027",
+    "positives": [
+      [
+        "loom.encode(2.75)",
+        "raises ValueError"
+      ]
+    ],
+    "notes": "The requested failure type is distinct from the observed bytes."
+  },
+  {
+    "id": "rep-028",
+    "positives": [
+      [
+        "str(loom.render(\"A & B\")).splitlines()",
+        "[\"A &amp; B\"]"
+      ]
+    ],
+    "notes": "The expected console line is specified independently of the returned object."
+  },
+  {
+    "id": "rep-029",
+    "positives": [
+      [
+        "loom.convert(' 14.50 ', 'number')",
+        "14.5"
+      ]
+    ],
+    "notes": "A positional mode and the exact float are given in prose."
+  },
+  {
+    "id": "rep-030",
+    "positives": [
+      [
+        "loom.items((2, 4, 6), limit=None)",
+        "(2, 4, 6)"
+      ]
+    ],
+    "notes": "The expected tuple and explicitly supplied null limit are given."
+  },
+  {
+    "id": "rep-031",
+    "positives": [
+      [
+        "loom.items(['east', '', 'west'])",
+        "['east', '', 'west']"
+      ]
+    ],
+    "notes": "The direct result preserves the blank element with the limit omitted."
+  },
+  {
+    "id": "rep-032",
+    "positives": [
+      [
+        "loom.encode(value=('a',))",
+        "'[\"a\"]'"
+      ]
+    ],
+    "notes": "The result is a string containing serialized data and the input is a one-element tuple."
+  },
+  {
+    "id": "rep-033",
+    "positives": [],
+    "notes": "The report asks which of two behaviors applies."
+  },
+  {
+    "id": "rep-034",
+    "positives": [],
+    "notes": "The error is unwanted and the proposed recovery has multiple possible outputs."
+  },
+  {
+    "id": "rep-035",
+    "positives": [],
+    "notes": "Accuracy is a concern but no exact value or rounding rule is established."
+  },
+  {
+    "id": "rep-036",
+    "positives": [
+      [
+        "loom.Box(None).read()",
+        "None"
+      ]
+    ],
+    "notes": "The report distinguishes a null value from its string spelling."
+  },
+  {
+    "id": "rep-037",
+    "positives": [
+      [
+        "loom.render('qty:')",
+        "'qty:'"
+      ]
+    ],
+    "notes": "The alias resolves directly to the renderer and the assertion gives the target."
+  },
+  {
+    "id": "rep-038",
+    "positives": [],
+    "notes": "Neither an exact encoding nor a required exception is selected."
+  },
+  {
+    "id": "rep-039",
+    "positives": [
+      [
+        "loom.convert(\"007\", mode=\"plain\")",
+        "\"007\""
+      ]
+    ],
+    "notes": "The report gives the original string and specifies the return type."
+  },
+  {
+    "id": "rep-040",
+    "positives": [],
+    "notes": "The file size supplies no exact expected encoding for the call."
+  },
+  {
+    "id": "rep-041",
+    "positives": [],
+    "notes": "The traceback records a failure and the input contract is a question."
+  },
+  {
+    "id": "rep-042",
+    "positives": [
+      [
+        "loom.items([\"a\", \"b\"], limit=0)",
+        "[]"
+      ]
+    ],
+    "notes": "The zero limit is explicitly tied to an empty list."
+  },
+  {
+    "id": "rep-043",
+    "positives": [
+      [
+        "loom.encode(b'\\x00A')",
+        "b'\\x00A'"
+      ]
+    ],
+    "notes": "The report specifies the exact two bytes including the initial zero."
+  },
+  {
+    "id": "rep-044",
+    "positives": [],
+    "notes": "The desired UI outcome does not decide the renderer's return value."
+  },
+  {
+    "id": "rep-045",
+    "positives": [],
+    "notes": "The returned marker is observed and the desired missing-entry contract is open."
+  },
+  {
+    "id": "rep-046",
+    "positives": [],
+    "notes": "The expected float is known but the selected mode is missing."
+  },
+  {
+    "id": "rep-047",
+    "positives": [],
+    "notes": "The requested empty list belongs to the reader and the encoded format is unknown."
+  },
+  {
+    "id": "rep-048",
+    "positives": [],
+    "notes": "The input sequence is hidden behind an unresolved file load."
+  },
+  {
+    "id": "rep-049",
+    "positives": [],
+    "notes": "Several orderings would satisfy the request and the return format is unspecified."
+  },
+  {
+    "id": "rep-050",
+    "positives": [
+      [
+        "loom.Box(-3.25).read()",
+        "-3.25"
+      ]
+    ],
+    "notes": "The local alias and variable identify a single freshly constructed box."
+  },
+  {
+    "id": "rep-051",
+    "positives": [],
+    "notes": "The only exception is the reported symptom and the desired encoding remains open."
+  },
+  {
+    "id": "rep-052",
+    "positives": [],
+    "notes": "The observed slice is clear but neither a value nor a failure rule is chosen."
+  },
+  {
+    "id": "rep-053",
+    "positives": [],
+    "notes": "A round trip constrains the unpacked path but leaves the wire bytes unspecified."
+  },
+  {
+    "id": "rep-054",
+    "positives": [
+      [
+        "loom.render('\\tgo\\n')",
+        "'\\tgo\\n'"
+      ]
+    ],
+    "notes": "The exact string preserves two distinct whitespace characters."
+  },
+  {
+    "id": "rep-055",
+    "positives": [],
+    "notes": "Neither a concrete note nor a complete expected display is available."
+  },
+  {
+    "id": "rep-056",
+    "positives": [],
+    "notes": "Only the final output of a separate formatter is specified."
+  },
+  {
+    "id": "rep-057",
+    "positives": [],
+    "notes": "Neither the sentinel nor an exception has been chosen."
+  },
+  {
+    "id": "rep-058",
+    "positives": [],
+    "notes": "The assertion covers the helper's output and leaves the renderer's result unknown."
+  },
+  {
+    "id": "rep-059",
+    "positives": [],
+    "notes": "The construction payload cannot be recovered from the result."
+  },
+  {
+    "id": "rep-060",
+    "positives": [],
+    "notes": "The expected zero belongs to the state after an unspecified initialization hook."
+  }
+]

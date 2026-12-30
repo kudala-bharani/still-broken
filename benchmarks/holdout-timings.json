@@ -1,0 +1,35 @@
+{
+  "python": "3.12.14",
+  "system": "macOS 27.3",
+  "architecture": "arm64",
+  "dataset_sha256": "3df2880033c6599da9f492253855c386edfa390c81972d897460081a543088a2",
+  "catalog_sha256": "6bf96c15b934e0541d7207529050968dc80f22f120fea6a2f1f917e461c99191",
+  "local_model": {
+    "examples": 300,
+    "classes": 10,
+    "version": "pa-tfidf-2"
+  },
+  "reports": 40,
+  "rounds": 5,
+  "first_plan_ms": {
+    "local": 54.213,
+    "rules": 0.244
+  },
+  "warm_plans": {
+    "local": {
+      "calls": 200,
+      "median_ms": 0.346,
+      "p95_ms": 0.545
+    },
+    "rules": {
+      "calls": 200,
+      "median_ms": 0.065,
+      "p95_ms": 0.122
+    }
+  },
+  "release_matrices": {
+    "calls": 50,
+    "median_ms": 157.293,
+    "p95_ms": 172.924
+  }
+}

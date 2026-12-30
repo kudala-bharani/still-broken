@@ -1,0 +1,1230 @@
+[
+  {
+    "case": "K01",
+    "repo": "undertheseanlp/underthesea",
+    "number": 161,
+    "url": "https://github.com/undertheseanlp/underthesea/issues/161",
+    "created_at": "2017-11-02T09:32:13Z",
+    "sha256": "ae0ad102c794aaa37d7179d5fb5ba5a219709b0d9d1f76731e3304b72d1ae256",
+    "skip": false,
+    "base": "e1aedb20713289a64161f7907d8f74169e73fd99",
+    "merge": "00137415df95a20c75f87655b92d8bcfa41c3577",
+    "pr": 162,
+    "runtime": [
+      "underthesea/word_sent/regex_tokenize.py"
+    ],
+    "tests": [
+      "tests/word_sent/test_word_sent.py"
+    ],
+    "assertions": [
+      [
+        "tests/word_sent/test_word_sent.py",
+        27
+      ]
+    ],
+    "context": [
+      [
+        "tests/word_sent/test_word_sent.py",
+        23
+      ],
+      [
+        "tests/word_sent/test_word_sent.py",
+        24
+      ],
+      [
+        "tests/word_sent/test_word_sent.py",
+        25
+      ],
+      [
+        "tests/word_sent/test_word_sent.py",
+        26
+      ]
+    ],
+    "before_digest": "76dfb71baa955238ab3339366cb66f1f52ba325caad525c6b8ba120c3ed01a5d",
+    "after_digest": "fb9d6f311bdcb8a4832b9ea50cb9369f46dd6f7034be742a36b305e9c3b44a7c",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "K02",
+    "repo": "pythainlp/pythainlp",
+    "number": 1004,
+    "url": "https://github.com/PyThaiNLP/pythainlp/issues/1004",
+    "created_at": "2024-11-22T04:15:51Z",
+    "sha256": "9be0798eefa79369ffeb1aead8d18b92d157e43d2e3d5dbc1e9dd3149cde6535",
+    "skip": false,
+    "base": "188904f22c4c80fd7406706850c798f611690a4a",
+    "merge": "985231a7b68652182083bbcd3c2858ff75c5bf73",
+    "pr": 1046,
+    "runtime": [
+      "pythainlp/util/syllable.py"
+    ],
+    "tests": [
+      "tests/core/test_util.py"
+    ],
+    "assertions": [
+      [
+        "tests/core/test_util.py",
+        715
+      ]
+    ],
+    "context": [
+      [
+        "tests/core/test_util.py",
+        711
+      ],
+      [
+        "tests/core/test_util.py",
+        712
+      ]
+    ],
+    "before_digest": "d208f153b1e11208df8424218a4e7aa665e4b49323ddfaa5db412b2fab8a3838",
+    "after_digest": "4babd9da981a98f08bffe8cd1f96add5c94f6b25380d0b1a426aa07fd558cda6",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "K03",
+    "repo": "asottile/pyupgrade",
+    "number": 989,
+    "url": "https://github.com/asottile/pyupgrade/issues/989",
+    "created_at": "2024-12-02T14:57:44Z",
+    "sha256": "6ff734aa9ad8c8d8ec9f3b865a45459ed23e25a19393b2f3f42f2b4672201304",
+    "skip": false,
+    "base": "7dc1fb3d169df9720b921f645db2dc036b7fa3ab",
+    "merge": "2f55fdee346d7de38d1e4646f0b6c490ec7b777e",
+    "pr": 994,
+    "runtime": [
+      "pyupgrade/_plugins/default_encoding.py",
+      "pyupgrade/_token_helpers.py"
+    ],
+    "tests": [
+      "tests/features/default_encoding_test.py"
+    ],
+    "assertions": [
+      [
+        "tests/features/default_encoding_test.py",
+        50
+      ]
+    ],
+    "context": [
+      [
+        "tests/features/default_encoding_test.py",
+        42
+      ],
+      [
+        "tests/features/default_encoding_test.py",
+        43
+      ],
+      [
+        "tests/features/default_encoding_test.py",
+        48
+      ],
+      [
+        "tests/features/default_encoding_test.py",
+        49
+      ]
+    ],
+    "before_digest": "1a6295472e9fd0d46c48b80633c8210d8a5dfb75ce0dd760702662c74a8d5a07",
+    "after_digest": "26f7dd2bfde4419eb48bef17ce06411d1f9764ba728e6fdfe12d76d1263a0a35",
+    "partial": [
+      true,
+      true
+    ]
+  },
+  {
+    "case": "K04",
+    "repo": "django-import-export/django-import-export",
+    "number": 2153,
+    "url": "https://github.com/django-import-export/django-import-export/issues/2153",
+    "created_at": "2026-04-07T13:26:13Z",
+    "sha256": "aa7e99578cdfe7e7cc34bb165bea8bf76616ac15ab503b5b3962b17ee3a45987",
+    "skip": false,
+    "base": "d2b1976118fe77e697391ed5f5cebde59905594a",
+    "merge": "63b01463a6f8d31cd34a45fa7d619c2feeaf733a",
+    "pr": 2157,
+    "runtime": [
+      "import_export/widgets.py"
+    ],
+    "tests": [
+      "tests/core/tests/test_widgets.py"
+    ],
+    "assertions": [
+      [
+        "tests/core/tests/test_widgets.py",
+        951
+      ]
+    ],
+    "context": [
+      [
+        "tests/core/tests/test_widgets.py",
+        950
+      ],
+      [
+        "tests/core/tests/test_widgets.py",
+        952
+      ],
+      [
+        "tests/core/tests/test_widgets.py",
+        953
+      ],
+      [
+        "tests/core/tests/test_widgets.py",
+        954
+      ]
+    ],
+    "before_digest": "8a6940092bb28c9f7bc7cc8fb7b1ab7442b96db249fda3868529fe1de8013eac",
+    "after_digest": "803736eaff10c8290155184d2c8ced4d87e0de04d741bfe6560308112d6ba0b4",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "K05",
+    "repo": "eliben/pycparser",
+    "number": 603,
+    "url": "https://github.com/eliben/pycparser/issues/603",
+    "created_at": "2026-07-02T04:55:59Z",
+    "sha256": "70b35734c0c99caf4dae52307b585cda78cb160b77df0007b22d831f81ec5d46",
+    "skip": false,
+    "base": "89c9f3d8642b9ec84cfdd6921faffaba7e95c43c",
+    "merge": "313d292c37e37bd498d8d867d247b596590e166f",
+    "pr": 604,
+    "runtime": [
+      "pycparser/c_parser.py"
+    ],
+    "tests": [
+      "tests/test_c_parser.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_c_parser.py",
+        3792
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_c_parser.py",
+        3790
+      ],
+      [
+        "tests/test_c_parser.py",
+        3791
+      ],
+      [
+        "tests/test_c_parser.py",
+        3793
+      ]
+    ],
+    "before_digest": "5c07fd2fb756b85eebbe79e5f46947c37f386c1b3d95f390462e472f90ee14a4",
+    "after_digest": "1a0f17a6395960fdc3213f0de20b1c354693f99a469cc246d95c948f02786343",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "K06",
+    "repo": "urwid/urwid",
+    "number": 1437,
+    "url": "https://github.com/urwid/urwid/issues/1437",
+    "created_at": "2026-10-15T06:42:24Z",
+    "sha256": "5071d2f253ed96b1f275349104594f29163422df3af3851a1ae914e1e831b52b",
+    "skip": false,
+    "base": "283327e27cd2ccc1117de7b380e1ee7a7093d03c",
+    "merge": "e0fa409ba4b52822d7e14b09f5eeb211eba51e2f",
+    "pr": 1447,
+    "runtime": [
+      "urwid/numedit.py"
+    ],
+    "tests": [
+      "tests/widgets/test_floatedit.py"
+    ],
+    "assertions": [
+      [
+        "tests/widgets/test_floatedit.py",
+        97
+      ]
+    ],
+    "context": [
+      [
+        "tests/widgets/test_floatedit.py",
+        95
+      ],
+      [
+        "tests/widgets/test_floatedit.py",
+        96
+      ],
+      [
+        "tests/widgets/test_floatedit.py",
+        98
+      ]
+    ],
+    "before_digest": "b5e627f64e7572086cbe7850547e39328094c6204d5097dd4a9ca5926bc1ebe1",
+    "after_digest": "a6655bf555ca3cca88d1c0a104be9642c4fe75ad917e148644a064a79a70f478",
+    "partial": [
+      true,
+      true
+    ]
+  },
+  {
+    "case": "K07",
+    "repo": "scipy/scipy",
+    "number": 23867,
+    "url": "https://github.com/scipy/scipy/issues/23867",
+    "created_at": "2025-10-26T18:43:15Z",
+    "sha256": "24e05b7616f2668ad59472103ab90618f07992ad011c34cc34b7e7b6850494e0",
+    "skip": false,
+    "base": "fe4538efebf2df692f0a29f505daf24a1c786cae",
+    "merge": "7d117511aded88e49ee22a8d4a54adf439bafe51",
+    "pr": 23979,
+    "runtime": [
+      "scipy/special/_basic.py"
+    ],
+    "tests": [
+      "scipy/special/tests/test_basic.py"
+    ],
+    "assertions": [
+      [
+        "scipy/special/tests/test_basic.py",
+        1598
+      ]
+    ],
+    "context": [
+      [
+        "scipy/special/tests/test_basic.py",
+        1592
+      ],
+      [
+        "scipy/special/tests/test_basic.py",
+        1593
+      ],
+      [
+        "scipy/special/tests/test_basic.py",
+        1594
+      ],
+      [
+        "scipy/special/tests/test_basic.py",
+        1597
+      ]
+    ],
+    "before_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+    "after_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+    "partial": [
+      true,
+      true
+    ]
+  },
+  {
+    "case": "K08",
+    "repo": "pyexcel/pyexcel",
+    "number": 219,
+    "url": "https://github.com/pyexcel/pyexcel/issues/219",
+    "created_at": "2020-08-18T14:14:55Z",
+    "sha256": "7b686aa753faa706b27fbaf4b478a21bf0e74ae8ed3d640c27993e74c8201a8c",
+    "skip": false,
+    "base": "c839be364c2de16d594d970486ab8d193c2e10f6",
+    "merge": "597df8f6dd8e6334149f2c21d04033cbdc13057a",
+    "pr": 220,
+    "runtime": [
+      "pyexcel/book.py"
+    ],
+    "tests": [
+      "tests/test_book.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_book.py",
+        30
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_book.py",
+        24
+      ],
+      [
+        "tests/test_book.py",
+        25
+      ],
+      [
+        "tests/test_book.py",
+        27
+      ],
+      [
+        "tests/test_book.py",
+        29
+      ]
+    ],
+    "before_digest": "c279ea54d8c46941722358785628c9ecc69c4ab0e76045d3365b0b8b39240386",
+    "after_digest": "35f9d74760522a2a4f98f3e704fd5e8b5083eacc168ad779a643f3f306d8fa49",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "K09",
+    "repo": "tkrajina/gpxpy",
+    "number": 321,
+    "url": "https://github.com/tkrajina/gpxpy/issues/321",
+    "created_at": "2026-11-13T05:57:51Z",
+    "sha256": "9ff3747b87d951ee08539a2bee12723a7ccc09c9de691152f7fd778c9a49b97b",
+    "skip": false,
+    "base": "2ca1f600e45d07055ff25944247d6973599f160e",
+    "merge": "d1e2cc429cbf88af89f38e1d07ef3a903e762bca",
+    "pr": 322,
+    "runtime": [
+      "gpxpy/gpxfield.py"
+    ],
+    "tests": [
+      "test.py"
+    ],
+    "assertions": [
+      [
+        "test.py",
+        244
+      ]
+    ],
+    "context": [
+      [
+        "test.py",
+        237
+      ],
+      [
+        "test.py",
+        242
+      ],
+      [
+        "test.py",
+        243
+      ],
+      [
+        "test.py",
+        245
+      ]
+    ],
+    "before_digest": "931c881bbc2c671ddf3628f71f1f7465a7e72a824e23630d620a8c5ad1e1f1eb",
+    "after_digest": "09a5e6ec62226dffa2261e7e33af717a26d3af72e2397aa8f2a9fbd558b66922",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "K10",
+    "repo": "jazzband/geojson",
+    "number": 236,
+    "url": "https://github.com/jazzband/geojson/issues/236",
+    "created_at": "2025-03-13T16:36:10Z",
+    "sha256": "7a7668a91ce9e866e311b80e04ece97ad405b0a215335ad30e3e01e706b2d2c8",
+    "skip": false,
+    "base": "caac4991519f070e04969f5199a4676709aa43e1",
+    "merge": "34a269900afcf319c8815c47b7a89c969577f1ca",
+    "pr": 242,
+    "runtime": [
+      "geojson/feature.py"
+    ],
+    "tests": [
+      "tests/test_feature_collection.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_feature_collection.py",
+        27
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_feature_collection.py",
+        10
+      ],
+      [
+        "tests/test_feature_collection.py",
+        18
+      ],
+      [
+        "tests/test_feature_collection.py",
+        24
+      ],
+      [
+        "tests/test_feature_collection.py",
+        26
+      ]
+    ],
+    "before_digest": "ff6c98dd32a2453bbec3cceb140927c5a0ff7dec69fe7cc360d3c3e8fff75119",
+    "after_digest": "bebd52cbc74707cf5e34a50f4fc265398cc5987cf3d464ad157110a17e4da443",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "K11",
+    "repo": "shapely/shapely",
+    "number": 525,
+    "url": "https://github.com/shapely/shapely/issues/525",
+    "created_at": "2017-09-21T13:22:00Z",
+    "sha256": "8a707940463cc55311aed92b1acd8e0b7cddc39fa6c932f8e7781b984082cdb0",
+    "skip": false,
+    "base": "d7f417b733c8dac1822059b2dc9784d1a6541b02",
+    "merge": "675c9ac4ec21b82d830d27b98c85cb602cff236f",
+    "pr": 531,
+    "runtime": [
+      "shapely/geometry/point.py"
+    ],
+    "tests": [
+      "tests/test_point.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_point.py",
+        82
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_point.py",
+        83
+      ]
+    ],
+    "before_digest": "2c37f518b70fb0654b87f78ad0a78eef40276ab32ca841093f6abcd1316c50f8",
+    "after_digest": "27fc75f1c319044a3eb98d49e80fe6550e817f3462e6756417b8ad97735dab65",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "K12",
+    "repo": "pyproj4/pyproj",
+    "number": 461,
+    "url": "https://github.com/pyproj4/pyproj/issues/461",
+    "created_at": "2019-09-30T09:25:22Z",
+    "sha256": "dcb5611cd5c1d4cff0d71a9b48151f07061be116f4e7f97552b3dcc0c55b51db",
+    "skip": false,
+    "base": "ad2c011b75d636bf8db558719b95437d573d31e9",
+    "merge": "527462072036b6eb6ae228777cad9761aa57735c",
+    "pr": 463,
+    "runtime": [
+      "pyproj/cf1x8.py",
+      "pyproj/crs.py"
+    ],
+    "tests": [
+      "test/test_crs_cf.py"
+    ],
+    "assertions": [
+      [
+        "test/test_crs_cf.py",
+        426
+      ]
+    ],
+    "context": [
+      [
+        "test/test_crs_cf.py",
+        417
+      ],
+      [
+        "test/test_crs_cf.py",
+        419
+      ],
+      [
+        "test/test_crs_cf.py",
+        421
+      ],
+      [
+        "test/test_crs_cf.py",
+        428
+      ]
+    ],
+    "before_digest": "fa7b6c2e19ce04475edfabeae1a8d2ec0f8889fe97144ad5a810b61e1d8c04f5",
+    "after_digest": "388d10be26a672acdcbda3af58d2c23c47b1dbd499ad7abfb4453b8f82953684",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "K13",
+    "repo": "ppannuto/python-titlecase",
+    "number": 62,
+    "url": "https://github.com/ppannuto/python-titlecase/issues/62",
+    "created_at": "2020-06-15T16:41:28Z",
+    "sha256": "56ac7daa25891ba0c4b57d595660b699bd3ac5ef654a66335800031f06771a18",
+    "skip": false,
+    "base": "c2651eea4ea0a66b3ffda7c006e45b3e26026b9a",
+    "merge": "871f13faca297d687d20686281c530fca601a2db",
+    "pr": 63,
+    "runtime": [
+      "titlecase/__init__.py"
+    ],
+    "tests": [
+      "titlecase/tests.py"
+    ],
+    "assertions": [
+      [
+        "titlecase/tests.py",
+        322
+      ]
+    ],
+    "context": [
+      [
+        "titlecase/tests.py",
+        17
+      ],
+      [
+        "titlecase/tests.py",
+        35
+      ],
+      [
+        "titlecase/tests.py",
+        36
+      ],
+      [
+        "titlecase/tests.py",
+        319
+      ],
+      [
+        "titlecase/tests.py",
+        336
+      ],
+      [
+        "titlecase/tests.py",
+        338
+      ],
+      [
+        "titlecase/tests.py",
+        339
+      ]
+    ],
+    "before_digest": "69c2cb960d5b86df2dac6f1833c573115aa3503450388700f235a44fb184dc3f",
+    "after_digest": "b945e1cd18232e7eaed8b0b9472b2be1e5b9e87d2a0347371ffc36ad7226bd35",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "K14",
+    "repo": "ppannuto/python-titlecase",
+    "number": 21,
+    "url": "https://github.com/ppannuto/python-titlecase/issues/21",
+    "created_at": "2017-02-21T22:10:13Z",
+    "sha256": "49e5abdbf744cafe51cfdab3342da09e20c829c6ca1a2be6e4f29c4bd6e3af40",
+    "skip": false,
+    "base": "b095020e0e0c3f76aefb6667a14c418121d6356f",
+    "merge": "9bbfee556545ebe6bafa7199121149f3e0b21c3a",
+    "pr": 23,
+    "runtime": [
+      "titlecase/__init__.py"
+    ],
+    "tests": [
+      "titlecase/tests.py"
+    ],
+    "assertions": [
+      [
+        "titlecase/tests.py",
+        265
+      ]
+    ],
+    "context": [
+      [
+        "titlecase/tests.py",
+        14
+      ],
+      [
+        "titlecase/tests.py",
+        20
+      ],
+      [
+        "titlecase/tests.py",
+        21
+      ],
+      [
+        "titlecase/tests.py",
+        262
+      ],
+      [
+        "titlecase/tests.py",
+        271
+      ],
+      [
+        "titlecase/tests.py",
+        273
+      ],
+      [
+        "titlecase/tests.py",
+        274
+      ]
+    ],
+    "before_digest": "ac1658b60c8eb4ca70f092c1437f2704dd4c8d827782c98b9179719a814cb3b7",
+    "after_digest": "27c25b4870bd0e35fcee123526f2d68d74c8b58f7c0ab82ffc3e03f2765db447",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "K15",
+    "repo": "pylint-dev/astroid",
+    "number": 1350,
+    "url": "https://github.com/pylint-dev/astroid/issues/1350",
+    "created_at": "2022-01-14T16:57:43Z",
+    "sha256": "2735cb6d992f8d3734cc64f02dfce17d5276d056262171c4f79df917a5bcdd1f",
+    "skip": false,
+    "base": "0acb961d7375131c3d1e7a3580f974b6e8c5ef94",
+    "merge": "b6d17107f2e02df4ce5080536bb783a25273b33f",
+    "pr": 1351,
+    "runtime": [
+      "astroid/nodes/node_ng.py"
+    ],
+    "tests": [
+      "tests/unittest_scoped_nodes.py"
+    ],
+    "assertions": [
+      [
+        "tests/unittest_scoped_nodes.py",
+        1106
+      ]
+    ],
+    "context": [
+      [
+        "tests/unittest_scoped_nodes.py",
+        1094
+      ],
+      [
+        "tests/unittest_scoped_nodes.py",
+        1095
+      ],
+      [
+        "tests/unittest_scoped_nodes.py",
+        1096
+      ],
+      [
+        "tests/unittest_scoped_nodes.py",
+        1097
+      ],
+      [
+        "tests/unittest_scoped_nodes.py",
+        1100
+      ],
+      [
+        "tests/unittest_scoped_nodes.py",
+        1103
+      ],
+      [
+        "tests/unittest_scoped_nodes.py",
+        1105
+      ]
+    ],
+    "before_digest": "cb67674b83535f0879532f71d2c56825a3535d634524772567e9bede785f45b6",
+    "after_digest": "027e943f5f343a679a93f0cb9651eb65a596fb8704da46845fd9c9f6b4d0ada8",
+    "partial": [
+      true,
+      true
+    ]
+  },
+  {
+    "case": "K16",
+    "repo": "matplotlib/matplotlib",
+    "number": 28114,
+    "url": "https://github.com/matplotlib/matplotlib/issues/28114",
+    "created_at": "2024-04-21T15:44:02Z",
+    "sha256": "623638994b3b248aee9e3f00979c54409e7d90df4dba01aab8c51e4c8c90e18c",
+    "skip": false,
+    "base": "eb62d6951a5d7657fe006bb919cbae08481023e2",
+    "merge": "a7c32101c39192a64c8e61afa0688a3dbb650718",
+    "pr": 28116,
+    "runtime": [
+      "lib/matplotlib/cm.py"
+    ],
+    "tests": [
+      "lib/matplotlib/tests/test_colors.py"
+    ],
+    "assertions": [
+      [
+        "lib/matplotlib/tests/test_colors.py",
+        1694
+      ]
+    ],
+    "context": [
+      [
+        "lib/matplotlib/tests/test_colors.py",
+        1692
+      ],
+      [
+        "lib/matplotlib/tests/test_colors.py",
+        1693
+      ]
+    ],
+    "before_digest": "f2e62bc974dd6a2e3ae3b622f20699e36ad42cabe43ea7032ff2ffb2a06ebfe5",
+    "after_digest": "2e687885788607ab09dad7b87e9209bcebae7e2c42fa31987fc9577f5783ee53",
+    "partial": [
+      true,
+      true
+    ]
+  },
+  {
+    "case": "K17",
+    "repo": "zarr-developers/zarr-python",
+    "number": 1730,
+    "url": "https://github.com/zarr-developers/zarr-python/issues/1730",
+    "created_at": "2024-03-28T14:33:00Z",
+    "sha256": "f221035db95baec35874ad6bce2d6eed0c5bbbf2216527cffd4a6e4a78fab3b9",
+    "skip": false,
+    "base": "0a29fb3e40e57dd8de62f786a18c807982d5a2da",
+    "merge": "9d046ea0d2878af7d15b3de3ec3036fe31661340",
+    "pr": 1800,
+    "runtime": [
+      "zarr/util.py"
+    ],
+    "tests": [
+      "zarr/tests/test_util.py"
+    ],
+    "assertions": [
+      [
+        "zarr/tests/test_util.py",
+        96
+      ]
+    ],
+    "context": [
+      [
+        "zarr/tests/test_util.py",
+        94
+      ],
+      [
+        "zarr/tests/test_util.py",
+        95
+      ]
+    ],
+    "before_digest": "c2348a30a35261dace8f64653b5f835fb4848c70c488c7d6d75cfbc3508ad4b3",
+    "after_digest": "55e635789696224cb4af824ab0aea3bcd63cdbcb7d52ada858786a9ea64a1c2f",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "K18",
+    "repo": "pyqtgraph/pyqtgraph",
+    "number": 3115,
+    "url": "https://github.com/pyqtgraph/pyqtgraph/issues/3115",
+    "created_at": "2024-07-31T09:48:44Z",
+    "sha256": "84bef1e920452e0734cd0e650927668def3bbe09b777001fbe7f18cb03dc79bc",
+    "skip": false,
+    "base": "de3efa9433fdc69f8ad5ac6a52874226ec7909a5",
+    "merge": "b40620324eb46b2fc617b6bf273916e42accc36e",
+    "pr": 3546,
+    "runtime": [
+      "pyqtgraph/functions.py"
+    ],
+    "tests": [
+      "tests/test_functions.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_functions.py",
+        282
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_functions.py",
+        266
+      ],
+      [
+        "tests/test_functions.py",
+        280
+      ],
+      [
+        "tests/test_functions.py",
+        281
+      ]
+    ],
+    "before_digest": "e2a634fc3e7516cd4f56ed68d5a9422391273adf701d9d2cb2db120980c29798",
+    "after_digest": "7e56440099bf49e5e3eb48ee8705438dd3424ee7872c6dbf91adfb53b72612cb",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "K19",
+    "repo": "microsoft/recognizers-text",
+    "number": 2783,
+    "url": "https://github.com/microsoft/Recognizers-Text/issues/2783",
+    "created_at": "2021-12-01T08:43:48Z",
+    "sha256": "289f40d36437d2e0fc417565376ca7ebab63a1ab1b2212499065356f1f0d77c8",
+    "skip": false,
+    "base": "7cd381f90d7436575aca90983b474199ddbbf872",
+    "merge": "bf7d9f9bd04c870472bf54407616835df0aeabc3",
+    "pr": 2784,
+    "runtime": [
+      "Python/libraries/recognizers-number/recognizers_number/resources/french_numeric.py"
+    ],
+    "tests": [
+      "Python/tests/runner.py",
+      "Python/tests/test_runner_number.py"
+    ],
+    "assertions": [
+      [
+        "Python/tests/test_runner_number.py",
+        24
+      ],
+      [
+        "Python/tests/test_runner_number.py",
+        40
+      ]
+    ],
+    "context": [
+      [
+        "Specs/Number/French/NumberModel.json",
+        4287
+      ],
+      [
+        "Specs/Number/French/NumberModel.json",
+        4290
+      ],
+      [
+        "Specs/Number/French/NumberModel.json",
+        4291
+      ],
+      [
+        "Specs/Number/French/NumberModel.json",
+        4293
+      ],
+      [
+        "Python/tests/test_runner_number.py",
+        9
+      ],
+      [
+        "Python/tests/test_runner_number.py",
+        15
+      ],
+      [
+        "Python/tests/test_runner_number.py",
+        16
+      ],
+      [
+        "Python/tests/test_runner_number.py",
+        17
+      ],
+      [
+        "Python/tests/test_runner_number.py",
+        22
+      ],
+      [
+        "Python/tests/test_runner_number.py",
+        26
+      ],
+      [
+        "Python/tests/test_runner_number.py",
+        28
+      ],
+      [
+        "Python/tests/test_runner_number.py",
+        29
+      ],
+      [
+        "Python/tests/test_runner_number.py",
+        32
+      ],
+      [
+        "Python/tests/test_runner_number.py",
+        36
+      ],
+      [
+        "Python/tests/test_runner_number.py",
+        39
+      ],
+      [
+        "Python/tests/runner.py",
+        44
+      ],
+      [
+        "Python/tests/runner.py",
+        49
+      ],
+      [
+        "Python/tests/runner.py",
+        52
+      ],
+      [
+        "Python/tests/runner.py",
+        53
+      ],
+      [
+        "Python/tests/runner.py",
+        56
+      ],
+      [
+        "Python/tests/runner.py",
+        58
+      ],
+      [
+        "Python/tests/runner.py",
+        66
+      ],
+      [
+        "Python/tests/runner.py",
+        67
+      ],
+      [
+        "Python/tests/runner.py",
+        68
+      ],
+      [
+        "Python/tests/runner.py",
+        78
+      ]
+    ],
+    "before_digest": "e56a4712929b04b2d85fe4443e09e18e66186e3e18cfd917325830c9ee5ea1eb",
+    "after_digest": "e56a4712929b04b2d85fe4443e09e18e66186e3e18cfd917325830c9ee5ea1eb",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "K20",
+    "repo": "sympy/sympy",
+    "number": 28636,
+    "url": "https://github.com/sympy/sympy/issues/28636",
+    "created_at": "2025-11-23T15:41:14Z",
+    "sha256": "893a7c87c62db8e0409dd466c66e654d9af3909e8094ab1ac0744fb4c661dc79",
+    "skip": false,
+    "base": "247f7a46f9ac2547b1e010ae4a9ffec4bd524961",
+    "merge": "68640e752e903d03e3767f3be2d870145e324f53",
+    "pr": 28638,
+    "runtime": [
+      "sympy/combinatorics/named_groups.py"
+    ],
+    "tests": [
+      "sympy/combinatorics/tests/test_named_groups.py"
+    ],
+    "assertions": [
+      [
+        "sympy/combinatorics/tests/test_named_groups.py",
+        61
+      ]
+    ],
+    "context": [
+      [
+        "sympy/combinatorics/tests/test_named_groups.py",
+        59
+      ],
+      [
+        "sympy/combinatorics/tests/test_named_groups.py",
+        62
+      ]
+    ],
+    "before_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+    "after_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+    "partial": [
+      true,
+      true
+    ]
+  },
+  {
+    "case": "K21",
+    "repo": "sympy/sympy",
+    "number": 28252,
+    "url": "https://github.com/sympy/sympy/issues/28252",
+    "created_at": "2025-07-19T21:52:45Z",
+    "sha256": "cb4a2e91b7c1f2a6e6a1226cee0d98bfba341676dc5066264245b213e94d12fc",
+    "skip": false,
+    "base": "d1c962464c97743a3e5ff9a0dc05254cd4434a09",
+    "merge": "3b255faf11bcaf19b267fed9cc7e0c8da81ff6dc",
+    "pr": 28253,
+    "runtime": [
+      "sympy/printing/repr.py"
+    ],
+    "tests": [
+      "sympy/printing/tests/test_repr.py"
+    ],
+    "assertions": [
+      [
+        "sympy/printing/tests/test_repr.py",
+        66
+      ]
+    ],
+    "context": [
+      [
+        "sympy/printing/tests/test_repr.py",
+        61
+      ]
+    ],
+    "before_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+    "after_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+    "partial": [
+      true,
+      true
+    ]
+  },
+  {
+    "case": "K22",
+    "repo": "scikit-hep/awkward",
+    "number": 4242,
+    "url": "https://github.com/scikit-hep/awkward/issues/4242",
+    "created_at": "2026-07-24T13:40:00Z",
+    "sha256": "c50c91d4c70e42fec134e2a317c8fd5316450577ed957530727124417fe5d785",
+    "skip": false,
+    "base": "bc5deb820ae931611cd4403f8995e848ac8c713f",
+    "merge": "e282829a104fbe74acd1bbc6c5ce651a07304d82",
+    "pr": 4391,
+    "runtime": [
+      "src/awkward/operations/ak_from_json.py"
+    ],
+    "tests": [
+      "tests/test_4242_from_json_null_with_mixed_kinds.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_4242_from_json_null_with_mixed_kinds.py",
+        28
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_4242_from_json_null_with_mixed_kinds.py",
+        12
+      ],
+      [
+        "tests/test_4242_from_json_null_with_mixed_kinds.py",
+        25
+      ],
+      [
+        "tests/test_4242_from_json_null_with_mixed_kinds.py",
+        26
+      ]
+    ],
+    "before_digest": "91c8b553e0f825a25197a6b0167a7393b1e5642e0beb05a7a8b0be1d3370ae9e",
+    "after_digest": "1389289a985c2240e67f870833605e404a89f2711c396b2cb6806f14c7a1bc7c",
+    "partial": [
+      true,
+      true
+    ]
+  },
+  {
+    "case": "K23",
+    "repo": "scikit-hep/awkward",
+    "number": 2250,
+    "url": "https://github.com/scikit-hep/awkward/issues/2250",
+    "created_at": "2023-02-16T17:36:45Z",
+    "sha256": "31cfe18f4c9d9c47a619fef2aa11483cb05adb280192b5afcaa75b2aa95b308e",
+    "skip": false,
+    "base": "2ef135c54d8480a911e8f72937b04662960b2710",
+    "merge": "7b220eefc84e58576b2b817a6c18a4835f057958",
+    "pr": 2251,
+    "runtime": [
+      "src/awkward/operations/ak_full_like.py"
+    ],
+    "tests": [
+      "tests/test_2250_full_like_bool.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_2250_full_like_bool.py",
+        11
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_2250_full_like_bool.py",
+        9
+      ],
+      [
+        "tests/test_2250_full_like_bool.py",
+        10
+      ]
+    ],
+    "before_digest": "df8f56319a5f2f59bcb1a628074f1d85c2a311e79fc60d1784a22854cb914809",
+    "after_digest": "06ea9005f5a7f6236db8f8a172748ae62faa6c439901849aa04c355a0e71a135",
+    "partial": [
+      true,
+      true
+    ]
+  },
+  {
+    "case": "K24",
+    "repo": "pygments/pygments",
+    "number": 1820,
+    "url": "https://github.com/pygments/pygments/issues/1820",
+    "created_at": "2021-05-26T17:22:09Z",
+    "sha256": "f596310d083c6ef4e473f1f8fe6a67e435d407febd0bab34f80f3573ccf25aa7",
+    "skip": false,
+    "base": "a65613e95462b0b75a46bf89d8270d4480d16e07",
+    "merge": "fea1fbc0576bb9d6d1dc84ac8cc3825e0a4e5232",
+    "pr": 1830,
+    "runtime": [
+      "pygments/lexers/c_cpp.py"
+    ],
+    "tests": [
+      "tests/conftest.py",
+      "tests/snippets/conftest.py"
+    ],
+    "assertions": [
+      [
+        "tests/conftest.py",
+        52
+      ]
+    ],
+    "context": [
+      [
+        "tests/snippets/c/test_preproc_file3.txt",
+        4
+      ],
+      [
+        "tests/snippets/c/test_preproc_file3.txt",
+        5
+      ],
+      [
+        "tests/snippets/c/test_preproc_file3.txt",
+        16
+      ],
+      [
+        "tests/snippets/c/test_preproc_file3.txt",
+        17
+      ],
+      [
+        "tests/snippets/conftest.py",
+        25
+      ],
+      [
+        "tests/snippets/conftest.py",
+        31
+      ],
+      [
+        "tests/conftest.py",
+        49
+      ],
+      [
+        "tests/conftest.py",
+        50
+      ],
+      [
+        "tests/conftest.py",
+        99
+      ],
+      [
+        "tests/conftest.py",
+        106
+      ],
+      [
+        "tests/conftest.py",
+        109
+      ]
+    ],
+    "before_digest": "15665ee3f23e56b4e1d61f4734c40f9716bf8d939f319273c58db64dcf5a0470",
+    "after_digest": "996d9cf1d7d567420e86b65295d0bc5c8c3b56dbecc9767b132c50a349cd6dd4",
+    "partial": [
+      true,
+      true
+    ]
+  }
+]

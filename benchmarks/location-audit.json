@@ -1,0 +1,1551 @@
+{
+  "schema": 1,
+  "post_hoc": true,
+  "source_sha256": "6cdf7d28ff120a20ea4fb4de3236f6af60903024bbc88c491aeb2a33e08b756d",
+  "version": "8.1.8",
+  "ref": "934813e4d421071a1b3db3973c02fe2721359a6e",
+  "n": 49,
+  "merges": 48,
+  "reachable": 18,
+  "missing": 31,
+  "methods": {
+    "largest": {
+      "file_top1": 15,
+      "function_top1": null,
+      "file_top3": 28,
+      "function_top3": null
+    },
+    "keyword": {
+      "file_top1": 28,
+      "function_top1": 4,
+      "file_top3": 40,
+      "function_top3": 7
+    },
+    "dense": {
+      "file_top1": 18,
+      "function_top1": 1,
+      "file_top3": 30,
+      "function_top3": 2
+    },
+    "hybrid": {
+      "file_top1": 23,
+      "function_top1": 2,
+      "file_top3": 40,
+      "function_top3": 6
+    }
+  },
+  "single_file": {
+    "n": 36,
+    "top3": {
+      "largest": 19,
+      "keyword": 28,
+      "dense": 20,
+      "hybrid": 28
+    }
+  },
+  "paired": {
+    "gains": 16,
+    "losses": 4,
+    "ties": 29
+  },
+  "rows": [
+    {
+      "number": 2832,
+      "commit": "c9f7d9d8a02f0cf9b24db6210b083e687a5cf020",
+      "parent": "0bf333e1b77b4ae0e85d387531b38930fc657f12",
+      "changed": [],
+      "unavailable": {
+        "tests/test_options.py": [
+          "b6977815aedd5a5b007398fe3e45565d3e37170e6c06269445ddc5c12600fcb6"
+        ]
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_formatting.py::test_formatting_usage_custom_help",
+          "tests/test_options.py::test_option_custom_class",
+          "tests/test_custom_classes.py::test_context_formatter_class"
+        ],
+        "dense": [
+          "tests/test_options.py::test_option_help_preserve_paragraphs",
+          "tests/test_shell_completion.py::test_option_optional"
+        ],
+        "hybrid": [
+          "tests/test_options.py::test_option_help_preserve_paragraphs",
+          "tests/test_shell_completion.py::test_help_option",
+          "tests/test_formatting.py::test_formatting_usage_custom_help"
+        ]
+      }
+    },
+    {
+      "number": 2836,
+      "commit": "76552ff1e8c85837f911fc34037e702ae4327eda",
+      "parent": "8c95c73bd5ef89eac638f85f1904a104ba4b1a32",
+      "changed": [],
+      "unavailable": {
+        "tests/test_options.py": [
+          "499882c319a0752c5b3baddb6aa0fc5542d6a2d70d182986bd56ebc9912398ce"
+        ],
+        "tests/test_termui.py": [
+          "a9580b16410795e92e77af6c927b347525864e0e3c8046fcfdd71623a57ae4c0"
+        ]
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_options.py::test_show_default_string",
+          "tests/test_termui.py::test_file_prompt_default_format",
+          "tests/test_formatting.py::test_global_show_default"
+        ],
+        "dense": [
+          "tests/test_options.py::test_show_default_string",
+          "tests/test_utils.py::test_prompt_cast_default",
+          "tests/test_formatting.py::test_global_show_default"
+        ],
+        "hybrid": [
+          "tests/test_options.py::test_show_default_string",
+          "tests/test_utils.py::test_prompt_cast_default",
+          "tests/test_termui.py::test_file_prompt_default_format"
+        ]
+      }
+    },
+    {
+      "number": 2860,
+      "commit": "c096a10e8b59e48f77c65372a9c17f8226c128c5",
+      "parent": "0be2bd385064053bb75f92db317de128db729d52",
+      "changed": [],
+      "unavailable": {
+        "tests/test_arguments.py": [
+          "a2d7e330faa84c8c3a5b702f7f5df6ded9f4ef1ddb060d41ac17bc68f3c8ca14"
+        ],
+        "tests/test_options.py": [
+          "b29b4ca9471d9e6842fbe86fb86666d16a8ad82d1bd33df04a23d0f00f13b315"
+        ]
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_options.py::test_init_bad_default_list",
+          "tests/test_termui.py::test_progressbar_init_exceptions",
+          "tests/test_arguments.py::test_argument_unbounded_nargs_cant_have_default"
+        ],
+        "dense": [
+          "tests/test_info_dict.py::test_paramtype_no_name",
+          "tests/test_utils.py::test_detect_program_name"
+        ],
+        "hybrid": [
+          "tests/test_options.py::test_init_bad_default_list",
+          "tests/test_termui.py::test_progressbar_init_exceptions",
+          "tests/test_arguments.py::test_argument_unbounded_nargs_cant_have_default"
+        ]
+      }
+    },
+    {
+      "number": 2865,
+      "commit": "89af4ae2d682e8ab9f14a036bad19e8990d828d4",
+      "parent": "32010b9e9a33fa4981de7052c1ae1a71770613ef",
+      "changed": [],
+      "unavailable": {
+        "tests/test_testing.py": [
+          "50ce4a6e58f64165a548734bf37968166128c33a24816a2096fad71efabb92c7"
+        ]
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_testing.py::test_setting_prog_name_in_extra",
+          "tests/test_options.py::test_show_true_default_boolean_flag_value",
+          "tests/test_commands.py::test_help_param_priority"
+        ],
+        "dense": [
+          "tests/test_options.py::test_prefixes",
+          "tests/test_testing.py::test_exit_code_and_output_from_sys_exit"
+        ],
+        "hybrid": [
+          "tests/test_testing.py::test_exit_code_and_output_from_sys_exit",
+          "tests/test_options.py::test_show_true_default_boolean_flag_value",
+          "tests/test_commands.py::test_help_param_priority"
+        ]
+      }
+    },
+    {
+      "number": 2869,
+      "commit": "e1fd5946ab26aaf372009eaff1acf947140b40fb",
+      "parent": "2103e157683c5e4cadc8ee1838df526a54bde9a4",
+      "changed": [
+        "tests/test_termui.py::test_fast_edit"
+      ],
+      "unavailable": {
+        "tests/test_termui.py": [
+          "8ca2a6ade8281ab6e21978d2bd3795f857e8c7c69004c90890152196f485ff20",
+          "a035a8ec07b5f35c99e5e07c0bf99a5f47912545548964508e549917fa82ff50"
+        ]
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_utils.py::test_open_file_pathlib_dash",
+          "tests/test_types.py::test_path_resolve_symlink",
+          "tests/test_termui.py::test_fast_edit"
+        ],
+        "dense": [
+          "tests/test_types.py::test_path_type",
+          "tests/test_shell_completion.py::test_path_types",
+          "tests/test_utils.py::test_open_file_pathlib_dash"
+        ],
+        "hybrid": [
+          "tests/test_types.py::test_path_type",
+          "tests/test_utils.py::test_open_file_pathlib_dash",
+          "tests/test_shell_completion.py::test_path_types"
+        ]
+      }
+    },
+    {
+      "number": 2877,
+      "commit": "16fc00e2f4a2717a521084f193709a6058afc693",
+      "parent": "fe3ad76e5807e7a401ed7520f051071c6ae1fa6e",
+      "changed": [],
+      "unavailable": {
+        "tests/test_types.py": [
+          "3784c7244a122d15671a3c1c01a992a958c946a72ceed284e7b58c0fb17b263a"
+        ]
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_arguments.py::test_path_allow_dash",
+          "tests/test_utils.py::test_open_file_pathlib_dash",
+          "tests/test_types.py::test_path_resolve_symlink"
+        ],
+        "dense": [
+          "tests/test_types.py::test_invalid_path_with_esc_sequence",
+          "tests/test_arguments.py::test_bytes_args",
+          "tests/test_shell_completion.py::test_path_types"
+        ],
+        "hybrid": [
+          "tests/test_arguments.py::test_bytes_args",
+          "tests/test_types.py::test_invalid_path_with_esc_sequence",
+          "tests/test_utils.py::test_open_file_pathlib_dash"
+        ]
+      }
+    },
+    {
+      "number": 2894,
+      "commit": "884af5c20fdc95c9c7352df35c37273391464fb9",
+      "parent": "011b9f9d190c71310264e6c54bae6259f5e38a9f",
+      "changed": [],
+      "unavailable": {
+        "tests/test_options.py": [
+          "65bc931bcb50903878e392004474bb41993f709f328b0ca90df2601c3735f29c",
+          "96f6ed5904d4c5b809d89ad07631926575abbbf818344a1ff9c8fe888a739c83"
+        ]
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_options.py::test_type_from_flag_value",
+          "tests/test_defaults.py::test_multiple_flag_default",
+          "tests/test_testing.py::test_exit_code_and_output_from_sys_exit"
+        ],
+        "dense": [
+          "tests/test_options.py::test_type_from_flag_value",
+          "tests/test_shell_completion.py::test_option_flag",
+          "tests/test_defaults.py::test_multiple_flag_default"
+        ],
+        "hybrid": [
+          "tests/test_options.py::test_type_from_flag_value",
+          "tests/test_defaults.py::test_multiple_flag_default",
+          "tests/test_shell_completion.py::test_option_optional"
+        ]
+      }
+    },
+    {
+      "number": 2897,
+      "commit": "884af5c20fdc95c9c7352df35c37273391464fb9",
+      "parent": "011b9f9d190c71310264e6c54bae6259f5e38a9f",
+      "changed": [],
+      "unavailable": {
+        "tests/test_options.py": [
+          "65bc931bcb50903878e392004474bb41993f709f328b0ca90df2601c3735f29c",
+          "96f6ed5904d4c5b809d89ad07631926575abbbf818344a1ff9c8fe888a739c83"
+        ]
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_options.py::test_hide_false_default_boolean_flag_value",
+          "tests/test_commands.py::test_help_param_priority",
+          "tests/test_parser.py::test_parser_default_prefixes"
+        ],
+        "dense": [
+          "tests/test_options.py::test_is_bool_flag_is_correctly_set",
+          "tests/test_basic.py::test_boolean_flag",
+          "tests/test_defaults.py::test_multiple_flag_default"
+        ],
+        "hybrid": [
+          "tests/test_options.py::test_hide_false_default_boolean_flag_value",
+          "tests/test_basic.py::test_boolean_flag",
+          "tests/test_defaults.py::test_flag_default_map"
+        ]
+      }
+    },
+    {
+      "number": 2899,
+      "commit": "bee33141650ce7c91551f5fac9ebfb0c8fca473e",
+      "parent": "e0d1678ebc10cc663f2bc1973e0399b31415f8db",
+      "changed": [
+        "tests/test_utils.py::test_echo_via_pager"
+      ],
+      "unavailable": {
+        "tests/test_utils.py": []
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_utils.py::test_echo_via_pager",
+          "tests/test_shell_completion.py::test_add_different_name",
+          "tests/test_parser.py::test_split_arg_string"
+        ],
+        "dense": [
+          "tests/test_testing.py::test_with_color_errors",
+          "tests/test_options.py::test_invalid_flag_combinations",
+          "tests/test_utils.py::test_echo_writing_to_standard_error"
+        ],
+        "hybrid": [
+          "tests/test_formatting.py::test_formatting_usage_error_metavar_bad_arg",
+          "tests/test_testing.py::test_with_color_errors",
+          "tests/test_utils.py::test_echo_via_pager"
+        ]
+      }
+    },
+    {
+      "number": 2906,
+      "commit": "b7cf06970e40a3144eb963ff34ed7c38934afb40",
+      "parent": "884af5c20fdc95c9c7352df35c37273391464fb9",
+      "changed": [],
+      "unavailable": {
+        "tests/test_shell_completion.py": [
+          "b07363255fe44d071d38e620a2bdc4a1dd9aa3ed7ee4a7f1fad1c7d4f9b3e60d"
+        ]
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_shell_completion.py::test_group_command_same_option",
+          "tests/test_context.py::test_make_pass_decorator_args",
+          "tests/test_arguments.py::test_nested_subcommand_help"
+        ],
+        "dense": [
+          "tests/test_arguments.py::test_nested_subcommand_help",
+          "tests/test_termui.py::test_progressbar_eta",
+          "tests/test_commands.py::test_group_with_args"
+        ],
+        "hybrid": [
+          "tests/test_arguments.py::test_nested_subcommand_help",
+          "tests/test_shell_completion.py::test_group_command_same_option",
+          "tests/test_context.py::test_make_pass_decorator_args"
+        ]
+      }
+    },
+    {
+      "number": 2939,
+      "commit": "2a0e3ba907927ade6951d5732b775f11b54cb766",
+      "parent": "36deba8a95a2585de1a2aa4475b7f054f52830ac",
+      "changed": [
+        "tests/test_chain.py::test_pipeline"
+      ],
+      "unavailable": {
+        "tests/test_chain.py": []
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_testing.py::test_file_stdin_attrs",
+          "tests/test_utils.py::test_open_file_ignore_errors_stdin",
+          "tests/test_chain.py::test_pipeline"
+        ],
+        "dense": [
+          "tests/test_testing.py::test_file_stdin_attrs",
+          "tests/test_options.py::test_trailing_blanks_boolean_envvar",
+          "tests/test_arguments.py::test_nargs_envvar_only_if_values_empty"
+        ],
+        "hybrid": [
+          "tests/test_testing.py::test_file_stdin_attrs",
+          "tests/test_utils.py::test_open_file_ignore_errors_stdin",
+          "tests/test_basic.py::test_file_option"
+        ]
+      }
+    },
+    {
+      "number": 2945,
+      "commit": "b63239d657aab7c4e04667a62e7177f617b37230",
+      "parent": "2d610e36a429bfebf0adb0ca90cdc0585f296369",
+      "changed": [
+        "tests/test_types.py::test_file_surrogates"
+      ],
+      "unavailable": {
+        "tests/test_types.py": []
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_utils.py::test_open_file_pathlib_dash",
+          "tests/test_testing.py::test_file_stdin_attrs",
+          "tests/test_types.py::test_file_error_surrogates"
+        ],
+        "dense": [
+          "tests/test_utils.py::test_open_file_pathlib_dash",
+          "tests/test_basic.py::test_file_option",
+          "tests/test_arguments.py::test_file_args"
+        ],
+        "hybrid": [
+          "tests/test_utils.py::test_open_file_pathlib_dash",
+          "tests/test_testing.py::test_file_stdin_attrs",
+          "tests/test_types.py::test_file_error_surrogates"
+        ]
+      }
+    },
+    {
+      "number": 2952,
+      "commit": "565f36d5bc4a15d304337b749e113fb4477b1843",
+      "parent": "5c1239b0116b66492cdd0848144ab3c78a04495a",
+      "changed": [
+        "tests/test_basic.py::test_boolean_flag"
+      ],
+      "unavailable": {
+        "tests/test_arguments.py": [],
+        "tests/test_basic.py": [],
+        "tests/test_imports.py": [],
+        "tests/test_options.py": [
+          "0975fabc225afd1a5e6bd2ac864461e4b1d2ad5d8951e365a907bd6f5d061e3b",
+          "5ef165b205915ce011e29635a02fdf6fac4948aa06abacee28e6f1dd9455597e",
+          "a49d6e6cdb9ec8f2bfabecb384206a4597eed29c26924f7fa8d18727814ca3b7",
+          "c439cce46198177b36e1e29fbcbbc2a563d5360fae8fa00ed68d5cd2247fbc26",
+          "d320041d6c2576e5942eb02708ea00e0ceea5d3517b673847b189398ec65b144",
+          "f847d8e8251b7982a9179ead567ec6b9f891d6bcca48182316d779b4e63dd1f0"
+        ]
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_options.py::test_show_true_default_boolean_flag_value",
+          "tests/test_basic.py::test_boolean_flag",
+          "tests/test_defaults.py::test_multiple_flag_default"
+        ],
+        "dense": [
+          "tests/test_options.py::test_is_bool_flag_is_correctly_set",
+          "tests/test_basic.py::test_boolean_flag",
+          "tests/test_defaults.py::test_multiple_flag_default"
+        ],
+        "hybrid": [
+          "tests/test_options.py::test_show_true_default_boolean_flag_value",
+          "tests/test_basic.py::test_boolean_flag",
+          "tests/test_defaults.py::test_multiple_flag_default"
+        ]
+      }
+    },
+    {
+      "number": 2968,
+      "commit": "2468b70997a6ec27ced4b4867954c90da3f92075",
+      "parent": "ddede2147c9370ab8275f81db4826b6895d2e7dc",
+      "changed": [
+        "tests/test_utils.py::test_echo_writing_to_standard_error",
+        "tests/test_utils.py::test_prompts_abort"
+      ],
+      "unavailable": {
+        "tests/test_utils.py": [
+          "fcbfbdc35ef991aeb1c0d3cd983e00c394bd857f1359e8c597c299c3a4d34115"
+        ]
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_termui.py::test_prompt_required_with_required",
+          "tests/test_formatting.py::test_wrapping_long_command_name",
+          "tests/test_testing.py::test_echo_stdin_prompts"
+        ],
+        "dense": [
+          "tests/test_testing.py::test_with_color_but_pause_not_blocking",
+          "tests/test_formatting.py::test_wrapping_long_options_strings",
+          "tests/test_termui.py::test_progressbar_length_hint"
+        ],
+        "hybrid": [
+          "tests/test_formatting.py::test_wrapping_long_options_strings",
+          "tests/test_utils.py::test_prompts_abort",
+          "tests/test_termui.py::test_prompt_required_with_required"
+        ]
+      }
+    },
+    {
+      "number": 2971,
+      "commit": "0be2bd385064053bb75f92db317de128db729d52",
+      "parent": "c88f333de440c5066ff563f784a6561f4713cf78",
+      "changed": [],
+      "unavailable": {
+        "tests/test_options.py": [
+          "c8372fa87938e929d2e74d97036809b791177a8e4cf21e437934457822022220"
+        ]
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_options.py::test_show_envvar",
+          "tests/test_basic.py::test_help_invalid_default",
+          "tests/test_formatting.py::test_formatting_usage_error_no_help"
+        ],
+        "dense": [
+          "tests/test_options.py::test_trailing_blanks_boolean_envvar",
+          "tests/test_arguments.py::test_nargs_envvar_only_if_values_empty",
+          "tests/test_testing.py::test_env"
+        ],
+        "hybrid": [
+          "tests/test_options.py::test_show_envvar",
+          "tests/test_arguments.py::test_nargs_envvar",
+          "tests/test_formatting.py::test_formatting_usage_error_metavar_bad_arg"
+        ]
+      }
+    },
+    {
+      "number": 2983,
+      "commit": "c48021040a50c659b74e24ac2b11c9c9c6620a21",
+      "parent": "1a994adbb114d402275a614942e2f838a654e648",
+      "changed": [],
+      "unavailable": {
+        "tests/test_arguments.py": [
+          "1e91f46847a414ffb8391286ed2e2c8b44caa5d6e88e5d7565b99c3873eed5b1",
+          "309a44f1f344edd72d86cea2f626e1a6952288ade9c87e0cf069cca6ed07c772",
+          "3b6cc5ba149a10a140a9bbf71ffbd12fafeb773485cc73818829ddbe9102d321",
+          "6b824a15acf509e45acb42fb8d7790cda13c91b43021ef4fb6237dff6c99da1a",
+          "a70fd16ea913c804774554205a1ea5205714997fb6cd590d59170062b8e63c13",
+          "d552391051f66806220f32d4fec2bc667bcbfab5d6146d389e7e5b82d4d5e6b7"
+        ],
+        "tests/test_info_dict.py": [
+          "30a612b4e2bb30c8d2510a339360ea2573199b167ac1cb00364c983d35f752d7",
+          "9f9e3ca3a609ed745eec4602cc6e26f459f30325493034e1686ce4bbacfd9c28",
+          "c69fd87b305212b7bada7a64077661df1b7d98ebb5e078bda64883ba25fc5a71"
+        ]
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_options.py::test_count_default_type_help",
+          "tests/test_info_dict.py::test_parameter",
+          "tests/test_formatting.py::test_formatting_usage_error_no_help"
+        ],
+        "dense": [
+          "tests/test_options.py::test_option_names",
+          "tests/test_command_decorators.py::test_params_argument",
+          "tests/test_arguments.py::test_missing_argument_string_cast"
+        ],
+        "hybrid": [
+          "tests/test_options.py::test_count_default_type_help",
+          "tests/test_info_dict.py::test_parameter",
+          "tests/test_arguments.py::test_missing_argument_string_cast"
+        ]
+      }
+    },
+    {
+      "number": 2986,
+      "commit": "6a141c3681027e8124ce5a3c70e608dbbebffafb",
+      "parent": "3a40e43e8f61761cb7bd4f3e27ae3060690a84eb",
+      "changed": [
+        "tests/test_utils.py::test_echo_color_flag"
+      ],
+      "unavailable": {
+        "tests/test_utils.py": []
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_utils.py::test_unstyle_other_ansi",
+          "tests/test_compat.py::test_is_jupyter_kernel_output",
+          "tests/test_formatting.py::test_removing_multiline_marker"
+        ],
+        "dense": [
+          "tests/test_options.py::test_invalid_option",
+          "tests/test_shell_completion.py::test_hidden",
+          "tests/test_basic.py::test_help_invalid_default"
+        ],
+        "hybrid": [
+          "tests/test_utils.py::test_unstyle_other_ansi",
+          "tests/test_formatting.py::test_removing_multiline_marker",
+          "tests/test_types.py::test_invalid_path_with_esc_sequence"
+        ]
+      }
+    },
+    {
+      "number": 2993,
+      "commit": "737bfbd3122d96d41924323a3f45a8021c30d4c8",
+      "parent": "7b72bfb8cd3a0cec38197f6786ed583b5b3737e7",
+      "changed": [
+        "tests/test_testing.py::test_isolation_stderr_errors"
+      ],
+      "unavailable": {
+        "tests/test_testing.py": [
+          "f8a4ef448c7a8bd12822d14959d322d8ed21b0eacec4bafffe37ee4652610488"
+        ]
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_testing.py::test_stderr",
+          "tests/test_info_dict.py::test_parameter",
+          "tests/test_termui.py::test_progressbar_yields_all_items"
+        ],
+        "dense": [
+          "tests/test_testing.py::test_runner",
+          "tests/test_utils.py::test_open_file_ignore_invalid_utf8",
+          "tests/test_basic.py::test_file_option"
+        ],
+        "hybrid": [
+          "tests/test_testing.py::test_runner_with_stream",
+          "tests/test_basic.py::test_file_lazy_mode",
+          "tests/test_info_dict.py::test_parameter"
+        ]
+      }
+    },
+    {
+      "number": 2995,
+      "commit": "701b313160be12752e49b3f7cea32402c0969a69",
+      "parent": "3be1f33c8e0b13295853f6aa64d1f7412b5312df",
+      "changed": [
+        "tests/test_shell_completion.py::test_full_complete"
+      ],
+      "unavailable": {
+        "tests/test_shell_completion.py": []
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_shell_completion.py::test_type_choice",
+          "tests/test_context.py::test_parameter_source",
+          "tests/test_info_dict.py::test_command"
+        ],
+        "dense": [
+          "tests/test_commands.py::test_forwarded_params_consistency",
+          "tests/test_testing.py::test_catch_exceptions",
+          "tests/test_options.py::test_invalid_option"
+        ],
+        "hybrid": [
+          "tests/test_shell_completion.py::test_type_choice",
+          "tests/test_commands.py::test_forwarded_params_consistency",
+          "tests/test_options.py::test_invalid_option"
+        ]
+      }
+    },
+    {
+      "number": 3015,
+      "commit": "3c12ce7050bf63c9fa522e5d7b95543037da0f63",
+      "parent": "bee33141650ce7c91551f5fac9ebfb0c8fca473e",
+      "changed": [
+        "tests/test_shell_completion.py::test_choice_case_sensitive"
+      ],
+      "unavailable": {
+        "tests/test_shell_completion.py": []
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_shell_completion.py::test_choice_case_sensitive",
+          "tests/test_basic.py::test_choice_argument",
+          "tests/test_context.py::test_make_pass_decorator_args"
+        ],
+        "dense": [
+          "tests/test_basic.py::test_boolean_conversion",
+          "tests/test_options.py::test_show_true_default_boolean_flag_value",
+          "tests/test_utils.py::test_unstyle_other_ansi"
+        ],
+        "hybrid": [
+          "tests/test_shell_completion.py::test_choice_case_sensitive",
+          "tests/test_options.py::test_show_true_default_boolean_flag_value",
+          "tests/test_basic.py::test_boolean_conversion"
+        ]
+      }
+    },
+    {
+      "number": 3019,
+      "commit": "8533c966b84783718e74286aa7b098f3ff1e9221",
+      "parent": "5f86603a84e12bdec1584c15c9f982740e613c45",
+      "changed": [
+        "tests/test_utils.py::test_echo_writing_to_standard_error"
+      ],
+      "unavailable": {
+        "tests/test_utils.py": []
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_utils.py::test_prompts",
+          "tests/test_context.py::test_make_pass_decorator_args",
+          "tests/test_arguments.py::test_nargs_envvar_only_if_values_empty"
+        ],
+        "dense": [
+          "tests/test_utils.py::test_prompt_cast_default",
+          "tests/test_termui.py::test_confirmation_prompt",
+          "tests/test_testing.py::test_prompts"
+        ],
+        "hybrid": [
+          "tests/test_utils.py::test_prompts",
+          "tests/test_termui.py::test_choices_list_in_prompt",
+          "tests/test_testing.py::test_prompts"
+        ]
+      }
+    },
+    {
+      "number": 3036,
+      "commit": "e5cb12ba5e81ca382062a4b513daddb535a576e3",
+      "parent": "00f257bb8e714064bea16425007543bbc0800445",
+      "changed": [
+        "tests/test_options.py::test_multiple_envvar",
+        "tests/test_options.py::test_type_from_flag_value"
+      ],
+      "unavailable": {
+        "tests/test_defaults.py": [
+          "effd0e7ed44425cd3370f1ec64f1f558b61a6576456db5388e9d0469efd3ae55"
+        ],
+        "tests/test_options.py": [
+          "066aadc3c3a6183df65ff2124a24bca7fe381a3aaee992cff2f864eaeae6cac7",
+          "6a14828f7bcf7d8da64fae28f2e005866feb410c5924abb52a4409a7832dd619",
+          "9893a8dbadc2fae083464f7075215f0f832abbdc56e28b1f2c541817a92d5e64",
+          "bd1e1d69772bcc6c2e8a1374bc36a3ac7f09330168b31c5c4d555fc7cbaa17e2"
+        ],
+        "tests/test_types.py": [
+          "01a810e7ca060e8cbe6d6130cc0088430a5bf9f0757f2f5f8e3146ba16d97a3a",
+          "5e9e4bd7ff13a0066bd1b194522efeea903eed0387914c0629b2e96f1253f4b5",
+          "78fc48664c38fa28ca9b4b7fd0a25f78fc49fd4b7a655fad7932f3a3b8f1b647",
+          "96712ba2256d69e83c535e684276315a399ef85b782630e6adfccfb44a256eee",
+          "e46a950ba9aa89ecb27391e4ac696b90c38364e75277e2a40e00a1936530a944"
+        ]
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_info_dict.py::test_paramtype_no_name",
+          "tests/test_options.py::test_is_bool_flag_is_correctly_set",
+          "tests/test_context.py::test_context_meta"
+        ],
+        "dense": [
+          "tests/test_imports.py::test_light_imports",
+          "tests/test_info_dict.py::test_context",
+          "tests/test_termui.py::test_fast_edit"
+        ],
+        "hybrid": [
+          "tests/test_info_dict.py::test_context",
+          "tests/test_options.py::test_is_bool_flag_is_correctly_set",
+          "tests/test_context.py::test_context_meta"
+        ]
+      }
+    },
+    {
+      "number": 3043,
+      "commit": "19fd4d6e18bc9fce451f92f422696b11169faa57",
+      "parent": "c69643b60cf971cd5d8e5d3902632807ceab9b8f",
+      "changed": [
+        "tests/test_shell_completion.py::test_full_complete"
+      ],
+      "unavailable": {
+        "tests/test_shell_completion.py": [
+          "3b9a923d322acee15481d5426eddd03b6863f8e27343c32fbbeb2ee9a5d77873"
+        ]
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_options.py::test_dynamic_default_help_text",
+          "tests/test_arguments.py::test_missing_argument_string_cast",
+          "tests/test_formatting.py::test_formatting_usage_error_metavar_missing_arg"
+        ],
+        "dense": [
+          "tests/test_utils.py::test_filename_formatting",
+          "tests/test_chain.py::test_multicommand_chaining",
+          "tests/test_shell_completion.py::test_completion_item_data"
+        ],
+        "hybrid": [
+          "tests/test_options.py::test_dynamic_default_help_text",
+          "tests/test_arguments.py::test_missing_argument_string_cast",
+          "tests/test_formatting.py::test_formatting_usage_error_metavar_missing_arg"
+        ]
+      }
+    },
+    {
+      "number": 3059,
+      "commit": "97210f24eb22399eb6db87d01bfef14f78862d01",
+      "parent": "8240d25bdbb8c081b745199620b8f2fe03b10579",
+      "changed": [],
+      "unavailable": {
+        "tests/test_arguments.py": [
+          "33900b718e1a93a8ff5386088dda682ea89a7e497a212a34c8cc1af56202e886"
+        ],
+        "tests/test_commands.py": [
+          "c7a74439f6c6302620ac98ef410bd85ed7e0e22be5101a1e5c65899ae9ebfbfb"
+        ]
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_commands.py::test_invoked_subcommand",
+          "tests/test_chain.py::test_no_command_result_callback",
+          "tests/test_options.py::test_option_with_optional_value"
+        ],
+        "dense": [
+          "tests/test_commands.py::test_other_command_invoke_with_defaults",
+          "tests/test_basic.py::test_group_commands_dict",
+          "tests/test_shell_completion.py::test_group_command_same_option"
+        ],
+        "hybrid": [
+          "tests/test_commands.py::test_invoked_subcommand",
+          "tests/test_arguments.py::test_subcommand_help",
+          "tests/test_chain.py::test_no_command_result_callback"
+        ]
+      }
+    },
+    {
+      "number": 3069,
+      "commit": "8d4051e9e57be1bfb5421e3eb5a93b4b42077b0c",
+      "parent": "06f52a45782a0bd2cb9aa5f289afb68ac3b2b2e5",
+      "changed": [],
+      "unavailable": {
+        "tests/test_arguments.py": [
+          "00203e29dece52ede8ecdb5181fe89ba17c1149edf7136442b283a84a7926840"
+        ],
+        "tests/test_options.py": [
+          "c3d6741d50d55659f06efa6cc9aeb570647a8e15efff6932d4c2ce4862575b8c"
+        ]
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_options.py::test_multiple_default_composite_type",
+          "tests/test_arguments.py::test_missing_argument_string_cast",
+          "tests/test_commands.py::test_command_parse_args_collects_option_prefixes"
+        ],
+        "dense": [
+          "tests/test_arguments.py::test_bytes_args",
+          "tests/test_basic.py::test_return_values",
+          "tests/test_chain.py::test_args_and_chain"
+        ],
+        "hybrid": [
+          "tests/test_basic.py::test_return_values",
+          "tests/test_options.py::test_multiple_default_composite_type",
+          "tests/test_arguments.py::test_missing_argument_string_cast"
+        ]
+      }
+    },
+    {
+      "number": 3071,
+      "commit": "27aaed3fe5bcd6adedd6e91de234914af9859cf1",
+      "parent": "2ed395b0b5ac4d56553ff715335f456f812cdc78",
+      "changed": [],
+      "unavailable": {
+        "tests/test_defaults.py": [
+          "3e3d99a1604d7abbfed2c145b5706d2e1ba420d58e188c2d4676c620987d4fbc"
+        ]
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_options.py::test_show_true_default_boolean_flag_value",
+          "tests/test_utils.py::test_echo_color_flag",
+          "tests/test_basic.py::test_evaluation_order"
+        ],
+        "dense": [
+          "tests/test_options.py::test_type_from_flag_value",
+          "tests/test_defaults.py::test_multiple_flag_default",
+          "tests/test_shell_completion.py::test_option_flag"
+        ],
+        "hybrid": [
+          "tests/test_options.py::test_show_true_default_boolean_flag_value",
+          "tests/test_defaults.py::test_multiple_flag_default",
+          "tests/test_utils.py::test_echo_color_flag"
+        ]
+      }
+    },
+    {
+      "number": 3084,
+      "commit": "ebcd548d50662bc8fa4f8b9ec7fe13cb8310bfaa",
+      "parent": "7f7bbe4569ea68e8dabee232eade069ef3310aea",
+      "changed": [],
+      "unavailable": {
+        "tests/test_options.py": [
+          "5124dee63de87e4287f45e33b244ce65593ece2475176e9cb9a665e3a5e75b3c"
+        ]
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_options.py::test_option_with_optional_value",
+          "tests/test_shell_completion.py::test_option_optional",
+          "tests/test_defaults.py::test_multiple_flag_default"
+        ],
+        "dense": [
+          "tests/test_shell_completion.py::test_option_flag",
+          "tests/test_options.py::test_show_true_default_boolean_flag_value",
+          "tests/test_defaults.py::test_multiple_flag_default"
+        ],
+        "hybrid": [
+          "tests/test_options.py::test_option_with_optional_value",
+          "tests/test_shell_completion.py::test_option_optional",
+          "tests/test_defaults.py::test_multiple_flag_default"
+        ]
+      }
+    },
+    {
+      "number": 3099,
+      "commit": "333c28d79cd982990ee98eef61ec20ab1a4f38ba",
+      "parent": "7df2f82305f20f1611a9668b38d26933b648d807",
+      "changed": [
+        "tests/test_testing.py::test_echo_stdin_stream",
+        "tests/test_testing.py::test_runner",
+        "tests/test_testing.py::test_runner_with_stream"
+      ],
+      "unavailable": {
+        "tests/test_deprecations.py": [
+          "b9b0c5afaf483d9e04be52e482fd8aec927a6fd0b6f9eae2d4f82202639dc72a",
+          "e9c034b1fcef7ab2ae30e354e72b36708cfe3902deb9c5e760210937e194d871"
+        ],
+        "tests/test_testing.py": []
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_utils.py::test_make_default_short_help",
+          "tests/test_context.py::test_make_pass_decorator_args",
+          "tests/test_arguments.py::test_file_atomics"
+        ],
+        "dense": [
+          "tests/test_utils.py::test_iter_lazyfile",
+          "tests/test_basic.py::test_file_lazy_mode",
+          "tests/test_imports.py::test_light_imports"
+        ],
+        "hybrid": [
+          "tests/test_utils.py::test_iter_lazyfile",
+          "tests/test_basic.py::test_file_lazy_mode",
+          "tests/test_imports.py::test_light_imports"
+        ]
+      }
+    },
+    {
+      "number": 3105,
+      "commit": "fc6c7c47edd6110b6bd5a1a5297b2035214b0cd1",
+      "parent": "5b9630f50fde938b72ad8c99542efe3a6f5717e2",
+      "changed": [],
+      "unavailable": {
+        "tests/test_types.py": [
+          "e796485ca006c6599bbbcaa512444c0b215cfc6a0bd2a04fcc4e584507cc63ab"
+        ]
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_info_dict.py::test_parameter",
+          "tests/test_types.py::test_range_fail",
+          "tests/test_custom_classes.py::test_group_group_class_self"
+        ],
+        "dense": [
+          "tests/test_info_dict.py::test_paramtype_no_name",
+          "tests/test_options.py::test_custom_validation",
+          "tests/test_context.py::test_multi_enter"
+        ],
+        "hybrid": [
+          "tests/test_info_dict.py::test_paramtype_no_name",
+          "tests/test_types.py::test_range_fail",
+          "tests/test_options.py::test_invalid_option"
+        ]
+      }
+    },
+    {
+      "number": 3107,
+      "commit": "831c8f0948af519e45b90801d7430ff25451f972",
+      "parent": "19fd4d6e18bc9fce451f92f422696b11169faa57",
+      "changed": [
+        "tests/test_options.py::test_suggest_possible_options",
+        "tests/test_options.py::test_unknown_options"
+      ],
+      "unavailable": {
+        "tests/test_commands.py": [
+          "19f55947fe953dde912ce9cbc7ad86332be0b89abcc4420c10283868cb794162",
+          "673d1198a72ccbdc61850d6c41e78f8c7d357ec3e787b149768035baa0ea4a22"
+        ],
+        "tests/test_options.py": []
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_options.py::test_option_names",
+          "tests/test_formatting.py::test_formatting_usage_custom_help",
+          "tests/test_commands.py::test_base_command"
+        ],
+        "dense": [
+          "tests/test_commands.py::test_deprecated_in_help_messages",
+          "tests/test_utils.py::test_confirm_repeat",
+          "tests/test_shell_completion.py::test_add_different_name"
+        ],
+        "hybrid": [
+          "tests/test_commands.py::test_group_add_command_name",
+          "tests/test_options.py::test_option_names",
+          "tests/test_formatting.py::test_formatting_usage_custom_help"
+        ]
+      }
+    },
+    {
+      "number": 3121,
+      "commit": "5850ef97230f84c74d0234ab0f30f23b398a6eee",
+      "parent": "ae46cfd6bc997804893adc799589248eadcdbc29",
+      "changed": [],
+      "unavailable": {
+        "tests/test_defaults.py": [
+          "b218f1f9f48f5241f9637e848447db2ec5b603cf9fd164ab323f3c229de1215b"
+        ],
+        "tests/test_options.py": [
+          "0c1b9125d3100ae16aada05f8fe6bdd42024217b8fd6eb4ad81368547e613888",
+          "0ea422bfe479c594404a5c31d15cb7528070012d62cf8a0b91fe55c8ab39b517",
+          "64355634ac638ae0ed80821ebd6ecf3861b11bda5cd98ca1c54ce99146853c7d",
+          "999d59066932fccf3b80ad0f8b69de6d8f28b2508ce9945c313851a13b0bf23c",
+          "bfd0f540683cd430b47d7a07a565351bebed1317c5aeb047e6b708cb44cbaa12"
+        ]
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_options.py::test_show_true_default_boolean_flag_value",
+          "tests/test_defaults.py::test_multiple_flag_default",
+          "tests/test_context.py::test_get_context_objects"
+        ],
+        "dense": [
+          "tests/test_basic.py::test_uuid_option",
+          "tests/test_options.py::test_show_true_default_boolean_flag_value",
+          "tests/test_arguments.py::test_implicit_non_required"
+        ],
+        "hybrid": [
+          "tests/test_options.py::test_show_true_default_boolean_flag_value",
+          "tests/test_basic.py::test_uuid_option",
+          "tests/test_defaults.py::test_multiple_flag_default"
+        ]
+      }
+    },
+    {
+      "number": 3128,
+      "commit": "a92c573f3195c9da3058eadf1735d38af186d22c",
+      "parent": "0b5c6b75f617e6ee2f9f6dcd071b8a4bf183d1ed",
+      "changed": [],
+      "unavailable": {
+        "tests/test_termui.py": [
+          "a035a8ec07b5f35c99e5e07c0bf99a5f47912545548964508e549917fa82ff50"
+        ]
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_utils.py::test_open_file_ignore_errors_stdin",
+          "tests/test_arguments.py::test_file_args",
+          "tests/test_types.py::test_file_error_surrogates"
+        ],
+        "dense": [
+          "tests/test_utils.py::test_open_file_ignore_invalid_utf8",
+          "tests/test_arguments.py::test_bytes_args",
+          "tests/test_types.py::test_file_error_surrogates"
+        ],
+        "hybrid": [
+          "tests/test_utils.py::test_open_file_ignore_errors_stdin",
+          "tests/test_types.py::test_file_error_surrogates",
+          "tests/test_arguments.py::test_bytes_args"
+        ]
+      }
+    },
+    {
+      "number": 3136,
+      "commit": "b91bb9548a5617b1197add95e084d569f57149c3",
+      "parent": "ea70da487b05d6bb758d472a3a9ffab4a5b7fcd5",
+      "changed": [],
+      "unavailable": {
+        "tests/test_context.py": [
+          "74cf3260aab51f3a87f86ca530ce243a343da9508d0fcb05905e385c020c985a"
+        ]
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_options.py::test_callback_validates_prompt",
+          "tests/test_commands.py::test_help_param_priority",
+          "tests/test_info_dict.py::test_command"
+        ],
+        "dense": [
+          "tests/test_commands.py::test_help_param_priority",
+          "tests/test_options.py::test_missing_option_string_cast",
+          "tests/test_context.py::test_make_pass_meta_decorator"
+        ],
+        "hybrid": [
+          "tests/test_commands.py::test_help_param_priority",
+          "tests/test_context.py::test_make_pass_meta_decorator",
+          "tests/test_options.py::test_missing_option_string_cast"
+        ]
+      }
+    },
+    {
+      "number": 3145,
+      "commit": "b6afbf05ea6dbc8a4e7cdd448dd345c783973137",
+      "parent": "fa7f035ab58dc4d9b8818b92fbc6a8f3c3234af6",
+      "changed": [],
+      "unavailable": {
+        "tests/test_defaults.py": [
+          "5bd2bd721530ebdb2ffd2406c4868c4461aa04aede0916ecb54ede4f2920fa94",
+          "7d276cb077382afd80c772ca2b174c7bec2c16863cdb04db0af1c2151b6173b9",
+          "effd0e7ed44425cd3370f1ec64f1f558b61a6576456db5388e9d0469efd3ae55",
+          "fea182dbcb3f0492f897e69597e52087ed049458e7ff1433c8074ddce375195f"
+        ]
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_defaults.py::test_flag_default_map",
+          "tests/test_options.py::test_hide_false_default_boolean_flag_value",
+          "tests/test_custom_classes.py::test_group_group_class_self"
+        ],
+        "dense": [
+          "tests/test_options.py::test_dynamic_default_help_unset",
+          "tests/test_types.py::test_cast_multi_default",
+          "tests/test_defaults.py::test_basic_defaults"
+        ],
+        "hybrid": [
+          "tests/test_options.py::test_dynamic_default_help_unset",
+          "tests/test_defaults.py::test_flag_default_map",
+          "tests/test_custom_classes.py::test_group_group_class_self"
+        ]
+      }
+    },
+    {
+      "number": 3242,
+      "commit": "cd9bdd96a9dcc8e4ecabd45b5c244dbc70034484",
+      "parent": "65feb6127e33ce6339e0c0ae230a90ea6b3772bc",
+      "changed": [],
+      "unavailable": {
+        "tests/test_termui.py": [
+          "0773512927739be2fe384e9871f71aabddaa4063a99a0079b870aa47b18d0cc6"
+        ]
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_utils.py::test_echo_via_pager",
+          "tests/test_testing.py::test_echo_stdin_stream",
+          "tests/test_termui.py::test_progressbar_yields_all_items"
+        ],
+        "dense": [
+          "tests/test_options.py::test_trailing_blanks_boolean_envvar",
+          "tests/test_testing.py::test_echo_stdin_stream",
+          "tests/test_formatting.py::test_formatting_usage_error"
+        ],
+        "hybrid": [
+          "tests/test_testing.py::test_echo_stdin_stream",
+          "tests/test_utils.py::test_echo_via_pager",
+          "tests/test_formatting.py::test_help_formatter_write_text"
+        ]
+      }
+    },
+    {
+      "number": 3277,
+      "commit": "e0d1678ebc10cc663f2bc1973e0399b31415f8db",
+      "parent": "b8b9ffeb5d012f5d041685c81152636bf596cf72",
+      "changed": [],
+      "unavailable": {
+        "tests/test_shell_completion.py": [
+          "be87d91d5b0ff72c5e29ad507423113e17df0a81b909cc4fd6b3fd88014db349"
+        ]
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_parser.py::test_parser_collects_prefixes",
+          "tests/test_shell_completion.py::test_add_completion_class",
+          "tests/test_commands.py::test_command_parse_args_collects_option_prefixes"
+        ],
+        "dense": [
+          "tests/test_utils.py::test_unstyle_other_ansi",
+          "tests/test_arguments.py::test_file_atomics"
+        ],
+        "hybrid": [
+          "tests/test_parser.py::test_parser_collects_prefixes",
+          "tests/test_utils.py::test_unstyle_other_ansi",
+          "tests/test_shell_completion.py::test_add_completion_class"
+        ]
+      }
+    },
+    {
+      "number": 3298,
+      "commit": "1458800409ed12076f18451889b0857db36aa522",
+      "parent": "04ef3a6f473deb2499721a8d11f92a7d2c0912f2",
+      "changed": [
+        "tests/test_options.py::test_show_default_with_empty_string"
+      ],
+      "unavailable": {
+        "tests/test_options.py": []
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_options.py::test_show_default_with_empty_string",
+          "tests/test_info_dict.py::test_parameter",
+          "tests/test_commands.py::test_other_command_invoke_with_defaults"
+        ],
+        "dense": [
+          "tests/test_arguments.py::test_nargs_envvar_only_if_values_empty",
+          "tests/test_types.py::test_file_error_surrogates",
+          "tests/test_options.py::test_empty_envvar"
+        ],
+        "hybrid": [
+          "tests/test_types.py::test_file_error_surrogates",
+          "tests/test_options.py::test_show_default_with_empty_string",
+          "tests/test_arguments.py::test_nargs_envvar_only_if_values_empty"
+        ]
+      }
+    },
+    {
+      "number": 3360,
+      "commit": "3bb230dcd5d751f8605b46e9df5a541639d5fd4e",
+      "parent": "63274a79d08fdc5c19220696144489f7144a8547",
+      "changed": [],
+      "unavailable": {
+        "tests/test_formatting.py": [
+          "b5ee54652d565bd566f517c8a4c4b126a7a6f90c5c3f73e219aa57643ce3c99d",
+          "cf4f55c0a28f216ffeee66f82015f24e5389619013f458f626194f3b3d65593c",
+          "ee69677b60b6dea3aec35355763b2b2b58ac663859ac6604cfb5767aa65f444e"
+        ]
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_formatting.py::test_help_formatter_write_text",
+          "tests/test_custom_classes.py::test_context_formatter_class",
+          "tests/test_utils.py::test_detect_program_name"
+        ],
+        "dense": [
+          "tests/test_formatting.py::test_help_formatter_write_text",
+          "tests/test_utils.py::test_open_file_ignore_no_encoding",
+          "tests/test_testing.py::test_with_color_errors"
+        ],
+        "hybrid": [
+          "tests/test_formatting.py::test_help_formatter_write_text",
+          "tests/test_custom_classes.py::test_context_formatter_class",
+          "tests/test_arguments.py::test_file_args"
+        ]
+      }
+    },
+    {
+      "number": 3362,
+      "commit": "a46a95c733d0ed72f63cd2915f2bc4a09a7179f9",
+      "parent": "8abb77a8432e03ed14a95f972b44f905279415a7",
+      "changed": [],
+      "unavailable": {
+        "tests/test_compat.py": [],
+        "tests/test_formatting.py": [
+          "125c8df9bb8baa85aa666465530b260bfd8cc1122b4c56abd0cdbcb3ddbc4bb1",
+          "4436b828dda56c5528dd48ae99420153462349dc2bc0a99b5513da6a75de97b7",
+          "6ab8084e97bae19352d559a822aceefd3cbbaaa314106bb20779211e295262aa",
+          "77776cade70e16f8860354bcf9212a77c10ade31183ac13a9a1a1616ff19b53b",
+          "7f91a929916a8134e835748feabe9dab0c265ba9a993cc0d9ad3bb51b305fd88",
+          "af45dc5baf4410fbbe523f2298969f7a4060a517adc77f20ab36d9424c9ad004",
+          "f60e2a2f03186d555d70fb56309389afba464c658973ce7b55b4f5a08070fc5f"
+        ]
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_formatting.py::test_help_formatter_write_text",
+          "tests/test_custom_classes.py::test_context_formatter_class",
+          "tests/test_utils.py::test_open_file_atomic_permissions_existing_file"
+        ],
+        "dense": [
+          "tests/test_formatting.py::test_formatting_usage_error_no_help",
+          "tests/test_utils.py::test_open_file_ignore_no_encoding",
+          "tests/test_basic.py::test_file_lazy_mode"
+        ],
+        "hybrid": [
+          "tests/test_formatting.py::test_help_formatter_write_text",
+          "tests/test_basic.py::test_file_lazy_mode",
+          "tests/test_utils.py::test_open_file_ignore_no_encoding"
+        ]
+      }
+    },
+    {
+      "number": 3384,
+      "commit": "d959898db264aaf07e70ad4eafa254286f9a5185",
+      "parent": "ba745ac64037b7d4cdd0abce10446c0a2861935f",
+      "changed": [],
+      "unavailable": {
+        "tests/test_testing.py": [
+          "0360a1e8ccad68b52263e0e10fa5ac3bc12f6fad6454b552994bde3b3ece58db",
+          "197fe0b26fd68d1618afce090818ee284a099d506a792e3156494fdf700735ec",
+          "3bf16829312bc63d8f20fa42baec0256fa74bb79d466d2e37cf665742d06a379",
+          "49147c05047d421f62d8f6e8df0ad5359e54562194eb31b7879856c15ca63070",
+          "76222c6789e400b8c3da04cdb15a36f47f28b6f4e8c4a705cc7021af2d939902",
+          "983af29ba87cdbe2270ce34576a3649b20153e5b995f05dcbd538c00281c910c",
+          "bbf0954437c0d4eac341f9b9eb6d0e0681b98f968fa4c8bf13e4f83a76468a4e",
+          "bd2c9e863f75844be0e0f922ac62951b9f00e3c28fc2e88de35f3524d6f83539",
+          "f20c72b016f41781ed2f3f2615b5a986fc5ff6abe16b3a1b95ba94065e588f1d",
+          "f85b58561887412c3c1e8fdd7f27d3fce09ca4b8cd843f2a91b340473fb916e7"
+        ]
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_testing.py::test_exit_code_and_output_from_sys_exit",
+          "tests/test_context.py::test_close_before_pop",
+          "tests/test_basic.py::test_file_lazy_mode"
+        ],
+        "dense": [
+          "tests/test_testing.py::test_file_stdin_attrs",
+          "tests/test_utils.py::test_open_file",
+          "tests/test_arguments.py::test_stdout_default"
+        ],
+        "hybrid": [
+          "tests/test_arguments.py::test_stdout_default",
+          "tests/test_testing.py::test_echo_stdin_stream",
+          "tests/test_basic.py::test_file_lazy_mode"
+        ]
+      }
+    },
+    {
+      "number": 3403,
+      "commit": "ec8226954e2657324e7a25fec6657e4fbde33bcb",
+      "parent": "3619563d9bf8763360d3f0d95eb76e43f26dea5e",
+      "changed": [],
+      "unavailable": {
+        "tests/test_options.py": [
+          "0b61d09e564d4c71ee1a891bf0303467bb557931214a002c9b28d8225ced797c",
+          "19e541cd8e51eb82396f2f4e991b7b0a1136ad6d819511c6e432b73d7bc8c2d8",
+          "3c989090edf37abc65e8324a168057204ffbcfef7803c4654831ff9c0106fd0a",
+          "3e01f200b7eeffe49aec8d278512feae60947ce70cf6a8d62eda81d9de989b48",
+          "a3e0d696494edaa3ed1222f544f4eb6cf4a26ca717088b4f12d84179ced68fc1",
+          "a6f8caa71a5ad890683e5b42ab57effa6b0642f83b5c727366470c8ab9604ed4",
+          "d7a6d3f23c0ecd73ca63de00ab129d7f622f0d5877f54ed0cd753fee73487d8d",
+          "db9074dcf2b4418112109499c288fb37622ba291addb1a426207ab12186ce4e9",
+          "fe33ca09d4cb4475bb12fdc699691cc986ebb2422d2e7a41dcd21288b406bb00"
+        ]
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_options.py::test_show_true_default_boolean_flag_value",
+          "tests/test_basic.py::test_boolean_flag",
+          "tests/test_defaults.py::test_multiple_flag_default"
+        ],
+        "dense": [
+          "tests/test_basic.py::test_boolean_switch",
+          "tests/test_options.py::test_show_true_default_boolean_flag_value",
+          "tests/test_utils.py::test_unstyle_other_ansi"
+        ],
+        "hybrid": [
+          "tests/test_options.py::test_show_true_default_boolean_flag_value",
+          "tests/test_basic.py::test_boolean_flag",
+          "tests/test_defaults.py::test_multiple_flag_default"
+        ]
+      }
+    },
+    {
+      "number": 3449,
+      "commit": "5ee8e3123d8ddece6c47eff9a7a7d4ca478c4f37",
+      "parent": "a5f5aa6d4012d256ccca24638f2642fc371e9f77",
+      "changed": [],
+      "unavailable": {
+        "tests/test_termui.py": [
+          "a0fd04eb2b433b7bf7629ae0d4cecfcaf4c429091cef0535c251cb2acddf7efe"
+        ],
+        "tests/test_testing.py": [
+          "02c37e3a0ec4a1d47986bb247377d47e31bf0c1d13bb486dc250418ad50988b3"
+        ]
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_utils.py::test_echo_via_pager",
+          "tests/test_types.py::test_file_error_surrogates",
+          "tests/test_testing.py::test_stderr"
+        ],
+        "dense": [
+          "tests/test_utils.py::test_echo_via_pager",
+          "tests/test_testing.py::test_runner_with_stream",
+          "tests/test_formatting.py::test_formatting_usage_error"
+        ],
+        "hybrid": [
+          "tests/test_utils.py::test_echo_via_pager",
+          "tests/test_testing.py::test_stderr",
+          "tests/test_types.py::test_file_error_surrogates"
+        ]
+      }
+    },
+    {
+      "number": 3476,
+      "commit": "916883afad450c0c9bbc4212817900949131adbd",
+      "parent": "09195f6a92972c4e1bbb5493686456e6ba624520",
+      "changed": [],
+      "unavailable": {
+        "tests/test_options.py": [
+          "19e541cd8e51eb82396f2f4e991b7b0a1136ad6d819511c6e432b73d7bc8c2d8"
+        ]
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_commands.py::test_command_parse_args_collects_option_prefixes",
+          "tests/test_testing.py::test_args",
+          "tests/test_options.py::test_flag_duplicate_names"
+        ],
+        "dense": [
+          "tests/test_testing.py::test_stderr",
+          "tests/test_arguments.py::test_nested_subcommand_help",
+          "tests/test_utils.py::test_open_file_ignore_invalid_utf8"
+        ],
+        "hybrid": [
+          "tests/test_testing.py::test_stderr",
+          "tests/test_parser.py::test_parser_default_prefixes",
+          "tests/test_commands.py::test_command_parse_args_collects_option_prefixes"
+        ]
+      }
+    },
+    {
+      "number": 3487,
+      "commit": "a5f5aa6d4012d256ccca24638f2642fc371e9f77",
+      "parent": "d42f15b71757de791a5781fb179fd972da9169f5",
+      "changed": [
+        "tests/test_utils.py::test_echo_custom_file"
+      ],
+      "unavailable": {
+        "tests/test_utils.py": []
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_utils.py::test_open_file_ignore_errors_stdin",
+          "tests/test_basic.py::test_file_lazy_mode",
+          "tests/test_options.py::test_show_default_with_empty_string"
+        ],
+        "dense": [
+          "tests/test_utils.py::test_open_file_ignore_invalid_utf8",
+          "tests/test_basic.py::test_file_option",
+          "tests/test_arguments.py::test_bytes_args"
+        ],
+        "hybrid": [
+          "tests/test_utils.py::test_open_file_ignore_no_encoding",
+          "tests/test_basic.py::test_file_lazy_mode",
+          "tests/test_arguments.py::test_bytes_args"
+        ]
+      }
+    },
+    {
+      "number": 3571,
+      "commit": "150d1071d69c5cdad7de78590013ffe56cf9e3bb",
+      "parent": "8b44edfff7d9a6c895fa804148c16b3a0bc9efb5",
+      "changed": [],
+      "unavailable": {
+        "tests/test_termui.py": [
+          "3d08afeb16e4d51070e2d28ec19c6a3440dd6da564fb20586f51301c3ffe8059"
+        ]
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_termui.py::test_progress_bar_update_min_steps",
+          "tests/test_shell_completion.py::test_full_complete",
+          "tests/test_options.py::test_show_true_default_boolean_flag_value"
+        ],
+        "dense": [
+          "tests/test_termui.py::test_progress_bar_update_min_steps",
+          "tests/test_shell_completion.py::test_completion_item_data"
+        ],
+        "hybrid": [
+          "tests/test_termui.py::test_progress_bar_update_min_steps",
+          "tests/test_shell_completion.py::test_full_complete",
+          "tests/test_options.py::test_show_true_default_boolean_flag_value"
+        ]
+      }
+    },
+    {
+      "number": 3572,
+      "commit": "fe3ad76e5807e7a401ed7520f051071c6ae1fa6e",
+      "parent": "6ec99f89261b32f8a50848786eca055e1967659f",
+      "changed": [],
+      "unavailable": {
+        "tests/test_termui.py": [
+          "30058b7b480152c3b7ccd4db3296b213a3db9390da5e1a7b3fc540f4916bbeed"
+        ]
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_testing.py::test_with_color",
+          "tests/test_utils.py::test_echo_color_flag",
+          "tests/test_chain.py::test_no_command_result_callback"
+        ],
+        "dense": [
+          "tests/test_testing.py::test_with_color_errors",
+          "tests/test_utils.py::test_confirm_repeat",
+          "tests/test_options.py::test_callback_validates_prompt"
+        ],
+        "hybrid": [
+          "tests/test_testing.py::test_with_color",
+          "tests/test_utils.py::test_confirm_repeat",
+          "tests/test_termui.py::test_prompt_required_false"
+        ]
+      }
+    },
+    {
+      "number": 3700,
+      "commit": "cfa01eeb7894a408af70b29d28c0b24f8680f9fb",
+      "parent": "333c28d79cd982990ee98eef61ec20ab1a4f38ba",
+      "changed": [
+        "tests/test_arguments.py::test_file_args",
+        "tests/test_arguments.py::test_file_atomics",
+        "tests/test_basic.py::test_file_lazy_mode",
+        "tests/test_basic.py::test_file_option",
+        "tests/test_basic.py::test_path_option",
+        "tests/test_testing.py::test_isolated_runner",
+        "tests/test_testing.py::test_isolated_runner_custom_tempdir"
+      ],
+      "unavailable": {
+        "tests/test_arguments.py": [],
+        "tests/test_basic.py": [],
+        "tests/test_deprecations.py": [
+          "de81612411fc66218b8e8ceb8bc2ef5e4545ac75ac0ea31899e2715cf7457f24"
+        ],
+        "tests/test_shell_completion.py": [
+          "0c5e52480972a7d6ae72cba14f75ba978e9ae458f0e234a7afca06a9575cb217"
+        ],
+        "tests/test_testing.py": [
+          "409e7d93f8bc11b92316e77d5d99279ed4f9af9a3d219fc76738b0a7df6a9a39",
+          "c2b8e169f77d7aa9e5f3ed7af45e543368d557dd3ae1ee8b5fde2aab6241b410"
+        ]
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_testing.py::test_isolated_runner",
+          "tests/test_utils.py::test_open_file_respects_ignore",
+          "tests/test_basic.py::test_file_option"
+        ],
+        "dense": [
+          "tests/test_testing.py::test_isolated_runner_custom_tempdir",
+          "tests/test_utils.py::test_open_file_ignore_no_encoding",
+          "tests/test_info_dict.py::test_paramtype_no_name"
+        ],
+        "hybrid": [
+          "tests/test_testing.py::test_isolated_runner",
+          "tests/test_utils.py::test_open_file_ignore_no_encoding",
+          "tests/test_basic.py::test_file_lazy_mode"
+        ]
+      }
+    },
+    {
+      "number": 3740,
+      "commit": "8b44edfff7d9a6c895fa804148c16b3a0bc9efb5",
+      "parent": "9c4dfdaebe0e6b2aabc566eb81f6f10eb5cd6ea1",
+      "changed": [],
+      "unavailable": {
+        "tests/test_termui.py": [
+          "14b21bd0f8b5c5ce2992cbab7d6de52e48f234903ac1e296031b6b0e42564a3d",
+          "e5444e0066e072b1ea527009088023d583cbf7e85e5129349f4a3f28ed4c4cee"
+        ]
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_testing.py::test_echo_stdin_stream",
+          "tests/test_utils.py::test_echo_color_flag",
+          "tests/test_compat.py::test_is_jupyter_kernel_output"
+        ],
+        "dense": [
+          "tests/test_utils.py::test_iter_keepopenfile",
+          "tests/test_testing.py::test_file_stdin_attrs",
+          "tests/test_compat.py::test_is_jupyter_kernel_output"
+        ],
+        "hybrid": [
+          "tests/test_compat.py::test_is_jupyter_kernel_output",
+          "tests/test_utils.py::test_open_file_ignore_no_encoding",
+          "tests/test_testing.py::test_runner_with_stream"
+        ]
+      }
+    },
+    {
+      "number": 3802,
+      "commit": "00f257bb8e714064bea16425007543bbc0800445",
+      "parent": "b47c0529e99129d4785fecc2cb39a8ec8b4aa5f8",
+      "changed": [],
+      "unavailable": {
+        "tests/test_abort_interrupt.py": [
+          "1c7e7abbb03ca3c7f1750ad1a501a3f04b186a55039d829a371476974785cbb4",
+          "4da9d1ebc92cd1aabbae3a12611de0716fd200e2d1e432744a9ec68e073650ed",
+          "74ee2108d580550b570dff2a71bbccd6f7f3042a008b0480b35ae3132a6b6588",
+          "a879405b523fe6b32a6ec23e063355ae8861cf4d9919c626605ccdf0e17cf2a1"
+        ]
+      },
+      "representatives": {
+        "keyword": [
+          "tests/test_utils.py::test_prompts_abort",
+          "tests/test_commands.py::test_abort_exceptions_with_disabled_standalone_mode",
+          "tests/test_termui.py::test_getchar_windows_exceptions"
+        ],
+        "dense": [
+          "tests/test_utils.py::test_open_file_ignore_invalid_utf8",
+          "tests/test_termui.py::test_getchar_windows_exceptions",
+          "tests/test_basic.py::test_file_option"
+        ],
+        "hybrid": [
+          "tests/test_termui.py::test_getchar_windows_exceptions",
+          "tests/test_utils.py::test_prompts_abort",
+          "tests/test_commands.py::test_abort_exceptions_with_disabled_standalone_mode"
+        ]
+      }
+    }
+  ]
+}

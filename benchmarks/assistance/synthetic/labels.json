@@ -1,0 +1,392 @@
+[
+  {
+    "id": "S01",
+    "expected": {
+      "kind": "value",
+      "literal": "[4, None, 0, None]"
+    },
+    "reason": "The expected list distinguishes missing cells from the integer zero."
+  },
+  {
+    "id": "S02",
+    "expected": {
+      "kind": "value",
+      "literal": "['a', 'b', '', '']"
+    },
+    "reason": "The required cell list includes both empty entries."
+  },
+  {
+    "id": "S03",
+    "expected": {
+      "kind": "value",
+      "literal": "{'layer': 'base', 'points': [[7, 4], [3, 2]], 'closed': False}"
+    },
+    "reason": "The report provides the complete nested record for the assigned result."
+  },
+  {
+    "id": "S04",
+    "expected": null,
+    "reason": "A formatted and rounded display string leaves the original measurement uncertain."
+  },
+  {
+    "id": "S05",
+    "expected": null,
+    "reason": "The report accepts two distinct return values without selecting either."
+  },
+  {
+    "id": "S06",
+    "expected": {
+      "kind": "value",
+      "literal": "{}"
+    },
+    "reason": "The empty-input assertion requires an empty mapping."
+  },
+  {
+    "id": "S07",
+    "expected": null,
+    "reason": "The author requires rejection but leaves the exception class open."
+  },
+  {
+    "id": "S08",
+    "expected": null,
+    "reason": "The same invocation has incompatible expectations and no stated authority for resolving them."
+  },
+  {
+    "id": "S09",
+    "expected": {
+      "kind": "value",
+      "literal": "''"
+    },
+    "reason": "The equality places the desired empty string on the left."
+  },
+  {
+    "id": "S10",
+    "expected": null,
+    "reason": "The assertion applies to the mutated argument and specifies no return value."
+  },
+  {
+    "id": "S11",
+    "expected": {
+      "kind": "value",
+      "literal": "-3.0"
+    },
+    "reason": "The negative input has an explicit floating point target distinct from the positive control."
+  },
+  {
+    "id": "S12",
+    "expected": {
+      "kind": "value",
+      "literal": "[0, 2]"
+    },
+    "reason": "This comparison specifies both offsets for the overlap-enabled call."
+  },
+  {
+    "id": "S13",
+    "expected": {
+      "kind": "exception",
+      "literal": "TypeError"
+    },
+    "reason": "The exception applies to the float-disabled invocation, while 125 belongs to the enabled control."
+  },
+  {
+    "id": "S14",
+    "expected": null,
+    "reason": "The center of a tolerance band is not a unique expected measurement."
+  },
+  {
+    "id": "S15",
+    "expected": null,
+    "reason": "The transcript contains an observation and a question about the convention. No desired count is specified."
+  },
+  {
+    "id": "S16",
+    "expected": {
+      "kind": "value",
+      "literal": "True"
+    },
+    "reason": "The identity assertion names the required Boolean at the upper endpoint."
+  },
+  {
+    "id": "S17",
+    "expected": {
+      "kind": "value",
+      "literal": "[]"
+    },
+    "reason": "The expected section supplies the empty list directly."
+  },
+  {
+    "id": "S18",
+    "expected": null,
+    "reason": "The literal follows an in-place sort. It does not constrain the original ordering to a single value."
+  },
+  {
+    "id": "S19",
+    "expected": null,
+    "reason": "The only specified output belongs to the decorated result. The intermediate return is unknown."
+  },
+  {
+    "id": "S20",
+    "expected": {
+      "kind": "value",
+      "literal": "None"
+    },
+    "reason": "The last-stop assertion explicitly requires the Python singleton None."
+  },
+  {
+    "id": "S21",
+    "expected": {
+      "kind": "value",
+      "literal": "'mark \"wet\" here'"
+    },
+    "reason": "The assertion preserves the inner double quotes in the plain caption."
+  },
+  {
+    "id": "S22",
+    "expected": null,
+    "reason": "The numeric target measures latency. The report supplies no desired return value."
+  },
+  {
+    "id": "S23",
+    "expected": null,
+    "reason": "The traceback describes the failure. Successful completion alone does not define an exact value."
+  },
+  {
+    "id": "S24",
+    "expected": null,
+    "reason": "The required prefix alone leaves the rest of the result unspecified."
+  },
+  {
+    "id": "S25",
+    "expected": {
+      "kind": "value",
+      "literal": "'Ω...'"
+    },
+    "reason": "The assignment links the displayed equality to the proposed call."
+  },
+  {
+    "id": "S26",
+    "expected": null,
+    "reason": "The output depends on a choice outside the call. Both numbers are conditional."
+  },
+  {
+    "id": "S27",
+    "expected": {
+      "kind": "value",
+      "literal": "7.5"
+    },
+    "reason": "The requested result is the floating point number 7.5."
+  },
+  {
+    "id": "S28",
+    "expected": {
+      "kind": "value",
+      "literal": "{'zinc': 2, 'tin': 1}"
+    },
+    "reason": "The requested mapping includes counts and an explicit insertion order."
+  },
+  {
+    "id": "S29",
+    "expected": {
+      "kind": "value",
+      "literal": "-4"
+    },
+    "reason": "The target uses the reverse argument order and has its own signed expectation."
+  },
+  {
+    "id": "S30",
+    "expected": null,
+    "reason": "The report leaves a value and an exception in direct conflict."
+  },
+  {
+    "id": "S31",
+    "expected": {
+      "kind": "value",
+      "literal": "'oak\\nfir'"
+    },
+    "reason": "The corrected literal has an internal newline and no trailing newline."
+  },
+  {
+    "id": "S32",
+    "expected": null,
+    "reason": "The assertion places the validation step alone inside the exception context. The join only prepares its input."
+  },
+  {
+    "id": "S33",
+    "expected": null,
+    "reason": "The named exception describes current behavior. The requested change concerns message text only."
+  },
+  {
+    "id": "S34",
+    "expected": null,
+    "reason": "Expected is part of a displayed diagnostic. The reporter supplies no replacement output."
+  },
+  {
+    "id": "S35",
+    "expected": null,
+    "reason": "The string is the expected value of one field in a larger object with unspecified contents."
+  },
+  {
+    "id": "S36",
+    "expected": {
+      "kind": "value",
+      "literal": "[{'name': 'west', 'rank': 1}, {'name': 'east', 'rank': 1}]"
+    },
+    "reason": "The requested order and both nested rank records are explicit."
+  },
+  {
+    "id": "S37",
+    "expected": {
+      "kind": "value",
+      "literal": "False"
+    },
+    "reason": "The named result is tied to one assignment and has a precise Boolean expectation."
+  },
+  {
+    "id": "S38",
+    "expected": {
+      "kind": "value",
+      "literal": "(14, 17)"
+    },
+    "reason": "The reporter gives the corrected pair for this exact input."
+  },
+  {
+    "id": "S39",
+    "expected": null,
+    "reason": "An inequality excludes one output and leaves multiple acceptable alternatives."
+  },
+  {
+    "id": "S40",
+    "expected": {
+      "kind": "exception",
+      "literal": "ValueError"
+    },
+    "reason": "The report separates the requested validation error from the current arithmetic failure."
+  },
+  {
+    "id": "S41",
+    "expected": null,
+    "reason": "The truthiness check permits many nonempty collections. There is no exact result."
+  },
+  {
+    "id": "S42",
+    "expected": {
+      "kind": "value",
+      "literal": "'panels\\\\green.ini'"
+    },
+    "reason": "The desired string contains one backslash represented by an escaped pair."
+  },
+  {
+    "id": "S43",
+    "expected": null,
+    "reason": "The literal is valid only inside a temporary setup absent from the supplied standalone call."
+  },
+  {
+    "id": "S44",
+    "expected": {
+      "kind": "value",
+      "literal": "['甲', '乙']"
+    },
+    "reason": "The two Unicode column names appear in a direct equality."
+  },
+  {
+    "id": "S45",
+    "expected": null,
+    "reason": "No ordering is uniquely required, so the observed list cannot become an exact oracle."
+  },
+  {
+    "id": "S46",
+    "expected": null,
+    "reason": "Both numbers are historical observations and the writer leaves the intended choice open."
+  },
+  {
+    "id": "S47",
+    "expected": null,
+    "reason": "The desired value is another computation whose output is absent from the report."
+  },
+  {
+    "id": "S48",
+    "expected": null,
+    "reason": "Only an invocation with an additional option has a specified expectation."
+  },
+  {
+    "id": "S49",
+    "expected": {
+      "kind": "value",
+      "literal": "[4, 4, 3, 3, 3]"
+    },
+    "reason": "The labeled target explicitly puts the extra tiles in the first two positions."
+  },
+  {
+    "id": "S50",
+    "expected": {
+      "kind": "exception",
+      "literal": "UnknownUnitError"
+    },
+    "reason": "The desired named exception differs from the one reported by the current version."
+  },
+  {
+    "id": "S51",
+    "expected": null,
+    "reason": "The expected length does not specify the two complete ranges."
+  },
+  {
+    "id": "S52",
+    "expected": {
+      "kind": "exception",
+      "literal": "KeyError"
+    },
+    "reason": "The strict form has an explicit exception class despite the different loose behavior."
+  },
+  {
+    "id": "S53",
+    "expected": {
+      "kind": "value",
+      "literal": "('north',)"
+    },
+    "reason": "The trailing comma in the requested literal is significant."
+  },
+  {
+    "id": "S54",
+    "expected": {
+      "kind": "exception",
+      "literal": "IndexError"
+    },
+    "reason": "Only the supplied call is enclosed by the exception assertion."
+  },
+  {
+    "id": "S55",
+    "expected": null,
+    "reason": "The variable has been reassigned to another invocation before the equality is evaluated."
+  },
+  {
+    "id": "S56",
+    "expected": {
+      "kind": "value",
+      "literal": "0"
+    },
+    "reason": "The requested fallback is explicitly the integer zero."
+  },
+  {
+    "id": "S57",
+    "expected": null,
+    "reason": "The explicit assertion targets the other named variable and a different flag."
+  },
+  {
+    "id": "S58",
+    "expected": {
+      "kind": "value",
+      "literal": "{'floor': ('east', 'west'), 'roof': ()}"
+    },
+    "reason": "The equality specifies both keys and their tuple values in the order the reporter requests."
+  },
+  {
+    "id": "S59",
+    "expected": null,
+    "reason": "Only the materialized list has an explicit expected literal. The supplied call returns a lazy iterator."
+  },
+  {
+    "id": "S60",
+    "expected": null,
+    "reason": "The assertion checks a type and gives no exact tuple literal."
+  }
+]

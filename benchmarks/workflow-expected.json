@@ -1,0 +1,245 @@
+{
+  "p01": {
+    "probe_id": "jsonpath-nonmapping",
+    "params": {
+      "field": "tag",
+      "operations": "update",
+      "inputs": "list"
+    },
+    "reported_version": "1.8.0"
+  },
+  "p02": {
+    "probe_id": "jsonpath-nonmapping",
+    "params": {
+      "field": "sku",
+      "operations": "filter",
+      "inputs": "string"
+    },
+    "reported_version": "1.9.0"
+  },
+  "p03": {
+    "probe_id": "jsonpath-nonmapping",
+    "params": {
+      "field": "status",
+      "operations": "update",
+      "inputs": "list"
+    },
+    "reported_version": "1.9.1"
+  },
+  "p04": {
+    "probe_id": "click-typed-flag",
+    "params": {
+      "name": "trace",
+      "typed": true
+    },
+    "reported_version": "8.2.0"
+  },
+  "p05": {
+    "probe_id": "click-typed-flag",
+    "params": {
+      "name": "offline",
+      "typed": true
+    },
+    "reported_version": "8.2.1"
+  },
+  "p06": {
+    "probe_id": "click-typed-flag",
+    "params": {
+      "name": "dry-run",
+      "typed": true
+    },
+    "reported_version": "8.2.0"
+  },
+  "p07": {
+    "probe_id": "click-optional-value",
+    "params": {
+      "name": "level",
+      "kind": "integer"
+    },
+    "reported_version": "8.3.0"
+  },
+  "p08": {
+    "probe_id": "click-optional-value",
+    "params": {
+      "name": "mode",
+      "kind": "string"
+    },
+    "reported_version": "8.3.1"
+  },
+  "p09": {
+    "probe_id": "click-optional-value",
+    "params": {
+      "name": "quota",
+      "kind": "integer"
+    },
+    "reported_version": "8.3.0"
+  },
+  "p10": {
+    "probe_id": "pydash-sample-size",
+    "params": {
+      "size": 4,
+      "count": 0
+    },
+    "reported_version": "8.0.5"
+  },
+  "p11": {
+    "probe_id": "pydash-sample-size",
+    "params": {
+      "size": 6,
+      "count": 0
+    },
+    "reported_version": "8.0.6"
+  },
+  "p12": {
+    "probe_id": "pydash-sample-size",
+    "params": {
+      "size": 8,
+      "count": 3
+    },
+    "reported_version": "8.1.0"
+  },
+  "p13": {
+    "probe_id": "click-float-clamp",
+    "params": {
+      "minimum": -5,
+      "maximum": 5
+    },
+    "reported_version": "8.4.0"
+  },
+  "p14": {
+    "probe_id": "click-float-clamp",
+    "params": {
+      "minimum": 2,
+      "maximum": 12
+    },
+    "reported_version": "8.4.1"
+  },
+  "p15": {
+    "probe_id": "click-float-clamp",
+    "params": {
+      "minimum": 0,
+      "maximum": 10
+    },
+    "reported_version": "8.4.0"
+  },
+  "p16": {
+    "probe_id": "click-exit-stderr",
+    "params": {
+      "exit_code": 4
+    },
+    "reported_version": "8.2.0"
+  },
+  "p17": {
+    "probe_id": "click-exit-stderr",
+    "params": {
+      "exit_code": 7
+    },
+    "reported_version": "8.2.1"
+  },
+  "p18": {
+    "probe_id": "click-exit-stderr",
+    "params": {
+      "exit_code": 3
+    },
+    "reported_version": "8.2.0"
+  },
+  "p19": {
+    "probe_id": "click-parameter-source",
+    "params": {
+      "name": "region"
+    },
+    "reported_version": "8.4.0"
+  },
+  "p20": {
+    "probe_id": "click-parameter-source",
+    "params": {
+      "name": "zone"
+    },
+    "reported_version": "8.4.1"
+  },
+  "p21": {
+    "probe_id": "click-parameter-source",
+    "params": {
+      "name": "profile"
+    },
+    "reported_version": "8.4.0"
+  },
+  "p22": {
+    "probe_id": "jsonpath-negative-index",
+    "params": {
+      "size": 3,
+      "index": -5
+    },
+    "reported_version": "1.9.0"
+  },
+  "p23": {
+    "probe_id": "jsonpath-negative-index",
+    "params": {
+      "size": 4,
+      "index": -7
+    },
+    "reported_version": "1.9.1"
+  },
+  "p24": {
+    "probe_id": "jsonpath-negative-index",
+    "params": {
+      "size": 5,
+      "index": -2
+    },
+    "reported_version": "1.18.0"
+  },
+  "p25": {
+    "probe_id": "jsonpath-full-path",
+    "params": {
+      "field": "code"
+    },
+    "reported_version": "1.8.0"
+  },
+  "p26": {
+    "probe_id": "jsonpath-full-path",
+    "params": {
+      "field": "title"
+    },
+    "reported_version": "1.9.0"
+  },
+  "p27": {
+    "probe_id": "jsonpath-full-path",
+    "params": {
+      "field": "slug"
+    },
+    "reported_version": "1.9.1"
+  },
+  "p28": {
+    "probe_id": "pydash-range-index",
+    "params": {
+      "start": 3,
+      "stop": 21,
+      "step": 3,
+      "target": 12,
+      "from_index": 2
+    },
+    "reported_version": "8.0.5"
+  },
+  "p29": {
+    "probe_id": "pydash-range-index",
+    "params": {
+      "start": 10,
+      "stop": 30,
+      "step": 2,
+      "target": 16,
+      "from_index": 4
+    },
+    "reported_version": "8.0.6"
+  },
+  "p30": {
+    "probe_id": "pydash-range-index",
+    "params": {
+      "start": 0,
+      "stop": 100,
+      "step": 5,
+      "target": 75,
+      "from_index": 9
+    },
+    "reported_version": "8.1.0"
+  }
+}

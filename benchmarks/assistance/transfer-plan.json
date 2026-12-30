@@ -1,0 +1,47 @@
+{
+  "frozen": "2026-12-29T04:48:31+00:00",
+  "policy": {
+    "sources": {
+      "workbench/answer_spans.py": "f873a08fd930d8c4ec1c28ef567d765999c341b165a9ef5c9cd9dd0d70306e13",
+      "workbench/intent_review.py": "19342a828225b4f401585a61577bd666f912ca7191ec03abccf6025966d1c7bd",
+      "workbench/check_privacy.py": "e105c05639d5a58fe66f242121f76fff3654d0c138cd191bada6d7973afa3787",
+      "workbench/intent.py": "84c735c814317d36c30dbcc9de937fc3d8d303fc4819d4276f3b10d1db18098d",
+      "workbench/expressions.py": "2347560d50453f5c0128a2c44ee86b7529a6159c6d5ccc2ad4d41dfbf8b14783",
+      "workbench/contract.py": "b24bbf7dc617a839c5a5712df4bd0a9a2521c9ba430f2d3146a7b0788c64e342",
+      "workbench/evidence.py": "813b003eb1b025ca2a5dc22b1b128c0f8fe11b39aa9b1877a3a2bcfea6d7c6ff",
+      "workbench/model.py": "4eac50cd1248dae48e24c496f6b560affe671f5bd8c24b6f1ef9e401f3cfa59b",
+      "workbench/mlx_worker.py": "0e2de6df4524b3cd593961d42c970194bb7cf19ee977982e243df871199b52af",
+      "workbench/tools.py": "31b5b79e78d177498e0551fae2e139f9cac2e243accfa503a98f3b858c4f619b",
+      "workbench/model.lock.json": "51aed94d5e6ff29781685ae7fd2dd45b60f1e693f6f547a0ba882d4b28d435d0",
+      "stillbroken/intake.py": "dcfd9da23c098e3fc8635cdf4229887784d3a8f2b90240b4954d974b24b09b6b",
+      "stillbroken/json_input.py": "78542593b8a03c60706958acc63cf8726f95b1a10dc10423eb57c724a4010f32",
+      "docs/result-review-plan.md": "2c1fee5f253c680143965027c36f57b31f69fccc9bf3e7d5091598aadf8e5730",
+      "benchmarks/assistance/predict.py": "a9efa99d3661061c09fb36cbff8893c225c49874e7cdd0c283a32423442b4267",
+      "workbench/result_review.py": "8c85c1a23a26f59eaff1133fe5b1394686a22c636b8cd19c252f93951ac33fee",
+      "workbench/alignment.py": "542b8d9547e145ae65ef9e8c2ba026e7dde31b97328fdb6c52572f81781a236a",
+      "workbench/claims.py": "922e01fde4c246c40ce70d1322451adc8f98bec144421065b2c42e66c291729c",
+      "docs/result-transfer-plan.md": "700fb3e79082403a81cf0d1c26dfe3463cc6d950b046e899f347672342245a4f",
+      "benchmarks/assistance/transfer.py": "3845e4b50df30eef321c5c131f1756fe8df3a6b705d6d3812ab2c68bb684826e"
+    },
+    "engine": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+    "revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+    "budget": 64,
+    "components": [
+      "result-review/1",
+      "result-review/2"
+    ],
+    "pins": {
+      "reports.json": "e158d6b15f049baabe897b13d464f96f61ee4a8a618883736bbd20c5bd5829d0",
+      "labels.json": "f9b9bca8d8f84a85da5c5b43687ca60c8b5ac9436d9fdaaacef9d478e9bdd6ef",
+      "method.md": "8168be398410a1883a6d06fbae8c40c138eab115d9d265118d1501ffdda51cb5",
+      "lock.json": "ab51cbedf195fb2d2002ffba76df845f460d74d20ae07ce2fd0f5d6d2744c4b9"
+    },
+    "arms": [
+      "original",
+      "rules",
+      "local"
+    ],
+    "pairs": 40
+  },
+  "python": "3.12.14"
+}

@@ -1,0 +1,563 @@
+.claim-scores table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin: 12px 0;
+  text-align: left;
+  font-size: 13px;
+}
+.claim-scores th,
+.claim-scores td {
+  padding: 11px 12px;
+  overflow-wrap: anywhere;
+}
+.claim-scores th {
+  font-weight: 530;
+}
+.claim-scores thead th {
+  color: var(--muted);
+  font-size: 12px;
+}
+.claim-scores tbody tr + tr > * {
+  border-top: 1px solid var(--hair);
+}
+.claim-scores .claim-candidate > * {
+  background: var(--tint);
+}
+.claim-candidate th {
+  color: var(--accent-bold);
+  border-radius: 8px 0 0 8px;
+}
+.claim-candidate td:last-child {
+  border-radius: 0 8px 8px 0;
+}
+.claim-ratio {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.claim-ratio > span {
+  min-width: 48px;
+}
+.claim-ratio .meter {
+  margin: 0;
+  background: var(--border);
+}
+.claim-ratio .meter span {
+  background: var(--accent);
+}
+.claim-scores td:nth-child(n + 3) .meter span {
+  background: var(--bad);
+}
+.claim-verdict {
+  margin-top: 15px;
+  padding: 13px 16px;
+  border-radius: 9px;
+  background: var(--tint);
+}
+.claim-verdict h3 {
+  color: var(--accent-bold);
+}
+.claim-verdict p,
+.claim-methods > p {
+  color: var(--body);
+  margin-top: 4px;
+  font-size: 13.5px;
+}
+.claim-scores .link-btn {
+  vertical-align: baseline;
+}
+.claim-methods .panel-head,
+.claim-cases .panel-head,
+.claim-decision .flex-between {
+  flex-wrap: wrap;
+  gap: 8px 14px;
+}
+.claim-methods .panel-head {
+  margin-top: 17px;
+}
+.claim-methods details {
+  margin-top: 14px;
+  border-top: 1px solid var(--hair);
+}
+.claim-methods summary {
+  gap: 10px;
+  padding-block: 13px;
+}
+.claim-cases h2 .muted {
+  font-weight: 450;
+  letter-spacing: normal;
+}
+.claim-cases .actions {
+  max-width: 100%;
+  flex-wrap: wrap;
+}
+.claim-case-row {
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto 16px;
+  padding: 15px 22px;
+  gap: 18px;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.claim-case-row + .claim-case-row {
+  border-top: 1px solid var(--hair);
+}
+.claim-case-row:hover {
+  background: var(--subtle);
+}
+.claim-case-row:focus-visible {
+  outline-offset: -3px;
+}
+.claim-case-row > span {
+  display: grid;
+  gap: 5px;
+}
+.claim-case-row strong {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  font-size: 13.5px;
+  line-height: 1.5;
+  font-weight: 510;
+}
+.claim-case-score {
+  justify-items: end;
+}
+.claim-case-row > svg {
+  color: var(--muted);
+}
+.claim-decision,
+.claim-inputs {
+  display: grid;
+  gap: 9px;
+}
+.claim-inputs {
+  margin-top: 7px;
+  gap: 3px;
+}
+.claim-inputs + p {
+  margin-top: 7px;
+}
+.claim-decision .claim-inputs,
+.claim-decision .claim-inputs + p {
+  margin-top: 0;
+}
+.claim-decision .arm-results > div > code {
+  display: block;
+  margin-top: 6px;
+  color: var(--muted);
+}
+.claim-decision summary {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  min-height: 32px;
+  font-size: 13px;
+  color: var(--accent-bold);
+  font-weight: 530;
+}
+.claim-decision details[open] summary svg {
+  transform: rotate(90deg);
+}
+@media (max-width: 1020px) {
+  .claim-scores th,
+  .claim-scores td {
+    padding: 10px 8px;
+  }
+  .claim-ratio {
+    gap: 6px;
+  }
+}
+@media (max-width: 640px) {
+  .claim-scores th,
+  .claim-scores td {
+    padding: 9px 6px;
+  }
+  .claim-scores table {
+    font-size: 12.5px;
+  }
+  .claim-scores thead th {
+    vertical-align: bottom;
+  }
+  .claim-ratio {
+    display: grid;
+    gap: 4px;
+  }
+  .claim-ratio > span {
+    min-width: 0;
+  }
+  .claim-cases .actions {
+    width: 100%;
+  }
+  .claim-cases .actions select {
+    flex: 1 1 170px;
+  }
+  .claim-case-row {
+    padding: 14px;
+    gap: 9px;
+    grid-template-columns: minmax(0, 1fr) 16px;
+  }
+  .claim-case-row > svg {
+    grid-area: 1 / 2 / 3;
+  }
+  .claim-case-row .claim-case-score {
+    display: flex;
+    align-items: center;
+    gap: 4px 8px;
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 440px) {
+  .claim-scores th,
+  .claim-scores td {
+    padding: 8px 4px;
+    font-size: 12px;
+  }
+  .claim-scores th:first-child {
+    width: 31%;
+  }
+  .claim-scores thead th:last-child {
+    width: 25%;
+  }
+  .claim-scores thead th span {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  .claim-scores thead th:last-child {
+    text-transform: capitalize;
+  }
+  .claim-verdict {
+    padding: 12px;
+  }
+}
+
+.workflow-review {
+  padding-bottom: 16px;
+}
+.workflow-pair .prose {
+  padding-bottom: 0;
+}
+.workflow-pair mark {
+  color: var(--accent-bold);
+  background: var(--accent-soft);
+  font-weight: 600;
+  border-radius: 2px;
+}
+.workflow-pair .claim-decision {
+  padding-top: 15px;
+  border-top: 1px solid var(--hair);
+  min-width: 0;
+}
+.workflow-pair blockquote {
+  border-left: 3px solid var(--accent);
+  padding: 8px 12px;
+  color: var(--body);
+  background: var(--subtle);
+  font-size: 13.5px;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+.workflow-pair .claim-inputs {
+  min-width: 0;
+}
+.workflow-pair code {
+  margin-top: 1px;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+.workflow-pair label,
+.workflow-pair select {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+}
+.workflow-pair select {
+  text-overflow: ellipsis;
+}
+.workflow-pair .link-btn {
+  justify-self: start;
+}
+.workflow-review .fit-actions {
+  margin-top: 12px;
+}
+
+.repair-totals {
+  display: flex;
+  margin: 12px 0 14px;
+  flex-wrap: wrap;
+  gap: 9px 28px;
+}
+.repair-totals > div {
+  display: grid;
+  gap: 2px;
+  flex: 1 1 200px;
+  border-left: 2px solid var(--hint);
+  padding-left: 12px;
+}
+.repair-totals small {
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.repair-totals strong {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  letter-spacing: -0.025em;
+  font-weight: 620;
+  font-size: 19px;
+  font-variant-numeric: tabular-nums;
+}
+.repair-totals strong svg {
+  color: var(--accent);
+  width: 16px;
+}
+.workflow-review > .fit-actions {
+  display: flex;
+  align-items: center;
+  row-gap: 8px;
+  flex-wrap: wrap;
+  column-gap: 25px;
+}
+.mistake-picks {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.mistake-picks small {
+  margin-right: 5px;
+}
+.mistake-picks .btn {
+  min-height: 32px;
+  font-size: 12px;
+  font-weight: 550;
+  padding: 4px 9px;
+  box-shadow: none;
+}
+.mistake-picks [aria-pressed='true'] {
+  background: var(--accent-soft);
+  color: var(--accent-bold);
+  border-color: var(--hint);
+}
+.workflow-field section + section {
+  border-top: 1px solid var(--hair);
+  padding-top: 18px;
+}
+.workflow-field h3 {
+  font-size: 16px;
+}
+.workflow-field section > p,
+.observations p {
+  line-height: 1.58;
+  font-size: 13.5px;
+  color: var(--body);
+  margin-top: 8px;
+}
+.workflow-field section > p.muted {
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.workflow-field a {
+  display: inline-flex;
+  align-items: center;
+  gap: 1px;
+  font-weight: 600;
+  white-space: nowrap;
+  color: var(--accent-bold);
+}
+.workflow-field a svg {
+  width: 14px;
+  height: 14px;
+  vertical-align: middle;
+}
+.observations {
+  min-width: 0;
+  border-radius: 9px;
+  background: var(--subtle);
+  padding: 11px 14px;
+}
+.workflow-review .observations summary {
+  display: flex;
+  padding-block: 2px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 7px;
+  font-weight: 580;
+  cursor: pointer;
+  color: var(--accent-bold);
+  font-size: 13px;
+}
+.observations summary svg {
+  width: 15px;
+  height: 15px;
+}
+.observations[open] summary svg {
+  transform: rotate(180deg);
+}
+.observations table,
+.workflow-field table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 13px;
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+}
+.observations :is(td, th),
+.workflow-field :is(td, th) {
+  padding: 7px 4px;
+  border-bottom: 1px solid var(--border);
+}
+.observations caption,
+.workflow-field caption {
+  text-align: left;
+  color: var(--muted);
+  font-size: 12.5px;
+  padding: 14px 0 6px;
+}
+.audit-question {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--body);
+  margin-top: 8px;
+}
+.audit-question b {
+  font-weight: 600;
+  margin-right: 4px;
+  color: var(--text);
+}
+.decision-compare {
+  margin: 4px 0 0;
+  font-size: 13px;
+  display: grid;
+  gap: 5px;
+  font-variant-numeric: tabular-nums;
+}
+.decision-compare div {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr);
+}
+.decision-compare dt {
+  color: var(--muted);
+}
+.decision-compare dd {
+  margin: 0;
+  font-weight: 560;
+}
+.decision-compare .old-error {
+  color: var(--bad);
+}
+@media (max-width: 480px) {
+  .workflow-field :is(td, th),
+  .observations :is(td, th) {
+    font-size: 12px;
+    padding: 7px 2px;
+  }
+  .observations {
+    padding: 10px 8px;
+  }
+  .observations table code {
+    font-size: 11px;
+  }
+  .mistake-picks {
+    gap: 5px;
+  }
+  .mistake-picks small {
+    flex: 1 0 100%;
+  }
+  .mistake-picks .btn {
+    padding: 4px 8px;
+  }
+}
+
+.correction-list {
+  margin: 22px 0 16px;
+  border-block: 1px solid var(--hair);
+}
+.correction-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(210px, 1.6fr) minmax(124px, 0.8fr) minmax(159px, 1fr) 16px;
+  gap: 14px;
+  align-items: center;
+  text-align: left;
+  color: var(--text);
+  font-size: 13.5px;
+  line-height: 1.4;
+  font-weight: 540;
+  padding: 10px 12px;
+  font-variant-numeric: tabular-nums;
+}
+.correction-grid + .correction-grid {
+  border-top: 1px solid var(--hair);
+}
+.correction-head,
+.correction-grid small {
+  font-weight: 500;
+  color: var(--muted);
+  font-size: 12px;
+}
+.correction-head {
+  background: var(--subtle);
+}
+.correction-grid small {
+  display: block;
+  margin-bottom: 2px;
+}
+.correction-grid > svg {
+  width: 16px;
+  color: var(--muted);
+}
+.correction-grid .correction-before {
+  color: var(--bad);
+}
+.correction-grid .correction-now {
+  color: var(--accent-bold);
+}
+.correction-grid :is(.correction-now, .correction-before) small {
+  display: none;
+}
+button.correction-grid:hover {
+  background: var(--subtle);
+}
+.correction-foot {
+  line-height: 1.55;
+}
+@media (max-width: 1040px) {
+  .correction-grid {
+    grid-template-columns: minmax(175px, 1.5fr) minmax(116px, 0.88fr) minmax(142px, 1fr) 16px;
+    gap: 8px;
+    font-size: 13px;
+    padding-inline: 5px;
+  }
+}
+@media (max-width: 656px) {
+  .correction-grid {
+    grid-template-columns: minmax(0, 1fr) 16px;
+    gap: 5px;
+    padding: 13px 2px;
+    font-size: 13px;
+  }
+  .correction-head {
+    display: none;
+  }
+  .correction-grid > svg {
+    grid-column: 2;
+    grid-row: 1/4;
+  }
+  .correction-grid :is(.correction-now, .correction-before) small {
+    display: inline-block;
+    width: 50px;
+    margin-bottom: 0;
+  }
+}

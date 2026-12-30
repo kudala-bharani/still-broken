@@ -1,0 +1,38 @@
+[
+  {
+    "case": "O03",
+    "repo": "ludeeus/awesomeversion",
+    "number": 26,
+    "base": "29debdf70ecd5aa157030c1387e3b26e8099b020",
+    "merge": "93813753a64d831a753fd0c2a8d4f894af635160",
+    "phase": "unseen",
+    "call": "awesomeversion.AwesomeVersion(' 123') == awesomeversion.AwesomeVersion('123')",
+    "scope": "property",
+    "expected": "True",
+    "before": "False",
+    "test": {
+      "filename": "test_regression_703fb6379c81.py",
+      "source": "\"\"\"Regression check 275e85d7aee87682. Run with the intended package installed.\"\"\"\n\nimport inspect\nimport unittest\n\nfrom awesomeversion import AwesomeVersion as api_1\n\n\nclass RegressionTest(unittest.TestCase):\n    def test_reported_behavior(self):\n        inspect.signature(api_1).bind(' 123')\n        value_1 = api_1(' 123')\n        inspect.signature(api_1).bind('123')\n        value_2 = api_1('123')\n        actual = value_1 == value_2\n        self.assertIs(type(actual), bool)\n        self.assertEqual(actual, True)\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n",
+      "sha256": "703fb6379c81068256004486e109b4dc3bc1924790cc7acda1c5b40e84d1bd47"
+    },
+    "receipt": "{\"schema\":\"still-broken.observation/1\",\"spec\":{\"expression\":\"awesomeversion.AwesomeVersion(' 123') == awesomeversion.AwesomeVersion('123')\"},\"expected\":{\"status\":\"ok\",\"value\":true},\"verdict\":\"changed_to_expected\",\"snapshots\":[{\"digest\":\"482700ca1e11351f1d896e1cb0dd92ae056cb9a9f66e1f953e333e3e43345d86\",\"outcome\":{\"status\":\"ok\",\"value\":false},\"stable\":true,\"runs\":2,\"test\":\"fail\",\"backend\":\"macos\"},{\"digest\":\"1dd14dae3fc328999cd198a0e5c97c14707200750c4c05efe429058f3dab89e9\",\"outcome\":{\"status\":\"ok\",\"value\":true},\"stable\":true,\"runs\":2,\"test\":\"pass\",\"backend\":\"macos\"}],\"test_sha256\":\"703fb6379c81068256004486e109b4dc3bc1924790cc7acda1c5b40e84d1bd47\",\"sha256\":\"5d9725377126decfcbcc5e0f2ec5ce006e277931f81c4577ec0a7b286b239c81\"}"
+  },
+  {
+    "case": "O16",
+    "repo": "rayokota/jsonata-python",
+    "number": 21,
+    "base": "c3b9aa9f97de50c32430ea801c6948b5e859e99b",
+    "merge": "6e2d081b9f2e9c2f0e6c5f6f98d36080955441d5",
+    "phase": "unseen",
+    "call": "jsonata.Jsonata('true = 1').evaluate({})",
+    "scope": "value",
+    "expected": "False",
+    "before": "True",
+    "test": {
+      "filename": "test_regression_6548c9505719.py",
+      "source": "\"\"\"Regression check fbeac0902af51d1d. Run with the intended package installed.\"\"\"\n\nimport unittest\n\nfrom jsonata import Jsonata as subject\n\n\nclass RegressionTest(unittest.TestCase):\n    def test_reported_behavior(self):\n        instance = subject('true = 1')\n        actual = instance.evaluate({})\n        self.assertIs(type(actual), bool)\n        self.assertEqual(actual, False)\n\n\nif __name__ == \"__main__\":\n    unittest.main()\n",
+      "sha256": "6548c9505719a48dcaf735f5f27df3026aa1883c85c37003712768f4c013986f"
+    },
+    "receipt": "{\"schema\":\"still-broken.repository/1\",\"spec\":{\"module\":\"jsonata\",\"function\":\"Jsonata\",\"args\":[\"true = 1\"],\"kwargs\":{},\"method\":\"evaluate\",\"method_args\":[{}],\"method_kwargs\":{}},\"expected\":{\"status\":\"ok\",\"value\":false},\"verdict\":\"changed_to_expected\",\"snapshots\":[{\"digest\":\"02bfe539da7bb596c3411dd972e5e54a12c17583d87c1c446d5e7c8c63a70845\",\"outcome\":{\"status\":\"ok\",\"value\":true},\"stable\":true,\"runs\":2,\"test\":\"fail\",\"backend\":\"macos\"},{\"digest\":\"f986c8ed13076479da91719df82d18ba624f43e7f47a23f28e98646d83d26682\",\"outcome\":{\"status\":\"ok\",\"value\":false},\"stable\":true,\"runs\":2,\"test\":\"pass\",\"backend\":\"macos\"}],\"test_sha256\":\"6548c9505719a48dcaf735f5f27df3026aa1883c85c37003712768f4c013986f\",\"sha256\":\"40d76d69db604e4169d4004c3ab222642651bc2cc0efe2d21c2075cfd64ff0a2\"}"
+  }
+]

@@ -1,0 +1,158 @@
+{
+  "reports": 16,
+  "projects": 10,
+  "unique_proposals": 16,
+  "arms": {
+    "repo-v6": {
+      "proposed": 16,
+      "with_expectation": 13,
+      "both_accept_operation": 16,
+      "both_accept_test": 13,
+      "rejected_or_unclear": 0,
+      "stable": 11,
+      "measured_changes_to_expected": 11,
+      "success": 11,
+      "direct_or_exception": 7,
+      "success_by_scope": {
+        "value": 5,
+        "list": 1,
+        "display": 3,
+        "non-null": 1,
+        "terminal": 1
+      },
+      "success_ids": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G06",
+        "G07",
+        "G08",
+        "G09",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "successful_projects": 7,
+      "verdicts": {
+        "changed_to_expected": 11,
+        "inconclusive": 5
+      },
+      "status": {
+        "ok": 16
+      },
+      "median_ms": 2188.0,
+      "total_ms": 41304,
+      "turns": 17,
+      "input_tokens": 32984,
+      "output_tokens": 530
+    },
+    "repo-v7": {
+      "proposed": 16,
+      "with_expectation": 13,
+      "both_accept_operation": 16,
+      "both_accept_test": 13,
+      "rejected_or_unclear": 0,
+      "stable": 11,
+      "measured_changes_to_expected": 11,
+      "success": 11,
+      "direct_or_exception": 7,
+      "success_by_scope": {
+        "value": 5,
+        "list": 1,
+        "display": 3,
+        "non-null": 1,
+        "terminal": 1
+      },
+      "success_ids": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G06",
+        "G07",
+        "G08",
+        "G09",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "successful_projects": 7,
+      "verdicts": {
+        "changed_to_expected": 11,
+        "inconclusive": 5
+      },
+      "status": {
+        "ok": 16
+      },
+      "median_ms": 1956.5,
+      "total_ms": 38891,
+      "turns": 17,
+      "input_tokens": 32984,
+      "output_tokens": 530
+    },
+    "without-model": {
+      "proposed": 10,
+      "with_expectation": 9,
+      "both_accept_operation": 10,
+      "both_accept_test": 9,
+      "rejected_or_unclear": 0,
+      "stable": 7,
+      "measured_changes_to_expected": 7,
+      "success": 7,
+      "direct_or_exception": 4,
+      "success_by_scope": {
+        "value": 4,
+        "display": 3
+      },
+      "success_ids": [
+        "G02",
+        "G04",
+        "G06",
+        "G07",
+        "G08",
+        "G09",
+        "G10"
+      ],
+      "successful_projects": 5,
+      "verdicts": {
+        "abstain": 6,
+        "changed_to_expected": 7,
+        "inconclusive": 3
+      },
+      "status": {
+        "ok": 16
+      },
+      "median_ms": 436.0,
+      "total_ms": 8133,
+      "turns": 0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  },
+  "paired": {
+    "repo-v6": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 16,
+      "gained": [],
+      "lost": [],
+      "sign_p": 1.0,
+      "delta_points": 0.0
+    },
+    "without-model": {
+      "wins": 4,
+      "losses": 0,
+      "ties": 12,
+      "gained": [
+        "G01",
+        "G03",
+        "G11",
+        "G12"
+      ],
+      "lost": [],
+      "sign_p": 0.125,
+      "delta_points": 25.0
+    }
+  }
+}

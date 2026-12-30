@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "package": "click",
+  "python": "3.12.14",
+  "repeats": 3,
+  "inputs": {
+    "p18": {
+      "probe_id": "click-exit-stderr",
+      "stream": "stderr",
+      "text": "test",
+      "exit_code": 3
+    },
+    "p21": {
+      "probe_id": "click-parameter-source",
+      "argv": [
+        "--profile",
+        "explicit"
+      ]
+    }
+  },
+  "releases": {
+    "p18": {
+      "8.1.8": {
+        "wheel_sha256": "63c132bbbed01578a06712a2d1f497bb62d9c1c0d329b7903a866228027263b2",
+        "exit_code": 3,
+        "raw_output": "test\n",
+        "recipe_output": "'test'"
+      },
+      "8.2.0": {
+        "wheel_sha256": "6b303f0b2aa85f1cb4e5303078fadcbcd4e476f114fab9b5007005711839325c",
+        "exit_code": 3,
+        "raw_output": "",
+        "recipe_output": "''"
+      },
+      "8.2.1": {
+        "wheel_sha256": "61a3265b914e850b85317d0b3109c7f8cd35a670f963866005d6ef1d5175a12b",
+        "exit_code": 3,
+        "raw_output": "test\n",
+        "recipe_output": "'test'"
+      }
+    },
+    "p21": {
+      "8.3.3": {
+        "wheel_sha256": "a2bf429bb3033c89fa4936ffb35d5cb471e3719e1f3c8a7c3fff0b8314305613",
+        "convert_sources": [
+          "COMMANDLINE"
+        ],
+        "conversion_count": 1,
+        "callback_source": "COMMANDLINE",
+        "recipe_convert": "COMMANDLINE",
+        "recipe_callback": "COMMANDLINE"
+      },
+      "8.4.0": {
+        "wheel_sha256": "40c50b7c6c6adac2823d411041ec84f3f103f1b280d5e9ce0d7f998995832f81",
+        "convert_sources": [
+          null
+        ],
+        "conversion_count": 1,
+        "callback_source": "COMMANDLINE",
+        "recipe_convert": "None",
+        "recipe_callback": "COMMANDLINE"
+      },
+      "8.4.1": {
+        "wheel_sha256": "482be17c6991b8c19c5429a1e995d9b0efdbb63172824c41f99965dc0ade8ec2",
+        "convert_sources": [
+          "COMMANDLINE"
+        ],
+        "conversion_count": 1,
+        "callback_source": "COMMANDLINE",
+        "recipe_convert": "COMMANDLINE",
+        "recipe_callback": "COMMANDLINE"
+      }
+    }
+  },
+  "synthetic_counterexamples": {
+    "p18": {
+      "difference": "Final newline present or missing",
+      "variants": [
+        {
+          "raw_output": "test\n",
+          "recipe_output": "'test'"
+        },
+        {
+          "raw_output": "test",
+          "recipe_output": "'test'"
+        }
+      ]
+    },
+    "p21": {
+      "difference": "One or two calls to convert",
+      "variants": [
+        {
+          "convert_sources": [
+            "COMMANDLINE"
+          ],
+          "conversion_count": 1,
+          "callback_source": "COMMANDLINE",
+          "recipe_convert": "COMMANDLINE",
+          "recipe_callback": "COMMANDLINE"
+        },
+        {
+          "convert_sources": [
+            "COMMANDLINE",
+            "COMMANDLINE"
+          ],
+          "conversion_count": 2,
+          "callback_source": "COMMANDLINE",
+          "recipe_convert": "COMMANDLINE",
+          "recipe_callback": "COMMANDLINE"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "recorded": "2026-12-28T22:32:29+00:00",
+  "reason": "The first grade import rejected two development build numbers supplied independently by both reviewers. Keep those suffixes verbatim, with no credit for a similarly numbered stable pin. No change to predictions or labels.",
+  "lock": "3f7ba7f8c6463e6e0453ca6b741e318f90ad17f99b2aaf1de96802d51ade1413",
+  "adapter": "86956cd5a483080f9b5df1354c5a8afebfc74e9714f6d7789745fcb7b3621270",
+  "original_grades": {
+    "fit-a.json": "87a1f8a8c09f79939101e5615e9dd5ace67e6e0360ebde9e3a84f40277022ffd",
+    "fit-b.json": "e2e0c6582e7d8bc26467a18d93b5a3dc2a3ab373e9b53ad740efb394fbc2695b"
+  },
+  "predictions": "09f23024fcfc462ef1a3269238fff44cb11be4930462b7196d999f181ae81651"
+}

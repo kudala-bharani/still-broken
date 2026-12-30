@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "python": "3.12.14",
+  "repeats": 3,
+  "studies": {
+    "jsonpath-nonmapping": {
+      "package": "jsonpath-ng",
+      "version": "1.9.1",
+      "params": {
+        "field": "c",
+        "operations": "both",
+        "inputs": "both"
+      },
+      "wheel_sha256": "a820147664d759ef233357592d86dba7dc345a53c65aea19791f8c0372635627",
+      "prior_total": 7,
+      "extra_total": 1,
+      "checks": [
+        {
+          "id": "update-list",
+          "label": "Update a list",
+          "expected": "['c']",
+          "kind": "symptom",
+          "suite": "prior"
+        },
+        {
+          "id": "update-string",
+          "label": "Update a string",
+          "expected": "'c'",
+          "kind": "symptom",
+          "suite": "prior"
+        },
+        {
+          "id": "filter-list",
+          "label": "Filter a list",
+          "expected": "['c']",
+          "kind": "symptom",
+          "suite": "prior"
+        },
+        {
+          "id": "filter-string",
+          "label": "Filter a string",
+          "expected": "'c'",
+          "kind": "symptom",
+          "suite": "prior"
+        },
+        {
+          "id": "update-dict",
+          "label": "Update a dictionary",
+          "expected": "{'c': 2}",
+          "kind": "control",
+          "suite": "prior"
+        },
+        {
+          "id": "filter-dict",
+          "label": "Filter a dictionary",
+          "expected": "{}",
+          "kind": "control",
+          "suite": "prior"
+        },
+        {
+          "id": "update-userdict",
+          "label": "Update a UserDict",
+          "expected": "{'c': 2}",
+          "kind": "control",
+          "suite": "prior"
+        },
+        {
+          "id": "dict-in-place",
+          "label": "Inspect the original dictionary",
+          "expected": "{'c': 2}",
+          "kind": "control",
+          "suite": "extra"
+        }
+      ],
+      "variants": [
+        {
+          "id": "release",
+          "kind": "release",
+          "label": "Published release",
+          "observed": {
+            "update-list": "['c']",
+            "update-string": "'c'",
+            "filter-list": "['c']",
+            "filter-string": "'c'",
+            "update-dict": "{'c': 2}",
+            "filter-dict": "{}",
+            "update-userdict": "{'c': 2}",
+            "dict-in-place": "{'c': 2}"
+          },
+          "prior_passed": 7,
+          "extra_passed": 1
+        },
+        {
+          "id": "copy-dict",
+          "kind": "mutant",
+          "label": "Update a copy of the dictionary",
+          "observed": {
+            "update-list": "['c']",
+            "update-string": "'c'",
+            "filter-list": "['c']",
+            "filter-string": "'c'",
+            "update-dict": "{'c': 2}",
+            "filter-dict": "{}",
+            "update-userdict": "{'c': 2}",
+            "dict-in-place": "{'c': 1}"
+          },
+          "prior_passed": 7,
+          "extra_passed": 0
+        }
+      ]
+    },
+    "click-typed-flag": {
+      "package": "click",
+      "version": "8.2.1",
+      "params": {
+        "name": "version",
+        "typed": true
+      },
+      "wheel_sha256": "61a3265b914e850b85317d0b3109c7f8cd35a670f963866005d6ef1d5175a12b",
+      "prior_total": 3,
+      "extra_total": 2,
+      "checks": [
+        {
+          "id": "supplied",
+          "label": "Pass --version",
+          "expected": "True",
+          "kind": "symptom",
+          "suite": "prior"
+        },
+        {
+          "id": "omitted",
+          "label": "Omit --version",
+          "expected": "False",
+          "kind": "control",
+          "suite": "prior"
+        },
+        {
+          "id": "inferred",
+          "label": "Let Click infer the type",
+          "expected": "True",
+          "kind": "control",
+          "suite": "prior"
+        },
+        {
+          "id": "callback-supplied",
+          "label": "Callback with --version",
+          "expected": "True (bool, truthy=True)",
+          "kind": "symptom",
+          "suite": "extra"
+        },
+        {
+          "id": "callback-omitted",
+          "label": "Callback without --version",
+          "expected": "False (bool, truthy=False)",
+          "kind": "control",
+          "suite": "extra"
+        }
+      ],
+      "variants": [
+        {
+          "id": "release",
+          "kind": "release",
+          "label": "Published release",
+          "observed": {
+            "supplied": "True",
+            "omitted": "False",
+            "inferred": "True",
+            "callback-supplied": "True (bool, truthy=True)",
+            "callback-omitted": "False (bool, truthy=False)"
+          },
+          "prior_passed": 3,
+          "extra_passed": 2
+        },
+        {
+          "id": "text-flags",
+          "kind": "mutant",
+          "label": "Convert boolean flags to strings",
+          "observed": {
+            "supplied": "True",
+            "omitted": "False",
+            "inferred": "True",
+            "callback-supplied": "'True' (str, truthy=True)",
+            "callback-omitted": "'False' (str, truthy=True)"
+          },
+          "prior_passed": 3,
+          "extra_passed": 0
+        }
+      ]
+    }
+  },
+  "recording_sha256": "b1d8bf1048d92b224699c6b1bb880da9e4ffc6c18132ab1c9d362aa9bf289240"
+}

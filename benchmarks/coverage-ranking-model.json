@@ -1,0 +1,145 @@
+{
+  "training": "64eb93f958e41b8ccd425bf2fd740a41491109a207670066dfdda39ba3771d8c",
+  "pairs": 418,
+  "issues": 188,
+  "names": [
+    "lexical rank",
+    "semantic rank",
+    "lexical leader",
+    "rank agreement",
+    "shared terms",
+    "specific terms",
+    "repeated terms",
+    "shared title terms",
+    "title coverage",
+    "name coverage",
+    "name in title",
+    "name pairs",
+    "name phrases",
+    "compound names",
+    "title specificity",
+    "definition contrast",
+    "title contrast",
+    "code in report",
+    "documentation topic"
+  ],
+  "ridge": 2.0,
+  "folds": 5,
+  "curve": {
+    "0.10": {
+      "offered": 153,
+      "useful": 65,
+      "direct": 16,
+      "precision": 0.4248
+    },
+    "0.15": {
+      "offered": 133,
+      "useful": 60,
+      "direct": 14,
+      "precision": 0.4511
+    },
+    "0.20": {
+      "offered": 112,
+      "useful": 53,
+      "direct": 13,
+      "precision": 0.4732
+    },
+    "0.25": {
+      "offered": 98,
+      "useful": 50,
+      "direct": 13,
+      "precision": 0.5102
+    },
+    "0.30": {
+      "offered": 87,
+      "useful": 47,
+      "direct": 13,
+      "precision": 0.5402
+    },
+    "0.35": {
+      "offered": 75,
+      "useful": 42,
+      "direct": 13,
+      "precision": 0.56
+    },
+    "0.40": {
+      "offered": 59,
+      "useful": 36,
+      "direct": 12,
+      "precision": 0.6102
+    },
+    "0.45": {
+      "offered": 50,
+      "useful": 30,
+      "direct": 11,
+      "precision": 0.6
+    },
+    "0.50": {
+      "offered": 39,
+      "useful": 28,
+      "direct": 11,
+      "precision": 0.7179
+    },
+    "0.55": {
+      "offered": 28,
+      "useful": 20,
+      "direct": 10,
+      "precision": 0.7143
+    },
+    "0.60": {
+      "offered": 21,
+      "useful": 15,
+      "direct": 9,
+      "precision": 0.7143
+    },
+    "0.65": {
+      "offered": 16,
+      "useful": 13,
+      "direct": 8,
+      "precision": 0.8125
+    },
+    "0.70": {
+      "offered": 11,
+      "useful": 10,
+      "direct": 6,
+      "precision": 0.9091
+    },
+    "0.75": {
+      "offered": 10,
+      "useful": 9,
+      "direct": 6,
+      "precision": 0.9
+    },
+    "0.80": {
+      "offered": 9,
+      "useful": 8,
+      "direct": 5,
+      "precision": 0.8889
+    }
+  },
+  "model": {
+    "bias": -4.309421828,
+    "weights": [
+      0.411394009,
+      0.435368807,
+      0.4415511,
+      0.437194221,
+      0.897524583,
+      0.564813786,
+      0.775009091,
+      0.588742022,
+      0.407692343,
+      0.619476907,
+      0.11850257,
+      -0.226364084,
+      0.648538602,
+      0.359975865,
+      0.38787202,
+      0.495750584,
+      0.381288402,
+      -0.208942125,
+      -0.514666862
+    ],
+    "threshold": 0.35
+  }
+}

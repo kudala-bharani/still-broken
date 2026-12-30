@@ -1,0 +1,791 @@
+[
+  {
+    "case": "D01",
+    "repo": "lepture/mistune",
+    "number": 366,
+    "base": "e9975d4693c4a95b7f63671f8ff2dfe5a60d2cee",
+    "merge": "5569f20ae7f16690377ff6d1d5c1a667643f850a",
+    "pr": 481,
+    "runtime": [
+      "src/mistune/block_parser.py",
+      "src/mistune/renderers/markdown.py"
+    ],
+    "tests": [
+      "tests/test_renderers.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_renderers.py",
+        257
+      ],
+      [
+        "tests/test_renderers.py",
+        256
+      ]
+    ],
+    "context": []
+  },
+  {
+    "case": "D02",
+    "repo": "lepture/mistune",
+    "number": 489,
+    "base": "f20f4402b042bc07f4660a791384808c45a65358",
+    "merge": "029cd5f8f3c8f383763d729ecd3528a3a7ddb9bf",
+    "pr": 490,
+    "runtime": [
+      "src/mistune/_inline/links.py"
+    ],
+    "tests": [
+      "tests/test_syntax.py",
+      "tests/fixtures/fix-commonmark.txt"
+    ],
+    "assertions": [
+      [
+        "tests/test_syntax.py",
+        8
+      ]
+    ],
+    "context": [
+      [
+        "tests/fixtures/fix-commonmark.txt",
+        32
+      ],
+      [
+        "tests/fixtures/fix-commonmark.txt",
+        34
+      ],
+      [
+        "tests/fixtures/fix-commonmark.txt",
+        36
+      ],
+      [
+        "tests/test_syntax.py",
+        11
+      ],
+      [
+        "tests/test_syntax.py",
+        7
+      ]
+    ]
+  },
+  {
+    "case": "D03",
+    "repo": "lepture/mistune",
+    "number": 420,
+    "base": "b5dd9949baf3729a709ef8ae591eab86e72a9e46",
+    "merge": "75cab785a339eadfa7e760ed7ab2b0a3ad98c642",
+    "pr": 471,
+    "runtime": [
+      "src/mistune/__init__.py"
+    ],
+    "tests": [
+      "tests/test_misc.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_misc.py",
+        25
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_misc.py",
+        24
+      ]
+    ]
+  },
+  {
+    "case": "D04",
+    "repo": "martinblech/xmltodict",
+    "number": 440,
+    "base": "9957c2c9c993ab333896f0390bfcd6040c16ac5c",
+    "merge": "8540c5b6f43368da2810014297744e51bf1ca7cb",
+    "pr": 441,
+    "runtime": [
+      "xmltodict.py"
+    ],
+    "tests": [
+      "tests/test_dicttoxml.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_dicttoxml.py",
+        273
+      ],
+      [
+        "tests/test_dicttoxml.py",
+        278
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_dicttoxml.py",
+        272
+      ],
+      [
+        "tests/test_dicttoxml.py",
+        274
+      ],
+      [
+        "tests/test_dicttoxml.py",
+        279
+      ]
+    ]
+  },
+  {
+    "case": "D05",
+    "repo": "simplejson/simplejson",
+    "number": 206,
+    "base": "0406430cbcb0e31d27bd064db57837b94ed05294",
+    "merge": "ca2f85ed1f6a7d7679af942faa695f95c30ccbda",
+    "pr": 211,
+    "runtime": [
+      "simplejson/encoder.py"
+    ],
+    "tests": [
+      "simplejson/tests/test_unicode.py"
+    ],
+    "assertions": [
+      [
+        "simplejson/tests/test_unicode.py",
+        112
+      ],
+      [
+        "simplejson/tests/test_unicode.py",
+        113
+      ]
+    ],
+    "context": [
+      [
+        "simplejson/tests/test_unicode.py",
+        106
+      ],
+      [
+        "simplejson/tests/test_unicode.py",
+        107
+      ],
+      [
+        "simplejson/tests/test_unicode.py",
+        109
+      ]
+    ]
+  },
+  {
+    "case": "D06",
+    "repo": "python-validators/validators",
+    "number": 522,
+    "base": "aa1986b90e5109fd8dc53ab0ed0418ab198eebdd",
+    "merge": "ec088c7c12dbf86ad0226dbd229bff6351cd3bed",
+    "pr": 523,
+    "runtime": [
+      "src/validators/domain.py"
+    ],
+    "tests": [
+      "tests/test_domain.py",
+      "tests/test_hostname.py",
+      "tests/test_url.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_domain.py",
+        61
+      ],
+      [
+        "tests/test_hostname.py",
+        161
+      ],
+      [
+        "tests/test_url.py",
+        289
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_domain.py",
+        52
+      ],
+      [
+        "tests/test_hostname.py",
+        155
+      ],
+      [
+        "tests/test_url.py",
+        283
+      ]
+    ]
+  },
+  {
+    "case": "D07",
+    "repo": "python-validators/validators",
+    "number": 484,
+    "base": "3038f780ea3ec9092fe5693cbf3675d2ec3bfd1c",
+    "merge": "a3d77c8847114baa290be5286100b0986e3974c0",
+    "pr": 485,
+    "runtime": [
+      "src/validators/domain.py"
+    ],
+    "tests": [
+      "tests/test_domain.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_domain.py",
+        87
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_domain.py",
+        77
+      ],
+      [
+        "tests/test_domain.py",
+        79
+      ]
+    ]
+  },
+  {
+    "case": "D08",
+    "repo": "python-validators/validators",
+    "number": 373,
+    "base": "d46cd586bdd6b9946d5d421f009794a25650f72e",
+    "merge": "bcb134204edcfdabf0de0e5fc0a5010105659c36",
+    "pr": 374,
+    "runtime": [
+      "src/validators/ip_address.py"
+    ],
+    "tests": [
+      "tests/test_ip_address.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_ip_address.py",
+        191
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_ip_address.py",
+        184
+      ]
+    ]
+  },
+  {
+    "case": "D09",
+    "repo": "scrapy/w3lib",
+    "number": 346,
+    "base": "5922dca5b22d9b84adef70f4f928ce2e1702e73e",
+    "merge": "c5fb11854d676d10deaf9d0db4a6bd5fdae0a9cf",
+    "pr": 347,
+    "runtime": [
+      "w3lib/url.py"
+    ],
+    "tests": [
+      "tests/test_url.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_url.py",
+        1854
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_url.py",
+        1855
+      ],
+      [
+        "tests/test_url.py",
+        1856
+      ]
+    ]
+  },
+  {
+    "case": "D10",
+    "repo": "scrapy/w3lib",
+    "number": 155,
+    "base": "a0aebb95edff638ae1538851c46b00b2a2144400",
+    "merge": "1a21c9d2e799ae4770e7b11d3e7885cd6e4e7052",
+    "pr": 299,
+    "runtime": [
+      "w3lib/encoding.py"
+    ],
+    "tests": [
+      "tests/test_encoding.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_encoding.py",
+        173
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_encoding.py",
+        174
+      ],
+      [
+        "tests/test_encoding.py",
+        175
+      ],
+      [
+        "tests/test_encoding.py",
+        177
+      ]
+    ]
+  },
+  {
+    "case": "D11",
+    "repo": "python-attrs/cattrs",
+    "number": 238,
+    "base": "b3fb197563bd784adcbe7a385bf7d414a9c82829",
+    "merge": "2c6cf5b9f6fefdb6c6d78244bb836e48c14fe482",
+    "pr": 788,
+    "runtime": [
+      "src/cattrs/gen/__init__.py"
+    ],
+    "tests": [
+      "tests/test_gen_dict.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_gen_dict.py",
+        149
+      ],
+      [
+        "tests/test_gen_dict.py",
+        150
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_gen_dict.py",
+        118
+      ],
+      [
+        "tests/test_gen_dict.py",
+        119
+      ],
+      [
+        "tests/test_gen_dict.py",
+        135
+      ],
+      [
+        "tests/test_gen_dict.py",
+        143
+      ],
+      [
+        "tests/test_gen_dict.py",
+        144
+      ],
+      [
+        "tests/test_gen_dict.py",
+        146
+      ],
+      [
+        "tests/test_gen_dict.py",
+        148
+      ]
+    ]
+  },
+  {
+    "case": "D12",
+    "repo": "python-attrs/cattrs",
+    "number": 230,
+    "base": "eddffc415ce8429a02fc8e1d701f085d7b832ac0",
+    "merge": "a6c0900533af780155510343c1472a46fcb984f5",
+    "pr": 765,
+    "runtime": [
+      "src/cattrs/disambiguators.py"
+    ],
+    "tests": [
+      "tests/test_disambiguators.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_disambiguators.py",
+        145
+      ],
+      [
+        "tests/test_disambiguators.py",
+        146
+      ],
+      [
+        "tests/test_disambiguators.py",
+        147
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_disambiguators.py",
+        143
+      ],
+      [
+        "tests/test_disambiguators.py",
+        144
+      ]
+    ]
+  },
+  {
+    "case": "D13",
+    "repo": "python-attrs/cattrs",
+    "number": 721,
+    "base": "a4230d150242a7d21f465c0f029624de71c716c4",
+    "merge": "573915b6b450c23eaf818370ac2e339dd9aee262",
+    "pr": 722,
+    "runtime": [
+      "src/cattrs/strategies/_subclasses.py"
+    ],
+    "tests": [
+      "tests/strategies/test_include_subclasses.py"
+    ],
+    "assertions": [
+      [
+        "tests/strategies/test_include_subclasses.py",
+        623
+      ]
+    ],
+    "context": [
+      [
+        "tests/strategies/test_include_subclasses.py",
+        590
+      ],
+      [
+        "tests/strategies/test_include_subclasses.py",
+        601
+      ],
+      [
+        "tests/strategies/test_include_subclasses.py",
+        606
+      ],
+      [
+        "tests/strategies/test_include_subclasses.py",
+        608
+      ],
+      [
+        "tests/strategies/test_include_subclasses.py",
+        621
+      ]
+    ]
+  },
+  {
+    "case": "D14",
+    "repo": "carpedm20/emoji",
+    "number": 184,
+    "base": "2a757849d841ac2b1eb39534f350535db1e1537b",
+    "merge": "89197c1c275bd493011ba36cb503df6096be00aa",
+    "pr": 185,
+    "runtime": [
+      "emoji/unicode_codes/es.py"
+    ],
+    "tests": [
+      "tests/test_unicode_codes.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_unicode_codes.py",
+        55
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_unicode_codes.py",
+        30
+      ],
+      [
+        "tests/test_unicode_codes.py",
+        31
+      ],
+      [
+        "tests/test_unicode_codes.py",
+        34
+      ],
+      [
+        "tests/test_unicode_codes.py",
+        35
+      ]
+    ]
+  },
+  {
+    "case": "D15",
+    "repo": "dbader/schedule",
+    "number": 608,
+    "base": "4386f4562df3ed24fd198324e279d215db2154d6",
+    "merge": "2dcb5833cdf2b7d7a1bda90c19e2fb7e373e66df",
+    "pr": 623,
+    "runtime": [
+      "schedule/__init__.py"
+    ],
+    "tests": [
+      "test_schedule.py"
+    ],
+    "assertions": [
+      [
+        "test_schedule.py",
+        898
+      ],
+      [
+        "test_schedule.py",
+        914
+      ]
+    ],
+    "context": [
+      [
+        "test_schedule.py",
+        24
+      ],
+      [
+        "test_schedule.py",
+        887
+      ],
+      [
+        "test_schedule.py",
+        895
+      ],
+      [
+        "test_schedule.py",
+        903
+      ],
+      [
+        "test_schedule.py",
+        911
+      ]
+    ]
+  },
+  {
+    "case": "D16",
+    "repo": "dbader/schedule",
+    "number": 485,
+    "base": "a3ecd3548aff70bef15a61baee0d2d7f22f57992",
+    "merge": "3863effe15ec8239ba88c65a4231a67e43b116df",
+    "pr": 569,
+    "runtime": [
+      "schedule/__init__.py"
+    ],
+    "tests": [
+      "test_schedule.py"
+    ],
+    "assertions": [
+      [
+        "test_schedule.py",
+        666
+      ]
+    ],
+    "context": [
+      [
+        "test_schedule.py",
+        665
+      ]
+    ]
+  },
+  {
+    "case": "D17",
+    "repo": "jaraco/inflect",
+    "number": 217,
+    "base": "e9662932b62e32334b01bc1bafb4e3c5a290d971",
+    "merge": "a6487c156c9f0a959ecf8205fa92eaef7f3fdef8",
+    "pr": 283,
+    "runtime": [
+      "inflect/__init__.py"
+    ],
+    "tests": [
+      "tests/test_numwords.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_numwords.py",
+        467
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_numwords.py",
+        466
+      ]
+    ]
+  },
+  {
+    "case": "D18",
+    "repo": "jaraco/inflect",
+    "number": 231,
+    "base": "a58a8a3571f2f3595e59faa1644002fda328713d",
+    "merge": "e9662932b62e32334b01bc1bafb4e3c5a290d971",
+    "pr": 276,
+    "runtime": [
+      "inflect/__init__.py"
+    ],
+    "tests": [
+      "tests/test_compounds.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_compounds.py",
+        84
+      ]
+    ],
+    "context": []
+  },
+  {
+    "case": "D19",
+    "repo": "jaraco/inflect",
+    "number": 172,
+    "base": "99596854bd296af1557db2015cfa98c8104ec155",
+    "merge": "a58a8a3571f2f3595e59faa1644002fda328713d",
+    "pr": 282,
+    "runtime": [
+      "inflect/__init__.py"
+    ],
+    "tests": [
+      "tests/test_pwd.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_pwd.py",
+        309
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_pwd.py",
+        308
+      ]
+    ]
+  },
+  {
+    "case": "D20",
+    "repo": "pallets/markupsafe",
+    "number": 417,
+    "base": "73e6a4886564a554c4a19983d29c97f9fc95457d",
+    "merge": "60a6512315d0ce05e6788808f80be526f2084b3f",
+    "pr": 418,
+    "runtime": [
+      "src/markupsafe/__init__.py"
+    ],
+    "tests": [
+      "tests/test_markupsafe.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_markupsafe.py",
+        72
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_markupsafe.py",
+        76
+      ],
+      [
+        "tests/test_markupsafe.py",
+        80
+      ],
+      [
+        "tests/test_markupsafe.py",
+        81
+      ]
+    ]
+  },
+  {
+    "case": "D21",
+    "repo": "chardet/chardet",
+    "number": 486,
+    "base": "67d3216957ac96c9069749cfd219ad37d7bf2ffc",
+    "merge": "d2a4dc2f014c1552871cb36248f12337a01e852d",
+    "pr": 487,
+    "runtime": [
+      "src/chardet/registry.py"
+    ],
+    "tests": [
+      "tests/test_api.py",
+      "tests/test_markup.py",
+      "tests/test_registry.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_api.py",
+        886
+      ],
+      [
+        "tests/test_markup.py",
+        373
+      ],
+      [
+        "tests/test_registry.py",
+        443
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_api.py",
+        884
+      ],
+      [
+        "tests/test_api.py",
+        885
+      ],
+      [
+        "tests/test_markup.py",
+        362
+      ],
+      [
+        "tests/test_markup.py",
+        372
+      ],
+      [
+        "tests/test_registry.py",
+        430
+      ]
+    ]
+  },
+  {
+    "case": "D22",
+    "repo": "chardet/chardet",
+    "number": 484,
+    "base": "14e77d3b5b77342494f51b0f46adffdad9db8ee1",
+    "merge": "31ac3fe8773c375b42ed09f579655d0389e11089",
+    "pr": 485,
+    "runtime": [
+      "src/chardet/pipeline/magic.py",
+      "src/chardet/pipeline/orchestrator.py"
+    ],
+    "tests": [
+      "tests/test_mime_type.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_mime_type.py",
+        93
+      ],
+      [
+        "tests/test_mime_type.py",
+        94
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_mime_type.py",
+        70
+      ],
+      [
+        "tests/test_mime_type.py",
+        76
+      ],
+      [
+        "tests/test_mime_type.py",
+        80
+      ],
+      [
+        "tests/test_mime_type.py",
+        84
+      ],
+      [
+        "tests/test_mime_type.py",
+        90
+      ],
+      [
+        "tests/test_mime_type.py",
+        92
+      ]
+    ]
+  }
+]

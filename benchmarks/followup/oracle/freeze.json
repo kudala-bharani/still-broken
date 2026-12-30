@@ -1,0 +1,20 @@
+{
+  "sealed_at": "2026-12-29T03:19:56Z",
+  "sha256": {
+    "protocol.md": "7bb7617501a0d640e9db33a70d0ac78b849cb42609dbe94ae5136d5a01f6db61",
+    "preregister.py": "01b294736091b7c57711a2111c363936447464a31343a400695aaa2aa41dfc6c",
+    "precommit.json": "100f3c8b0dc6d17f79a99d78bd536d653ea8fb9c63823a2be07d50e42bc9f847",
+    "repositories.json": "ba2e4b19154f08f123bacf41621f5023489c86791d0011f35d42f764b738a1db",
+    "method.md": "abbb69b38a25f988988d9ed067a8511136051ca52f6f387b2c54041c04183a73",
+    "audit.py": "6159a3d426d41834d498f7128649f74441b0dd3f5001b09accc13f82b22e1b29",
+    "manifest.json": "6156d90834a7415d445d60a216b6f7fd89e5d7ec34508684377bb060d9428c34",
+    "bases.json": "0fe3e3103e496bd42afec2066ea02407da07424afcae51f4068fe085aaa1604b",
+    "private/runtime.json": "2028b0673f679b5607ed3ed461f73c060cf2e2d98732eb4efa9b0f6e85d36bf3",
+    "private/labels.json": "7e967203f3821640b6b4010c4fc122999b125fbf2c041523300e7c40064614a3",
+    "private/expectations.json": "96622d38b78348988fe04f9bdeb88fe586ebf3328fde4610d4730eee734ebac5",
+    "private/confirmation.json": "bf85a5910be57ed80b9d68a7c0fbda390516cfc53504f5393617b5b399959392",
+    "private/selection.json": "ad789f080f3fca37717bb7b1d9f7b44bacb95b576af36f353491125cdc913ee4",
+    "private/trail.json": "1f596c2a1b5114fd5c9d47fd21275ae9a2a25ac14ab56996524a8621b0c5bf0c",
+    "private/audit.json": "ab1c8d168cba9cf8ee9f9f24d06913fd4edc60b0571f21cf50b22a5d7d8c2886"
+  }
+}

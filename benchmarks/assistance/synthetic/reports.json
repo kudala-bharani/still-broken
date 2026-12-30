@@ -1,0 +1,362 @@
+[
+  {
+    "id": "S01",
+    "title": "Missing cells should keep their marked positions",
+    "body": "Repro from the data import tests\n\n```pycon\n>>> gridreader.decode_row('4,_,0,_', missing='_')\n[4, 0]\n```\n\nExpected result\n\n```py\n[4, None, 0, None]\n```\n\nThe row has four columns, including two missing measurements.",
+    "call": "gridreader.decode_row('4,_,0,_', missing='_')"
+  },
+  {
+    "id": "S02",
+    "title": "Trailing empty fields disappear on import",
+    "body": "The import drops the two spare cells at the end of each row. I narrowed it down to the splitter.\n\n```python\nfields = wirecells.split('a|b||', keep_empty=True)\n```\n\nThe value in `fields` should be `['a', 'b', '', '']`. It is `['a', 'b']` here.",
+    "call": "wirecells.split('a|b||', keep_empty=True)"
+  },
+  {
+    "id": "S03",
+    "title": "The outline encoder flips the closed flag on short lines",
+    "body": "Reproduction\n\n```py\nline = plotwire.pack([[7, 4], [3, 2]], layer='base')\n```\n\nThe whole value I expect from `line` is below.\n\n```py\n{'layer': 'base', 'points': [[7, 4], [3, 2]], 'closed': False}\n```\n\nIt comes back with `closed` set to True.",
+    "call": "plotwire.pack([[7, 4], [3, 2]], layer='base')"
+  },
+  {
+    "id": "S04",
+    "title": "Which estimate is being displayed in the sidebar?",
+    "body": "The panel shows `'5.00 km'`. Here's the display test.\n\n```python\ndistance = ridgecalc.length([2, 4, 7])\nassert f'{distance:.2f} km' == '5.00 km'\n```\n\nThere are several valid estimates that round to this string. Can the UI show another decimal place?",
+    "call": "ridgecalc.length([2, 4, 7])"
+  },
+  {
+    "id": "S05",
+    "title": "How should an empty set of stops be represented?",
+    "body": "An empty schedule makes `platforms.first([])` crash while drawing the sign. I'd be happy with `None` or an empty string `''`. Both of those render correctly here. Can we settle on one before the next release?",
+    "call": "platforms.first([])"
+  },
+  {
+    "id": "S06",
+    "title": "An empty vote produces a list in the summary",
+    "body": "Can we keep the return shape consistent for an empty ballot box?\n\n```python\nassert pollfold.histogram(['yes']) == {'yes': 1}\nassert pollfold.histogram([]) == {}\n```\n\nThe second line fails because it gets `[]`.",
+    "call": "pollfold.histogram([])"
+  },
+  {
+    "id": "S07",
+    "title": "A blank plant code reaches the shipping queue",
+    "body": "The receiving tool now stores the result of `sproutcode.decode('  ')` as a valid row. A code made of spaces should be rejected with an exception before a row is accepted.\n\nThe receiving tool has a common error handler for failed scans.",
+    "call": "sproutcode.decode('  ')"
+  },
+  {
+    "id": "S08",
+    "title": "Two specifications disagree on counting the closing day",
+    "body": "Our service notes say `dayblocks.width(4, 8)` should return 5 because both ends count. The current acceptance test contains this line.\n\n```python\nassert dayblocks.width(4, 8) == 4\n```\n\nBoth documents are still marked current. Which one should we follow?",
+    "call": "dayblocks.width(4, 8)"
+  },
+  {
+    "id": "S09",
+    "title": "Unwrapping an empty pair should preserve an empty string",
+    "body": "I can unwrap `[seed]` just fine, but `bracketbox.unwrap('[]', strict=True)` yields None. This is the test I want to pass.\n\n```python\nassert '' == bracketbox.unwrap('[]', strict=True)\n```\n\nThe downstream text field accepts a zero-length string.",
+    "call": "bracketbox.unwrap('[]', strict=True)"
+  },
+  {
+    "id": "S10",
+    "title": "Shuffling the palette leaves the original list untouched",
+    "body": "The one-line reproduction is `shadebag.reverse(['mint', 'rust'])`. Here is what I want to check in the caller.\n\n```python\ncolors = ['mint', 'rust']\nshadebag.reverse(colors)\nassert colors == ['rust', 'mint']\n```\n\nThe concern is whether the input was updated in place. We ignore the return value.",
+    "call": "shadebag.reverse(['mint', 'rust'])"
+  },
+  {
+    "id": "S11",
+    "title": "Half steps below zero round toward zero",
+    "body": "The positive side of the scale behaves correctly. `gradebook.snap(2.75, step=0.5)` gives 3.0.\n\nFor `gradebook.snap(-2.75, step=0.5)` I'd expect `-3.0` under the same tie rule. The answer on the instrument panel is -2.5.",
+    "call": "gradebook.snap(-2.75, step=0.5)"
+  },
+  {
+    "id": "S12",
+    "title": "Overlapping samples lose the second offset",
+    "body": "Searching without overlap gives `[0]`, which is fine. The option appears to have stopped taking effect.\n\n```python\nassert [0, 2] == tracecuts.find_all('ababa', 'aba', overlap=True)\n```\n\nThe assertion fails with the same single match.",
+    "call": "tracecuts.find_all('ababa', 'aba', overlap=True)"
+  },
+  {
+    "id": "S13",
+    "title": "Currency reader still accepts floats with the flag off",
+    "body": "```pycon\n>>> coinreader.cents(1.25, allow_float=False)\n125\n```\n\nI had expected a `TypeError` here. The same call with `allow_float=True` is the one that should return 125. Both branches succeed today.",
+    "call": "coinreader.cents(1.25, allow_float=False)"
+  },
+  {
+    "id": "S14",
+    "title": "The calibration result is outside its tolerance",
+    "body": "I see `10.7` from `gaugetrim.fit([9.8, 10.1, 10.2])`. The calibration standard only requires the reading to be within 0.2 of 10.0. In our test suite that looks like this.\n\n```python\nassert gaugetrim.fit([9.8, 10.1, 10.2]) == pytest.approx(10.0, abs=0.2)\n```",
+    "call": "gaugetrim.fit([9.8, 10.1, 10.2])"
+  },
+  {
+    "id": "S15",
+    "title": "Where does the extra pause come from?",
+    "body": "I have trouble explaining the pause counter on this short recording.\n\n```pycon\n>>> cuewheel.pauses('tap..tap')\n3\n```\n\nIs the gap at the beginning included? I couldn't find the counting convention in the guide.",
+    "call": "cuewheel.pauses('tap..tap')"
+  },
+  {
+    "id": "S16",
+    "title": "The edge of a closed interval is being excluded",
+    "body": "Could we keep the end points in closed bands? The lower edge already works. The failure is on the upper one.\n\n```python\nassert bandrules.includes(10, lower=2, upper=10, closed=True) is True\n```\n\nThis assertion is part of our validation checks.",
+    "call": "bandrules.includes(10, lower=2, upper=10, closed=True)"
+  },
+  {
+    "id": "S17",
+    "title": "Zero-width crop is recorded as one strip",
+    "body": "Using an open right edge, I see a strip of width zero in the cutting plan.\n\nCall\n`stripcut.spans(start=2, stop=2, closed=False)`\n\nActual\n`[(2, 2)]`\n\nExpected\n`[]`\n\nA crop at a single coordinate should produce an empty list.",
+    "call": "stripcut.spans(start=2, stop=2, closed=False)"
+  },
+  {
+    "id": "S18",
+    "title": "Generated parcel sequence needs sorting before display",
+    "body": "```python\nlabels = hatchlist.labels('blue')\nlabels.sort()\nassert labels == ['A', 'B', 'C']\n```\n\nThe test fails on a duplicate label. The supplier can deliver the three labels in any order, which is why the test sorts them first.",
+    "call": "hatchlist.labels('blue')"
+  },
+  {
+    "id": "S19",
+    "title": "A color label loses its capital after decoration",
+    "body": "I can reproduce the issue with the two transformations below.\n\n```python\nbase = wraptone.normalize(' blue ')\nlabel = wraptone.decorate(base, suffix='!')\nassert label == 'Blue!'\n```\n\nOn the printed card the result is 'blue!'. Which of these stages usually sets the letter case?",
+    "call": "wraptone.normalize(' blue ')"
+  },
+  {
+    "id": "S20",
+    "title": "Looking past the final stop wraps to the first",
+    "body": "```python\nassert stopmap.next_stop([2, 4, 9], after=4) == 9\nassert stopmap.next_stop([2, 4, 9], after=9) is None\n```\n\nThe second assertion fails on this week's build. The route ends at stop 9 and has no return trip.",
+    "call": "stopmap.next_stop([2, 4, 9], after=9)"
+  },
+  {
+    "id": "S21",
+    "title": "A quoted word gets escaped twice in plain mode",
+    "body": "The plain caption shouldn't contain literal backslashes. I added a small check that currently fails.\n\n```python\ncaption = captionkit.clean('mark \"wet\" here', mode='plain')\nassert caption == 'mark \"wet\" here'\n```\n\nThe HTML mode has different rules and still works.",
+    "call": "captionkit.clean('mark \"wet\" here', mode='plain')"
+  },
+  {
+    "id": "S22",
+    "title": "Small map links need a faster preview",
+    "body": "On a cold cache `pinpath.thumbnail('north', size=64)` takes roughly 230 ms. Expected time is under 50 ms for this input. The image itself looks fine. Is there a quick way to skip full-size interpolation?",
+    "call": "pinpath.thumbnail('north', size=64)"
+  },
+  {
+    "id": "S23",
+    "title": "Trailing tab raises while loading a caption",
+    "body": "Here is the last thing printed by the batch runner.\n\n```pycon\n>>> captionline.parse('cover\\t')\nTraceback (most recent call last):\n    ...\nValueError: blank field\n```\n\nI expect this to complete without an exception. Both skipping and keeping that field are acceptable for our use.",
+    "call": "captionline.parse('cover\\t')"
+  },
+  {
+    "id": "S24",
+    "title": "Invoice code sometimes drops its site tag",
+    "body": "Observed in the export tool\n\n```pycon\n>>> billstamp.code('west', 18)\n'018'\n```\n\nI expect the completed text to start with `'W-'`. The suffix includes a generated revision and will vary across exports.",
+    "call": "billstamp.code('west', 18)"
+  },
+  {
+    "id": "S25",
+    "title": "Right padding after a Greek label",
+    "body": "With the compact legend enabled, the units column drifts one place to the left. Here is the smallest check I can give you.\n\n```python\nlabel = cellpress.pad('Ω', width=4, fill='.')\nassert label == 'Ω...'\n```\n\nI get only two dots after the omega.",
+    "call": "cellpress.pad('Ω', width=4, fill='.')"
+  },
+  {
+    "id": "S26",
+    "title": "Totals appear to depend on a cached tax setting",
+    "body": "If I select the reduced rate first, `cartmath.total([10, 20])` should give `33`. With the standard rate selected the same call should give `36`.\n\nThe setting lives in the open checkout session. I could reproduce the switch in the UI but haven't recorded the rate used on startup.",
+    "call": "cartmath.total([10, 20])"
+  },
+  {
+    "id": "S27",
+    "title": "Decimal percentage conversion truncates the half",
+    "body": "My minimal example is `ratepanel.percent('0.075', places=1)`. On the dashboard the raw return value is `7` before any formatting takes place.\n\nI expect the number `7.5`. A string with a percent sign would break the sorting code.",
+    "call": "ratepanel.percent('0.075', places=1)"
+  },
+  {
+    "id": "S28",
+    "title": "First-seen ordering in material totals",
+    "body": "We print the labels in the order they were first scanned. This matters even when the counts are right.\n\n```python\ncounts = stockcard.totals(['zinc', 'tin', 'zinc'])\n```\n\nExpected `counts` is `{'zinc': 2, 'tin': 1}`, with zinc first. Today the printed mapping starts with tin.",
+    "call": "stockcard.totals(['zinc', 'tin', 'zinc'])"
+  },
+  {
+    "id": "S29",
+    "title": "Earlier timestamps produce a positive step count",
+    "body": "For the forward direction, `tickgap.steps(1000, 980, quantum=5)` should give 4. The reverse is currently positive too.\n\nThe expected integer from `tickgap.steps(980, 1000, quantum=5)` is `-4`. The sign tells us which line to draw first.",
+    "call": "tickgap.steps(980, 1000, quantum=5)"
+  },
+  {
+    "id": "S30",
+    "title": "Package selection has two incompatible fallback rules",
+    "body": "The old help panel says the expected result for `rollpick.choose([], fallback='spare')` is `'spare'`. The new draft says the same input should raise `LookupError`.\n\nNeither change has been approved yet. Could we agree on the failure behavior before I submit an assertion?",
+    "call": "rollpick.choose([], fallback='spare')"
+  },
+  {
+    "id": "S31",
+    "title": "A one-column legend has a blank row at the bottom",
+    "body": "Minimal reproduction in the Python console\n\n```pycon\n>>> mapkey.render(['oak', 'fir'], columns=1)\n'oak\\nfir\\n'\n```\n\nExpected text, written as a Python string so the final character is clear\n\n```python\n'oak\\nfir'\n```\n\nThere should be exactly one line break between the names.",
+    "call": "mapkey.render(['oak', 'fir'], columns=1)"
+  },
+  {
+    "id": "S32",
+    "title": "Late failure while validating a stitched page",
+    "body": "I expected the page validator to raise `ValueError` after the join. The join alone is allowed to produce an incomplete result.\n\n```python\npage = pageframe.combine('top', 'bottom')\nwith pytest.raises(ValueError):\n    pageframe.validate(page)\n```\n\nThe validator currently lets it through.",
+    "call": "pageframe.combine('top', 'bottom')"
+  },
+  {
+    "id": "S33",
+    "title": "Point the overflow message at the bad column",
+    "body": "Running `panelnum.read('9E800', width=6)` currently raises `OverflowError` with the text `number too large`.\n\nExpected diagnostic\nThe message should include `'column 6'`. I'm changing the wording check only and haven't decided which error class is appropriate.",
+    "call": "panelnum.read('9E800', width=6)"
+  },
+  {
+    "id": "S34",
+    "title": "Parser prints an old expectation in the diagnostic",
+    "body": "My console session is below.\n\n```pycon\n>>> leafread.explain('leaf=')\n'Expected a number, got end of input'\n```\n\nIs that sentence generated by the lexer or the parser? I need to locate the translation key before suggesting a revision.",
+    "call": "leafread.explain('leaf=')"
+  },
+  {
+    "id": "S35",
+    "title": "Metadata drops the unit field for zero readings",
+    "body": "Repro in a small check\n\n```python\nentry = metercard.record(0, unit='kg')\nassert entry['unit'] == 'kg'\n```\n\nThe record also contains a timestamp, a sample number and some optional flags. The unit is used to select the label design.",
+    "call": "metercard.record(0, unit='kg')"
+  },
+  {
+    "id": "S36",
+    "title": "Tied checkpoints change places when ranks are added",
+    "body": "Both checkpoints finished together. The first one entered should be shown first. I expect the following complete list from `lapboard.rank(['west', 'east'], [8, 8])`.\n\n```python\n[{'name': 'west', 'rank': 1}, {'name': 'east', 'rank': 1}]\n```\n\nI get the same two records in the opposite order.",
+    "call": "lapboard.rank(['west', 'east'], [8, 8])"
+  },
+  {
+    "id": "S37",
+    "title": "A warm batch passes the all-cured check",
+    "body": "At least one piece is still warm, so the release light should stay off. The reduced example below currently returns True.\n\n```py\nready = kilncheck.ready(['cured', 'warm'], require_all=True)\n```\n\nExpected return value for `ready` is `False`.",
+    "call": "kilncheck.ready(['cured', 'warm'], require_all=True)"
+  },
+  {
+    "id": "S38",
+    "title": "A dotted opening range loses its closing bound",
+    "body": "The editor saves whole hours as an inclusive pair. I can reproduce the changed right edge without opening the editor.\n\n```py\n>>> dialplate.read_window('14..17')\n(14, 14)\n```\n\nThe pair should be `(14, 17)` so the closing hour survives a round trip.",
+    "call": "dialplate.read_window('14..17')"
+  },
+  {
+    "id": "S39",
+    "title": "The splitter test is rejecting a duplicate block",
+    "body": "One way to demonstrate the problem is below.\n\n```python\nvalue = woodsplit.parts('ab-ab')\nassert value != ['ab', 'ab', 'ab']\n```\n\nEvery extra block adds another cut to the job list.",
+    "call": "woodsplit.parts('ab-ab')"
+  },
+  {
+    "id": "S40",
+    "title": "A zero column count leaks a division failure",
+    "body": "When calling `tilegrid.arrange(8, columns=0)` I get `ZeroDivisionError`. The other layout options report bad dimensions during validation.\n\nExpected exception\n`ValueError`\n\nPlease use the same error class for zero columns.",
+    "call": "tilegrid.arrange(8, columns=0)"
+  },
+  {
+    "id": "S41",
+    "title": "Restoring archived shelves should keep some matches",
+    "body": "I just need the filter to return at least one matching item. The catalog varies from installation to installation.\n\n```python\nmatches = shelfsearch.matches('linen', archive=True)\nassert matches\n```\n\nAfter the upgrade the search comes back empty.",
+    "call": "shelfsearch.matches('linen', archive=True)"
+  },
+  {
+    "id": "S42",
+    "title": "Archive labels use two separators on Windows",
+    "body": "The archive is created on a different machine from the one that reads it. Here are the Python representations, including escapes.\n\n```pycon\n>>> cratepath.join('panels', 'green.ini', style='windows')\n'panels\\\\\\\\green.ini'\n```\n\nExpected Python literal\n\n```py\n'panels\\\\green.ini'\n```",
+    "call": "cratepath.join('panels', 'green.ini', style='windows')"
+  },
+  {
+    "id": "S43",
+    "title": "Copper tile appears under a temporary color map",
+    "body": "My test installs a custom color map for the duration of the preview.\n\n```python\nwith tilelook.use_map({'copper': 'orange'}):\n    assert tilelook.color('copper') == 'orange'\n```\n\nThe failure happens inside that scope. The built-in colors can differ by theme.",
+    "call": "tilelook.color('copper')"
+  },
+  {
+    "id": "S44",
+    "title": "Divider is kept when splitting a bilingual header",
+    "body": "I used a full-width vertical bar in a table heading. With the ASCII version I get two columns. For the full-width one the console prints a single string inside the list.\n\n```python\nassert headcells.divide('甲｜乙', delimiter='｜') == ['甲', '乙']\n```",
+    "call": "headcells.divide('甲｜乙', delimiter='｜')"
+  },
+  {
+    "id": "S45",
+    "title": "Export can start at either end of a corridor",
+    "body": "The failed check recorded the two exits in this order.\n\n```pycon\n>>> cornermap.ends('east hall')\n['side', 'main']\n```\n\nBoth `['main', 'side']` and `['side', 'main']` are valid according to the drawing. The downstream test should accept either order.",
+    "call": "cornermap.ends('east hall')"
+  },
+  {
+    "id": "S46",
+    "title": "Release change in the fallback scale",
+    "body": "The same reproduction prints different numbers depending on which wheel I install.\n\n```python\nprint(lenscale.factor('half', fallback=2))\n```\n\nPrevious release\n`0.5`\n\nCurrent release\n`2`\n\nWhich meaning of fallback is supported? I'm updating the manual and don't know which result to document.",
+    "call": "lenscale.factor('half', fallback=2)"
+  },
+  {
+    "id": "S47",
+    "title": "Imported measurements differ from the reference calculation",
+    "body": "The comparison below fails after switching the friction model.\n\n```python\nreference = legacycurve.loss(12, elbows=3)\nmeasured = pipefit.loss(12, elbows=3)\nassert measured == reference\n```\n\nThe reference table is installed separately. Could a missing row in the reference table explain the difference?",
+    "call": "pipefit.loss(12, elbows=3)"
+  },
+  {
+    "id": "S48",
+    "title": "Option for keeping comments is confusing in the lexer",
+    "body": "I tried the default first.\n\n```pycon\n>>> plantlex.scan('x # note')\n['x']\n```\n\nThe case I need fixed is this one.\n\n```python\nassert plantlex.scan('x # note', comments=True) == ['x', '# note']\n```\n\nI don't have a preference for the default.",
+    "call": "plantlex.scan('x # note')"
+  },
+  {
+    "id": "S49",
+    "title": "Remainder goes into the last trays",
+    "body": "Packing 17 tiles into five trays is enough to see it.\n\nInvocation\n`trayplan.divide(17, trays=5)`\n\nExpected distribution\n`[4, 4, 3, 3, 3]`\n\nActual distribution\n`[3, 3, 3, 4, 4]`\n\nThe loader always starts at tray zero.",
+    "call": "trayplan.divide(17, trays=5)"
+  },
+  {
+    "id": "S50",
+    "title": "Unrecognized length suffix no longer reports the unit error",
+    "body": "Input with a valid number followed by a made-up suffix used to reach the unit handler. I reduced the regression to `rulemeasure.parse('2fl')`.\n\nActual exception is `ValueError`.\nExpected exception is `UnknownUnitError`.\n\nThe editor offers a unit picker for the latter.",
+    "call": "rulemeasure.parse('2fl')"
+  },
+  {
+    "id": "S51",
+    "title": "Missing ranges after a partial scan",
+    "body": "Reported values for the scan\n\n```pycon\n>>> reedbands.collect(20, 24)\n[(20, 21)]\n```\n\nExpected behavior\nThere should be two ranges in the result. We still have an open decision about which range owns the boundary at 22.",
+    "call": "reedbands.collect(20, 24)"
+  },
+  {
+    "id": "S52",
+    "title": "Missing palette entry bypasses strict lookup",
+    "body": "Loose lookup can give me `None` for a missing entry. I rely on strict lookup to signal an unknown name.\n\n`palettepick.lookup({'blue': 4}, 'amber', strict=True)` should raise `KeyError`. It currently returns None just like the loose version.",
+    "call": "palettepick.lookup({'blue': 4}, 'amber', strict=True)"
+  },
+  {
+    "id": "S53",
+    "title": "Collapsing repeated stops unwraps a lone entry",
+    "body": "The shortest failing example I have found is `piernames.distinct(('north', 'north'))`. It gives `'north'` as a bare string. The return value should be `('north',)` so unpacking a tuple still works.",
+    "call": "piernames.distinct(('north', 'north'))"
+  },
+  {
+    "id": "S54",
+    "title": "Reading an item from an empty tray quietly returns None",
+    "body": "Our retry loop handles an out-of-range position as a missing parcel. It now falls through with a null parcel instead. Here is the failing test.\n\n```python\nwith pytest.raises(IndexError):\n    parceltray.take([], index=0)\n```\n\nThere is no exception on this branch.",
+    "call": "parceltray.take([], index=0)"
+  },
+  {
+    "id": "S55",
+    "title": "Second scanner replaces the first result",
+    "body": "I'm comparing two modes in a scratch test. The first call is still there to warm up the reader.\n\n```python\nrows = reedscan.rows('plain')\nrows = reedscan.rows('wide')\nassert rows == [2, 5, 9]\n```\n\nThe first item in the wide scan has moved to the end.",
+    "call": "reedscan.rows('plain')"
+  },
+  {
+    "id": "S56",
+    "title": "An explicit zero fallback is ignored",
+    "body": "In an empty round I need the fallback to be passed through unchanged. With a fallback of 3 the function gives me 3.\n\n`scoreline.mean([], fallback=0)` returns None. It should return the integer `0`.",
+    "call": "scoreline.mean([], fallback=0)"
+  },
+  {
+    "id": "S57",
+    "title": "How do I read the regular frost markers?",
+    "body": "The regression check is for compact output.\n\n```python\nregular = frostline.mark('low', compact=False)\ncompact = frostline.mark('low', compact=True)\nassert compact == 'L'\n```\n\nWhat is the format of `regular` supposed to be? I can't find a sample in the documentation.",
+    "call": "frostline.mark('low', compact=False)"
+  },
+  {
+    "id": "S58",
+    "title": "Empty levels are missing from the floor index",
+    "body": "Please keep the level order as supplied, even when a level has no tags. Our small regression check is below.\n\n```python\nresult = leveltags.freeze({'floor': ['east', 'west'], 'roof': []})\nassert result == {'floor': ('east', 'west'), 'roof': ()}\n```\n\nThe roof entry vanishes on the current branch.",
+    "call": "leveltags.freeze({'floor': ['east', 'west'], 'roof': []})"
+  },
+  {
+    "id": "S59",
+    "title": "Iterator skips the final unpaired chip",
+    "body": "The issue only shows up as I consume the stream.\n\n```python\nstream = chipstream.walk('ABC', stride=2)\nassert list(stream) == ['AB', 'C']\n```\n\nDoes the last iteration stop too early? We still need a lazy iterator from the original function.",
+    "call": "chipstream.walk('ABC', stride=2)"
+  },
+  {
+    "id": "S60",
+    "title": "Bounding box results should be immutable",
+    "body": "The renderer needs to use a box as a cache key. Here's the test that fails for me.\n\n```python\nbox = outlinebox.bounds([[1, 4], [2, 9]])\nassert isinstance(box, tuple)\n```\n\nThe result currently comes back as a mutable list.",
+    "call": "outlinebox.bounds([[1, 4], [2, 9]])"
+  }
+]

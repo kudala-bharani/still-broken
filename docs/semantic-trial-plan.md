@@ -1,0 +1,16 @@
+# Supplementary experiment on reading the intended result
+
+Group I produced zero strict predictions for the four frozen arms. The latest of those arms selected 12 calls but supplied only two expectations, both on projects that failed to import. Four other calls showed a change without a predicted result. Preserve I as the first independent evaluation of v6. It is now development data.
+
+## New question
+
+Can an additional local reader identify the requested value when the existing planner found the relevant call but left its answer open? The additional reading step may choose among data spans and fixed transformations of those spans. It must not use the later source, observations, upstream tests, linked reports or free-form answers written by the model. Reviewers and the exact exported test determine whether a prediction counts.
+
+## Fixed comparison
+
+* Preserve the [original four arms](evidence-trial-plan.md) and [replication](evidence-replication.md). The registered group J remains unseen by the planner developer. Its order and eligibility, exclusions, quota and stopping rule remain fixed. Freeze the supplemental planner, scorer and protocol before seeing a single selected issue identity, report, prediction or measurement from J.
+* Compare the original v6 decision, v7 with the same on-device model, and v7 without inference. Keep the same first parent, same issue content, one initial decision, 90 seconds, four calls total, 384 generated tokens at most per call and a 12,288-token prompt limit. The original v6 prediction must match its separate four-arm record. Count all sampled cases. No manual answers, source supplements or alternate setup enter these scores.
+* Seal all decisions before running either revision. Mix the distinct proposals from both experiments for the same two independent, blinded AI reviewers. Identical proposals share their judgments. Seal votes before comparing either revision. A new run must pass the same review, repeated observation, independent unittest replay and receipt checks as the four original arms. A source above the historical archive limits earns a source error for every arm with zero planning time, no prediction and an all-zero digest marking the missing index. Never replace the case.
+* The main supplemental comparison is the paired strict count on J against v6. Report the typed or exception count separately from narrower properties, gains and losses against both comparators, and the two-sided sign test on discordant outcomes. Interpret these descriptively given repeated projects and multiple development rounds. Report the separate results on I as development, reusing votes for byte-identical proposals. Any trials with setup changes are diagnostic only.
+
+Before the supplemental freeze, the H development reviews also identified over-specific claims about typed returns and final newlines. On both v7 arms, apply a fixed scope check to three categories of earlier predictions. A verbally requested display, a printed query and two agreeing working references can only establish the displayed lines. Revalidate that projection or leave the result open. Count such tests only in the narrower category. This adjustment cannot change the original four-arm scores.

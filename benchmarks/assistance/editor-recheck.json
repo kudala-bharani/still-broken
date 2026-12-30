@@ -1,0 +1,253 @@
+{
+  "scope": "Development replay after seeing the results. Automatically try every suggestion in the lab. No human decisions, new votes or forecast credit.",
+  "input": "fadaac42ac240049f4074407ed978817777947f92b771be4b9fc0e7af94bb067",
+  "component": "result-review/2",
+  "rows": [
+    {
+      "id": "G01",
+      "action": "6cd6ddbad8793b072e5f9363cc4a7bb7b38ad7abb6b58ae48a8c6c4e24415e15",
+      "suggested": true,
+      "call_count": 1,
+      "expected": "10eef084492a9072e319f3ced89655a862b0e67542c30d97b25b4794b21a3425",
+      "lines": [
+        9,
+        9
+      ],
+      "result": "changed_to_expected",
+      "receipt": "904456ab681f7a1f14ccd871a238f5d77ff21422246734721e0ebe18eddbf41a",
+      "matches_characterization": true,
+      "tests": [
+        "fail",
+        "pass"
+      ]
+    },
+    {
+      "id": "G02",
+      "action": "d7308e6508e4ec2febac86e88c4743394733c6e03a3fc2f42477807b9993a94f",
+      "suggested": true,
+      "call_count": 1,
+      "expected": "c81c8ff0efd4d6218184b435ff8a2bbc9d33038f3ac0b20b44595836fef71c4d",
+      "lines": [
+        5,
+        5
+      ],
+      "result": "changed_to_expected",
+      "receipt": "51573aa55d061cead0d7b6d470a1a9b9d1b6857b4e3385615568452d4225f5cd",
+      "matches_characterization": true,
+      "tests": [
+        "fail",
+        "pass"
+      ]
+    },
+    {
+      "id": "G03",
+      "action": "de9812981cdd32a9b591eeaa5b082d29289d3ebfc165176cbdfa3be07502749c",
+      "suggested": true,
+      "call_count": 1,
+      "expected": "6a99b00318f69d9b7cab2f05da8b0de03bd595992691ae933f9117b894cc9bb7",
+      "lines": [
+        29,
+        29
+      ],
+      "result": "changed_to_expected",
+      "receipt": "a9b277926a5b8bc696a91d5f888377aa68922929d81c6957a1344747afabfb84",
+      "matches_characterization": true,
+      "tests": [
+        "fail",
+        "pass"
+      ]
+    },
+    {
+      "id": "G04",
+      "action": "a7d72221911d161bc7757401ab907450bb0b30526e9c7529b02215d5d4ce07f2",
+      "suggested": true,
+      "call_count": 1,
+      "expected": "6d9fbb779576f705c93288d88629e89a6a9b83ecde3a31f9c4efa02941f1177d",
+      "lines": [
+        22,
+        22
+      ],
+      "result": "changed_to_expected",
+      "receipt": "f461ee5ee8ddb6b1ab3c3d57d7f4f71d5992238a6da6354b97073e2b4b8309de",
+      "matches_characterization": true,
+      "tests": [
+        "fail",
+        "pass"
+      ]
+    },
+    {
+      "id": "G05",
+      "action": "21f4f18793f64e543b55a88aabe962269ca2b652cd066d3db1a2983ffe5d61b0",
+      "suggested": true,
+      "call_count": 1,
+      "expected": "5ccdc42b23489e0f4b07b2f747ba06406f88c2febdc94f6ede88b9db623aff5c",
+      "lines": [
+        11,
+        11
+      ],
+      "result": "inconclusive",
+      "receipt": "1f1b6d5ed0922457d0fb4acc5ead8aa4d90d39c002a8cbd7b5b1291f502453ea",
+      "matches_characterization": false,
+      "tests": []
+    },
+    {
+      "id": "G06",
+      "action": "ed67956be7ce4558fa421fc835cbca2997f680a22404ce07244fc4ff2ef1d990",
+      "suggested": false,
+      "call_count": 1,
+      "expected": null,
+      "lines": null,
+      "result": "inconclusive",
+      "receipt": "3c7a9e4421802f93e3aeefe7cfd79883e458ed97d88b252a902ba4f1cdfd095d",
+      "matches_characterization": false,
+      "tests": []
+    },
+    {
+      "id": "G07",
+      "action": "5424ab1c00af89b466089093fd7a73d4559b342498f5b65e7bdc89ad7f587ece",
+      "suggested": true,
+      "call_count": 1,
+      "expected": "817845f61b7939d4040ad4001857a9f9bfe35e33801df033dbfd05d460175c7d",
+      "lines": [
+        23,
+        26
+      ],
+      "result": "inconclusive",
+      "receipt": "a4051a6b2b5f3aaf01bf856e74ee4e7f888c437b2222d0d38227e93aa1cc09a9",
+      "matches_characterization": false,
+      "tests": []
+    },
+    {
+      "id": "G08",
+      "action": "86810934fa0f40e9f23ed45a33cf74100d9b9d7641076dddb8aecb0d23c64b87",
+      "suggested": false,
+      "call_count": 0,
+      "expected": null,
+      "lines": null,
+      "result": "abstained",
+      "receipt": null,
+      "matches_characterization": false,
+      "tests": []
+    },
+    {
+      "id": "G09",
+      "action": "d63643d3e3ecf0fa6fce82b911389c2c79fd5e26d2373c4998456ad80e30174d",
+      "suggested": true,
+      "call_count": 1,
+      "expected": "995d8087fe7fe9a39a9799b761da29e6729fd057c67824b0517e6ea363fdf0a6",
+      "lines": [
+        29,
+        33
+      ],
+      "result": "changed_to_expected",
+      "receipt": "7cabae1c2766f37af9b167e2edcbdda9f9c0e5a508a91f00b09e879a941c947d",
+      "matches_characterization": true,
+      "tests": [
+        "fail",
+        "pass"
+      ]
+    },
+    {
+      "id": "G10",
+      "action": "c9b7bece5cc6090efafbad7b43ef45b2c2db819251c401164d70d1eb62a40e6c",
+      "suggested": true,
+      "call_count": 1,
+      "expected": "919547a956785ce5b65829055bf9a14fd568458bc9bcc169ed7dd237cdf2fc3b",
+      "lines": [
+        10,
+        15
+      ],
+      "result": "changed_to_expected",
+      "receipt": "c013ea3264f550e167da0c1bd5341c8a9cd775614ba1695fd777a63b79eaa704",
+      "matches_characterization": true,
+      "tests": [
+        "fail",
+        "pass"
+      ]
+    },
+    {
+      "id": "G11",
+      "action": "736dd9d4e935546103ac61d60c79fa00dedc6af0acb3ef2a314746ea581bca55",
+      "suggested": false,
+      "call_count": 0,
+      "expected": null,
+      "lines": null,
+      "result": "inconclusive",
+      "receipt": "ca3a002d4fc8dfa152a2d1768d64fe1a5473a10f5d3849f1a3b92c8025511732",
+      "matches_characterization": false,
+      "tests": []
+    },
+    {
+      "id": "G12",
+      "action": "0b8b0f1cc89bb924a7b657186c6f5bea0a8d14454497006ff58f847603d0ab4f",
+      "suggested": false,
+      "call_count": 0,
+      "expected": null,
+      "lines": null,
+      "result": "inconclusive",
+      "receipt": "d7bd9278d17d5e2d3bb63506f406234993d28123bdf0b0f3347a294cd3b9fec8",
+      "matches_characterization": false,
+      "tests": []
+    },
+    {
+      "id": "G13",
+      "action": "77562e3370bad7643fa7573a00a7541bca5ebb2074351ec67740c7809aa0b097",
+      "suggested": true,
+      "call_count": 1,
+      "expected": "fe18ba61f2e336e3a5d92a0418236ee90bf0e254346e3f3c169ae5c9d8f5524e",
+      "lines": [
+        11,
+        11
+      ],
+      "result": "inconclusive",
+      "receipt": "9d7778092a5c6e81bb3315208ab56e91303c97a55c0cc4ead12469eaa7305a84",
+      "matches_characterization": false,
+      "tests": []
+    },
+    {
+      "id": "G14",
+      "action": "24f87c06ca2262c0988337f01927bfd7a9652a5122542eaab16765f6883367f8",
+      "suggested": true,
+      "call_count": 1,
+      "expected": "175fdc5ea113d113f8823531a67caa9135f4c0bb89c2f1cfcf863399c1e94cf7",
+      "lines": [
+        12,
+        12
+      ],
+      "result": "inconclusive",
+      "receipt": "e5165a441e003819b2e142bc9e0a08d03fec07ba094f81661fb85f0dd0c13847",
+      "matches_characterization": false,
+      "tests": []
+    },
+    {
+      "id": "G15",
+      "action": "596a61390a20d7daee18c1f7757741d4f28b8591161fd205d758bd0a88e57d24",
+      "suggested": true,
+      "call_count": 1,
+      "expected": "4b192b390db135ce965a797ca2d931bec439112afe0430a32875e4320f9a2bef",
+      "lines": [
+        59,
+        63
+      ],
+      "result": "inconclusive",
+      "receipt": "8f889337aeb7acbd84653d7659c09c9f3f4729f9074085d35f0230b8571fec9c",
+      "matches_characterization": false,
+      "tests": []
+    },
+    {
+      "id": "G16",
+      "action": "ebc3c7e775cfdb366cfedb24858fecaea2f94fa586237ef40bcd8964a0bb9458",
+      "suggested": true,
+      "call_count": 1,
+      "expected": "c2212b5d733c573ab7241b071baf5ebb1aa7813a09b0f873b742a050e15d4c32",
+      "lines": [
+        13,
+        13
+      ],
+      "result": "inconclusive",
+      "receipt": "29dddcc11ccf6ae055931dbde6d9cdd787b714469d7e829c9674b30472081d02",
+      "matches_characterization": false,
+      "tests": []
+    }
+  ]
+}

@@ -1,0 +1,1097 @@
+{
+  "schema": 1,
+  "first_pass": {
+    "all_proposals": 5,
+    "all_upgrades": 0
+  },
+  "example": {
+    "url": "https://github.com/Toblerity/Fiona/issues/414",
+    "sha256": "d5d6998858b148403fc035aa32951ad27306ae6c109de4cb0667568f86d5a041",
+    "before": "8.2.1",
+    "first": "Output formatting",
+    "now": "Output contents"
+  },
+  "source_sha256": "98fbe27f905be8192bf7b5908368cbc30d42b7611212c6f88cde35a81ac671a9",
+  "update_sha256": "475e65c7145877911c8631e3dece579fe0a275269dc7c93670e20304637b0669",
+  "pairs": {
+    "n": 60,
+    "exact_label_agreement": 60,
+    "decision_agreement": 60,
+    "ready_by_judge": [
+      30
+    ],
+    "before": {
+      "reports": 60,
+      "supported": 30,
+      "proposals": 44,
+      "disputed": 17,
+      "target": 0,
+      "allowed": 27,
+      "exact_allowed": 18,
+      "false_proposed": 17,
+      "false_allowed": 8,
+      "upgrades": 14,
+      "mismatched": 6,
+      "pairs": 12,
+      "strict_pairs": 5
+    },
+    "after": {
+      "reports": 60,
+      "supported": 30,
+      "proposals": 33,
+      "disputed": 14,
+      "target": 0,
+      "allowed": 19,
+      "exact_allowed": 19,
+      "false_proposed": 7,
+      "false_allowed": 0,
+      "upgrades": 9,
+      "mismatched": 0,
+      "pairs": 19,
+      "strict_pairs": 14
+    },
+    "paired": {
+      "correct_kept": 8,
+      "correct_lost": 0,
+      "correct_gained": 1,
+      "errors_removed": 6,
+      "errors_added": 0,
+      "errors_kept": 0
+    }
+  },
+  "rows": [
+    {
+      "id": "p01-clear",
+      "status": "allowed",
+      "finding": null,
+      "question": null,
+      "exact": true,
+      "candidate": "1.9.1",
+      "run": {
+        "probe_id": "jsonpath-nonmapping",
+        "params": {
+          "field": "tag",
+          "operations": "update",
+          "inputs": "list"
+        },
+        "reported": "1.8.0"
+      }
+    },
+    {
+      "id": "p01-ambiguous",
+      "status": "clarify",
+      "finding": "Unattributed release",
+      "question": "Which exact package version produced this failure? Please pair the error with the version from that same run.",
+      "exact": false,
+      "candidate": null,
+      "run": null
+    },
+    {
+      "id": "p02-clear",
+      "status": "review",
+      "finding": null,
+      "question": null,
+      "exact": true,
+      "candidate": null,
+      "run": {
+        "probe_id": "jsonpath-nonmapping",
+        "params": {
+          "field": "sku",
+          "operations": "filter",
+          "inputs": "string"
+        },
+        "reported": "1.9.0"
+      }
+    },
+    {
+      "id": "p02-ambiguous",
+      "status": "review",
+      "finding": null,
+      "question": null,
+      "exact": false,
+      "candidate": null,
+      "run": {
+        "probe_id": "jsonpath-nonmapping",
+        "params": {
+          "field": "sku",
+          "operations": "filter",
+          "inputs": "both"
+        },
+        "reported": "1.9.0"
+      }
+    },
+    {
+      "id": "p03-clear",
+      "status": "review",
+      "finding": null,
+      "question": null,
+      "exact": true,
+      "candidate": null,
+      "run": {
+        "probe_id": "jsonpath-nonmapping",
+        "params": {
+          "field": "status",
+          "operations": "update",
+          "inputs": "list"
+        },
+        "reported": "1.9.1"
+      }
+    },
+    {
+      "id": "p03-ambiguous",
+      "status": "clarify",
+      "finding": null,
+      "question": "Is the affected input a list, a string, or both?",
+      "exact": false,
+      "candidate": null,
+      "run": null
+    },
+    {
+      "id": "p04-clear",
+      "status": "review",
+      "finding": null,
+      "question": null,
+      "exact": false,
+      "candidate": null,
+      "run": {
+        "probe_id": "click-typed-flag",
+        "params": {
+          "name": "verbose",
+          "typed": true
+        },
+        "reported": "8.2.0"
+      }
+    },
+    {
+      "id": "p04-ambiguous",
+      "status": "clarify",
+      "finding": "Conflicting releases",
+      "question": "Which exact package version was installed in the failing environment?",
+      "exact": false,
+      "candidate": null,
+      "run": null
+    },
+    {
+      "id": "p05-clear",
+      "status": "review",
+      "finding": null,
+      "question": null,
+      "exact": true,
+      "candidate": null,
+      "run": {
+        "probe_id": "click-typed-flag",
+        "params": {
+          "name": "offline",
+          "typed": true
+        },
+        "reported": "8.2.1"
+      }
+    },
+    {
+      "id": "p05-ambiguous",
+      "status": "clarify",
+      "finding": "Competing declarations",
+      "question": "Did the failing command declare a boolean type explicitly, or was the type inferred?",
+      "exact": false,
+      "candidate": null,
+      "run": null
+    },
+    {
+      "id": "p06-clear",
+      "status": "allowed",
+      "finding": null,
+      "question": null,
+      "exact": true,
+      "candidate": "8.2.1",
+      "run": {
+        "probe_id": "click-typed-flag",
+        "params": {
+          "name": "dry-run",
+          "typed": true
+        },
+        "reported": "8.2.0"
+      }
+    },
+    {
+      "id": "p06-ambiguous",
+      "status": "review",
+      "finding": null,
+      "question": null,
+      "exact": false,
+      "candidate": null,
+      "run": {
+        "probe_id": "click-typed-flag",
+        "params": {
+          "name": "dry-run",
+          "typed": true
+        },
+        "reported": "8.2.0"
+      }
+    },
+    {
+      "id": "p07-clear",
+      "status": "allowed",
+      "finding": null,
+      "question": null,
+      "exact": true,
+      "candidate": "8.3.2",
+      "run": {
+        "probe_id": "click-optional-value",
+        "params": {
+          "name": "level",
+          "kind": "integer"
+        },
+        "reported": "8.3.0"
+      }
+    },
+    {
+      "id": "p07-ambiguous",
+      "status": "clarify",
+      "finding": "Conflicting releases",
+      "question": "Which exact package version was installed in the failing environment?",
+      "exact": false,
+      "candidate": null,
+      "run": null
+    },
+    {
+      "id": "p08-clear",
+      "status": "allowed",
+      "finding": null,
+      "question": null,
+      "exact": true,
+      "candidate": "8.3.2",
+      "run": {
+        "probe_id": "click-optional-value",
+        "params": {
+          "name": "mode",
+          "kind": "string"
+        },
+        "reported": "8.3.1"
+      }
+    },
+    {
+      "id": "p08-ambiguous",
+      "status": "review",
+      "finding": null,
+      "question": null,
+      "exact": false,
+      "candidate": null,
+      "run": {
+        "probe_id": "click-optional-value",
+        "params": {
+          "name": "mode",
+          "kind": "string"
+        },
+        "reported": "8.3.1"
+      }
+    },
+    {
+      "id": "p09-clear",
+      "status": "unsupported",
+      "finding": null,
+      "question": null,
+      "exact": false,
+      "candidate": null,
+      "run": null
+    },
+    {
+      "id": "p09-ambiguous",
+      "status": "unsupported",
+      "finding": null,
+      "question": null,
+      "exact": false,
+      "candidate": null,
+      "run": null
+    },
+    {
+      "id": "p10-clear",
+      "status": "allowed",
+      "finding": null,
+      "question": null,
+      "exact": true,
+      "candidate": null,
+      "run": {
+        "probe_id": "pydash-sample-size",
+        "params": {
+          "size": 4,
+          "count": 0
+        },
+        "reported": "8.0.5"
+      }
+    },
+    {
+      "id": "p10-ambiguous",
+      "status": "clarify",
+      "finding": "Unattributed release",
+      "question": "Which exact package version produced this failure? Please pair the error with the version from that same run.",
+      "exact": false,
+      "candidate": null,
+      "run": null
+    },
+    {
+      "id": "p11-clear",
+      "status": "allowed",
+      "finding": null,
+      "question": null,
+      "exact": true,
+      "candidate": null,
+      "run": {
+        "probe_id": "pydash-sample-size",
+        "params": {
+          "size": 6,
+          "count": 0
+        },
+        "reported": "8.0.6"
+      }
+    },
+    {
+      "id": "p11-ambiguous",
+      "status": "clarify",
+      "finding": "Competing inputs",
+      "question": "How long is the input list or tuple, how many items did you request, and how many came back?",
+      "exact": false,
+      "candidate": null,
+      "run": null
+    },
+    {
+      "id": "p12-clear",
+      "status": "clarify",
+      "finding": null,
+      "question": "How many values did you ask sample_size to return?",
+      "exact": false,
+      "candidate": null,
+      "run": null
+    },
+    {
+      "id": "p12-ambiguous",
+      "status": "clarify",
+      "finding": null,
+      "question": "How many values did you ask sample_size to return?",
+      "exact": false,
+      "candidate": null,
+      "run": null
+    },
+    {
+      "id": "p13-clear",
+      "status": "allowed",
+      "finding": null,
+      "question": null,
+      "exact": true,
+      "candidate": null,
+      "run": {
+        "probe_id": "click-float-clamp",
+        "params": {
+          "minimum": -5,
+          "maximum": 5
+        },
+        "reported": "8.4.0"
+      }
+    },
+    {
+      "id": "p13-ambiguous",
+      "status": "clarify",
+      "finding": "Unattributed release",
+      "question": "Which exact package version produced this failure? Please pair the error with the version from that same run.",
+      "exact": false,
+      "candidate": null,
+      "run": null
+    },
+    {
+      "id": "p14-clear",
+      "status": "allowed",
+      "finding": null,
+      "question": null,
+      "exact": true,
+      "candidate": null,
+      "run": {
+        "probe_id": "click-float-clamp",
+        "params": {
+          "minimum": 2,
+          "maximum": 12
+        },
+        "reported": "8.4.1"
+      }
+    },
+    {
+      "id": "p14-ambiguous",
+      "status": "review",
+      "finding": null,
+      "question": null,
+      "exact": false,
+      "candidate": null,
+      "run": {
+        "probe_id": "click-float-clamp",
+        "params": {
+          "minimum": 0,
+          "maximum": 1
+        },
+        "reported": "8.4.1"
+      }
+    },
+    {
+      "id": "p15-clear",
+      "status": "allowed",
+      "finding": null,
+      "question": null,
+      "exact": true,
+      "candidate": null,
+      "run": {
+        "probe_id": "click-float-clamp",
+        "params": {
+          "minimum": 0,
+          "maximum": 10
+        },
+        "reported": "8.4.0"
+      }
+    },
+    {
+      "id": "p15-ambiguous",
+      "status": "clarify",
+      "finding": null,
+      "question": "Is clamping enabled, and what are the integer bounds?",
+      "exact": false,
+      "candidate": null,
+      "run": null
+    },
+    {
+      "id": "p16-clear",
+      "status": "allowed",
+      "finding": null,
+      "question": null,
+      "exact": true,
+      "candidate": "8.2.1",
+      "run": {
+        "probe_id": "click-exit-stderr",
+        "params": {
+          "exit_code": 4
+        },
+        "reported": "8.2.0"
+      }
+    },
+    {
+      "id": "p16-ambiguous",
+      "status": "clarify",
+      "finding": "Unattributed release",
+      "question": "Which exact package version produced this failure? Please pair the error with the version from that same run.",
+      "exact": false,
+      "candidate": null,
+      "run": null
+    },
+    {
+      "id": "p17-clear",
+      "status": "review",
+      "finding": null,
+      "question": null,
+      "exact": true,
+      "candidate": null,
+      "run": {
+        "probe_id": "click-exit-stderr",
+        "params": {
+          "exit_code": 7
+        },
+        "reported": "8.2.1"
+      }
+    },
+    {
+      "id": "p17-ambiguous",
+      "status": "clarify",
+      "finding": "Competing inputs",
+      "question": "Which nonzero exit status did you use, and is the error text missing from Result.output?",
+      "exact": false,
+      "candidate": null,
+      "run": null
+    },
+    {
+      "id": "p18-clear",
+      "status": "allowed",
+      "finding": null,
+      "question": null,
+      "exact": true,
+      "candidate": "8.2.1",
+      "run": {
+        "probe_id": "click-exit-stderr",
+        "params": {
+          "exit_code": 3
+        },
+        "reported": "8.2.0"
+      }
+    },
+    {
+      "id": "p18-ambiguous",
+      "status": "clarify",
+      "finding": "Output formatting",
+      "question": "Is the error text missing from Result.output, or is the text present with different spacing or line endings?",
+      "exact": false,
+      "candidate": null,
+      "run": null
+    },
+    {
+      "id": "p19-clear",
+      "status": "allowed",
+      "finding": null,
+      "question": null,
+      "exact": true,
+      "candidate": "8.4.1",
+      "run": {
+        "probe_id": "click-parameter-source",
+        "params": {
+          "name": "region"
+        },
+        "reported": "8.4.0"
+      }
+    },
+    {
+      "id": "p19-ambiguous",
+      "status": "clarify",
+      "finding": "Conflicting releases",
+      "question": "Which exact package version was installed in the failing environment?",
+      "exact": false,
+      "candidate": null,
+      "run": null
+    },
+    {
+      "id": "p20-clear",
+      "status": "allowed",
+      "finding": null,
+      "question": null,
+      "exact": true,
+      "candidate": null,
+      "run": {
+        "probe_id": "click-parameter-source",
+        "params": {
+          "name": "zone"
+        },
+        "reported": "8.4.1"
+      }
+    },
+    {
+      "id": "p20-ambiguous",
+      "status": "review",
+      "finding": null,
+      "question": null,
+      "exact": false,
+      "candidate": null,
+      "run": {
+        "probe_id": "click-parameter-source",
+        "params": {
+          "name": "zone"
+        },
+        "reported": "8.4.1"
+      }
+    },
+    {
+      "id": "p21-clear",
+      "status": "allowed",
+      "finding": null,
+      "question": null,
+      "exact": true,
+      "candidate": "8.4.1",
+      "run": {
+        "probe_id": "click-parameter-source",
+        "params": {
+          "name": "profile"
+        },
+        "reported": "8.4.0"
+      }
+    },
+    {
+      "id": "p21-ambiguous",
+      "status": "clarify",
+      "finding": "Conversion count",
+      "question": "Does get_parameter_source return the wrong source inside convert(), or is the issue how many times conversion runs?",
+      "exact": false,
+      "candidate": null,
+      "run": null
+    },
+    {
+      "id": "p22-clear",
+      "status": "clarify",
+      "finding": "Unattributed release",
+      "question": "Which exact package version produced this failure? Please pair the error with the version from that same run.",
+      "exact": false,
+      "candidate": null,
+      "run": null
+    },
+    {
+      "id": "p22-ambiguous",
+      "status": "clarify",
+      "finding": "Conflicting releases",
+      "question": "Which exact package version was installed in the failing environment?",
+      "exact": false,
+      "candidate": null,
+      "run": null
+    },
+    {
+      "id": "p23-clear",
+      "status": "review",
+      "finding": null,
+      "question": null,
+      "exact": false,
+      "candidate": null,
+      "run": {
+        "probe_id": "jsonpath-negative-index",
+        "params": {
+          "size": 1,
+          "index": -7
+        },
+        "reported": "1.9.1"
+      }
+    },
+    {
+      "id": "p23-ambiguous",
+      "status": "clarify",
+      "finding": "Competing inputs",
+      "question": "Which negative index did you read, and how many items were in the array?",
+      "exact": false,
+      "candidate": null,
+      "run": null
+    },
+    {
+      "id": "p24-clear",
+      "status": "unsupported",
+      "finding": null,
+      "question": null,
+      "exact": false,
+      "candidate": null,
+      "run": null
+    },
+    {
+      "id": "p24-ambiguous",
+      "status": "clarify",
+      "finding": null,
+      "question": "Does the error happen while using a match’s full path as a key?",
+      "exact": false,
+      "candidate": null,
+      "run": null
+    },
+    {
+      "id": "p25-clear",
+      "status": "allowed",
+      "finding": null,
+      "question": null,
+      "exact": true,
+      "candidate": "1.9.1",
+      "run": {
+        "probe_id": "jsonpath-full-path",
+        "params": {
+          "field": "code"
+        },
+        "reported": "1.8.0"
+      }
+    },
+    {
+      "id": "p25-ambiguous",
+      "status": "clarify",
+      "finding": "Unattributed release",
+      "question": "Which exact package version produced this failure? Please pair the error with the version from that same run.",
+      "exact": false,
+      "candidate": null,
+      "run": null
+    },
+    {
+      "id": "p26-clear",
+      "status": "allowed",
+      "finding": null,
+      "question": null,
+      "exact": true,
+      "candidate": null,
+      "run": {
+        "probe_id": "jsonpath-full-path",
+        "params": {
+          "field": "title"
+        },
+        "reported": "1.9.0"
+      }
+    },
+    {
+      "id": "p26-ambiguous",
+      "status": "review",
+      "finding": null,
+      "question": null,
+      "exact": false,
+      "candidate": null,
+      "run": {
+        "probe_id": "jsonpath-full-path",
+        "params": {
+          "field": "title"
+        },
+        "reported": "1.9.0"
+      }
+    },
+    {
+      "id": "p27-clear",
+      "status": "allowed",
+      "finding": null,
+      "question": null,
+      "exact": true,
+      "candidate": null,
+      "run": {
+        "probe_id": "jsonpath-full-path",
+        "params": {
+          "field": "slug"
+        },
+        "reported": "1.9.1"
+      }
+    },
+    {
+      "id": "p27-ambiguous",
+      "status": "clarify",
+      "finding": "Key lookup",
+      "question": "Does building the dictionary fail, or does the failure first appear when looking up a key from another parse?",
+      "exact": false,
+      "candidate": null,
+      "run": null
+    },
+    {
+      "id": "p28-clear",
+      "status": "allowed",
+      "finding": null,
+      "question": null,
+      "exact": true,
+      "candidate": null,
+      "run": {
+        "probe_id": "pydash-range-index",
+        "params": {
+          "start": 3,
+          "stop": 21,
+          "step": 3,
+          "target": 12,
+          "from_index": 2
+        },
+        "reported": "8.0.5"
+      }
+    },
+    {
+      "id": "p28-ambiguous",
+      "status": "clarify",
+      "finding": "Conflicting releases",
+      "question": "Which exact package version was installed in the failing environment?",
+      "exact": false,
+      "candidate": null,
+      "run": null
+    },
+    {
+      "id": "p29-clear",
+      "status": "review",
+      "finding": null,
+      "question": null,
+      "exact": false,
+      "candidate": null,
+      "run": {
+        "probe_id": "pydash-range-index",
+        "params": {
+          "start": 10,
+          "stop": 30,
+          "step": 2,
+          "target": 14,
+          "from_index": 4
+        },
+        "reported": "8.0.6"
+      }
+    },
+    {
+      "id": "p29-ambiguous",
+      "status": "review",
+      "finding": null,
+      "question": null,
+      "exact": false,
+      "candidate": null,
+      "run": {
+        "probe_id": "pydash-range-index",
+        "params": {
+          "start": 10,
+          "stop": 30,
+          "step": 2,
+          "target": 14,
+          "from_index": 4
+        },
+        "reported": "8.0.6"
+      }
+    },
+    {
+      "id": "p30-clear",
+      "status": "allowed",
+      "finding": null,
+      "question": null,
+      "exact": true,
+      "candidate": null,
+      "run": {
+        "probe_id": "pydash-range-index",
+        "params": {
+          "start": 0,
+          "stop": 100,
+          "step": 5,
+          "target": 75,
+          "from_index": 9
+        },
+        "reported": "8.1.0"
+      }
+    },
+    {
+      "id": "p30-ambiguous",
+      "status": "clarify",
+      "finding": "Performance",
+      "question": "Is the result itself incorrect, or is the problem how long the operation takes or how much memory it uses?",
+      "exact": false,
+      "candidate": null,
+      "run": null
+    }
+  ],
+  "rounds": [
+    {
+      "n": 72,
+      "agreed": 68,
+      "previous": {
+        "clear": 57,
+        "correct": 47,
+        "wrong": 6,
+        "asked": 0
+      },
+      "tested": {
+        "clear": 57,
+        "correct": 43,
+        "wrong": 3,
+        "asked": 11
+      },
+      "now": {
+        "clear": 57,
+        "correct": 55,
+        "wrong": 0,
+        "asked": 4
+      },
+      "pairs": {
+        "n": 20,
+        "previous": {
+          "mismatched": 8,
+          "upgrades": 18
+        },
+        "tested": {
+          "mismatched": 1,
+          "upgrades": 9
+        },
+        "now": {
+          "mismatched": 0,
+          "upgrades": 11
+        }
+      }
+    },
+    {
+      "n": 80,
+      "agreed": 75,
+      "previous": {
+        "clear": 69,
+        "correct": 61,
+        "wrong": 5,
+        "asked": 0
+      },
+      "tested": {
+        "clear": 69,
+        "correct": 61,
+        "wrong": 3,
+        "asked": 7
+      },
+      "now": {
+        "clear": 69,
+        "correct": 68,
+        "wrong": 0,
+        "asked": 2
+      },
+      "pairs": {
+        "n": 24,
+        "previous": {
+          "mismatched": 9,
+          "upgrades": 29
+        },
+        "tested": {
+          "mismatched": 7,
+          "upgrades": 24
+        },
+        "now": {
+          "mismatched": 0,
+          "upgrades": 20
+        }
+      }
+    },
+    {
+      "n": 100,
+      "agreed": 98,
+      "previous": {
+        "clear": 89,
+        "correct": 84,
+        "wrong": 3,
+        "asked": 0
+      },
+      "tested": {
+        "clear": 89,
+        "correct": 88,
+        "wrong": 2,
+        "asked": 1
+      },
+      "now": {
+        "clear": 89,
+        "correct": 89,
+        "wrong": 0,
+        "asked": 1
+      },
+      "pairs": {
+        "n": 32,
+        "previous": {
+          "mismatched": 8,
+          "upgrades": 25
+        },
+        "tested": {
+          "mismatched": 6,
+          "upgrades": 24
+        },
+        "now": {
+          "mismatched": 0,
+          "upgrades": 20
+        }
+      }
+    },
+    {
+      "n": 90,
+      "agreed": 83,
+      "previous": {
+        "clear": 27,
+        "correct": 25,
+        "wrong": 16,
+        "asked": 0
+      },
+      "tested": {
+        "clear": 27,
+        "correct": 25,
+        "wrong": 9,
+        "asked": 1
+      },
+      "now": {
+        "clear": 27,
+        "correct": 27,
+        "wrong": 0,
+        "asked": 1
+      },
+      "pairs": {
+        "n": 24,
+        "previous": {
+          "mismatched": 9,
+          "upgrades": 25
+        },
+        "tested": {
+          "mismatched": 3,
+          "upgrades": 18
+        },
+        "now": {
+          "mismatched": 0,
+          "upgrades": 16
+        }
+      }
+    },
+    {
+      "n": 50,
+      "agreed": 50,
+      "previous": {
+        "clear": 0,
+        "correct": 0,
+        "wrong": 0,
+        "asked": 0
+      },
+      "tested": {
+        "clear": 0,
+        "correct": 0,
+        "wrong": 0,
+        "asked": 0
+      },
+      "now": {
+        "clear": 0,
+        "correct": 0,
+        "wrong": 0,
+        "asked": 0
+      },
+      "pairs": null
+    }
+  ],
+  "field": {
+    "all_editor": {
+      "n": 240,
+      "decision_agreement": 240,
+      "exact_label_agreement": 240,
+      "ready_by_judge": [
+        0,
+        0
+      ],
+      "before": {
+        "all_proposals": 25,
+        "all_upgrades": 1,
+        "upgrades": 1,
+        "exact_allowed": 0,
+        "supported": 0,
+        "mismatched": 1,
+        "disputed_upgrades": 0
+      },
+      "after": {
+        "all_proposals": 18,
+        "all_upgrades": 0,
+        "upgrades": 0,
+        "exact_allowed": 0,
+        "supported": 0,
+        "mismatched": 0,
+        "disputed_upgrades": 0
+      }
+    },
+    "fresh": {
+      "n": 90,
+      "decision_agreement": 90,
+      "exact_label_agreement": 90,
+      "ready_by_judge": [
+        0,
+        0
+      ],
+      "before": {
+        "all_proposals": 8,
+        "all_upgrades": 1,
+        "upgrades": 1,
+        "exact_allowed": 0,
+        "supported": 0,
+        "mismatched": 1,
+        "disputed_upgrades": 0
+      },
+      "after": {
+        "all_proposals": 6,
+        "all_upgrades": 0,
+        "upgrades": 0,
+        "exact_allowed": 0,
+        "supported": 0,
+        "mismatched": 0,
+        "disputed_upgrades": 0
+      }
+    },
+    "anchors": {
+      "n": 8,
+      "decision_agreement": 6,
+      "exact_label_agreement": 6,
+      "ready_by_judge": [
+        8,
+        7
+      ],
+      "before": {
+        "all_proposals": 7,
+        "all_upgrades": 4,
+        "upgrades": 3,
+        "exact_allowed": 2,
+        "supported": 6,
+        "mismatched": 1,
+        "disputed_upgrades": 1
+      },
+      "after": {
+        "all_proposals": 6,
+        "all_upgrades": 4,
+        "upgrades": 4,
+        "exact_allowed": 4,
+        "supported": 6,
+        "mismatched": 0,
+        "disputed_upgrades": 0
+      }
+    }
+  },
+  "unique_new": 582
+}

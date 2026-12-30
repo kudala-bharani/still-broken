@@ -1,0 +1,25 @@
+{
+  "sealed_at": "2026-12-29T23:36:19Z",
+  "sha256": {
+    "audit.py": "37c1d1db94220e10daa19e459b8cb0706fe111b198e429881e76e74d8bc92430",
+    "bases.json": "e41a84aab3f64adf8001eabd3c55fddf2d39fa00873ef0d99917bc7970d1f979",
+    "bound.json": "907000fdc5fd471c54d3bd4d0bd98494f470c85be6f8c4725d3efee357278ec6",
+    "client.py": "d2d483d5bd1cdf09f58cab721845d485e40dab20f8b87dc7e051d0cf961f492b",
+    "counts.json": "2f9f897a497cd9e5e4fdc32df1582b281bd60241561361035f07e369bef94ddb",
+    "crosscheck.py": "0884a5330e895182c3ff48562d43e53fc561fd00074d8ba8216c2be582f31d06",
+    "evidence.py": "6de30af0169dd5dd101e8554e0cd4415fcba7b9c622fd80ae890a239ac81e361",
+    "manifest.json": "61efbd0b56b84a3b18006f3458d72c28a7ae2a29c0766b191ccf59c3f6d5cb20",
+    "plan.py": "836946c1cc45d8277a1686cc6c9ce3d28e025dc0328022e70424a29c1e2bdf72",
+    "precommit.json": "caa133bf17bf3177eba34444b7a8b98c8b931dc1623bc64a3a34143d41e217ee",
+    "prior.py": "448c587641b3310ee9f60aaf6c1676858a55f410f7171d859ade53b936c0cec9",
+    "private/calls.json": "a45462af01159b2d075a2fd1993c70af73ee568ca31bc52ff65b05b1ad69e42c",
+    "private/frame.json": "94e30065fb7c82f623aa7b34393a2f5220a153c2ca342b5ffd6f6a9ead90ca96",
+    "private/labels.json": "73ff911fda2234bdddbcc496050af06a5e27afe2a766015917cde7ab7e8afeb4",
+    "private/ledger.json": "fbfd918c3efc7d2ba8d7c6751b83a2a573cc37841b97c1794d987a5baa4c4b07",
+    "private/runtime.json": "6455122de5a90fe23c107d96e260023ec4aba82618fb893ac6a4dbc19eb664ef",
+    "protocol.md": "25ca2c9bb71c0b1ac4bd414db77cb323e1ca2b4dc45c8d145e54f53e3e9ae942",
+    "review.py": "c78f073a59b5fc8c4138cf20033a4ed29120153f309795174d78b5444bc9be9f",
+    "screening.py": "97486e3ce1fc62f47acc53ad605cdcfa14a1e3a7802f2daf7d8ffe5ea6234f18",
+    "test_design.py": "6cb5087984c469919524d8bd69c0631be72ac15669cf571629fa0582aa8e45db"
+  }
+}

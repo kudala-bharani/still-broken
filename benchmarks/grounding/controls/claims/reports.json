@@ -1,0 +1,402 @@
+[
+  {
+    "id": "hc-001",
+    "title": "Time columns don't line up in the console",
+    "body": "I'm using `print(loom.convert('5m', 'clock'), elapsed, sep='')` and I need the line to look like `00:05 12`. I don't know if the second argument begins with part of the timestamp. The timer adds its own prefix."
+  },
+  {
+    "id": "hc-002",
+    "title": "Both ends of the temperature scale are off",
+    "body": "Can we cover both boundaries? `loom.convert(32, 'celsius')` should return the float `0.0`, and `loom.convert(212, 'celsius')` should return `100.0`. I'm seeing `-1.0` and `99.0` respectively."
+  },
+  {
+    "id": "hc-003",
+    "title": "Decimal comma lost in the import",
+    "body": "Con `loom.convert('2,75', mode='decimal')` obtengo `275`. El valor devuelto debería ser el número de punto flotante `2.75`. We use a comma in the source file."
+  },
+  {
+    "id": "hc-004",
+    "title": "Header length gets used as the cell value",
+    "body": "I saw `2` from both of these in my debug session.\n\n```pycon\n>>> import loom\n>>> loom.convert('02', 'size')\n2\n>>> loom.Box('02').read()\n2\n```\n\nThe box should return the string `'02'`. I haven't checked the size converter against any spec. I included it to explain the other integer in the log."
+  },
+  {
+    "id": "hc-005",
+    "title": "Line ending lost when reusing a printed summary",
+    "body": "```python\nimport loom\nsummary = loom.render('done\\n')\nprint(summary)\n```\n\nThe terminal is an awful way to see this. The return value of `render` itself must be the string `'done\\n'`, including the LF. In the debugger I get `'done'`."
+  },
+  {
+    "id": "hc-006",
+    "title": "Limite com casas decimais passa sem erro",
+    "body": "I can still pass a fraction from the form. A chamada `loom.items([4, 2], 0.5)` deve lançar `TypeError`. Hoje ela devolve `[]` e ninguém percebe o erro de preenchimento."
+  },
+  {
+    "id": "hc-007",
+    "title": "Le préfixe disparaît à la lecture",
+    "body": "Could this be a formatting issue? Fresh box, no other operations.\n\n```python\nfrom loom import Box\nlabel = Box('n° 4').read()\n```\n\nJe reçois `'4'`. La valeur renvoyée doit être la chaîne complète `'n° 4'`, espace compris."
+  },
+  {
+    "id": "hc-008",
+    "title": "Trailing space visible only in the export",
+    "body": "In the shell, `print(loom.render('pin '))` looks fine. In the exported PDF I expect the label to read `pin` without the extra gap. The PDF template also adds its own padding. I have no preference on how the shell version looks."
+  },
+  {
+    "id": "hc-009",
+    "title": "Quoted negative count disappears during cleanup",
+    "body": "I expected the integer `-2` from the last line.\n\n```python\nimport loom\ncell = '-2'\nif has_quotes:\n    cell = remove_quotes(raw_cell)\nloom.convert(cell, mode='integer')\n```\n\nThe trace doesn't record either the condition or the original field. I can only trigger this through the importer."
+  },
+  {
+    "id": "hc-010",
+    "title": "Imported tax rate changes on save",
+    "body": "Con `loom.convert('1,5%', 'rate')` veo `0.015`. Pensaba que debía devolver `1.5`, pero eso era para otra columna. ¿Esta tasa se guarda como porcentaje o como fracción? Both formats show up in the file."
+  },
+  {
+    "id": "hc-011",
+    "title": "One delimiter vanishes with a named mode",
+    "body": "Is there a special case for a separator at the start or the end? This is all the setup from the paste handler.\n\n```python\nfrom loom import convert as parse\nmode = 'parts'\ntext = ':end'\nparts = parse(text, mode=mode)\n```\n\nThe intended result is the tuple `('', 'end')`. Today the empty first part disappears."
+  },
+  {
+    "id": "hc-012",
+    "title": "Umlaut turns into two question marks",
+    "body": "In der Datei steht zweimal ein Fragezeichen. Der Rückgabewert von `loom.encode('ü')` muss genau `b'\\xc3\\xbc'` sein. These are the two bytes our reader expects."
+  },
+  {
+    "id": "hc-013",
+    "title": "Roster heading runs into the first name",
+    "body": "The line break matters for our terminal checklist.\n\n```python\nimport loom\nprint(loom.render(['Crew', 'Jo']))\n```\n\nIt prints `Crew Jo`. Expected exactly these two lines, without any punctuation.\n\n```text\nCrew\nJo\n```"
+  },
+  {
+    "id": "hc-014",
+    "title": "Empty key should never come back as False",
+    "body": "Here is the regression I've pinned down.\n\n```python\nimport loom\nassert loom.convert('?', 'key') is not False\n```\n\nBoth `None` and the literal `'?'` work in the router."
+  },
+  {
+    "id": "hc-015",
+    "title": "Why does the duration parser eat the colon?",
+    "body": "Our cue sheet uses hours and minutes. The column is an integer number of minutes, so `loom.convert('1:05', 'minutes')` should give `65`. I get `105` when the minutes start with zero."
+  },
+  {
+    "id": "hc-016",
+    "title": "Color validation reports the wrong field",
+    "body": "```python\nfrom loom import convert\na = convert('blue?', 'ink')\nb = convert('gray?', 'ink')\nvalidate_pair(a, b)\n```\n\nThe pair must trigger `ValueError` somewhere before printing. These can be valid spot colors on their own. Is that check meant to live in the validator?"
+  },
+  {
+    "id": "hc-017",
+    "title": "Range check runs one step too late",
+    "body": "`loom.convert(61, mode='seconds')` must not return `60` as it does now. Clamping is forbidden here. The required behavior is to raise `ValueError` at conversion time."
+  },
+  {
+    "id": "hc-018",
+    "title": "Last digit disappears on the receipt",
+    "body": "```python\nfrom loom import render\nprint(render('0.40'))\n```\n\nThe line in our golden receipt is exactly `0.40`. The script currently prints `0.4`. Can we restore that single line?"
+  },
+  {
+    "id": "hc-019",
+    "title": "Reserved token reaches the database",
+    "body": "```python\nimport loom\ntile = loom.Box(':void:')\nstore(tile.read())\n```\n\nI want `ValueError` at some point here. We haven't decided if `Box` should know about reserved tokens at all. The other proposal is to enforce this in our own `store` function."
+  },
+  {
+    "id": "hc-020",
+    "title": "Text for an unset toggle looks like a boolean",
+    "body": "`loom.render(None)` delivered `'False'`. I can handle either `'unset'` or `''` in the badge. The requirement is that an unset toggle can't look like a negative answer."
+  },
+  {
+    "id": "hc-021",
+    "title": "Reading a blank line doubles the terminator",
+    "body": "This was reported to me as a request to drop all line breaks. We don't want that. `loom.Box('\\n').read()` should give exactly `'\\n'`, a single newline, not `'\\n\\n'` like it does now."
+  },
+  {
+    "id": "hc-022",
+    "title": "Odd marker silently accepted",
+    "body": "My draft said “`loom.encode('!')` must raise `ValueError`.” I've taken that back because older clients use this marker. I still need a way to detect it but there's no decision on how the encoder should respond."
+  },
+  {
+    "id": "hc-023",
+    "title": "Limite de texto quebra a seleção",
+    "body": "The form posts a string.\n\n```python\nfrom loom import items\nitems([7, 8], limit='all')\n```\n\nRecebo `TypeError`. É melhor aceitar esse atalho aqui ou converter o campo no formulário? Ainda estamos decidindo onde fazer a validação."
+  },
+  {
+    "id": "hc-024",
+    "title": "A snapshot points at our live options",
+    "body": "```python\nimport loom\nopts = {'sync': False}\ncopy = loom.Box(opts).read()\nassert copy is not opts\n```\n\nThat last line fails. The only guarantee I'm asking for here is a distinct object. It's fine to add defaults to it."
+  },
+  {
+    "id": "hc-025",
+    "title": "Preview returns the smallest orders first",
+    "body": "```python\nimport loom\nassert loom.items([1, 3, 5], limit=2) == [1, 5]\n```\n\nSorry, I pasted the wrong input above. In a clean shell the failing assertion is actually `assert loom.items([1, 5, 3], limit=2) == [1, 5]`. It returns `[1, 3]` after sorting. Please use only the corrected example."
+  },
+  {
+    "id": "hc-026",
+    "title": "Binary input slips through the label renderer",
+    "body": "We want callers to decode the bytes first. The expected behavior for the last line is to raise `TypeError`.\n\n```python\nfrom loom import render\nrender(b'blue')\n```\n\nInstead it's displaying the Python bytes notation."
+  },
+  {
+    "id": "hc-027",
+    "title": "一行目の空白が消える",
+    "body": "Small example from our Japanese help screen.\n\n```python\nimport loom\nprint(loom.render('  次へ'))\n```\n\n今は行頭の空白が消えます。出力は `  次へ` の一行だけにしてください。Keep both ASCII spaces at the beginning of the printed line."
+  },
+  {
+    "id": "hc-028",
+    "title": "Zwei Bytes fehlen im Paket",
+    "body": "We lost a packet in a round trip through the gateway. Für das gesamte Paket erwarte ich `b'AB12'`. Der Header wird separat ergänzt.\n\n```python\nimport loom\ndata = loom.encode('12')\nsend_with_header(data)\n```\n\nDie genaue Länge des Headers kenne ich nicht."
+  },
+  {
+    "id": "hc-029",
+    "title": "Enabled preference looks right in the log but fails the identity check",
+    "body": "`loom.convert(value='enabled', mode='switch')` gives me `1`. The hook checks `is True`. Can we make this work? The return value must be the Python singleton `True`."
+  },
+  {
+    "id": "hc-030",
+    "title": "SKU gets the wrong first sticker after a promotion",
+    "body": "```python\nfrom loom import items\ntags = ['large']\napply_promotions(tags)\nassert items(tags, limit=1) == ['large']\n```\n\nThis started failing on discounted orders. The promotions plugin edits the list in place and doesn't log the result."
+  },
+  {
+    "id": "hc-031",
+    "title": "Chaîne ou valeur manquante dans la boîte ?",
+    "body": "This is the session that led to the question.\n\n```pycon\n>>> import loom\n>>> loom.Box('sans objet').read()\nNone\n```\n\nFaut-il vraiment renvoyer `None` ici, ou conserver `'sans objet'` ? Je ne trouve rien dans le guide."
+  },
+  {
+    "id": "hc-032",
+    "title": "Fractions stop the import",
+    "body": "I expected the nightly job to finish. Instead it ends like this.\n\n```pycon\n>>> import loom\n>>> loom.convert('7/8', 'quantity')\nTraceback (most recent call last):\n    ...\nValueError: bad quantity\n```\n\nIs there a mode for mixed units? I haven't settled on how the value should be represented."
+  },
+  {
+    "id": "hc-033",
+    "title": "High bit lost even on a fresh encoder call",
+    "body": "The larger test edits a buffer, but I can reproduce without the buffer now.\n\n```python\nimport loom\nraw = b'M\\x80M'\nassert loom.encode(raw) == b'M\\x80M'\n```\n\nI get `b'M?M'`. This standalone assertion is the one we need fixed."
+  },
+  {
+    "id": "hc-034",
+    "title": "Unit and reading get merged on read",
+    "body": "I need both fields to stay separate when I pull a gauge reading out.\n\n```python\nimport loom\nrow = loom.Box(value={'unit': 'V', 'reading': '0.90'}).read()\n```\n\nExpected `row` to equal `{'unit': 'V', 'reading': '0.90'}`. Instead I get `{'reading': '0.90V'}`."
+  },
+  {
+    "id": "hc-035",
+    "title": "One of the previews is out of date",
+    "body": "These calls feed the two panels.\n\n```py\nimport loom\nx = loom.render('DRAFT')\ny = loom.render('draft')\n```\n\nOne panel should have the exact text `'Draft'`. The plugin swaps them depending on permissions, and I have no record of which value went into that panel."
+  },
+  {
+    "id": "hc-036",
+    "title": "Can we get the same banner in both consoles?",
+    "body": "Both runs use `print(loom.render('v3'))`. The first terminal includes a color code and the other shows `v3`. I only care that they agree, and keeping the color in both is fine."
+  },
+  {
+    "id": "hc-037",
+    "title": "Original sticker gets lost before packing",
+    "body": "A stripped down version of the packing step follows.\n\n```python\nimport loom\ntags = ['matte']\ntags.append('small')\nbatch = loom.items(tags, limit=2)\n```\n\nI also reproduced it with `loom.items(['matte', 'small'], limit=2)` in a fresh shell. Both should return `['matte', 'small']`, and both give me only the last tag."
+  },
+  {
+    "id": "hc-038",
+    "title": "Is the reader expecting a byte order mark?",
+    "body": "My sample is just `payload = loom.encode(\"note\")`. With that payload the file reader reports `b'\\xef\\xbb\\xbfnote'` as the expected input. It has a setting for adding the prefix on write as well. Which end should handle it?"
+  },
+  {
+    "id": "hc-039",
+    "title": "Open and closed states now share a wire code",
+    "body": "The reader requires both checks below. I split them out because the first failure was masking the second.\n\n```python\nimport loom\nassert loom.encode('open') == b'O'\nassert loom.encode('closed') == b'C'\n```\n\nBoth calls currently give `b'?'`."
+  },
+  {
+    "id": "hc-040",
+    "title": "Escaped percent was a red herring",
+    "body": "I initially filed this as a `ValueError` request for `loom.encode('%')`. Strike that. It's legal input after all, and the encoder must return exactly `b'%25'`. I get `b'%'` on the latest build."
+  },
+  {
+    "id": "hc-041",
+    "title": "One bad entry spoils the packet",
+    "body": "`loom.encode([None, 5])` is returning bytes. Please reject that input. The draft used `ValueError` as a placeholder and we're specifically leaving the exception class up to the implementation."
+  },
+  {
+    "id": "hc-042",
+    "title": "Count parser accepts fractions",
+    "body": "`loom.convert('3/4', 'whole')` returns `0` here. Whole mode is for complete units. Can we enforce that here? I'd expect a `ValueError` from the conversion itself for this input."
+  },
+  {
+    "id": "hc-043",
+    "title": "Initial selection isn't a missing value",
+    "body": "The test in the old branch says `assert loom.Box([]).read() is None`. That is precisely what we're trying to get away from. We only know the new result must be distinguishable from `None`. Empty collections and a separate marker are both under discussion."
+  },
+  {
+    "id": "hc-044",
+    "title": "The restore hook clobbers the record type",
+    "body": "Here is the smallest example I have so far.\n\n```python\nimport loom\nrecord = {'kind': 'note'}\nalias = record\nrestore_from_cache(alias)\npayload = loom.encode(record)\n```\n\n`payload` must be `b'N1'` after restoring the cache. The hook replaces fields using the current session, and I don't have the restored mapping."
+  },
+  {
+    "id": "hc-045",
+    "title": "Saved filter follows edits made in the sidebar",
+    "body": "We want the previous selection `['red']` back here.\n\n```python\nimport loom\npicks = ['red']\nsaved = loom.Box(picks)\npicks[:] = ['gold']\nassert saved.read() == ['red']\n```\n\nThe check only fails when I change the list between saving and reading. A fresh read misses the bug."
+  },
+  {
+    "id": "hc-046",
+    "title": "Switch default was logged as True",
+    "body": "I was expecting `True` for the feature, then noticed our fallback sets that too.\n\n```python\nimport loom\nraw = loom.convert('auto', 'switch')\nenabled = choose(raw, default=True)\n```\n\nIs `raw` supposed to be a boolean or can it represent an inherited setting?"
+  },
+  {
+    "id": "hc-047",
+    "title": "New fixtures are read back without their tier",
+    "body": "```py\nfrom loom import Box as Bin\nsettings = {'tier': 2}\nbox = Bin(settings)\nsnapshot = box.read()\nsettings.clear()\n```\n\nBefore the clear, `snapshot` already equals `{}`. I took that line out and still get the same failure. A fresh read should give `{'tier': 2}`."
+  },
+  {
+    "id": "hc-048",
+    "title": "Printer skips a position on the bin label",
+    "body": "The sticker should say `Bin 012` on a single line. I'm running this from a custom spooler.\n\n```python\nimport loom\nprint(sticker('Bin', loom.render(12)))\n```\n\nIt comes out as `Bin 12`. I don't know which layer is responsible for padding."
+  },
+  {
+    "id": "hc-049",
+    "title": "An invalid color comes back as a missing color",
+    "body": "The empty field and a typo are two different cases. Both are wrong on this build.\n\n```python\nimport loom\nloom.convert('', 'color')\nloom.convert('grene', 'color')\n```\n\nFor the empty string the result should be `None`. For the misspelling I need a `ValueError` from the conversion."
+  },
+  {
+    "id": "hc-050",
+    "title": "Why can I read a box with an unknown schema?",
+    "body": "Construction is supposed to succeed. The read on the next line needs to raise `ValueError` for an unsupported schema version.\n\n```py\nimport loom as lm\nslot = lm.Box({'schema': 47})\nslot.read()\n```\n\nRight now the read just hands us the dict."
+  },
+  {
+    "id": "hc-051",
+    "title": "Second assignment doesn't seem to take effect",
+    "body": "Could this be a stale cache? Our integer reader still sees a blank.\n\n```python\nimport loom\ncell = ''\ncell = '23'\nn = loom.convert(cell, mode='integer')\n```\n\n`n` comes out as `None`. It should be the integer `23` for the reassigned string."
+  },
+  {
+    "id": "hc-052",
+    "title": "Number in the footer comes from the wrong box",
+    "body": "My report should end in `'42'`, but the footer says `'24'`.\n\n```python\nimport loom\nx = loom.Box(4).read()\ny = loom.Box(2).read()\nfooter = make_footer(x, y)\n```\n\nThe formatter may reverse the digits. I didn't check the intermediate values."
+  },
+  {
+    "id": "hc-053",
+    "title": "Row ends up in the wrong section when reusing a box",
+    "body": "```py\nimport loom\ns = loom.Box('archive')\ns.read()\nagain = s.read()\n```\n\nThe second read should be `None` after consumption. It's returning `'archive'` again. I only have a contract for the second call."
+  },
+  {
+    "id": "hc-054",
+    "title": "Paused flag reads back as text",
+    "body": "Why am I seeing `'False'` with quotes in the debugger? This check needs to pass so we don't resume a paused job.\n\n```py\nfrom loom import Box\nflag = Box(False)\nassert flag.read() is False\n```"
+  },
+  {
+    "id": "hc-055",
+    "title": "How are short dates expanded?",
+    "body": "`loom.convert('04/06', 'date')` returned `'06 Apr'` here. I had `'04 Jun'` in my spreadsheet, but it came from a different locale. Which calendar settings are used?"
+  },
+  {
+    "id": "hc-056",
+    "title": "Overflow wraps a day count to zero",
+    "body": "`loom.convert('99999', 'days')` must not return the integer `0` for overflow. I don't want to pin this to `ValueError` because a saturated count is also acceptable."
+  },
+  {
+    "id": "hc-057",
+    "title": "A boolean page size silently truncates a batch",
+    "body": "`loom.items(['cat', 'dog'], limit=True)` is treating the switch as a count of one. Please have this call raise `TypeError` just as our client contract specifies for flags."
+  },
+  {
+    "id": "hc-058",
+    "title": "Unexpected line break in long headings",
+    "body": "```python\nimport loom\nprint(loom.render(['Calls', 'Missed', 'Today']))\n```\n\nI'd like the first line to read `Calls`. Everything below it can wrap to fit the screen. Here's what I see today.\n\n```text\nCalls Missed\nToday\n```"
+  },
+  {
+    "id": "hc-059",
+    "title": "Style sheet mismatch for the help link",
+    "body": "I thought `loom.render('More')` should return `'More…'`. I checked with design. Please disregard that expectation. The example was a mockup, and the team is still deciding whether to add punctuation."
+  },
+  {
+    "id": "hc-060",
+    "title": "Hyphens in the rack label turn into a dash",
+    "body": "Can we skip the typography pass on part numbers? The printed label has two literal hyphens. I need the string `'R--2'` back from this call for the barcode lookup.\n\n```pycon\n>>> import loom\n>>> loom.render(\"R--2\")\n'R–2'\n```"
+  },
+  {
+    "id": "hc-061",
+    "title": "Truncated title takes out the unit",
+    "body": "I see `'flow…'` from `loom.render('flow (mL/s)')` on compact labels. Can we keep `'mL/s'` somewhere in the returned string? Abbreviating everything else is fine."
+  },
+  {
+    "id": "hc-062",
+    "title": "Wrong revision in a saved job",
+    "body": "The status pane should report `{'rev': 12}`. Here's what I found in the worker log.\n\n```python\nfrom loom import Box\nrev = Box(job.metadata).read()\n```\n\nIt logged `{'rev': 10}` for `rev`. We didn't save the metadata we passed in."
+  },
+  {
+    "id": "hc-063",
+    "title": "No selection is converted to a blank",
+    "body": "Our table uses `None` for a missing key. With `loom.convert('—', mode='key')` the result must be `None`, even though the em dash looks like punctuation. Today this gives an empty string."
+  },
+  {
+    "id": "hc-064",
+    "title": "Map with an integer key produces a broken packet",
+    "body": "The error I'm getting is `TypeError` in a later transport check. The encoder should stop this earlier by raising `ValueError` for `loom.encode({3: 'jet'})`. It's an invalid map key in this format."
+  },
+  {
+    "id": "hc-065",
+    "title": "Taking one item gives two chips",
+    "body": "Our UI test expects exactly `['lime']` in the tag bar, but there's a second chip for pear.\n\n```python\nimport loom\npage = loom.items(['lime', 'pear'], 1)\nshow_tags(page, pinned)\n```\n\nThe pinned tags get mixed in before display. I haven't checked what shape `page` should have."
+  },
+  {
+    "id": "hc-066",
+    "title": "Frame ending disappears in transit",
+    "body": "Could the encoder be trimming text? The wire test compares the whole frame including the terminator.\n\n```python\nfrom loom import encode as pack\nframe = pack('ok\\r\\n')\n```\n\nThe expected bytes are `b'ok\\r\\n'`. What actually reaches the socket from `frame` is just `b'ok'`."
+  },
+  {
+    "id": "hc-067",
+    "title": "The separator in a joined label changed",
+    "body": "I wrote earlier that `loom.render(['up', 'down'])` should return `'up/down'`. I checked the style sheet again and the slash was for URLs. Please disregard that. The required return string is `'up · down'` with one space on each side. Currently it's `'up, down'`."
+  },
+  {
+    "id": "hc-068",
+    "title": "Difference between endpoints isn't preserved",
+    "body": "```python\nfrom loom import convert\nstart = convert('A3', 'offset')\nend = convert('A7', 'offset')\nassert end - start == 4\n```\n\nThis yields `3` for the difference. We allow a per-file origin, so the absolute positions don't matter."
+  },
+  {
+    "id": "hc-069",
+    "title": "Width ignored on bin numbers",
+    "body": "Why is our bin number missing its padding? Here is the whole script.\n\n```py\nfrom loom import render\nprint(render(8))\n```\n\nIt prints one line with `8` on it. The sole line should be `008`, with no surrounding quotes or spaces."
+  },
+  {
+    "id": "hc-070",
+    "title": "Badge shows the word “no” instead of False",
+    "body": "```pycon\n>>> from loom import render\n>>> render(False)\n'no'\n```\n\nBy False I mean the five-character Python string `'False'`. That's the exact value the badge expects from `render`."
+  },
+  {
+    "id": "hc-071",
+    "title": "Falsy tokens get dropped from the queue",
+    "body": "I expected this to be true.\n\n```python\nfrom loom import items\nassert bool(items([0, False], limit=1)) is True\n```\n\nThe queue only cares whether a page exists. I don't know what type the page uses or which token ought to win."
+  },
+  {
+    "id": "hc-072",
+    "title": "Preview button changes the label for the export",
+    "body": "I isolated two failures that also happen in separate interpreters.\n\n```python\nfrom loom import render, items\nline = render('a|b')\nrows = items(('a', 'b'), limit=1)\n```\n\n`line` needs to be the string `'a | b'`, and `rows` must be the tuple `('a',)`. Right now I get an unspaced string and a list."
+  },
+  {
+    "id": "hc-073",
+    "title": "Server ignores a fractional page size",
+    "body": "I'd be fine with a `TypeError` here. Rounding up to the next full page would work too.\n\n```python\nimport loom\nloom.items([8, 9, 10], limit=1.5)\n```\n\nThe server currently sends only one entry. Does anyone depend on that?"
+  },
+  {
+    "id": "hc-074",
+    "title": "First coordinate is being flattened",
+    "body": "The one-point thumbnail no longer loads. Could we preserve the point as a pair? This is the entire failing test.\n\n```python\nfrom loom import items\nassert items([(2, 5), (8, 1)], limit=1) == [(2, 5)]\n```\n\nThe left side is now `[2, 5]`."
+  },
+  {
+    "id": "hc-075",
+    "title": "Preview pulls the wrong job IDs",
+    "body": "```python\nimport loom\nassert loom.items([17, 6, 9], limit=2) == [17, 6]\n```\n\nI just noticed the assertion above was for the training environment. Please ignore it. The failing list is supplied by the scheduler and I haven't recovered its contents or the page size yet."
+  },
+  {
+    "id": "hc-076",
+    "title": "Wire code doesn't tell us which way the gate moved",
+    "body": "`loom.encode('in')` and `loom.encode('out')` are both giving `b'0'`. We need the two to differ. Someone suggested `b'I'` and `b'O'` in review, but the actual codes haven't been assigned yet."
+  },
+  {
+    "id": "hc-077",
+    "title": "Help screen wraps after the arrow",
+    "body": "```py\nimport loom\nprint(loom.render('→ 続く'))\n```\n\n手元では一行目に `→` だけが出ます。矢印を残すかどうかはまだ決めていません。Can we make this easier to read on a narrow screen?"
+  },
+  {
+    "id": "hc-078",
+    "title": "Count of closed tickets becomes a flag",
+    "body": "Is the count going through the flag parser? Here's the line from the import.\n\n```python\nfrom loom import convert\nclosed = convert('none', mode='count')\n```\n\nI get `False`. The return value has to be the integer `0` so that our JSON contains a number."
+  },
+  {
+    "id": "hc-079",
+    "title": "Byte string picks up a prefix when copied from the console",
+    "body": "The confusing output is from `print(loom.encode('31'))`. I checked again with a direct assignment too.\n\n```python\nimport loom\npacket = loom.encode('31')\n```\n\n`packet` should equal `b'31'`. The current value is `b\"b'31'\"` with an extra layer of quoting."
+  },
+  {
+    "id": "hc-080",
+    "title": "Badges from binary values are hard to debug",
+    "body": "Our style guide says “raise `TypeError` for bytes” for the badge component.\n\n```python\nfrom loom import render\nlabel = render(b'new')\nbadge(label)\n```\n\nI can't tell whether `render` should refuse these or whether the badge needs to inspect its original input."
+  }
+]

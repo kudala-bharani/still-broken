@@ -1,0 +1,118 @@
+[
+  {
+    "case": "M01",
+    "arm": "repo-v4",
+    "status": "ok",
+    "decision": "e1c18c8d7610fc7ff61e9921ca44ed53022524d5b195c76eaf8cf331790e0941",
+    "proposal": null,
+    "ms": 6070,
+    "turns": 2,
+    "input_tokens": 3496,
+    "output_tokens": 88,
+    "votes": [],
+    "scope": "open",
+    "stable": [
+      false,
+      false
+    ],
+    "matches": [
+      null,
+      null
+    ],
+    "verdict": "abstain",
+    "replay": [
+      null,
+      null
+    ],
+    "verified": false,
+    "artifact": null,
+    "receipt": null
+  },
+  {
+    "case": "M01",
+    "arm": "repo-v10",
+    "status": "ok",
+    "decision": "6f67e025d477eeae080206bd54ccce7d97dc99c3e4577c4a70c65e296ab3d11d",
+    "proposal": null,
+    "ms": 4539,
+    "turns": 2,
+    "input_tokens": 3496,
+    "output_tokens": 88,
+    "votes": [],
+    "scope": "open",
+    "stable": [
+      false,
+      false
+    ],
+    "matches": [
+      null,
+      null
+    ],
+    "verdict": "abstain",
+    "replay": [
+      null,
+      null
+    ],
+    "verified": false,
+    "artifact": null,
+    "receipt": null
+  },
+  {
+    "case": "M01",
+    "arm": "repo-v9-review.1",
+    "status": "ok",
+    "decision": "a66ebb6e880e9447c10323e5fd85094709bed78b43656b3d1e6c8c2c608f4a43",
+    "proposal": null,
+    "ms": 4592,
+    "turns": 2,
+    "input_tokens": 3496,
+    "output_tokens": 88,
+    "votes": [],
+    "scope": "open",
+    "stable": [
+      false,
+      false
+    ],
+    "matches": [
+      null,
+      null
+    ],
+    "verdict": "abstain",
+    "replay": [
+      null,
+      null
+    ],
+    "verified": false,
+    "artifact": null,
+    "receipt": null
+  },
+  {
+    "case": "M01",
+    "arm": "without-model",
+    "status": "ok",
+    "decision": "2cc6be75db7e132fef84769f3d69844eb6074d0742528ab305f5916738b36e5a",
+    "proposal": null,
+    "ms": 449,
+    "turns": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "votes": [],
+    "scope": "open",
+    "stable": [
+      false,
+      false
+    ],
+    "matches": [
+      null,
+      null
+    ],
+    "verdict": "abstain",
+    "replay": [
+      null,
+      null
+    ],
+    "verified": false,
+    "artifact": null,
+    "receipt": null
+  }
+]

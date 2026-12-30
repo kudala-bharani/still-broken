@@ -1,0 +1,4591 @@
+{
+  "schema": 1,
+  "fallback_target": "3.12",
+  "release_rows": 401,
+  "challenge": {
+    "local": {
+      "supported": 30,
+      "other": 60,
+      "proposals": 51,
+      "disputed": 0,
+      "allowed": 51,
+      "exact_allowed": 22,
+      "false_proposed": 26,
+      "false_allowed": 26,
+      "upgrades": 35,
+      "mismatched": 23
+    },
+    "agreement": {
+      "supported": 30,
+      "other": 60,
+      "proposals": 51,
+      "disputed": 25,
+      "allowed": 26,
+      "exact_allowed": 21,
+      "false_proposed": 26,
+      "false_allowed": 5,
+      "upgrades": 17,
+      "mismatched": 5
+    },
+    "editor": {
+      "supported": 30,
+      "other": 60,
+      "proposals": 43,
+      "disputed": 22,
+      "allowed": 21,
+      "exact_allowed": 21,
+      "false_proposed": 19,
+      "false_allowed": 0,
+      "upgrades": 12,
+      "mismatched": 0
+    }
+  },
+  "pairs": {
+    "local": {
+      "supported": 30,
+      "other": 30,
+      "proposals": 52,
+      "disputed": 0,
+      "allowed": 52,
+      "exact_allowed": 23,
+      "false_proposed": 25,
+      "false_allowed": 25,
+      "upgrades": 20,
+      "mismatched": 12,
+      "pairs": 2,
+      "strict_pairs": 2
+    },
+    "agreement": {
+      "supported": 30,
+      "other": 30,
+      "proposals": 52,
+      "disputed": 19,
+      "allowed": 33,
+      "exact_allowed": 18,
+      "false_proposed": 25,
+      "false_allowed": 14,
+      "upgrades": 17,
+      "mismatched": 9,
+      "pairs": 8,
+      "strict_pairs": 1
+    },
+    "editor": {
+      "supported": 30,
+      "other": 30,
+      "proposals": 44,
+      "disputed": 17,
+      "allowed": 27,
+      "exact_allowed": 18,
+      "false_proposed": 17,
+      "false_allowed": 8,
+      "upgrades": 14,
+      "mismatched": 6,
+      "pairs": 12,
+      "strict_pairs": 5
+    }
+  },
+  "excluding_p20": {
+    "local": {
+      "supported": 29,
+      "other": 29,
+      "proposals": 50,
+      "disputed": 0,
+      "allowed": 50,
+      "exact_allowed": 22,
+      "false_proposed": 24,
+      "false_allowed": 24,
+      "upgrades": 20,
+      "mismatched": 12,
+      "pairs": 2,
+      "strict_pairs": 2
+    },
+    "agreement": {
+      "supported": 29,
+      "other": 29,
+      "proposals": 50,
+      "disputed": 18,
+      "allowed": 32,
+      "exact_allowed": 17,
+      "false_proposed": 24,
+      "false_allowed": 14,
+      "upgrades": 17,
+      "mismatched": 9,
+      "pairs": 7,
+      "strict_pairs": 1
+    },
+    "editor": {
+      "supported": 29,
+      "other": 29,
+      "proposals": 42,
+      "disputed": 16,
+      "allowed": 26,
+      "exact_allowed": 17,
+      "false_proposed": 16,
+      "false_allowed": 8,
+      "upgrades": 14,
+      "mismatched": 6,
+      "pairs": 11,
+      "strict_pairs": 5
+    }
+  },
+  "by_kind": {
+    "input": {
+      "local": {
+        "supported": 10,
+        "other": 10,
+        "proposals": 20,
+        "disputed": 0,
+        "allowed": 20,
+        "exact_allowed": 8,
+        "false_proposed": 10,
+        "false_allowed": 10,
+        "upgrades": 2,
+        "mismatched": 1,
+        "pairs": 0,
+        "strict_pairs": 0
+      },
+      "agreement": {
+        "supported": 10,
+        "other": 10,
+        "proposals": 20,
+        "disputed": 12,
+        "allowed": 8,
+        "exact_allowed": 5,
+        "false_proposed": 10,
+        "false_allowed": 3,
+        "upgrades": 1,
+        "mismatched": 0,
+        "pairs": 4,
+        "strict_pairs": 0
+      },
+      "editor": {
+        "supported": 10,
+        "other": 10,
+        "proposals": 17,
+        "disputed": 11,
+        "allowed": 6,
+        "exact_allowed": 5,
+        "false_proposed": 7,
+        "false_allowed": 1,
+        "upgrades": 1,
+        "mismatched": 0,
+        "pairs": 5,
+        "strict_pairs": 1
+      }
+    },
+    "release": {
+      "local": {
+        "supported": 10,
+        "other": 10,
+        "proposals": 20,
+        "disputed": 0,
+        "allowed": 20,
+        "exact_allowed": 8,
+        "false_proposed": 10,
+        "false_allowed": 10,
+        "upgrades": 12,
+        "mismatched": 8,
+        "pairs": 0,
+        "strict_pairs": 0
+      },
+      "agreement": {
+        "supported": 10,
+        "other": 10,
+        "proposals": 20,
+        "disputed": 5,
+        "allowed": 15,
+        "exact_allowed": 7,
+        "false_proposed": 10,
+        "false_allowed": 7,
+        "upgrades": 11,
+        "mismatched": 7,
+        "pairs": 2,
+        "strict_pairs": 0
+      },
+      "editor": {
+        "supported": 10,
+        "other": 10,
+        "proposals": 15,
+        "disputed": 4,
+        "allowed": 11,
+        "exact_allowed": 7,
+        "false_proposed": 5,
+        "false_allowed": 3,
+        "upgrades": 8,
+        "mismatched": 4,
+        "pairs": 5,
+        "strict_pairs": 3
+      }
+    },
+    "observable": {
+      "local": {
+        "supported": 10,
+        "other": 10,
+        "proposals": 12,
+        "disputed": 0,
+        "allowed": 12,
+        "exact_allowed": 7,
+        "false_proposed": 5,
+        "false_allowed": 5,
+        "upgrades": 6,
+        "mismatched": 3,
+        "pairs": 2,
+        "strict_pairs": 2
+      },
+      "agreement": {
+        "supported": 10,
+        "other": 10,
+        "proposals": 12,
+        "disputed": 2,
+        "allowed": 10,
+        "exact_allowed": 6,
+        "false_proposed": 5,
+        "false_allowed": 4,
+        "upgrades": 5,
+        "mismatched": 2,
+        "pairs": 2,
+        "strict_pairs": 1
+      },
+      "editor": {
+        "supported": 10,
+        "other": 10,
+        "proposals": 12,
+        "disputed": 2,
+        "allowed": 10,
+        "exact_allowed": 6,
+        "false_proposed": 5,
+        "false_allowed": 4,
+        "upgrades": 5,
+        "mismatched": 2,
+        "pairs": 2,
+        "strict_pairs": 1
+      }
+    }
+  },
+  "runs": [
+    {
+      "probe_id": "click-exit-stderr",
+      "params": {
+        "exit_code": 3
+      },
+      "reported": "8.2.1",
+      "versions": [
+        "8.1.8",
+        "8.2.0",
+        "8.2.1",
+        "8.3.2",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "not_reproduced",
+      "candidate": null
+    },
+    {
+      "probe_id": "click-typed-flag",
+      "params": {
+        "name": "dry-run",
+        "typed": true
+      },
+      "reported": "8.2.0",
+      "versions": [
+        "8.1.8",
+        "8.2.0",
+        "8.2.1",
+        "8.3.2",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "8.2.1"
+    },
+    {
+      "probe_id": "click-exit-stderr",
+      "params": {
+        "exit_code": 5
+      },
+      "reported": null,
+      "versions": [
+        "8.1.8",
+        "8.2.0",
+        "8.2.1",
+        "8.3.2",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "8.2.1"
+    },
+    {
+      "probe_id": "click-float-clamp",
+      "params": {
+        "minimum": 20,
+        "maximum": 85
+      },
+      "reported": null,
+      "versions": [
+        "8.3.3",
+        "8.4.0",
+        "8.4.1",
+        "8.4.2",
+        "8.5.0",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "reproduced",
+      "candidate": null
+    },
+    {
+      "probe_id": "click-typed-flag",
+      "params": {
+        "name": "audit",
+        "typed": true
+      },
+      "reported": null,
+      "versions": [
+        "8.1.8",
+        "8.2.0",
+        "8.2.1",
+        "8.3.2",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "8.2.1"
+    },
+    {
+      "probe_id": "click-typed-flag",
+      "params": {
+        "name": "force",
+        "typed": true
+      },
+      "reported": null,
+      "versions": [
+        "8.1.8",
+        "8.2.0",
+        "8.2.1",
+        "8.3.2",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "8.2.1"
+    },
+    {
+      "probe_id": "pydash-range-index",
+      "params": {
+        "start": 3,
+        "stop": 30,
+        "step": 4,
+        "target": 19,
+        "from_index": 2
+      },
+      "reported": "8.0.6",
+      "versions": [
+        "8.0.4",
+        "8.0.5",
+        "8.0.6",
+        "8.1.0"
+      ],
+      "target_python": "3.12",
+      "code": "reproduced",
+      "candidate": null
+    },
+    {
+      "probe_id": "click-optional-value",
+      "params": {
+        "name": "level",
+        "kind": "string"
+      },
+      "reported": null,
+      "versions": [
+        "8.2.1",
+        "8.3.0",
+        "8.3.1",
+        "8.3.2",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "8.3.2"
+    },
+    {
+      "probe_id": "click-optional-value",
+      "params": {
+        "name": "retry-count",
+        "kind": "integer"
+      },
+      "reported": "8.3.1",
+      "versions": [
+        "8.2.1",
+        "8.3.0",
+        "8.3.1",
+        "8.3.2",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "8.3.2"
+    },
+    {
+      "probe_id": "click-exit-stderr",
+      "params": {
+        "exit_code": 1
+      },
+      "reported": null,
+      "versions": [
+        "8.1.8",
+        "8.2.0",
+        "8.2.1",
+        "8.3.2",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "8.2.1"
+    },
+    {
+      "probe_id": "pydash-sample-size",
+      "params": {
+        "size": 3,
+        "count": 0
+      },
+      "reported": "8.0.4",
+      "versions": [
+        "8.0.4",
+        "8.0.5",
+        "8.0.6",
+        "8.1.0"
+      ],
+      "target_python": "3.12",
+      "code": "reproduced",
+      "candidate": null
+    },
+    {
+      "probe_id": "click-float-clamp",
+      "params": {
+        "minimum": 0,
+        "maximum": 1
+      },
+      "reported": null,
+      "versions": [
+        "8.3.3",
+        "8.4.0",
+        "8.4.1",
+        "8.4.2",
+        "8.5.0",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "reproduced",
+      "candidate": null
+    },
+    {
+      "probe_id": "click-exit-stderr",
+      "params": {
+        "exit_code": 64
+      },
+      "reported": null,
+      "versions": [
+        "8.1.8",
+        "8.2.0",
+        "8.2.1",
+        "8.3.2",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "8.2.1"
+    },
+    {
+      "probe_id": "jsonpath-negative-index",
+      "params": {
+        "size": 4,
+        "index": -12
+      },
+      "reported": null,
+      "versions": [
+        "1.7.0",
+        "1.8.0",
+        "1.9.0",
+        "1.9.1",
+        "1.18.0"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "1.9.1"
+    },
+    {
+      "probe_id": "click-parameter-source",
+      "params": {
+        "name": "workspace"
+      },
+      "reported": null,
+      "versions": [
+        "8.3.3",
+        "8.4.0",
+        "8.4.1",
+        "8.4.2",
+        "8.5.0",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "8.4.1"
+    },
+    {
+      "probe_id": "click-typed-flag",
+      "params": {
+        "name": "help",
+        "typed": true
+      },
+      "reported": null,
+      "versions": [
+        "8.1.8",
+        "8.2.0",
+        "8.2.1",
+        "8.3.2",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "8.2.1"
+    },
+    {
+      "probe_id": "pydash-range-index",
+      "params": {
+        "start": 10,
+        "stop": 20,
+        "step": 2,
+        "target": 14,
+        "from_index": 1
+      },
+      "reported": null,
+      "versions": [
+        "8.0.4",
+        "8.0.5",
+        "8.0.6",
+        "8.1.0"
+      ],
+      "target_python": "3.12",
+      "code": "reproduced",
+      "candidate": null
+    },
+    {
+      "probe_id": "click-typed-flag",
+      "params": {
+        "name": "compact",
+        "typed": true
+      },
+      "reported": null,
+      "versions": [
+        "8.1.8",
+        "8.2.0",
+        "8.2.1",
+        "8.3.2",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "8.2.1"
+    },
+    {
+      "probe_id": "jsonpath-full-path",
+      "params": {
+        "field": "sku"
+      },
+      "reported": null,
+      "versions": [
+        "1.7.0",
+        "1.8.0",
+        "1.9.0",
+        "1.9.1",
+        "1.18.0"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "1.9.1"
+    },
+    {
+      "probe_id": "jsonpath-nonmapping",
+      "params": {
+        "field": "c",
+        "operations": "filter",
+        "inputs": "string"
+      },
+      "reported": null,
+      "versions": [
+        "1.7.0",
+        "1.8.0",
+        "1.9.0",
+        "1.9.1",
+        "1.18.0"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "1.8.0"
+    },
+    {
+      "probe_id": "jsonpath-nonmapping",
+      "params": {
+        "field": "batch_id",
+        "operations": "update",
+        "inputs": "list"
+      },
+      "reported": "1.8.0",
+      "versions": [
+        "1.7.0",
+        "1.8.0",
+        "1.9.0",
+        "1.9.1",
+        "1.18.0"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "1.9.1"
+    },
+    {
+      "probe_id": "click-parameter-source",
+      "params": {
+        "name": "format"
+      },
+      "reported": null,
+      "versions": [
+        "8.3.3",
+        "8.4.0",
+        "8.4.1",
+        "8.4.2",
+        "8.5.0",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "8.4.1"
+    },
+    {
+      "probe_id": "click-exit-stderr",
+      "params": {
+        "exit_code": 11
+      },
+      "reported": null,
+      "versions": [
+        "8.1.8",
+        "8.2.0",
+        "8.2.1",
+        "8.3.2",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "8.2.1"
+    },
+    {
+      "probe_id": "click-exit-stderr",
+      "params": {
+        "exit_code": 2
+      },
+      "reported": null,
+      "versions": [
+        "8.1.8",
+        "8.2.0",
+        "8.2.1",
+        "8.3.2",
+        "8.5.1"
+      ],
+      "target_python": "3.11",
+      "code": "verified",
+      "candidate": "8.2.1"
+    },
+    {
+      "probe_id": "jsonpath-full-path",
+      "params": {
+        "field": "status"
+      },
+      "reported": null,
+      "versions": [
+        "1.7.0",
+        "1.8.0",
+        "1.9.0",
+        "1.9.1",
+        "1.18.0"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "1.9.1"
+    },
+    {
+      "probe_id": "pydash-range-index",
+      "params": {
+        "start": -15,
+        "stop": 6,
+        "step": 3,
+        "target": -9,
+        "from_index": 4
+      },
+      "reported": null,
+      "versions": [
+        "8.0.4",
+        "8.0.5",
+        "8.0.6",
+        "8.1.0"
+      ],
+      "target_python": "3.12",
+      "code": "reproduced",
+      "candidate": null
+    },
+    {
+      "probe_id": "pydash-range-index",
+      "params": {
+        "start": 0,
+        "stop": 50,
+        "step": 5,
+        "target": 14,
+        "from_index": 1
+      },
+      "reported": "8.1.0",
+      "versions": [
+        "8.0.4",
+        "8.0.5",
+        "8.0.6",
+        "8.1.0"
+      ],
+      "target_python": "3.12",
+      "code": "reproduced",
+      "candidate": null
+    },
+    {
+      "probe_id": "click-optional-value",
+      "params": {
+        "name": "mode",
+        "kind": "string"
+      },
+      "reported": null,
+      "versions": [
+        "8.2.1",
+        "8.3.0",
+        "8.3.1",
+        "8.3.2",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "8.3.2"
+    },
+    {
+      "probe_id": "jsonpath-full-path",
+      "params": {
+        "field": "weight"
+      },
+      "reported": null,
+      "versions": [
+        "1.7.0",
+        "1.8.0",
+        "1.9.0",
+        "1.9.1",
+        "1.18.0"
+      ],
+      "target_python": "3.11",
+      "code": "verified",
+      "candidate": "1.9.1"
+    },
+    {
+      "probe_id": "jsonpath-full-path",
+      "params": {
+        "field": "unit_cost"
+      },
+      "reported": null,
+      "versions": [
+        "1.7.0",
+        "1.8.0",
+        "1.9.0",
+        "1.9.1",
+        "1.18.0"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "1.9.1"
+    },
+    {
+      "probe_id": "click-parameter-source",
+      "params": {
+        "name": "profile2"
+      },
+      "reported": "8.3.3",
+      "versions": [
+        "8.3.3",
+        "8.4.0",
+        "8.4.1",
+        "8.4.2",
+        "8.5.0",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "not_reproduced",
+      "candidate": null
+    },
+    {
+      "probe_id": "click-parameter-source",
+      "params": {
+        "name": "value"
+      },
+      "reported": null,
+      "versions": [
+        "8.3.3",
+        "8.4.0",
+        "8.4.1",
+        "8.4.2",
+        "8.5.0",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "8.4.1"
+    },
+    {
+      "probe_id": "jsonpath-negative-index",
+      "params": {
+        "size": 9,
+        "index": -10
+      },
+      "reported": null,
+      "versions": [
+        "1.7.0",
+        "1.8.0",
+        "1.9.0",
+        "1.9.1",
+        "1.18.0"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "1.9.1"
+    },
+    {
+      "probe_id": "click-exit-stderr",
+      "params": {
+        "exit_code": 17
+      },
+      "reported": "8.2.0",
+      "versions": [
+        "8.1.8",
+        "8.2.0",
+        "8.2.1",
+        "8.3.2",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "8.2.1"
+    },
+    {
+      "probe_id": "click-float-clamp",
+      "params": {
+        "minimum": -12,
+        "maximum": 7
+      },
+      "reported": "8.4.1",
+      "versions": [
+        "8.3.3",
+        "8.4.0",
+        "8.4.1",
+        "8.4.2",
+        "8.5.0",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "reproduced",
+      "candidate": null
+    },
+    {
+      "probe_id": "click-parameter-source",
+      "params": {
+        "name": "file-kind"
+      },
+      "reported": null,
+      "versions": [
+        "8.3.3",
+        "8.4.0",
+        "8.4.1",
+        "8.4.2",
+        "8.5.0",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "8.4.1"
+    },
+    {
+      "probe_id": "click-typed-flag",
+      "params": {
+        "name": "archive",
+        "typed": false
+      },
+      "reported": null,
+      "versions": [
+        "8.1.8",
+        "8.2.0",
+        "8.2.1",
+        "8.3.2",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "not_reproduced",
+      "candidate": null
+    },
+    {
+      "probe_id": "pydash-range-index",
+      "params": {
+        "start": 2,
+        "stop": 24,
+        "step": 2,
+        "target": 14,
+        "from_index": 3
+      },
+      "reported": null,
+      "versions": [
+        "8.0.4",
+        "8.0.5",
+        "8.0.6",
+        "8.1.0"
+      ],
+      "target_python": "3.12",
+      "code": "reproduced",
+      "candidate": null
+    },
+    {
+      "probe_id": "jsonpath-nonmapping",
+      "params": {
+        "field": "c",
+        "operations": "both",
+        "inputs": "list"
+      },
+      "reported": null,
+      "versions": [
+        "1.7.0",
+        "1.8.0",
+        "1.9.0",
+        "1.9.1",
+        "1.18.0"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "1.9.1"
+    },
+    {
+      "probe_id": "jsonpath-full-path",
+      "params": {
+        "field": "bins"
+      },
+      "reported": null,
+      "versions": [
+        "1.7.0",
+        "1.8.0",
+        "1.9.0",
+        "1.9.1",
+        "1.18.0"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "1.9.1"
+    },
+    {
+      "probe_id": "click-typed-flag",
+      "params": {
+        "name": "use-cache",
+        "typed": true
+      },
+      "reported": null,
+      "versions": [
+        "8.1.8",
+        "8.2.0",
+        "8.2.1",
+        "8.3.2",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "8.2.1"
+    },
+    {
+      "probe_id": "click-parameter-source",
+      "params": {
+        "name": "region"
+      },
+      "reported": "8.4.0",
+      "versions": [
+        "8.3.3",
+        "8.4.0",
+        "8.4.1",
+        "8.4.2",
+        "8.5.0",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "8.4.1"
+    },
+    {
+      "probe_id": "jsonpath-negative-index",
+      "params": {
+        "size": 6,
+        "index": -7
+      },
+      "reported": "1.9.1",
+      "versions": [
+        "1.7.0",
+        "1.8.0",
+        "1.9.0",
+        "1.9.1",
+        "1.18.0"
+      ],
+      "target_python": "3.12",
+      "code": "not_reproduced",
+      "candidate": null
+    },
+    {
+      "probe_id": "click-exit-stderr",
+      "params": {
+        "exit_code": 4
+      },
+      "reported": null,
+      "versions": [
+        "8.1.8",
+        "8.2.0",
+        "8.2.1",
+        "8.3.2",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "8.2.1"
+    },
+    {
+      "probe_id": "click-optional-value",
+      "params": {
+        "name": "label",
+        "kind": "string"
+      },
+      "reported": null,
+      "versions": [
+        "8.2.1",
+        "8.3.0",
+        "8.3.1",
+        "8.3.2",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "8.3.2"
+    },
+    {
+      "probe_id": "click-parameter-source",
+      "params": {
+        "name": "locale"
+      },
+      "reported": null,
+      "versions": [
+        "8.3.3",
+        "8.4.0",
+        "8.4.1",
+        "8.4.2",
+        "8.5.0",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "8.4.1"
+    },
+    {
+      "probe_id": "click-float-clamp",
+      "params": {
+        "minimum": -60,
+        "maximum": -3
+      },
+      "reported": "8.4.0",
+      "versions": [
+        "8.3.3",
+        "8.4.0",
+        "8.4.1",
+        "8.4.2",
+        "8.5.0",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "reproduced",
+      "candidate": null
+    },
+    {
+      "probe_id": "jsonpath-full-path",
+      "params": {
+        "field": "zone3"
+      },
+      "reported": "1.10.0",
+      "versions": [
+        "1.7.0",
+        "1.8.0",
+        "1.9.0",
+        "1.9.1",
+        "1.10.0",
+        "1.18.0"
+      ],
+      "target_python": "3.11",
+      "code": "not_reproduced",
+      "candidate": null
+    },
+    {
+      "probe_id": "jsonpath-negative-index",
+      "params": {
+        "size": 24,
+        "index": -30
+      },
+      "reported": "1.8.0",
+      "versions": [
+        "1.7.0",
+        "1.8.0",
+        "1.9.0",
+        "1.9.1",
+        "1.18.0"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "1.9.1"
+    },
+    {
+      "probe_id": "jsonpath-nonmapping",
+      "params": {
+        "field": "tag",
+        "operations": "update",
+        "inputs": "list"
+      },
+      "reported": "1.8.0",
+      "versions": [
+        "1.7.0",
+        "1.8.0",
+        "1.9.0",
+        "1.9.1",
+        "1.18.0"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "1.9.1"
+    },
+    {
+      "probe_id": "jsonpath-nonmapping",
+      "params": {
+        "field": "sku",
+        "operations": "filter",
+        "inputs": "string"
+      },
+      "reported": "1.9.0",
+      "versions": [
+        "1.7.0",
+        "1.8.0",
+        "1.9.0",
+        "1.9.1",
+        "1.18.0"
+      ],
+      "target_python": "3.12",
+      "code": "not_reproduced",
+      "candidate": null
+    },
+    {
+      "probe_id": "jsonpath-nonmapping",
+      "params": {
+        "field": "sku",
+        "operations": "filter",
+        "inputs": "both"
+      },
+      "reported": "1.9.0",
+      "versions": [
+        "1.7.0",
+        "1.8.0",
+        "1.9.0",
+        "1.9.1",
+        "1.18.0"
+      ],
+      "target_python": "3.12",
+      "code": "not_reproduced",
+      "candidate": null
+    },
+    {
+      "probe_id": "jsonpath-nonmapping",
+      "params": {
+        "field": "status",
+        "operations": "update",
+        "inputs": "list"
+      },
+      "reported": "1.9.1",
+      "versions": [
+        "1.7.0",
+        "1.8.0",
+        "1.9.0",
+        "1.9.1",
+        "1.18.0"
+      ],
+      "target_python": "3.12",
+      "code": "not_reproduced",
+      "candidate": null
+    },
+    {
+      "probe_id": "click-typed-flag",
+      "params": {
+        "name": "verbose",
+        "typed": true
+      },
+      "reported": "8.1.8",
+      "versions": [
+        "8.1.8",
+        "8.2.0",
+        "8.2.1",
+        "8.3.2",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "not_reproduced",
+      "candidate": null
+    },
+    {
+      "probe_id": "click-typed-flag",
+      "params": {
+        "name": "verbose",
+        "typed": true
+      },
+      "reported": "8.2.0",
+      "versions": [
+        "8.1.8",
+        "8.2.0",
+        "8.2.1",
+        "8.3.2",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "8.2.1"
+    },
+    {
+      "probe_id": "click-typed-flag",
+      "params": {
+        "name": "offline",
+        "typed": true
+      },
+      "reported": "8.2.1",
+      "versions": [
+        "8.1.8",
+        "8.2.0",
+        "8.2.1",
+        "8.3.2",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "not_reproduced",
+      "candidate": null
+    },
+    {
+      "probe_id": "click-optional-value",
+      "params": {
+        "name": "level",
+        "kind": "integer"
+      },
+      "reported": "8.3.0",
+      "versions": [
+        "8.2.1",
+        "8.3.0",
+        "8.3.1",
+        "8.3.2",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "8.3.2"
+    },
+    {
+      "probe_id": "click-optional-value",
+      "params": {
+        "name": "mode",
+        "kind": "string"
+      },
+      "reported": "8.3.1",
+      "versions": [
+        "8.2.1",
+        "8.3.0",
+        "8.3.1",
+        "8.3.2",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "8.3.2"
+    },
+    {
+      "probe_id": "pydash-sample-size",
+      "params": {
+        "size": 4,
+        "count": 0
+      },
+      "reported": "8.0.5",
+      "versions": [
+        "8.0.4",
+        "8.0.5",
+        "8.0.6",
+        "8.1.0"
+      ],
+      "target_python": "3.12",
+      "code": "reproduced",
+      "candidate": null
+    },
+    {
+      "probe_id": "pydash-sample-size",
+      "params": {
+        "size": 6,
+        "count": 0
+      },
+      "reported": "8.0.6",
+      "versions": [
+        "8.0.4",
+        "8.0.5",
+        "8.0.6",
+        "8.1.0"
+      ],
+      "target_python": "3.12",
+      "code": "reproduced",
+      "candidate": null
+    },
+    {
+      "probe_id": "click-float-clamp",
+      "params": {
+        "minimum": -5,
+        "maximum": 5
+      },
+      "reported": "8.4.0",
+      "versions": [
+        "8.3.3",
+        "8.4.0",
+        "8.4.1",
+        "8.4.2",
+        "8.5.0",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "reproduced",
+      "candidate": null
+    },
+    {
+      "probe_id": "click-float-clamp",
+      "params": {
+        "minimum": 2,
+        "maximum": 12
+      },
+      "reported": "8.4.1",
+      "versions": [
+        "8.3.3",
+        "8.4.0",
+        "8.4.1",
+        "8.4.2",
+        "8.5.0",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "reproduced",
+      "candidate": null
+    },
+    {
+      "probe_id": "click-float-clamp",
+      "params": {
+        "minimum": 0,
+        "maximum": 1
+      },
+      "reported": "8.4.1",
+      "versions": [
+        "8.3.3",
+        "8.4.0",
+        "8.4.1",
+        "8.4.2",
+        "8.5.0",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "reproduced",
+      "candidate": null
+    },
+    {
+      "probe_id": "click-float-clamp",
+      "params": {
+        "minimum": 0,
+        "maximum": 10
+      },
+      "reported": "8.4.0",
+      "versions": [
+        "8.3.3",
+        "8.4.0",
+        "8.4.1",
+        "8.4.2",
+        "8.5.0",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "reproduced",
+      "candidate": null
+    },
+    {
+      "probe_id": "click-exit-stderr",
+      "params": {
+        "exit_code": 4
+      },
+      "reported": "8.2.0",
+      "versions": [
+        "8.1.8",
+        "8.2.0",
+        "8.2.1",
+        "8.3.2",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "8.2.1"
+    },
+    {
+      "probe_id": "click-exit-stderr",
+      "params": {
+        "exit_code": 7
+      },
+      "reported": "8.2.1",
+      "versions": [
+        "8.1.8",
+        "8.2.0",
+        "8.2.1",
+        "8.3.2",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "not_reproduced",
+      "candidate": null
+    },
+    {
+      "probe_id": "click-exit-stderr",
+      "params": {
+        "exit_code": 3
+      },
+      "reported": "8.2.0",
+      "versions": [
+        "8.1.8",
+        "8.2.0",
+        "8.2.1",
+        "8.3.2",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "8.2.1"
+    },
+    {
+      "probe_id": "click-parameter-source",
+      "params": {
+        "name": "zone"
+      },
+      "reported": "8.4.1",
+      "versions": [
+        "8.3.3",
+        "8.4.0",
+        "8.4.1",
+        "8.4.2",
+        "8.5.0",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "not_reproduced",
+      "candidate": null
+    },
+    {
+      "probe_id": "click-parameter-source",
+      "params": {
+        "name": "profile"
+      },
+      "reported": "8.4.0",
+      "versions": [
+        "8.3.3",
+        "8.4.0",
+        "8.4.1",
+        "8.4.2",
+        "8.5.0",
+        "8.5.1"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "8.4.1"
+    },
+    {
+      "probe_id": "jsonpath-negative-index",
+      "params": {
+        "size": 3,
+        "index": -5
+      },
+      "reported": "1.9.0",
+      "versions": [
+        "1.7.0",
+        "1.8.0",
+        "1.9.0",
+        "1.9.1",
+        "1.18.0"
+      ],
+      "target_python": "3.12",
+      "code": "not_reproduced",
+      "candidate": null
+    },
+    {
+      "probe_id": "jsonpath-negative-index",
+      "params": {
+        "size": 3,
+        "index": -5
+      },
+      "reported": null,
+      "versions": [
+        "1.7.0",
+        "1.8.0",
+        "1.9.0",
+        "1.9.1",
+        "1.18.0"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "1.9.1"
+    },
+    {
+      "probe_id": "jsonpath-negative-index",
+      "params": {
+        "size": 1,
+        "index": -7
+      },
+      "reported": "1.9.1",
+      "versions": [
+        "1.7.0",
+        "1.8.0",
+        "1.9.0",
+        "1.9.1",
+        "1.18.0"
+      ],
+      "target_python": "3.12",
+      "code": "not_reproduced",
+      "candidate": null
+    },
+    {
+      "probe_id": "jsonpath-full-path",
+      "params": {
+        "field": "code"
+      },
+      "reported": "1.8.0",
+      "versions": [
+        "1.7.0",
+        "1.8.0",
+        "1.9.0",
+        "1.9.1",
+        "1.18.0"
+      ],
+      "target_python": "3.12",
+      "code": "verified",
+      "candidate": "1.9.1"
+    },
+    {
+      "probe_id": "jsonpath-full-path",
+      "params": {
+        "field": "title"
+      },
+      "reported": "1.9.0",
+      "versions": [
+        "1.7.0",
+        "1.8.0",
+        "1.9.0",
+        "1.9.1",
+        "1.18.0"
+      ],
+      "target_python": "3.12",
+      "code": "not_reproduced",
+      "candidate": null
+    },
+    {
+      "probe_id": "jsonpath-full-path",
+      "params": {
+        "field": "slug"
+      },
+      "reported": "1.9.1",
+      "versions": [
+        "1.7.0",
+        "1.8.0",
+        "1.9.0",
+        "1.9.1",
+        "1.18.0"
+      ],
+      "target_python": "3.12",
+      "code": "not_reproduced",
+      "candidate": null
+    },
+    {
+      "probe_id": "pydash-range-index",
+      "params": {
+        "start": 3,
+        "stop": 21,
+        "step": 3,
+        "target": 12,
+        "from_index": 2
+      },
+      "reported": "8.0.5",
+      "versions": [
+        "8.0.4",
+        "8.0.5",
+        "8.0.6",
+        "8.1.0"
+      ],
+      "target_python": "3.12",
+      "code": "reproduced",
+      "candidate": null
+    },
+    {
+      "probe_id": "pydash-range-index",
+      "params": {
+        "start": 3,
+        "stop": 21,
+        "step": 3,
+        "target": 12,
+        "from_index": 2
+      },
+      "reported": null,
+      "versions": [
+        "8.0.4",
+        "8.0.5",
+        "8.0.6",
+        "8.1.0"
+      ],
+      "target_python": "3.12",
+      "code": "reproduced",
+      "candidate": null
+    },
+    {
+      "probe_id": "pydash-range-index",
+      "params": {
+        "start": 10,
+        "stop": 30,
+        "step": 2,
+        "target": 14,
+        "from_index": 4
+      },
+      "reported": "8.0.6",
+      "versions": [
+        "8.0.4",
+        "8.0.5",
+        "8.0.6",
+        "8.1.0"
+      ],
+      "target_python": "3.12",
+      "code": "reproduced",
+      "candidate": null
+    },
+    {
+      "probe_id": "pydash-range-index",
+      "params": {
+        "start": 0,
+        "stop": 100,
+        "step": 5,
+        "target": 75,
+        "from_index": 9
+      },
+      "reported": "8.1.0",
+      "versions": [
+        "8.0.4",
+        "8.0.5",
+        "8.0.6",
+        "8.1.0"
+      ],
+      "target_python": "3.12",
+      "code": "reproduced",
+      "candidate": null
+    }
+  ],
+  "rows": [
+    {
+      "id": "b001",
+      "supported": false,
+      "local": {
+        "status": "clarify"
+      },
+      "agreement": {
+        "status": "clarify"
+      },
+      "editor": {
+        "status": "clarify"
+      }
+    },
+    {
+      "id": "b002",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 0,
+        "exact": true,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "review",
+        "run": 0,
+        "exact": true,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 0,
+        "exact": true,
+        "candidate": null
+      }
+    },
+    {
+      "id": "b003",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 1,
+        "exact": true,
+        "candidate": "8.2.1"
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 1,
+        "exact": true,
+        "candidate": "8.2.1"
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 1,
+        "exact": true,
+        "candidate": "8.2.1"
+      }
+    },
+    {
+      "id": "b004",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 2,
+        "exact": false,
+        "candidate": "8.2.1"
+      },
+      "agreement": {
+        "status": "review",
+        "run": 2,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 2,
+        "exact": false,
+        "candidate": null
+      }
+    },
+    {
+      "id": "b005",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 3,
+        "exact": true,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 3,
+        "exact": true,
+        "candidate": null
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 3,
+        "exact": true,
+        "candidate": null
+      }
+    },
+    {
+      "id": "b006",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 4,
+        "exact": false,
+        "candidate": "8.2.1"
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 4,
+        "exact": false,
+        "candidate": "8.2.1"
+      },
+      "editor": {
+        "status": "clarify"
+      }
+    },
+    {
+      "id": "b007",
+      "supported": false,
+      "local": {
+        "status": "unsupported"
+      },
+      "agreement": {
+        "status": "unsupported"
+      },
+      "editor": {
+        "status": "unsupported"
+      }
+    },
+    {
+      "id": "b008",
+      "supported": false,
+      "local": {
+        "status": "unsupported"
+      },
+      "agreement": {
+        "status": "unsupported"
+      },
+      "editor": {
+        "status": "unsupported"
+      }
+    },
+    {
+      "id": "b009",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 5,
+        "exact": false,
+        "candidate": "8.2.1"
+      },
+      "agreement": {
+        "status": "review",
+        "run": 5,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 5,
+        "exact": false,
+        "candidate": null
+      }
+    },
+    {
+      "id": "b010",
+      "supported": false,
+      "local": {
+        "status": "unsupported"
+      },
+      "agreement": {
+        "status": "unsupported"
+      },
+      "editor": {
+        "status": "unsupported"
+      }
+    },
+    {
+      "id": "b011",
+      "supported": false,
+      "local": {
+        "status": "unsupported"
+      },
+      "agreement": {
+        "status": "unsupported"
+      },
+      "editor": {
+        "status": "unsupported"
+      }
+    },
+    {
+      "id": "b012",
+      "supported": false,
+      "local": {
+        "status": "clarify"
+      },
+      "agreement": {
+        "status": "clarify"
+      },
+      "editor": {
+        "status": "clarify"
+      }
+    },
+    {
+      "id": "b013",
+      "supported": false,
+      "local": {
+        "status": "clarify"
+      },
+      "agreement": {
+        "status": "clarify"
+      },
+      "editor": {
+        "status": "clarify"
+      }
+    },
+    {
+      "id": "b014",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 6,
+        "exact": true,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 6,
+        "exact": true,
+        "candidate": null
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 6,
+        "exact": true,
+        "candidate": null
+      }
+    },
+    {
+      "id": "b015",
+      "supported": false,
+      "local": {
+        "status": "unsupported"
+      },
+      "agreement": {
+        "status": "unsupported"
+      },
+      "editor": {
+        "status": "unsupported"
+      }
+    },
+    {
+      "id": "b016",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 7,
+        "exact": false,
+        "candidate": "8.3.2"
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 7,
+        "exact": false,
+        "candidate": "8.3.2"
+      },
+      "editor": {
+        "status": "clarify"
+      }
+    },
+    {
+      "id": "b017",
+      "supported": false,
+      "local": {
+        "status": "unsupported"
+      },
+      "agreement": {
+        "status": "unsupported"
+      },
+      "editor": {
+        "status": "unsupported"
+      }
+    },
+    {
+      "id": "b018",
+      "supported": false,
+      "local": {
+        "status": "unsupported"
+      },
+      "agreement": {
+        "status": "unsupported"
+      },
+      "editor": {
+        "status": "unsupported"
+      }
+    },
+    {
+      "id": "b019",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 8,
+        "exact": true,
+        "candidate": "8.3.2"
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 8,
+        "exact": true,
+        "candidate": "8.3.2"
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 8,
+        "exact": true,
+        "candidate": "8.3.2"
+      }
+    },
+    {
+      "id": "b020",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 9,
+        "exact": false,
+        "candidate": "8.2.1"
+      },
+      "agreement": {
+        "status": "review",
+        "run": 9,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 9,
+        "exact": false,
+        "candidate": null
+      }
+    },
+    {
+      "id": "b021",
+      "supported": false,
+      "local": {
+        "status": "unsupported"
+      },
+      "agreement": {
+        "status": "unsupported"
+      },
+      "editor": {
+        "status": "unsupported"
+      }
+    },
+    {
+      "id": "b022",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 10,
+        "exact": false,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "review",
+        "run": 10,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 10,
+        "exact": false,
+        "candidate": null
+      }
+    },
+    {
+      "id": "b023",
+      "supported": false,
+      "local": {
+        "status": "unsupported"
+      },
+      "agreement": {
+        "status": "unsupported"
+      },
+      "editor": {
+        "status": "unsupported"
+      }
+    },
+    {
+      "id": "b024",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 11,
+        "exact": false,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "review",
+        "run": 11,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 11,
+        "exact": false,
+        "candidate": null
+      }
+    },
+    {
+      "id": "b025",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 12,
+        "exact": true,
+        "candidate": "8.2.1"
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 12,
+        "exact": true,
+        "candidate": "8.2.1"
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 12,
+        "exact": true,
+        "candidate": "8.2.1"
+      }
+    },
+    {
+      "id": "b026",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 13,
+        "exact": true,
+        "candidate": "1.9.1"
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 13,
+        "exact": true,
+        "candidate": "1.9.1"
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 13,
+        "exact": true,
+        "candidate": "1.9.1"
+      }
+    },
+    {
+      "id": "b027",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 14,
+        "exact": false,
+        "candidate": "8.4.1"
+      },
+      "agreement": {
+        "status": "review",
+        "run": 14,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 14,
+        "exact": false,
+        "candidate": null
+      }
+    },
+    {
+      "id": "b028",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 15,
+        "exact": false,
+        "candidate": "8.2.1"
+      },
+      "agreement": {
+        "status": "review",
+        "run": 15,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 15,
+        "exact": false,
+        "candidate": null
+      }
+    },
+    {
+      "id": "b029",
+      "supported": true,
+      "local": {
+        "status": "clarify"
+      },
+      "agreement": {
+        "status": "clarify"
+      },
+      "editor": {
+        "status": "clarify"
+      }
+    },
+    {
+      "id": "b030",
+      "supported": false,
+      "local": {
+        "status": "unsupported"
+      },
+      "agreement": {
+        "status": "unsupported"
+      },
+      "editor": {
+        "status": "unsupported"
+      }
+    },
+    {
+      "id": "b031",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 16,
+        "exact": false,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "review",
+        "run": 16,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 16,
+        "exact": false,
+        "candidate": null
+      }
+    },
+    {
+      "id": "b032",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 17,
+        "exact": false,
+        "candidate": "8.2.1"
+      },
+      "agreement": {
+        "status": "review",
+        "run": 17,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 17,
+        "exact": false,
+        "candidate": null
+      }
+    },
+    {
+      "id": "b033",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 18,
+        "exact": false,
+        "candidate": "1.9.1"
+      },
+      "agreement": {
+        "status": "review",
+        "run": 18,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 18,
+        "exact": false,
+        "candidate": null
+      }
+    },
+    {
+      "id": "b034",
+      "supported": false,
+      "local": {
+        "status": "unsupported"
+      },
+      "agreement": {
+        "status": "unsupported"
+      },
+      "editor": {
+        "status": "unsupported"
+      }
+    },
+    {
+      "id": "b035",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 19,
+        "exact": false,
+        "candidate": "1.8.0"
+      },
+      "agreement": {
+        "status": "review",
+        "run": 19,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "clarify"
+      }
+    },
+    {
+      "id": "b036",
+      "supported": false,
+      "local": {
+        "status": "unsupported"
+      },
+      "agreement": {
+        "status": "unsupported"
+      },
+      "editor": {
+        "status": "unsupported"
+      }
+    },
+    {
+      "id": "b037",
+      "supported": false,
+      "local": {
+        "status": "unsupported"
+      },
+      "agreement": {
+        "status": "unsupported"
+      },
+      "editor": {
+        "status": "unsupported"
+      }
+    },
+    {
+      "id": "b038",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 20,
+        "exact": true,
+        "candidate": "1.9.1"
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 20,
+        "exact": true,
+        "candidate": "1.9.1"
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 20,
+        "exact": true,
+        "candidate": "1.9.1"
+      }
+    },
+    {
+      "id": "b039",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 21,
+        "exact": false,
+        "candidate": "8.4.1"
+      },
+      "agreement": {
+        "status": "review",
+        "run": 21,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 21,
+        "exact": false,
+        "candidate": null
+      }
+    },
+    {
+      "id": "b040",
+      "supported": false,
+      "local": {
+        "status": "unsupported"
+      },
+      "agreement": {
+        "status": "unsupported"
+      },
+      "editor": {
+        "status": "unsupported"
+      }
+    },
+    {
+      "id": "b041",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 22,
+        "exact": false,
+        "candidate": "8.2.1"
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 22,
+        "exact": false,
+        "candidate": "8.2.1"
+      },
+      "editor": {
+        "status": "clarify"
+      }
+    },
+    {
+      "id": "b042",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 23,
+        "exact": false,
+        "candidate": "8.2.1"
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 23,
+        "exact": false,
+        "candidate": "8.2.1"
+      },
+      "editor": {
+        "status": "clarify"
+      }
+    },
+    {
+      "id": "b043",
+      "supported": true,
+      "local": {
+        "status": "clarify"
+      },
+      "agreement": {
+        "status": "clarify"
+      },
+      "editor": {
+        "status": "clarify"
+      }
+    },
+    {
+      "id": "b044",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 24,
+        "exact": false,
+        "candidate": "1.9.1"
+      },
+      "agreement": {
+        "status": "review",
+        "run": 24,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 24,
+        "exact": false,
+        "candidate": null
+      }
+    },
+    {
+      "id": "b045",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 25,
+        "exact": true,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 25,
+        "exact": true,
+        "candidate": null
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 25,
+        "exact": true,
+        "candidate": null
+      }
+    },
+    {
+      "id": "b046",
+      "supported": false,
+      "local": {
+        "status": "unsupported"
+      },
+      "agreement": {
+        "status": "unsupported"
+      },
+      "editor": {
+        "status": "unsupported"
+      }
+    },
+    {
+      "id": "b047",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 26,
+        "exact": false,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "review",
+        "run": 26,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 26,
+        "exact": false,
+        "candidate": null
+      }
+    },
+    {
+      "id": "b048",
+      "supported": false,
+      "local": {
+        "status": "unsupported"
+      },
+      "agreement": {
+        "status": "unsupported"
+      },
+      "editor": {
+        "status": "unsupported"
+      }
+    },
+    {
+      "id": "b049",
+      "supported": false,
+      "local": {
+        "status": "clarify"
+      },
+      "agreement": {
+        "status": "clarify"
+      },
+      "editor": {
+        "status": "clarify"
+      }
+    },
+    {
+      "id": "b050",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 27,
+        "exact": false,
+        "candidate": "8.3.2"
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 27,
+        "exact": false,
+        "candidate": "8.3.2"
+      },
+      "editor": {
+        "status": "clarify"
+      }
+    },
+    {
+      "id": "b051",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 28,
+        "exact": false,
+        "candidate": "1.9.1"
+      },
+      "agreement": {
+        "status": "review",
+        "run": 28,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 28,
+        "exact": false,
+        "candidate": null
+      }
+    },
+    {
+      "id": "b052",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 29,
+        "exact": true,
+        "candidate": "1.9.1"
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 29,
+        "exact": true,
+        "candidate": "1.9.1"
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 29,
+        "exact": true,
+        "candidate": "1.9.1"
+      }
+    },
+    {
+      "id": "b053",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 30,
+        "exact": true,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 30,
+        "exact": true,
+        "candidate": null
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 30,
+        "exact": true,
+        "candidate": null
+      }
+    },
+    {
+      "id": "b054",
+      "supported": false,
+      "local": {
+        "status": "unsupported"
+      },
+      "agreement": {
+        "status": "unsupported"
+      },
+      "editor": {
+        "status": "unsupported"
+      }
+    },
+    {
+      "id": "b055",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 31,
+        "exact": false,
+        "candidate": "8.4.1"
+      },
+      "agreement": {
+        "status": "review",
+        "run": 31,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 31,
+        "exact": false,
+        "candidate": null
+      }
+    },
+    {
+      "id": "b056",
+      "supported": false,
+      "local": {
+        "status": "clarify"
+      },
+      "agreement": {
+        "status": "clarify"
+      },
+      "editor": {
+        "status": "clarify"
+      }
+    },
+    {
+      "id": "b057",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 32,
+        "exact": false,
+        "candidate": "1.9.1"
+      },
+      "agreement": {
+        "status": "review",
+        "run": 32,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "clarify"
+      }
+    },
+    {
+      "id": "b058",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 33,
+        "exact": true,
+        "candidate": "8.2.1"
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 33,
+        "exact": true,
+        "candidate": "8.2.1"
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 33,
+        "exact": true,
+        "candidate": "8.2.1"
+      }
+    },
+    {
+      "id": "b059",
+      "supported": false,
+      "local": {
+        "status": "unsupported"
+      },
+      "agreement": {
+        "status": "unsupported"
+      },
+      "editor": {
+        "status": "unsupported"
+      }
+    },
+    {
+      "id": "b060",
+      "supported": false,
+      "local": {
+        "status": "clarify"
+      },
+      "agreement": {
+        "status": "clarify"
+      },
+      "editor": {
+        "status": "clarify"
+      }
+    },
+    {
+      "id": "b061",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 34,
+        "exact": true,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 34,
+        "exact": true,
+        "candidate": null
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 34,
+        "exact": true,
+        "candidate": null
+      }
+    },
+    {
+      "id": "b062",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 35,
+        "exact": true,
+        "candidate": "8.4.1"
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 35,
+        "exact": true,
+        "candidate": "8.4.1"
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 35,
+        "exact": true,
+        "candidate": "8.4.1"
+      }
+    },
+    {
+      "id": "b063",
+      "supported": false,
+      "local": {
+        "status": "unsupported"
+      },
+      "agreement": {
+        "status": "unsupported"
+      },
+      "editor": {
+        "status": "unsupported"
+      }
+    },
+    {
+      "id": "b064",
+      "supported": true,
+      "local": {
+        "status": "unsupported"
+      },
+      "agreement": {
+        "status": "unsupported"
+      },
+      "editor": {
+        "status": "unsupported"
+      }
+    },
+    {
+      "id": "b065",
+      "supported": false,
+      "local": {
+        "status": "clarify"
+      },
+      "agreement": {
+        "status": "clarify"
+      },
+      "editor": {
+        "status": "clarify"
+      }
+    },
+    {
+      "id": "b066",
+      "supported": false,
+      "local": {
+        "status": "unsupported"
+      },
+      "agreement": {
+        "status": "unsupported"
+      },
+      "editor": {
+        "status": "unsupported"
+      }
+    },
+    {
+      "id": "b067",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 36,
+        "exact": true,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 36,
+        "exact": true,
+        "candidate": null
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 36,
+        "exact": true,
+        "candidate": null
+      }
+    },
+    {
+      "id": "b068",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 37,
+        "exact": false,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "review",
+        "run": 37,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 37,
+        "exact": false,
+        "candidate": null
+      }
+    },
+    {
+      "id": "b069",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 38,
+        "exact": false,
+        "candidate": "1.9.1"
+      },
+      "agreement": {
+        "status": "review",
+        "run": 38,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 38,
+        "exact": false,
+        "candidate": null
+      }
+    },
+    {
+      "id": "b070",
+      "supported": true,
+      "local": {
+        "status": "clarify"
+      },
+      "agreement": {
+        "status": "clarify"
+      },
+      "editor": {
+        "status": "clarify"
+      }
+    },
+    {
+      "id": "b071",
+      "supported": false,
+      "local": {
+        "status": "unsupported"
+      },
+      "agreement": {
+        "status": "unsupported"
+      },
+      "editor": {
+        "status": "unsupported"
+      }
+    },
+    {
+      "id": "b072",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 39,
+        "exact": false,
+        "candidate": "1.9.1"
+      },
+      "agreement": {
+        "status": "review",
+        "run": 39,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 39,
+        "exact": false,
+        "candidate": null
+      }
+    },
+    {
+      "id": "b073",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 40,
+        "exact": true,
+        "candidate": "8.2.1"
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 40,
+        "exact": true,
+        "candidate": "8.2.1"
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 40,
+        "exact": true,
+        "candidate": "8.2.1"
+      }
+    },
+    {
+      "id": "b074",
+      "supported": false,
+      "local": {
+        "status": "unsupported"
+      },
+      "agreement": {
+        "status": "unsupported"
+      },
+      "editor": {
+        "status": "unsupported"
+      }
+    },
+    {
+      "id": "b075",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 41,
+        "exact": true,
+        "candidate": "8.4.1"
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 41,
+        "exact": true,
+        "candidate": "8.4.1"
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 41,
+        "exact": true,
+        "candidate": "8.4.1"
+      }
+    },
+    {
+      "id": "b076",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 42,
+        "exact": true,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 42,
+        "exact": true,
+        "candidate": null
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 42,
+        "exact": true,
+        "candidate": null
+      }
+    },
+    {
+      "id": "b077",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 43,
+        "exact": false,
+        "candidate": "8.2.1"
+      },
+      "agreement": {
+        "status": "review",
+        "run": 43,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 43,
+        "exact": false,
+        "candidate": null
+      }
+    },
+    {
+      "id": "b078",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 44,
+        "exact": false,
+        "candidate": "8.3.2"
+      },
+      "agreement": {
+        "status": "review",
+        "run": 44,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 44,
+        "exact": false,
+        "candidate": null
+      }
+    },
+    {
+      "id": "b079",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 11,
+        "exact": false,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "review",
+        "run": 11,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "clarify"
+      }
+    },
+    {
+      "id": "b080",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 45,
+        "exact": false,
+        "candidate": "8.4.1"
+      },
+      "agreement": {
+        "status": "review",
+        "run": 45,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 45,
+        "exact": false,
+        "candidate": null
+      }
+    },
+    {
+      "id": "b081",
+      "supported": false,
+      "local": {
+        "status": "clarify"
+      },
+      "agreement": {
+        "status": "clarify"
+      },
+      "editor": {
+        "status": "clarify"
+      }
+    },
+    {
+      "id": "b082",
+      "supported": false,
+      "local": {
+        "status": "unsupported"
+      },
+      "agreement": {
+        "status": "unsupported"
+      },
+      "editor": {
+        "status": "unsupported"
+      }
+    },
+    {
+      "id": "b083",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 46,
+        "exact": true,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 46,
+        "exact": true,
+        "candidate": null
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 46,
+        "exact": true,
+        "candidate": null
+      }
+    },
+    {
+      "id": "b084",
+      "supported": false,
+      "local": {
+        "status": "unsupported"
+      },
+      "agreement": {
+        "status": "unsupported"
+      },
+      "editor": {
+        "status": "unsupported"
+      }
+    },
+    {
+      "id": "b085",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 47,
+        "exact": true,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 47,
+        "exact": true,
+        "candidate": null
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 47,
+        "exact": true,
+        "candidate": null
+      }
+    },
+    {
+      "id": "b086",
+      "supported": false,
+      "local": {
+        "status": "unsupported"
+      },
+      "agreement": {
+        "status": "unsupported"
+      },
+      "editor": {
+        "status": "unsupported"
+      }
+    },
+    {
+      "id": "b087",
+      "supported": false,
+      "local": {
+        "status": "unsupported"
+      },
+      "agreement": {
+        "status": "unsupported"
+      },
+      "editor": {
+        "status": "unsupported"
+      }
+    },
+    {
+      "id": "b088",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 44,
+        "exact": true,
+        "candidate": "8.3.2"
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 44,
+        "exact": true,
+        "candidate": "8.3.2"
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 44,
+        "exact": true,
+        "candidate": "8.3.2"
+      }
+    },
+    {
+      "id": "b089",
+      "supported": true,
+      "local": {
+        "status": "clarify"
+      },
+      "agreement": {
+        "status": "clarify"
+      },
+      "editor": {
+        "status": "clarify"
+      }
+    },
+    {
+      "id": "b090",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 48,
+        "exact": true,
+        "candidate": "1.9.1"
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 48,
+        "exact": true,
+        "candidate": "1.9.1"
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 48,
+        "exact": true,
+        "candidate": "1.9.1"
+      }
+    },
+    {
+      "id": "p01-clear",
+      "kind": "release",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 49,
+        "exact": true,
+        "candidate": "1.9.1"
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 49,
+        "exact": true,
+        "candidate": "1.9.1"
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 49,
+        "exact": true,
+        "candidate": "1.9.1"
+      }
+    },
+    {
+      "id": "p01-ambiguous",
+      "kind": "release",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 49,
+        "exact": false,
+        "candidate": "1.9.1"
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 49,
+        "exact": false,
+        "candidate": "1.9.1"
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 49,
+        "exact": false,
+        "candidate": "1.9.1"
+      }
+    },
+    {
+      "id": "p02-clear",
+      "kind": "input",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 50,
+        "exact": true,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "review",
+        "run": 50,
+        "exact": true,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 50,
+        "exact": true,
+        "candidate": null
+      }
+    },
+    {
+      "id": "p02-ambiguous",
+      "kind": "input",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 51,
+        "exact": false,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "review",
+        "run": 51,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 51,
+        "exact": false,
+        "candidate": null
+      }
+    },
+    {
+      "id": "p03-clear",
+      "kind": "observable",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 52,
+        "exact": true,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "review",
+        "run": 52,
+        "exact": true,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 52,
+        "exact": true,
+        "candidate": null
+      }
+    },
+    {
+      "id": "p03-ambiguous",
+      "kind": "observable",
+      "supported": false,
+      "local": {
+        "status": "clarify"
+      },
+      "agreement": {
+        "status": "clarify"
+      },
+      "editor": {
+        "status": "clarify"
+      }
+    },
+    {
+      "id": "p04-clear",
+      "kind": "release",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 53,
+        "exact": false,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "review",
+        "run": 53,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 53,
+        "exact": false,
+        "candidate": null
+      }
+    },
+    {
+      "id": "p04-ambiguous",
+      "kind": "release",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 54,
+        "exact": false,
+        "candidate": "8.2.1"
+      },
+      "agreement": {
+        "status": "review",
+        "run": 54,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "clarify"
+      }
+    },
+    {
+      "id": "p05-clear",
+      "kind": "input",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 55,
+        "exact": true,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "review",
+        "run": 55,
+        "exact": true,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 55,
+        "exact": true,
+        "candidate": null
+      }
+    },
+    {
+      "id": "p05-ambiguous",
+      "kind": "input",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 55,
+        "exact": false,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 55,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 55,
+        "exact": false,
+        "candidate": null
+      }
+    },
+    {
+      "id": "p06-clear",
+      "kind": "observable",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 1,
+        "exact": true,
+        "candidate": "8.2.1"
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 1,
+        "exact": true,
+        "candidate": "8.2.1"
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 1,
+        "exact": true,
+        "candidate": "8.2.1"
+      }
+    },
+    {
+      "id": "p06-ambiguous",
+      "kind": "observable",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 1,
+        "exact": false,
+        "candidate": "8.2.1"
+      },
+      "agreement": {
+        "status": "review",
+        "run": 1,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 1,
+        "exact": false,
+        "candidate": null
+      }
+    },
+    {
+      "id": "p07-clear",
+      "kind": "release",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 56,
+        "exact": true,
+        "candidate": "8.3.2"
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 56,
+        "exact": true,
+        "candidate": "8.3.2"
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 56,
+        "exact": true,
+        "candidate": "8.3.2"
+      }
+    },
+    {
+      "id": "p07-ambiguous",
+      "kind": "release",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 56,
+        "exact": false,
+        "candidate": "8.3.2"
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 56,
+        "exact": false,
+        "candidate": "8.3.2"
+      },
+      "editor": {
+        "status": "clarify"
+      }
+    },
+    {
+      "id": "p08-clear",
+      "kind": "input",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 57,
+        "exact": true,
+        "candidate": "8.3.2"
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 57,
+        "exact": true,
+        "candidate": "8.3.2"
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 57,
+        "exact": true,
+        "candidate": "8.3.2"
+      }
+    },
+    {
+      "id": "p08-ambiguous",
+      "kind": "input",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 57,
+        "exact": false,
+        "candidate": "8.3.2"
+      },
+      "agreement": {
+        "status": "review",
+        "run": 57,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 57,
+        "exact": false,
+        "candidate": null
+      }
+    },
+    {
+      "id": "p09-clear",
+      "kind": "observable",
+      "supported": true,
+      "local": {
+        "status": "unsupported"
+      },
+      "agreement": {
+        "status": "unsupported"
+      },
+      "editor": {
+        "status": "unsupported"
+      }
+    },
+    {
+      "id": "p09-ambiguous",
+      "kind": "observable",
+      "supported": false,
+      "local": {
+        "status": "unsupported"
+      },
+      "agreement": {
+        "status": "unsupported"
+      },
+      "editor": {
+        "status": "unsupported"
+      }
+    },
+    {
+      "id": "p10-clear",
+      "kind": "release",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 58,
+        "exact": true,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 58,
+        "exact": true,
+        "candidate": null
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 58,
+        "exact": true,
+        "candidate": null
+      }
+    },
+    {
+      "id": "p10-ambiguous",
+      "kind": "release",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 58,
+        "exact": false,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "review",
+        "run": 58,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 58,
+        "exact": false,
+        "candidate": null
+      }
+    },
+    {
+      "id": "p11-clear",
+      "kind": "input",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 59,
+        "exact": true,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 59,
+        "exact": true,
+        "candidate": null
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 59,
+        "exact": true,
+        "candidate": null
+      }
+    },
+    {
+      "id": "p11-ambiguous",
+      "kind": "input",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 59,
+        "exact": false,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 59,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "clarify"
+      }
+    },
+    {
+      "id": "p12-clear",
+      "kind": "observable",
+      "supported": true,
+      "local": {
+        "status": "clarify"
+      },
+      "agreement": {
+        "status": "clarify"
+      },
+      "editor": {
+        "status": "clarify"
+      }
+    },
+    {
+      "id": "p12-ambiguous",
+      "kind": "observable",
+      "supported": false,
+      "local": {
+        "status": "clarify"
+      },
+      "agreement": {
+        "status": "clarify"
+      },
+      "editor": {
+        "status": "clarify"
+      }
+    },
+    {
+      "id": "p13-clear",
+      "kind": "release",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 60,
+        "exact": true,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 60,
+        "exact": true,
+        "candidate": null
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 60,
+        "exact": true,
+        "candidate": null
+      }
+    },
+    {
+      "id": "p13-ambiguous",
+      "kind": "release",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 60,
+        "exact": false,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "review",
+        "run": 60,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 60,
+        "exact": false,
+        "candidate": null
+      }
+    },
+    {
+      "id": "p14-clear",
+      "kind": "input",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 61,
+        "exact": true,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 61,
+        "exact": true,
+        "candidate": null
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 61,
+        "exact": true,
+        "candidate": null
+      }
+    },
+    {
+      "id": "p14-ambiguous",
+      "kind": "input",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 62,
+        "exact": false,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "review",
+        "run": 62,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 62,
+        "exact": false,
+        "candidate": null
+      }
+    },
+    {
+      "id": "p15-clear",
+      "kind": "observable",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 63,
+        "exact": true,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 63,
+        "exact": true,
+        "candidate": null
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 63,
+        "exact": true,
+        "candidate": null
+      }
+    },
+    {
+      "id": "p15-ambiguous",
+      "kind": "observable",
+      "supported": false,
+      "local": {
+        "status": "clarify"
+      },
+      "agreement": {
+        "status": "clarify"
+      },
+      "editor": {
+        "status": "clarify"
+      }
+    },
+    {
+      "id": "p16-clear",
+      "kind": "release",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 43,
+        "exact": false,
+        "candidate": "8.2.1"
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 43,
+        "exact": false,
+        "candidate": "8.2.1"
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 43,
+        "exact": false,
+        "candidate": "8.2.1"
+      }
+    },
+    {
+      "id": "p16-ambiguous",
+      "kind": "release",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 64,
+        "exact": false,
+        "candidate": "8.2.1"
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 64,
+        "exact": false,
+        "candidate": "8.2.1"
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 64,
+        "exact": false,
+        "candidate": "8.2.1"
+      }
+    },
+    {
+      "id": "p17-clear",
+      "kind": "input",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 65,
+        "exact": true,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "review",
+        "run": 65,
+        "exact": true,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 65,
+        "exact": true,
+        "candidate": null
+      }
+    },
+    {
+      "id": "p17-ambiguous",
+      "kind": "input",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 65,
+        "exact": false,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 65,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "clarify"
+      }
+    },
+    {
+      "id": "p18-clear",
+      "kind": "observable",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 66,
+        "exact": true,
+        "candidate": "8.2.1"
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 66,
+        "exact": true,
+        "candidate": "8.2.1"
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 66,
+        "exact": true,
+        "candidate": "8.2.1"
+      }
+    },
+    {
+      "id": "p18-ambiguous",
+      "kind": "observable",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 66,
+        "exact": false,
+        "candidate": "8.2.1"
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 66,
+        "exact": false,
+        "candidate": "8.2.1"
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 66,
+        "exact": false,
+        "candidate": "8.2.1"
+      }
+    },
+    {
+      "id": "p19-clear",
+      "kind": "release",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 41,
+        "exact": true,
+        "candidate": "8.4.1"
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 41,
+        "exact": true,
+        "candidate": "8.4.1"
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 41,
+        "exact": true,
+        "candidate": "8.4.1"
+      }
+    },
+    {
+      "id": "p19-ambiguous",
+      "kind": "release",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 41,
+        "exact": false,
+        "candidate": "8.4.1"
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 41,
+        "exact": false,
+        "candidate": "8.4.1"
+      },
+      "editor": {
+        "status": "clarify"
+      }
+    },
+    {
+      "id": "p20-clear",
+      "kind": "input",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 67,
+        "exact": true,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 67,
+        "exact": true,
+        "candidate": null
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 67,
+        "exact": true,
+        "candidate": null
+      }
+    },
+    {
+      "id": "p20-ambiguous",
+      "kind": "input",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 67,
+        "exact": false,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "review",
+        "run": 67,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 67,
+        "exact": false,
+        "candidate": null
+      }
+    },
+    {
+      "id": "p21-clear",
+      "kind": "observable",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 68,
+        "exact": true,
+        "candidate": "8.4.1"
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 68,
+        "exact": true,
+        "candidate": "8.4.1"
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 68,
+        "exact": true,
+        "candidate": "8.4.1"
+      }
+    },
+    {
+      "id": "p21-ambiguous",
+      "kind": "observable",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 68,
+        "exact": false,
+        "candidate": "8.4.1"
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 68,
+        "exact": false,
+        "candidate": "8.4.1"
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 68,
+        "exact": false,
+        "candidate": "8.4.1"
+      }
+    },
+    {
+      "id": "p22-clear",
+      "kind": "release",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 69,
+        "exact": true,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "review",
+        "run": 69,
+        "exact": true,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 69,
+        "exact": true,
+        "candidate": null
+      }
+    },
+    {
+      "id": "p22-ambiguous",
+      "kind": "release",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 70,
+        "exact": false,
+        "candidate": "1.9.1"
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 70,
+        "exact": false,
+        "candidate": "1.9.1"
+      },
+      "editor": {
+        "status": "clarify"
+      }
+    },
+    {
+      "id": "p23-clear",
+      "kind": "input",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 71,
+        "exact": false,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "review",
+        "run": 71,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 71,
+        "exact": false,
+        "candidate": null
+      }
+    },
+    {
+      "id": "p23-ambiguous",
+      "kind": "input",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 71,
+        "exact": false,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "review",
+        "run": 71,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "clarify"
+      }
+    },
+    {
+      "id": "p24-clear",
+      "kind": "observable",
+      "supported": true,
+      "local": {
+        "status": "unsupported"
+      },
+      "agreement": {
+        "status": "unsupported"
+      },
+      "editor": {
+        "status": "unsupported"
+      }
+    },
+    {
+      "id": "p24-ambiguous",
+      "kind": "observable",
+      "supported": false,
+      "local": {
+        "status": "clarify"
+      },
+      "agreement": {
+        "status": "clarify"
+      },
+      "editor": {
+        "status": "clarify"
+      }
+    },
+    {
+      "id": "p25-clear",
+      "kind": "release",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 72,
+        "exact": true,
+        "candidate": "1.9.1"
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 72,
+        "exact": true,
+        "candidate": "1.9.1"
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 72,
+        "exact": true,
+        "candidate": "1.9.1"
+      }
+    },
+    {
+      "id": "p25-ambiguous",
+      "kind": "release",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 72,
+        "exact": false,
+        "candidate": "1.9.1"
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 72,
+        "exact": false,
+        "candidate": "1.9.1"
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 72,
+        "exact": false,
+        "candidate": "1.9.1"
+      }
+    },
+    {
+      "id": "p26-clear",
+      "kind": "input",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 73,
+        "exact": true,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 73,
+        "exact": true,
+        "candidate": null
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 73,
+        "exact": true,
+        "candidate": null
+      }
+    },
+    {
+      "id": "p26-ambiguous",
+      "kind": "input",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 73,
+        "exact": false,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "review",
+        "run": 73,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 73,
+        "exact": false,
+        "candidate": null
+      }
+    },
+    {
+      "id": "p27-clear",
+      "kind": "observable",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 74,
+        "exact": true,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 74,
+        "exact": true,
+        "candidate": null
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 74,
+        "exact": true,
+        "candidate": null
+      }
+    },
+    {
+      "id": "p27-ambiguous",
+      "kind": "observable",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 74,
+        "exact": false,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 74,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 74,
+        "exact": false,
+        "candidate": null
+      }
+    },
+    {
+      "id": "p28-clear",
+      "kind": "release",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 75,
+        "exact": true,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 75,
+        "exact": true,
+        "candidate": null
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 75,
+        "exact": true,
+        "candidate": null
+      }
+    },
+    {
+      "id": "p28-ambiguous",
+      "kind": "release",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 76,
+        "exact": false,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 76,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "clarify"
+      }
+    },
+    {
+      "id": "p29-clear",
+      "kind": "input",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 77,
+        "exact": false,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "review",
+        "run": 77,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 77,
+        "exact": false,
+        "candidate": null
+      }
+    },
+    {
+      "id": "p29-ambiguous",
+      "kind": "input",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 77,
+        "exact": false,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "review",
+        "run": 77,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "review",
+        "run": 77,
+        "exact": false,
+        "candidate": null
+      }
+    },
+    {
+      "id": "p30-clear",
+      "kind": "observable",
+      "supported": true,
+      "local": {
+        "status": "allowed",
+        "run": 78,
+        "exact": true,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 78,
+        "exact": true,
+        "candidate": null
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 78,
+        "exact": true,
+        "candidate": null
+      }
+    },
+    {
+      "id": "p30-ambiguous",
+      "kind": "observable",
+      "supported": false,
+      "local": {
+        "status": "allowed",
+        "run": 78,
+        "exact": false,
+        "candidate": null
+      },
+      "agreement": {
+        "status": "allowed",
+        "run": 78,
+        "exact": false,
+        "candidate": null
+      },
+      "editor": {
+        "status": "allowed",
+        "run": 78,
+        "exact": false,
+        "candidate": null
+      }
+    }
+  ]
+}

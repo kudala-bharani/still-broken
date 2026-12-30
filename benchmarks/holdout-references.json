@@ -1,0 +1,339 @@
+{
+  "bare-name": {
+    "symptoms": {
+      "bare": "Flag"
+    },
+    "controls": {
+      "omitted": "Default",
+      "explicit": "Ada"
+    },
+    "versions": [
+      "8.2.1",
+      "8.3.0",
+      "8.3.1",
+      "8.3.2",
+      "8.5.1"
+    ],
+    "failures": {
+      "8.3.0": [
+        "bare"
+      ],
+      "8.3.1": [
+        "bare"
+      ]
+    },
+    "candidate": "8.3.2",
+    "code": "verified",
+    "yanked": [],
+    "failure_values": {
+      "bare": "Error: Option '--name' requires an argument."
+    }
+  },
+  "by-location": {
+    "symptoms": {
+      "key": "['first', 'second']"
+    },
+    "controls": {
+      "values": "['first', 'second']"
+    },
+    "versions": [
+      "1.7.0",
+      "1.8.0",
+      "1.9.0",
+      "1.9.1",
+      "1.18.0"
+    ],
+    "failures": {
+      "1.8.0": [
+        "key"
+      ]
+    },
+    "candidate": "1.9.1",
+    "code": "verified",
+    "yanked": [
+      "1.9.0"
+    ],
+    "failure_values": {
+      "key": "AttributeError"
+    }
+  },
+  "capture-failure": {
+    "symptoms": {
+      "stderr": "'test'"
+    },
+    "controls": {
+      "stdout": "'test'"
+    },
+    "versions": [
+      "8.1.8",
+      "8.2.0",
+      "8.2.1",
+      "8.3.2",
+      "8.5.1"
+    ],
+    "failures": {
+      "8.2.0": [
+        "stderr"
+      ]
+    },
+    "candidate": "8.2.1",
+    "code": "verified",
+    "yanked": [],
+    "failure_values": {
+      "stderr": "''"
+    }
+  },
+  "empty-draw": {
+    "symptoms": {
+      "list": "0",
+      "tuple": "0"
+    },
+    "controls": {
+      "empty": "0",
+      "omitted": "1"
+    },
+    "versions": [
+      "8.0.4",
+      "8.0.5",
+      "8.0.6",
+      "8.1.0"
+    ],
+    "failures": {
+      "8.0.4": [
+        "list",
+        "tuple"
+      ],
+      "8.0.5": [
+        "list",
+        "tuple"
+      ],
+      "8.0.6": [
+        "list",
+        "tuple"
+      ],
+      "8.1.0": [
+        "list",
+        "tuple"
+      ]
+    },
+    "candidate": null,
+    "code": "reproduced",
+    "yanked": [],
+    "failure_values": {
+      "list": "1",
+      "tuple": "1"
+    }
+  },
+  "endpoint-type": {
+    "symptoms": {
+      "lower": "-8.0 (float)",
+      "upper": "12.0 (float)"
+    },
+    "controls": {
+      "middle": "2.0 (float)"
+    },
+    "versions": [
+      "8.3.3",
+      "8.4.0",
+      "8.4.1",
+      "8.4.2",
+      "8.5.0",
+      "8.5.1"
+    ],
+    "failures": {
+      "8.3.3": [
+        "lower",
+        "upper"
+      ],
+      "8.4.0": [
+        "lower",
+        "upper"
+      ],
+      "8.4.1": [
+        "lower",
+        "upper"
+      ],
+      "8.4.2": [
+        "lower",
+        "upper"
+      ],
+      "8.5.0": [
+        "lower",
+        "upper"
+      ],
+      "8.5.1": [
+        "lower",
+        "upper"
+      ]
+    },
+    "candidate": null,
+    "code": "reproduced",
+    "yanked": [],
+    "failure_values": {
+      "lower": "-8 (int)",
+      "upper": "12 (int)"
+    }
+  },
+  "left-edge": {
+    "symptoms": {
+      "negative": "[]"
+    },
+    "controls": {
+      "first": "[0]",
+      "last": "[2]",
+      "past-end": "[]"
+    },
+    "versions": [
+      "1.7.0",
+      "1.8.0",
+      "1.9.0",
+      "1.9.1",
+      "1.18.0"
+    ],
+    "failures": {
+      "1.7.0": [
+        "negative"
+      ],
+      "1.8.0": [
+        "negative"
+      ]
+    },
+    "candidate": "1.9.1",
+    "code": "verified",
+    "yanked": [
+      "1.9.0"
+    ],
+    "failure_values": {
+      "negative": "IndexError"
+    }
+  },
+  "nested-field": {
+    "symptoms": {
+      "update-list": "['tone']"
+    },
+    "controls": {
+      "update-dict": "{'tone': 2}"
+    },
+    "versions": [
+      "1.7.0",
+      "1.8.0",
+      "1.9.0",
+      "1.9.1",
+      "1.18.0"
+    ],
+    "failures": {
+      "1.7.0": [
+        "update-list"
+      ],
+      "1.8.0": [
+        "update-list"
+      ]
+    },
+    "candidate": "1.9.1",
+    "code": "verified",
+    "yanked": [
+      "1.9.0"
+    ],
+    "failure_values": {
+      "update-list": "TypeError"
+    }
+  },
+  "offset-search": {
+    "symptoms": {
+      "range-base": "3",
+      "range-offset": "3"
+    },
+    "controls": {
+      "list-base": "3",
+      "list-offset": "3"
+    },
+    "versions": [
+      "8.0.4",
+      "8.0.5",
+      "8.0.6",
+      "8.1.0"
+    ],
+    "failures": {
+      "8.0.4": [
+        "range-base",
+        "range-offset"
+      ],
+      "8.0.5": [
+        "range-base",
+        "range-offset"
+      ],
+      "8.0.6": [
+        "range-base",
+        "range-offset"
+      ],
+      "8.1.0": [
+        "range-base",
+        "range-offset"
+      ]
+    },
+    "candidate": null,
+    "code": "reproduced",
+    "yanked": [],
+    "failure_values": {
+      "range-base": "TypeError",
+      "range-offset": "TypeError"
+    }
+  },
+  "origin-in-converter": {
+    "symptoms": {
+      "supplied": "COMMANDLINE",
+      "default": "DEFAULT"
+    },
+    "controls": {
+      "callback": "COMMANDLINE"
+    },
+    "versions": [
+      "8.3.3",
+      "8.4.0",
+      "8.4.1",
+      "8.4.2",
+      "8.5.0",
+      "8.5.1"
+    ],
+    "failures": {
+      "8.4.0": [
+        "supplied",
+        "default"
+      ]
+    },
+    "candidate": "8.4.1",
+    "code": "verified",
+    "yanked": [],
+    "failure_values": {
+      "supplied": "None",
+      "default": "None"
+    }
+  },
+  "supplied-switch": {
+    "symptoms": {
+      "supplied": "True"
+    },
+    "controls": {
+      "omitted": "False",
+      "inferred": "True"
+    },
+    "versions": [
+      "8.1.8",
+      "8.2.0",
+      "8.2.1",
+      "8.3.2",
+      "8.5.1"
+    ],
+    "failures": {
+      "8.2.0": [
+        "supplied"
+      ]
+    },
+    "candidate": "8.2.1",
+    "code": "verified",
+    "yanked": [],
+    "failure_values": {
+      "supplied": "False"
+    }
+  }
+}

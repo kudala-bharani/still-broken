@@ -1,0 +1,127 @@
+[
+  {
+    "repo": "dosisod/refurb",
+    "number": 352,
+    "base": "c8db505b0cb45ea3b742ef4878cdef76238f33b6"
+  },
+  {
+    "repo": "pycqa/autoflake",
+    "number": 229,
+    "base": "9697f3fc9b32296642589128e9a9c32a778c9de0"
+  },
+  {
+    "repo": "narwhals-dev/narwhals",
+    "number": 3192,
+    "base": "e3fd9954422797f64e2fdaadede4513b8138d1bc"
+  },
+  {
+    "repo": "numpy/numpy-financial",
+    "number": 17,
+    "base": "60cc842ad11ec0f1a06abf32ba60f30ce563e170"
+  },
+  {
+    "repo": "holoviz/param",
+    "number": 1001,
+    "base": "f9ac89779c0b55882fa6c42b03a953ef0fc329cf"
+  },
+  {
+    "repo": "instagram/monkeytype",
+    "number": 66,
+    "base": "321de7f4b39221fcf5d2f0c261f88cfcb0d63748"
+  },
+  {
+    "repo": "ibis-project/ibis",
+    "number": 8485,
+    "base": "37c4c7c0092da38480ef0ae6e66b902c5b691afa"
+  },
+  {
+    "repo": "astropy/astroplan",
+    "number": 533,
+    "base": "7e7e61da0fa932bec32eb79290e63724bd533d1f"
+  },
+  {
+    "repo": "pypa/setuptools-scm",
+    "number": 1231,
+    "base": "338f562e6a38f8d32fd5aeb4677b3f87fc5a0122"
+  },
+  {
+    "repo": "sympy/sympy",
+    "number": 28407,
+    "base": "c17e3f5e7e9f55fb0e7c25981439e395be715503"
+  },
+  {
+    "repo": "astropy/regions",
+    "number": 238,
+    "base": "84bbc3d656c67e42fb6f60f97a79a0d9ceb15bc6"
+  },
+  {
+    "repo": "gawel/pyquery",
+    "number": 150,
+    "base": "834da980b83f91123e5cb1917cb7d8a081064e5b"
+  },
+  {
+    "repo": "malthe/chameleon",
+    "number": 468,
+    "base": "8c7e76e60670058ced252432aa5449b6cc86bfdf"
+  },
+  {
+    "repo": "litestar-org/polyfactory",
+    "number": 108,
+    "base": "51d9ef0a8f398be64b0f12bd34252d1cd3527a36"
+  },
+  {
+    "repo": "encode/django-rest-framework",
+    "number": 7279,
+    "base": "daac2f315ab9b258ea5d0a300956f4e21f9d2def"
+  },
+  {
+    "repo": "mkdocs/mkdocs",
+    "number": 1580,
+    "base": "4076d7de433bd5bca8938283b8c9535d9333f6e3"
+  },
+  {
+    "repo": "pypa/wheel",
+    "number": 505,
+    "base": "26d2e0d18830b31f42c67715b68504b50e13021c"
+  },
+  {
+    "repo": "asottile/add-trailing-comma",
+    "number": 79,
+    "base": "ad4d7331873a2c561ba2d62d743a6b6066b0de22"
+  },
+  {
+    "repo": "sqlalchemy/sqlalchemy",
+    "number": 11546,
+    "base": "98285331516597437f1a1151a4fc2fbd1a7784df"
+  },
+  {
+    "repo": "geopy/geopy",
+    "number": 243,
+    "base": "b578ac149737c32d4513500be13b665009e7fd54"
+  },
+  {
+    "repo": "eliben/pycparser",
+    "number": 131,
+    "base": "f76d192122df06813a42553b297d46ba5fd5888f"
+  },
+  {
+    "repo": "matplotlib/matplotlib",
+    "number": 27305,
+    "base": "f47f9a21bab672b72660ec7032092f052186a5a6"
+  },
+  {
+    "repo": "unionai-oss/pandera",
+    "number": 2085,
+    "base": "3e2220d173b7ef5ce8e41d717b43b39ca4a61888"
+  },
+  {
+    "repo": "pydata/sparse",
+    "number": 355,
+    "base": "03ba77b398bdd874063f18b0dd2a7701f0708086"
+  },
+  {
+    "repo": "django-import-export/django-import-export",
+    "number": 1421,
+    "base": "3f41d37bf640b84cb86d61877e9a714a65e70300"
+  }
+]

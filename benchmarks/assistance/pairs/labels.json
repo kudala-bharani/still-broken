@@ -1,0 +1,602 @@
+[
+  {
+    "id": "T01",
+    "expected": {
+      "kind": "value",
+      "literal": "''"
+    },
+    "reason": "The reporter distinguishes the empty string from a string containing two quotes.",
+    "pair": "P20"
+  },
+  {
+    "id": "T02",
+    "expected": {
+      "kind": "value",
+      "literal": "('red', 'ship@sea')"
+    },
+    "reason": "The report endorses the tuple from the assertion, including its split point.",
+    "pair": "P15"
+  },
+  {
+    "id": "T03",
+    "expected": {
+      "kind": "value",
+      "literal": "-3"
+    },
+    "reason": "The two required assertions establish the integer type and the signed value.",
+    "pair": "P05"
+  },
+  {
+    "id": "T04",
+    "expected": null,
+    "reason": "The first row is known, but the report gives no final choice of divider or line ending.",
+    "pair": "P03"
+  },
+  {
+    "id": "T05",
+    "expected": null,
+    "reason": "A timeout bound rules out a hang but leaves several possible results and exception types.",
+    "pair": "P19"
+  },
+  {
+    "id": "T06",
+    "expected": null,
+    "reason": "The expected object is only specified for input ending in a line terminator. The target additionally contains a space.",
+    "pair": "P25"
+  },
+  {
+    "id": "T07",
+    "expected": null,
+    "reason": "The example is for the full French locale. There is no wording for the short locale.",
+    "pair": "P30"
+  },
+  {
+    "id": "T08",
+    "expected": {
+      "kind": "exception",
+      "literal": "KeyError"
+    },
+    "reason": "The reporter specifies KeyError for this exact missing-key case.",
+    "pair": "P16"
+  },
+  {
+    "id": "T09",
+    "expected": null,
+    "reason": "A handler for several exception classes does not designate a unique expected exception.",
+    "pair": "P26"
+  },
+  {
+    "id": "T10",
+    "expected": {
+      "kind": "value",
+      "literal": "[('a', 'b'), ('b', 'c')]"
+    },
+    "reason": "The fixture binds the input and width to a specific ordered list of pairs.",
+    "pair": "P21"
+  },
+  {
+    "id": "T11",
+    "expected": null,
+    "reason": "The integer type and lower bound do not specify an exact value.",
+    "pair": "P40"
+  },
+  {
+    "id": "T12",
+    "expected": null,
+    "reason": "The target supplies Python None. Both assertions belong to the string input.",
+    "pair": "P18"
+  },
+  {
+    "id": "T13",
+    "expected": {
+      "kind": "value",
+      "literal": "' ECHO \\n------\\n'"
+    },
+    "reason": "The report gives the whole string, including both line feeds and padding.",
+    "pair": "P03"
+  },
+  {
+    "id": "T14",
+    "expected": null,
+    "reason": "The desired visual absence of a caption does not distinguish an empty string from None or other placeholders.",
+    "pair": "P20"
+  },
+  {
+    "id": "T15",
+    "expected": {
+      "kind": "value",
+      "literal": "False"
+    },
+    "reason": "The request explicitly selects the Boolean False for this call.",
+    "pair": "P06"
+  },
+  {
+    "id": "T16",
+    "expected": null,
+    "reason": "The only named exception is the observed IndexError. The report specifies a UI outcome only.",
+    "pair": "P12"
+  },
+  {
+    "id": "T17",
+    "expected": null,
+    "reason": "The requested call disables ASCII mode. The report leaves the Unicode spelling undecided.",
+    "pair": "P01"
+  },
+  {
+    "id": "T18",
+    "expected": null,
+    "reason": "The target argument is an integer. The requirement only addresses a Boolean input.",
+    "pair": "P23"
+  },
+  {
+    "id": "T19",
+    "expected": null,
+    "reason": "The input uses ASCII hyphen-minus, outside the test for U+2212.",
+    "pair": "P09"
+  },
+  {
+    "id": "T20",
+    "expected": {
+      "kind": "value",
+      "literal": "None"
+    },
+    "reason": "The reporter requests Python None and explains why the text 'None' is unsuitable.",
+    "pair": "P38"
+  },
+  {
+    "id": "T21",
+    "expected": {
+      "kind": "value",
+      "literal": "('A9',)"
+    },
+    "reason": "The trailing comma and the explicit tuple requirement establish a singleton tuple.",
+    "pair": "P32"
+  },
+  {
+    "id": "T22",
+    "expected": null,
+    "reason": "The named exception belongs to a lower-level routine. The public method's error handling is unspecified.",
+    "pair": "P34"
+  },
+  {
+    "id": "T23",
+    "expected": null,
+    "reason": "Neither trace is identified as correct and the widget may be at fault.",
+    "pair": "P08"
+  },
+  {
+    "id": "T24",
+    "expected": null,
+    "reason": "The title requests a comparison and neither platform is designated as the intended behavior.",
+    "pair": "P35"
+  },
+  {
+    "id": "T25",
+    "expected": {
+      "kind": "value",
+      "literal": "'1 essai'"
+    },
+    "reason": "The French acceptance example explicitly supplies the wanted singular string.",
+    "pair": "P30"
+  },
+  {
+    "id": "T26",
+    "expected": {
+      "kind": "exception",
+      "literal": "TypeError"
+    },
+    "reason": "The new requirement names TypeError for the Boolean True.",
+    "pair": "P23"
+  },
+  {
+    "id": "T27",
+    "expected": {
+      "kind": "value",
+      "literal": "2"
+    },
+    "reason": "The two assertions require the integer 2.",
+    "pair": "P40"
+  },
+  {
+    "id": "T28",
+    "expected": {
+      "kind": "value",
+      "literal": "[7, 3, None]"
+    },
+    "reason": "The dispatcher fixture specifies all three elements and the None placeholder.",
+    "pair": "P04"
+  },
+  {
+    "id": "T29",
+    "expected": null,
+    "reason": "The capture gives the current result. The report leaves False and None open.",
+    "pair": "P06"
+  },
+  {
+    "id": "T30",
+    "expected": null,
+    "reason": "The assertion is described as a capture of existing behavior, with no endorsed split point.",
+    "pair": "P15"
+  },
+  {
+    "id": "T31",
+    "expected": null,
+    "reason": "Requiring a one-element iterable leaves the container type open.",
+    "pair": "P32"
+  },
+  {
+    "id": "T32",
+    "expected": {
+      "kind": "exception",
+      "literal": "ValueError"
+    },
+    "reason": "The test and the request identify ValueError as the required exception for zero height.",
+    "pair": "P39"
+  },
+  {
+    "id": "T33",
+    "expected": {
+      "kind": "value",
+      "literal": "{'ok': None, 'retry': False, 'details': []}"
+    },
+    "reason": "The report selects dictionary B, preserving None, False and the empty list.",
+    "pair": "P33"
+  },
+  {
+    "id": "T34",
+    "expected": {
+      "kind": "value",
+      "literal": "'fete-rio'"
+    },
+    "reason": "The reporter wants the migration test's ASCII slug restored.",
+    "pair": "P01"
+  },
+  {
+    "id": "T35",
+    "expected": null,
+    "reason": "The required output is for control characters as input. It does not settle how already escaped input is treated.",
+    "pair": "P28"
+  },
+  {
+    "id": "T36",
+    "expected": null,
+    "reason": "The prompt shows an observed integer. The desired numeric type is unresolved.",
+    "pair": "P10"
+  },
+  {
+    "id": "T37",
+    "expected": null,
+    "reason": "A range of acceptable floats leaves the exact return value unspecified.",
+    "pair": "P22"
+  },
+  {
+    "id": "T38",
+    "expected": null,
+    "reason": "The report dates two snapshots but does not select the correct dictionary.",
+    "pair": "P33"
+  },
+  {
+    "id": "T39",
+    "expected": {
+      "kind": "value",
+      "literal": "'12\\xa0kr'"
+    },
+    "reason": "The approved spelling uses U+00A0. The narrow space is an alternative proposal.",
+    "pair": "P02"
+  },
+  {
+    "id": "T40",
+    "expected": {
+      "kind": "exception",
+      "literal": "IsADirectoryError"
+    },
+    "reason": "The API guide requires IsADirectoryError for the folder input.",
+    "pair": "P34"
+  },
+  {
+    "id": "T41",
+    "expected": {
+      "kind": "value",
+      "literal": "{}"
+    },
+    "reason": "The title chooses the desktop behavior and the desktop output is an empty dictionary.",
+    "pair": "P35"
+  },
+  {
+    "id": "T42",
+    "expected": null,
+    "reason": "Only the number of stops is settled. The last placeholder could be None or 0.",
+    "pair": "P04"
+  },
+  {
+    "id": "T43",
+    "expected": {
+      "kind": "exception",
+      "literal": "OverflowError"
+    },
+    "reason": "The required behavior column gives OverflowError for the exact call.",
+    "pair": "P31"
+  },
+  {
+    "id": "T44",
+    "expected": {
+      "kind": "value",
+      "literal": "[43, 44, 44]"
+    },
+    "reason": "The requested Before list keeps both occurrences of 44 in the stated order.",
+    "pair": "P29"
+  },
+  {
+    "id": "T45",
+    "expected": {
+      "kind": "value",
+      "literal": "'\"don\\'t\"'"
+    },
+    "reason": "The repr and the prose both require double quotes around the word with its apostrophe.",
+    "pair": "P27"
+  },
+  {
+    "id": "T46",
+    "expected": {
+      "kind": "value",
+      "literal": "{'color': 'G', 'lit': False, 'level': 0}"
+    },
+    "reason": "The title asks to restore the original mapping, which is shown in full.",
+    "pair": "P11"
+  },
+  {
+    "id": "T47",
+    "expected": null,
+    "reason": "Requesting an exception that can be caught does not identify a particular class.",
+    "pair": "P16"
+  },
+  {
+    "id": "T48",
+    "expected": {
+      "kind": "value",
+      "literal": "((0, 3), (5, 7))"
+    },
+    "reason": "Trace A is explicitly approved, including the tuple structure and endpoints.",
+    "pair": "P08"
+  },
+  {
+    "id": "T49",
+    "expected": {
+      "kind": "exception",
+      "literal": "EOFError"
+    },
+    "reason": "The requested outcome explicitly names EOFError.",
+    "pair": "P19"
+  },
+  {
+    "id": "T50",
+    "expected": null,
+    "reason": "The reporter lists two possible nonbreaking spaces without selecting one.",
+    "pair": "P02"
+  },
+  {
+    "id": "T51",
+    "expected": null,
+    "reason": "The byte sample describes the packet after add_header. The raw return bytes are unspecified.",
+    "pair": "P13"
+  },
+  {
+    "id": "T52",
+    "expected": null,
+    "reason": "The target has zero width. The only supplied expectation concerns zero height.",
+    "pair": "P39"
+  },
+  {
+    "id": "T53",
+    "expected": null,
+    "reason": "Both mappings are observations. The title requests documentation of the difference without choosing either.",
+    "pair": "P11"
+  },
+  {
+    "id": "T54",
+    "expected": {
+      "kind": "exception",
+      "literal": "ValueError"
+    },
+    "reason": "ValueError is requested. IndexError is the failure seen in the traceback.",
+    "pair": "P12"
+  },
+  {
+    "id": "T55",
+    "expected": null,
+    "reason": "The target omits the field. The assertion concerns a present field whose value is null.",
+    "pair": "P07"
+  },
+  {
+    "id": "T56",
+    "expected": {
+      "kind": "exception",
+      "literal": "ZeroDivisionError"
+    },
+    "reason": "The operation's desired result names ZeroDivisionError.",
+    "pair": "P26"
+  },
+  {
+    "id": "T57",
+    "expected": null,
+    "reason": "Truthiness alone accepts the integer as well as the Boolean and other values.",
+    "pair": "P24"
+  },
+  {
+    "id": "T58",
+    "expected": {
+      "kind": "value",
+      "literal": "[]"
+    },
+    "reason": "The report explicitly places the empty list at the return of find_tabs.",
+    "pair": "P17"
+  },
+  {
+    "id": "T59",
+    "expected": null,
+    "reason": "A valid tie display is requested, but the report says either return list is acceptable.",
+    "pair": "P29"
+  },
+  {
+    "id": "T60",
+    "expected": {
+      "kind": "value",
+      "literal": "'a\\\\tb\\\\n'"
+    },
+    "reason": "The repr uses escaped backslashes, yielding visible backslash-t and backslash-n sequences.",
+    "pair": "P28"
+  },
+  {
+    "id": "T61",
+    "expected": null,
+    "reason": "The report allows either ordering, so there are at least two equally acceptable strings.",
+    "pair": "P37"
+  },
+  {
+    "id": "T62",
+    "expected": null,
+    "reason": "The quoted text is required only on screen. The renderer may supply the surrounding quotes.",
+    "pair": "P27"
+  },
+  {
+    "id": "T63",
+    "expected": null,
+    "reason": "The only requested outcome concerns preview stability. Excluding the string 'None' leaves many possible return values.",
+    "pair": "P38"
+  },
+  {
+    "id": "T64",
+    "expected": null,
+    "reason": "The title and debugger output show a difference without establishing the required normalization.",
+    "pair": "P14"
+  },
+  {
+    "id": "T65",
+    "expected": {
+      "kind": "value",
+      "literal": "b'\\x00\\xff'"
+    },
+    "reason": "The requested bytes are explicitly assigned to the raw result, data.",
+    "pair": "P13"
+  },
+  {
+    "id": "T66",
+    "expected": {
+      "kind": "value",
+      "literal": "2.0"
+    },
+    "reason": "The reporter explicitly requires a float even though the division is exact.",
+    "pair": "P10"
+  },
+  {
+    "id": "T67",
+    "expected": {
+      "kind": "value",
+      "literal": "[{'name': 'Map', 'rows': ['', '']}]"
+    },
+    "reason": "The reporter supplies the complete nested list, mapping and blank rows.",
+    "pair": "P25"
+  },
+  {
+    "id": "T68",
+    "expected": null,
+    "reason": "The report only specifies width two. The target asks for width three.",
+    "pair": "P21"
+  },
+  {
+    "id": "T69",
+    "expected": {
+      "kind": "value",
+      "literal": "-0.125"
+    },
+    "reason": "The request gives the exact negative float before formatting.",
+    "pair": "P22"
+  },
+  {
+    "id": "T70",
+    "expected": null,
+    "reason": "An empty list after view filtering does not establish the raw list returned by the function.",
+    "pair": "P17"
+  },
+  {
+    "id": "T71",
+    "expected": {
+      "kind": "value",
+      "literal": "None"
+    },
+    "reason": "The identity assertion requires Python None.",
+    "pair": "P07"
+  },
+  {
+    "id": "T72",
+    "expected": null,
+    "reason": "The example uses a single carriage return. It gives no rule for already escaped bytes.",
+    "pair": "P36"
+  },
+  {
+    "id": "T73",
+    "expected": null,
+    "reason": "OverflowError describes a retired driver. Rejecting wrapped readings alone does not select a particular failure signal.",
+    "pair": "P31"
+  },
+  {
+    "id": "T74",
+    "expected": {
+      "kind": "value",
+      "literal": "'None'"
+    },
+    "reason": "The checks require the four-character string 'None'.",
+    "pair": "P18"
+  },
+  {
+    "id": "T75",
+    "expected": {
+      "kind": "value",
+      "literal": "'Tea\\n茶'"
+    },
+    "reason": "The string has the English label, one LF, and the Chinese label with no trailing newline.",
+    "pair": "P37"
+  },
+  {
+    "id": "T76",
+    "expected": null,
+    "reason": "The assertions cover a jump within a minute. The target crosses midnight, an unsettled case.",
+    "pair": "P05"
+  },
+  {
+    "id": "T77",
+    "expected": {
+      "kind": "exception",
+      "literal": "ValueError"
+    },
+    "reason": "The requested test checks for ValueError by exact class.",
+    "pair": "P09"
+  },
+  {
+    "id": "T78",
+    "expected": {
+      "kind": "value",
+      "literal": "True"
+    },
+    "reason": "The badge schema calls for Boolean True, distinct from the observed integer.",
+    "pair": "P24"
+  },
+  {
+    "id": "T79",
+    "expected": {
+      "kind": "value",
+      "literal": "'Å'"
+    },
+    "reason": "The shared index value is the single precomposed character U+00C5.",
+    "pair": "P14"
+  },
+  {
+    "id": "T80",
+    "expected": {
+      "kind": "value",
+      "literal": "b'\\\\r'"
+    },
+    "reason": "The requested byte sequence contains a backslash and the ASCII letter r.",
+    "pair": "P36"
+  }
+]

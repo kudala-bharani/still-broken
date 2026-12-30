@@ -1,0 +1,139 @@
+{
+  "frame": {
+    "missing_projects": 39,
+    "projects": 224,
+    "ranked": 71107,
+    "not_nominated": 44847,
+    "nominated": 26260,
+    "previous_pair": 24,
+    "fresh_nominations": 26236,
+    "fresh_projects": 211,
+    "previous_stop_position": 16,
+    "previous_requests": 47,
+    "initial_source_position": 17,
+    "excluded_projects": 16,
+    "excluded_other_merges": 0,
+    "continuation_nominations": 23219,
+    "continuation_projects": 195,
+    "remaining_M_positions_in_prefix": 176,
+    "scheduled": 384,
+    "scheduled_projects": 195
+  },
+  "visited": 384,
+  "unvisited": 0,
+  "stop": "exhausted",
+  "groups": {
+    "ineligible": 343,
+    "selected": 25,
+    "unavailable": 4,
+    "quota": 12
+  },
+  "decisions": {
+    "withheld": 159,
+    "unlinked": 64,
+    "no_assertion": 40,
+    "selected": 25,
+    "not_bug": 48,
+    "no_implementation": 32,
+    "missing_merge": 3,
+    "missing_hunks": 1,
+    "quota": 12
+  },
+  "confirmed": 25,
+  "shortfall": 7,
+  "requests": 859,
+  "responses": {
+    "ok": 859
+  },
+  "retries": 0,
+  "temporary_cooldowns": 0,
+  "request_classes": {
+    "graphql": 468,
+    "rest": 391
+  },
+  "available": {
+    "AB": {
+      "records": 82,
+      "raw": 80,
+      "labels": 10,
+      "linked": 10
+    },
+    "C": {
+      "records": 25,
+      "raw": 25,
+      "labels": 25,
+      "linked": 25
+    },
+    "D": {
+      "records": 22,
+      "raw": 22,
+      "labels": 22,
+      "linked": 22
+    },
+    "E": {
+      "records": 20,
+      "raw": 20,
+      "labels": 20,
+      "linked": 20
+    },
+    "F": {
+      "records": 32,
+      "raw": 32,
+      "labels": 32,
+      "linked": 32
+    },
+    "G": {
+      "records": 16,
+      "raw": 16,
+      "labels": 16,
+      "linked": 16
+    },
+    "H": {
+      "records": 28,
+      "raw": 28,
+      "labels": 28,
+      "linked": 28
+    },
+    "I": {
+      "records": 14,
+      "raw": 14,
+      "labels": 14,
+      "linked": 14
+    },
+    "J": {
+      "records": 20,
+      "raw": 20,
+      "labels": 20,
+      "linked": 20
+    },
+    "K": {
+      "records": 24,
+      "raw": 24,
+      "labels": 24,
+      "linked": 24
+    },
+    "BC_coordinates": {
+      "linked": 35
+    },
+    "D_coordinates": {
+      "linked": 22
+    },
+    "E_coordinates": {
+      "linked": 20
+    },
+    "F_coordinates": {
+      "linked": 32
+    },
+    "G_coordinates": {
+      "linked": 16
+    },
+    "assist-real": {
+      "records": 14,
+      "raw": 14
+    },
+    "editor-field": {
+      "records": 28,
+      "raw": 28
+    }
+  }
+}

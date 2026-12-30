@@ -1,0 +1,40 @@
+[
+  {
+    "package": "jsonpath-ng",
+    "title": "A filter raises TypeError on null",
+    "body": "from jsonpath_ng.ext import parse\n\nrows = [{\"active\": True}, {\"active\": None}]\nparse(\"$[?(active == true)]\").find(rows)",
+    "source": "jsonpath-ng/jsonpath-ng",
+    "num": 153,
+    "short": "Filter on null"
+  },
+  {
+    "package": "click",
+    "title": "ValueError when reading the error stream",
+    "body": "from click.testing import CliRunner\n\nrunner = CliRunner()\nresult = runner.invoke(cli, [])\nprint(result.stderr)\n# ValueError: stderr not separately captured",
+    "source": "pallets/click",
+    "num": 2179,
+    "short": "Separate stderr"
+  },
+  {
+    "package": "pydash",
+    "title": "Converting a dictionary returns a view",
+    "body": "import pydash\n\nitems = {\"red\": 1, \"blue\": 2}\nassert pydash.to_list(items) == [1, 2]",
+    "source": "dgilland/pydash",
+    "num": 249,
+    "short": "Dictionary values"
+  },
+  {
+    "package": "markdown",
+    "title": "Heading with a bare table-of-contents label raises TypeError in Python-Markdown 3.11.3",
+    "body": "import markdown\n\nheading = '# Release notes {: data-toc-label }'\nmarkdown.markdown(heading, extensions=['toc', 'attr_list'])",
+    "source": "Python-Markdown/markdown",
+    "num": 1712,
+    "short": "Heading crash"
+  },
+  {
+    "package": "python-dateutil",
+    "short": "End of day",
+    "title": "Which date does midnight at 24:00 belong to?",
+    "body": "from dateutil.parser import isoparse\n\ninstant = '2024-03-01T24:00:00Z'\nisoparse(instant)"
+  }
+]

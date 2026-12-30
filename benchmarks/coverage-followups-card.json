@@ -1,0 +1,1637 @@
+{
+  "click": {
+    "score": {
+      "total": 181,
+      "withheld": 2,
+      "original": 0,
+      "combined": 7,
+      "gained": 7,
+      "lost": 0,
+      "symptom_observed": 6,
+      "upgrade_actions": 0,
+      "both_candidates": 1,
+      "no_candidate": 170,
+      "strata": {
+        "click": {
+          "total": 181,
+          "original": 0,
+          "combined": 7,
+          "symptom_observed": 6
+        }
+      },
+      "fixed": {
+        "presented": 2,
+        "both_exact": 0,
+        "executable": 0,
+        "grade_counts": {
+          "different": 2
+        },
+        "different": 0,
+        "different_without_paths": 0,
+        "affected_named": 0,
+        "affected_tested": 0,
+        "affected_detected": 0,
+        "symptom_observed": 0,
+        "symptom_on_affected": 0,
+        "measurements": 10,
+        "failed": 0
+      },
+      "example": {
+        "presented": 10,
+        "both_exact": 7,
+        "executable": 7,
+        "grade_counts": {
+          "different": 2,
+          "exact": 7,
+          "partial": 1
+        },
+        "different": 6,
+        "different_without_paths": 6,
+        "affected_named": 2,
+        "affected_tested": 1,
+        "affected_detected": 1,
+        "symptom_observed": 6,
+        "symptom_on_affected": 1,
+        "measurements": 280,
+        "failed": 0
+      }
+    },
+    "search": {
+      "methods": {
+        "keyword": {
+          "total": 168,
+          "offered": 166,
+          "useful": 59,
+          "direct": 14,
+          "unrelated": 101,
+          "disputed": 5,
+          "gained": 0,
+          "lost": 0,
+          "kept": 59
+        },
+        "dense": {
+          "total": 168,
+          "offered": 168,
+          "useful": 35,
+          "direct": 8,
+          "unrelated": 128,
+          "disputed": 4,
+          "gained": 13,
+          "lost": 37,
+          "kept": 22
+        },
+        "hybrid": {
+          "total": 168,
+          "offered": 166,
+          "useful": 58,
+          "direct": 12,
+          "unrelated": 102,
+          "disputed": 5,
+          "gained": 14,
+          "lost": 15,
+          "kept": 44
+        },
+        "unanimous": {
+          "total": 168,
+          "offered": 16,
+          "useful": 11,
+          "direct": 4,
+          "unrelated": 4,
+          "disputed": 0,
+          "gained": 0,
+          "lost": 48,
+          "kept": 11
+        },
+        "highlight": {
+          "total": 168,
+          "offered": 76,
+          "useful": 47,
+          "direct": 13,
+          "unrelated": 24,
+          "disputed": 4,
+          "gained": 6,
+          "lost": 18,
+          "kept": 41
+        }
+      },
+      "gates": {
+        "half_useful": true,
+        "ten_points": true,
+        "half_retained": true
+      },
+      "passed": true
+    },
+    "leads": [
+      {
+        "repo": "pallets/click",
+        "number": 2192,
+        "sha256": "93a1b55f19042ae2b27a7af2cd3e9c8875f9fa7e82a864e6d8a648f58cefb749",
+        "test": "test_path_option",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_basic.py#L471-L512",
+        "grades": [
+          "near",
+          "near"
+        ],
+        "first": [
+          "keyword",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 2171,
+        "sha256": "9428e5f0497c0cfe06b7de35c2c80d0f612360dda54b9e4445af41a4b40533e0",
+        "test": "test_runner",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_testing.py#L16-L31",
+        "grades": [
+          "near",
+          "near"
+        ],
+        "first": [
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 1869,
+        "sha256": "6dd8b2fb1fd34a9b676ff64eb5a861daeec26a05e8a1310ea465073493ff7e87",
+        "test": "test_formatting_usage_error_metavar_missing_arg",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_formatting.py#L164-L181",
+        "grades": [
+          "near",
+          "near"
+        ],
+        "first": [
+          "keyword",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 1868,
+        "sha256": "91c79957a873100a45bc4df05fb0249bdca442d053ef433f507b057042e5d99a",
+        "test": "test_global_context_object",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_context.py#L130-L140",
+        "grades": [
+          "miss",
+          "miss"
+        ],
+        "first": [
+          "keyword",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 1865,
+        "sha256": "30b39f5b0c0d859f6345b53bd6a2faa4633cf1978f97ff1141c6d4ab91d39afe",
+        "test": "test_completion_item_data",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_shell_completion.py#L336-L339",
+        "grades": [
+          "miss",
+          "miss"
+        ],
+        "first": [
+          "keyword",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 1851,
+        "sha256": "677d7d1128c9168d1d15e2a1f23f7d71cf0dbf8f3eebdb258b040d0d91595e2b",
+        "test": "test_help_formatter_write_text",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_formatting.py#L426-L433",
+        "grades": [
+          "miss",
+          "miss"
+        ],
+        "first": [
+          "keyword",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 1842,
+        "sha256": "2397cf58d9fafcb15fdc90ab01a8cb51922cae0bbc28ffa1a134676260968d6d",
+        "test": "test_wrapping_long_command_name",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_formatting.py#L90-L122",
+        "grades": [
+          "miss",
+          "miss"
+        ],
+        "first": [
+          "keyword",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 1826,
+        "sha256": "e18aeb2bd0b1fa8f312782d3bf6ebfebf67766bb380b0fb8be6f1142c8d7f7a6",
+        "test": "test_callback_validates_prompt",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_options.py#L904-L917",
+        "grades": [
+          "near",
+          "near"
+        ],
+        "first": [
+          "keyword",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 1823,
+        "sha256": "f7f8f0f08bca74cfcad278b55ad1065b139f79ece1323f6a126b3d90db6997ed",
+        "test": "test_command_parse_args_collects_option_prefixes",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_commands.py#L615-L625",
+        "grades": [
+          "miss",
+          "miss"
+        ],
+        "first": [
+          "dense"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 1818,
+        "sha256": "80bbd5c9e53b43fd2333a038470dc70576442f8babe0b294c5f63e3083297f94",
+        "test": "test_show_true_default_boolean_flag_value",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_options.py#L1342-L1356",
+        "grades": [
+          "miss",
+          "miss"
+        ],
+        "first": [
+          "keyword"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 1813,
+        "sha256": "b65284bddb078024d9cde70781d1e4b6933aeb919acc9c290e6ca96c00252add",
+        "test": "test_path_resolve_symlink",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_types/test_Path.py#L53-L73",
+        "grades": [
+          "direct",
+          "direct"
+        ],
+        "first": [
+          "keyword",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 1806,
+        "sha256": "891efe1492e49d1ad5e34e047a2a5581bfefba3d65b84e831ee43c544dfe06ad",
+        "test": "test_multiple_default_composite_type",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_options.py#L659-L666",
+        "grades": [
+          "near",
+          "near"
+        ],
+        "first": [
+          "keyword"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 1790,
+        "sha256": "515b7fe3f141df7c1e3827fdb31e89c73abb32a1ff3a069f44fce743c3be7490",
+        "test": "test_show_default_with_empty_string",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_options.py#L1419-L1426",
+        "grades": [
+          "miss",
+          "miss"
+        ],
+        "first": [
+          "keyword"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 1789,
+        "sha256": "63592d8bf94a36f0f508ed87e2c14fb562d16d4c69aa84d84729ec377d45987e",
+        "test": "test_subcommand_help",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_arguments.py#L717-L733",
+        "grades": [
+          "near",
+          "near"
+        ],
+        "first": [
+          "keyword",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 1485,
+        "sha256": "0b4cd1acfb27b3dbe8fb5583f25b7f693856987bbfb1aee1ba8ade0dd3a4355c",
+        "test": "test_open_file_atomic_permissions_existing_file",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_utils/test_open_file.py#L85-L97",
+        "grades": [
+          "near",
+          "near"
+        ],
+        "first": [
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 1484,
+        "sha256": "0f3085a30d6c4f1e9fe137f408c27ea1dd3413088a4b09b5a6644f25edc6329d",
+        "test": "test_choice_special_characters",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_shell_completion.py#L153-L157",
+        "grades": [
+          "miss",
+          "near"
+        ],
+        "first": [
+          "keyword"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 1466,
+        "sha256": "2ca3ec918819689e69acd75fb593299d6ee60654dde779b1ec3a38beb8c70b8a",
+        "test": "test_multiple_default_type",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_options.py#L650-L656",
+        "grades": [
+          "near",
+          "near"
+        ],
+        "first": [
+          "keyword",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 1465,
+        "sha256": "a1ff102a7d10876f4cc7e2c335acf691aced985d773e5d4f4109e3ef9691b33f",
+        "test": "test_hide_false_default_boolean_flag_value",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_options.py#L1360-L1374",
+        "grades": [
+          "miss",
+          "miss"
+        ],
+        "first": [
+          "keyword",
+          "dense",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 1458,
+        "sha256": "966b9e8b08beb2cdc22bf1c9e59661ea16d235b5019d199d3a9f7deba39cfc3b",
+        "test": "test_prompt_and_confirm_ansi_respects_color",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_termui.py#L1427-L1440",
+        "grades": [
+          "miss",
+          "miss"
+        ],
+        "first": [
+          "keyword",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 1452,
+        "sha256": "4e338884569f3b4cc3c231a2fc21d726842759b1003506bb09e9273d65490f5c",
+        "test": "test_invoked_subcommand",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_commands.py#L279-L299",
+        "grades": [
+          "near",
+          "near"
+        ],
+        "first": [
+          "keyword",
+          "dense",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 1351,
+        "sha256": "c969d6d8ecd7becf465f3aa4e1c83461d8e3aa50712dffd3a7f0565106783f5e",
+        "test": "test_argument_nargs",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_shell_completion.py#L275-L290",
+        "grades": [
+          "miss",
+          "miss"
+        ],
+        "first": [
+          "keyword"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 1350,
+        "sha256": "228856a4bfd5649cb497530a6bfc77e3d8c2d632193e4de2877cdfde188cf993",
+        "test": "test_show_true_default_boolean_flag_value",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_options.py#L1342-L1356",
+        "grades": [
+          "near",
+          "near"
+        ],
+        "first": [
+          "keyword"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 1346,
+        "sha256": "d6c2910286d19387315a21674adbf37d2d553d0864f0208b64fec225a698ba08",
+        "test": "test_group_add_command_name",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_commands.py#L349-L356",
+        "grades": [
+          "near",
+          "near"
+        ],
+        "first": [
+          "keyword",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 1344,
+        "sha256": "95ee3662ff574ec67a4228175d74b1cc3140fbe50d0845504108dd809b94c537",
+        "test": "test_choice_option",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_basic.py#L515-L533",
+        "grades": [
+          "near",
+          "near"
+        ],
+        "first": [
+          "dense"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 1340,
+        "sha256": "c1278c01fcc27371f1c37af44e1b6f5c113d749a9c2fb22f6ba6c01a1cd85e05",
+        "test": "test_double_dash",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_shell_completion.py#L293-L305",
+        "grades": [
+          "miss",
+          "near"
+        ],
+        "first": [
+          "keyword"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 1339,
+        "sha256": "555e4877b500d9696e1f4ec8ca2d86b5159d7ec2817564ab74307097503d74bd",
+        "test": "test_group_commands_dict",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_basic.py#L163-L172",
+        "grades": [
+          "near",
+          "near"
+        ],
+        "first": [
+          "keyword",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 1326,
+        "sha256": "8704099a24da9116a55003ab246632e2b39e679973f67371b5850d749ef6014b",
+        "test": "test_choice_special_characters",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_shell_completion.py#L153-L157",
+        "grades": [
+          "miss",
+          "miss"
+        ],
+        "first": [
+          "keyword"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 1322,
+        "sha256": "a526d4458f1f078c8e69b992dccf7fd3227a7f62de84712d342e637bfbfd1866",
+        "test": "test_other_command_forward",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_commands.py#L24-L41",
+        "grades": [
+          "miss",
+          "miss"
+        ],
+        "first": [
+          "keyword",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 1321,
+        "sha256": "33ca646f2f8ece90cae89753ce8f6a602066b5308cd1b097f1318edccee70652",
+        "test": "test_help_option",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_shell_completion.py#L108-L111",
+        "grades": [
+          "direct",
+          "direct"
+        ],
+        "first": [
+          "keyword",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 1088,
+        "sha256": "bf33a2eb5f75c591b213f2df091bb00b5a547e54106137d70df06640d256da0a",
+        "test": "test_getchar",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_testing.py#L137-L164",
+        "grades": [
+          "near",
+          "near"
+        ],
+        "first": [
+          "keyword",
+          "dense",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 1080,
+        "sha256": "9106dee11581d9997de9139e4259ab5a429e4dc4cd418cde8322cf2f2b7591cd",
+        "test": "test_choice_argument_custom_type",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_basic.py#L584-L612",
+        "grades": [
+          "direct",
+          "direct"
+        ],
+        "first": [
+          "keyword",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 1079,
+        "sha256": "c5331f6874d57ac7086615beaf857d1b7c5db01d7349661cf450d809f704c0a1",
+        "test": "test_other_command_forward",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_commands.py#L24-L41",
+        "grades": [
+          "near",
+          "near"
+        ],
+        "first": [
+          "keyword",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 1075,
+        "sha256": "ba28c4ccd735a0b6638bb105c1fd3178eb5b5a0d30d51ffd3e4f160df5bd8223",
+        "test": "test_intrange_default_help_text",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_options.py#L763-L768",
+        "grades": [
+          "miss",
+          "miss"
+        ],
+        "first": [
+          "keyword",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 1074,
+        "sha256": "015aa9385f9a275b53be35880d4d3e3a1d018dc6102fe872af7fb9a1f39362a9",
+        "test": "test_string_show_default_in_prompt",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_termui.py#L1483-L1503",
+        "grades": [
+          "miss",
+          "miss"
+        ],
+        "first": [
+          "keyword"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 1064,
+        "sha256": "bd85e3ef5f5fba648f2401ec88b58bb66b384dca07004544ff43d8e27d17855f",
+        "test": "test_file_stdin_attrs",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_testing.py#L431-L439",
+        "grades": [
+          "direct",
+          "direct"
+        ],
+        "first": [
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 1063,
+        "sha256": "5313a807b4eefc106ecb1bff1cd4f89e57414ed05f4c314662ac29ce47c4d1f4",
+        "test": "test_path_types",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_shell_completion.py#L196-L202",
+        "grades": [
+          "miss",
+          "miss"
+        ],
+        "first": [
+          "dense",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 1058,
+        "sha256": "860473f45707ec3189ed874cee331ac470f7141ba10f9159714d8cf9fe51ad4e",
+        "test": "test_hidden_option",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_basic.py#L775-L783",
+        "grades": [
+          "near",
+          "near"
+        ],
+        "first": [
+          "keyword",
+          "dense",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 1057,
+        "sha256": "5145e0366df9f0435086fa2ebbd234c02a81513e14195dc6c0b77e1b553de0d1",
+        "test": "test_prompt_required_false",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_termui.py#L1350-L1362",
+        "grades": [
+          "miss",
+          "miss"
+        ],
+        "first": [
+          "keyword"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 1056,
+        "sha256": "c7abfcde03b16b5ce308e1f6efb645ebd7df671beffcfd4ac45a0e80b1b2c386",
+        "test": "test_file_lazy_mode",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_basic.py#L431-L468",
+        "grades": [
+          "near",
+          "near"
+        ],
+        "first": [
+          "keyword",
+          "dense",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 1054,
+        "sha256": "3658ab90802757df02dcf6c0725f208279f0226912c0afcb0bdd9aa0a5f6acd7",
+        "test": "test_datetime_option_custom",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_basic.py#L710-L718",
+        "grades": [
+          "miss",
+          "miss"
+        ],
+        "first": [
+          "keyword",
+          "dense",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 792,
+        "sha256": "c906b47feb30ebd97f403eafea96d8b3956ff31b34c54827c087352fa39b6944",
+        "test": "test_get_context_objects_missing",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_context.py#L85-L107",
+        "grades": [
+          "miss",
+          "miss"
+        ],
+        "first": [
+          "keyword"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 789,
+        "sha256": "3be2df3a8e6269fe60a2a37da4fadab3f2ea4a220cb8f64448da9bb955a23206",
+        "test": "test_multiple_default_composite_type",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_options.py#L659-L666",
+        "grades": [
+          "near",
+          "near"
+        ],
+        "first": [
+          "keyword"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 786,
+        "sha256": "4eec6469683bed96a5cac4024c693866bd35199a51474d8dc58d4071c3ede574",
+        "test": "test_make_pass_decorator_args",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_context.py#L661-L695",
+        "grades": [
+          "direct",
+          "direct"
+        ],
+        "first": [
+          "keyword",
+          "dense",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 784,
+        "sha256": "8faa67f58fcee413f8b03ccc673f3c92c95aeea5da7a644d41123b5ae0723730",
+        "test": "test_formatting_custom_type_metavar",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_formatting.py#L314-L332",
+        "grades": [
+          "miss",
+          "near"
+        ],
+        "first": [
+          "keyword",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 780,
+        "sha256": "b14feb2f3a9455c0f871341cde39a803260acefae16047fcab798c5ec81e5185",
+        "test": "test_path_types",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_shell_completion.py#L196-L202",
+        "grades": [
+          "near",
+          "near"
+        ],
+        "first": [
+          "keyword",
+          "dense",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 776,
+        "sha256": "f68e30e66d1cda75c6fbe0c73b90a74cabcde1017e2b6422ab3d470ad166d737",
+        "test": "test_stdout_default",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_arguments.py#L156-L167",
+        "grades": [
+          "near",
+          "near"
+        ],
+        "first": [
+          "dense"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 768,
+        "sha256": "af4660590c0fa43108a57adcb9ff7cf6b1c87a2ad8f3e57a1e51d63313d72379",
+        "test": "test_subcommand_help",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_arguments.py#L717-L733",
+        "grades": [
+          "near",
+          "near"
+        ],
+        "first": [
+          "dense",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 605,
+        "sha256": "ee5188bcc029338e9ef1e8b541b837087fe54f4d8e2e1c931f5a172f86b41bc8",
+        "test": "test_choice_argument_enum",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_basic.py#L557-L581",
+        "grades": [
+          "direct",
+          "direct"
+        ],
+        "first": [
+          "keyword",
+          "dense",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 603,
+        "sha256": "e3999722e2918675f2bc671e64acef1fa78a3102bbae36c9ec9040c0bcb7d862",
+        "test": "test_datetime_option_default",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_basic.py#L683-L707",
+        "grades": [
+          "direct",
+          "direct"
+        ],
+        "first": [
+          "keyword",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 598,
+        "sha256": "47e2d5e72ec3692345ec974b8bc299823270ad98603bf5a78db0b05f79a05b4b",
+        "test": "test_formatting_usage_error_metavar_missing_arg",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_formatting.py#L164-L181",
+        "grades": [
+          "direct",
+          "direct"
+        ],
+        "first": [
+          "keyword"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 596,
+        "sha256": "a8230a79720f38a9cef635d728dfbd19d9f4bd54c6483b87ba3d38dd17aaf844",
+        "test": "test_echo_stdin_prompts",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_testing.py#L52-L89",
+        "grades": [
+          "near",
+          "near"
+        ],
+        "first": [
+          "keyword",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 590,
+        "sha256": "b004f6e78d67fa7c5d08318e5bc8623514850df8e52bdcd148bed4d0c8fb2866",
+        "test": "test_pipeline",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_chain.py#L135-L167",
+        "grades": [
+          "near",
+          "unclear"
+        ],
+        "first": [
+          "keyword",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 403,
+        "sha256": "53b77618e20640910f11778e945b1f97be5953ab22b82fed4a59ded8344ebbb7",
+        "test": "test_echo_via_pager_real_pager_handles_ansi",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_termui.py#L762-L773",
+        "grades": [
+          "near",
+          "near"
+        ],
+        "first": [
+          "keyword",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 399,
+        "sha256": "d9c5fdf4ec5f3608e98c43526386f699bbd814fa65c1d7830b3ee9a06ae2959f",
+        "test": "test_progress_bar_update_min_steps",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_termui.py#L377-L384",
+        "grades": [
+          "miss",
+          "miss"
+        ],
+        "first": [
+          "keyword",
+          "dense",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 395,
+        "sha256": "ab0727fab7be327125c05e0a0a3e761fe941ab89115a54b70d3daf73a6a0a8ff",
+        "test": "test_isolated_runner_custom_tempdir",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_testing.py#L451-L456",
+        "grades": [
+          "direct",
+          "direct"
+        ],
+        "first": [
+          "keyword",
+          "dense",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 393,
+        "sha256": "0dbb12618279ba18ed035af7c79782e7507ecd74b7935c832a4f230fa111e60b",
+        "test": "test_formatting_usage_error_help_hint",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_formatting.py#L284-L311",
+        "grades": [
+          "direct",
+          "direct"
+        ],
+        "first": [
+          "dense",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 390,
+        "sha256": "abb115f66a2db886ee05173854e2fd05f50e6c6cb0a18af176f3233ae9b50fd1",
+        "test": "test_good_defaults_for_nargs",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_arguments.py#L604-L622",
+        "grades": [
+          "near",
+          "near"
+        ],
+        "first": [
+          "dense",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 387,
+        "sha256": "a6b1989db72c0bed39bff65c360e01895803ea68075d7bf5d094c9aa02a0b42e",
+        "test": "test_get_context_objects",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_context.py#L39-L59",
+        "grades": [
+          "near",
+          "near"
+        ],
+        "first": [
+          "dense",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 386,
+        "sha256": "a26a115c93cf89d6aef899a6ba17d4b3b6f761720cc8e2c18221848de7e9a3a1",
+        "test": "test_files_closed",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_shell_completion.py#L578-L596",
+        "grades": [
+          "miss",
+          "miss"
+        ],
+        "first": [
+          "keyword",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 383,
+        "sha256": "a23f9ef33e56d15f6fb34b3e38fa1bc80b73ae8e742a2d1d81918cde439acdf8",
+        "test": "test_range",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_types/test_IntRange.py#L20-L21",
+        "grades": [
+          "unclear",
+          "unclear"
+        ],
+        "first": [
+          "keyword",
+          "dense",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 377,
+        "sha256": "913f09ab202c6acbbb9ba01998e5bf21ec4719621f139f9acfe9e23d15f5ed0b",
+        "test": "test_invoked_subcommand",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_commands.py#L279-L299",
+        "grades": [
+          "direct",
+          "direct"
+        ],
+        "first": [
+          "keyword",
+          "dense",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 375,
+        "sha256": "30659de9552334277ed8aa9923fffc95a27e27b68a62e1164c1913b98f8f36ce",
+        "test": "test_argument_help_options_only_no_arguments_section",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_arguments.py#L314-L324",
+        "grades": [
+          "near",
+          "near"
+        ],
+        "first": [
+          "dense",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 373,
+        "sha256": "d95a04ed0e8b7b73239682fc21f6e1b8f1b6600accb546a0f2517e6dee5ac49c",
+        "test": "test_argument_help_options_only_no_arguments_section",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_arguments.py#L314-L324",
+        "grades": [
+          "near",
+          "near"
+        ],
+        "first": [
+          "keyword",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 371,
+        "sha256": "ed33e3f13901cf1b043d30a54bb878eb9d465c05921e6e70275a1a9b2d8e3d90",
+        "test": "test_stderr",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_testing.py#L358-L382",
+        "grades": [
+          "direct",
+          "direct"
+        ],
+        "first": [
+          "keyword",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 183,
+        "sha256": "1761563f8bf0efdbcf24e8816a12d66ce0e291cf516e9a3a904b304a333af1f7",
+        "test": "test_with_echo_via_pager",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_testing.py#L260-L268",
+        "grades": [
+          "miss",
+          "miss"
+        ],
+        "first": [
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 179,
+        "sha256": "0cfb4665692ea510c62116acc142344668764d117d26310220f0a19f60797463",
+        "test": "test_should_strip_ansi",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_compat.py#L105-L121",
+        "grades": [
+          "near",
+          "near"
+        ],
+        "first": [
+          "keyword",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 178,
+        "sha256": "b839e86e408b11d7f38b3376bab02a9fee3aae77a1d44272b3f0817602b3f59b",
+        "test": "test_choices_list_in_prompt",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_termui.py#L257-L279",
+        "grades": [
+          "near",
+          "near"
+        ],
+        "first": [
+          "keyword",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 175,
+        "sha256": "145feb8d3c8b9842035ef9b3b58bf5c08bf8cc30f6b9b095e9445ff944f05a8f",
+        "test": "test_progressbar_format_bar",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_termui.py#L186-L190",
+        "grades": [
+          "miss",
+          "miss"
+        ],
+        "first": [
+          "dense",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 169,
+        "sha256": "3eb3de146e79b29ae5ac4e18bb3dcdf28b6334a991fcbf1bce5581efec64cbba",
+        "test": "test_invoked_subcommand",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_commands.py#L279-L299",
+        "grades": [
+          "near",
+          "near"
+        ],
+        "first": [
+          "keyword",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 167,
+        "sha256": "a58800ade056fc6d94f6a2ec766f7cea474fbf347c6da17bd10f480e11c8a6fd",
+        "test": "test_invoked_subcommand",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_commands.py#L279-L299",
+        "grades": [
+          "near",
+          "near"
+        ],
+        "first": [
+          "keyword"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 161,
+        "sha256": "16dc0eff33821a6220cc405de75754783bfb8072d4514636f40805fa35138e0a",
+        "test": "test_group_add_command_name",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_commands.py#L349-L356",
+        "grades": [
+          "miss",
+          "miss"
+        ],
+        "first": [
+          "keyword",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 159,
+        "sha256": "3e09260c89056d854f844b3d6ae206061f25c3e94b55e7851e9cd2b05390a23f",
+        "test": "test_default_map_source",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_defaults.py#L253-L271",
+        "grades": [
+          "near",
+          "near"
+        ],
+        "first": [
+          "keyword",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 157,
+        "sha256": "6cee1ede46f9b378362f1d2e912575eb1181183bbbf7dfdf59178645f088bbfe",
+        "test": "test_dual_options_custom_type_sentinel_flag_value",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_options.py#L2142-L2177",
+        "grades": [
+          "near",
+          "near"
+        ],
+        "first": [
+          "keyword"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 156,
+        "sha256": "0e5ef3a3fdfd2a9cb1ee5e8dfcbf8302df4ed3bdd72a5b97de87c93a97f90d02",
+        "test": "test_datetime_option_default",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_basic.py#L683-L707",
+        "grades": [
+          "miss",
+          "miss"
+        ],
+        "first": [
+          "keyword"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 155,
+        "sha256": "3cb7eebed8bf70919c02214a0e0c80b75c8551210c98f6039e4fcaa7c5a33447",
+        "test": "test_multiple_default_help",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_options.py#L609-L619",
+        "grades": [
+          "direct",
+          "direct"
+        ],
+        "first": [
+          "keyword",
+          "hybrid"
+        ]
+      },
+      {
+        "repo": "pallets/click",
+        "number": 154,
+        "sha256": "a38946e899eba0cfaf95579d0b99acac2d45c615c2750ab26c6d3483404528d2",
+        "test": "test_capture_fd_logging_handler",
+        "url": "https://github.com/pallets/click/blob/cf19179e8e2fd54c601378cec9e0d21bb12b6fb1/tests/test_testing.py#L679-L721",
+        "grades": [
+          "near",
+          "near"
+        ],
+        "first": [
+          "keyword",
+          "hybrid"
+        ]
+      }
+    ]
+  },
+  "markdown": {
+    "revisited": {
+      "standard": {
+        "total": 17,
+        "withheld": 0,
+        "original": 0,
+        "combined": 17,
+        "gained": 17,
+        "lost": 0,
+        "symptom_observed": 7,
+        "upgrade_actions": 0,
+        "both_candidates": 0,
+        "no_candidate": 0,
+        "strata": {
+          "markdown": {
+            "total": 17,
+            "original": 0,
+            "combined": 17,
+            "symptom_observed": 7
+          }
+        },
+        "fixed": {
+          "presented": 0,
+          "both_exact": 0,
+          "executable": 0,
+          "grade_counts": {},
+          "different": 0,
+          "different_without_paths": 0,
+          "affected_named": 0,
+          "affected_tested": 0,
+          "affected_detected": 0,
+          "symptom_observed": 0,
+          "symptom_on_affected": 0,
+          "measurements": 0,
+          "failed": 0
+        },
+        "example": {
+          "presented": 17,
+          "both_exact": 17,
+          "executable": 17,
+          "grade_counts": {
+            "exact": 17
+          },
+          "different": 3,
+          "different_without_paths": 3,
+          "affected_named": 6,
+          "affected_tested": 0,
+          "affected_detected": 0,
+          "symptom_observed": 7,
+          "symptom_on_affected": 0,
+          "measurements": 272,
+          "failed": 0
+        }
+      },
+      "extended": {
+        "total": 17,
+        "withheld": 0,
+        "original": 0,
+        "combined": 17,
+        "gained": 17,
+        "lost": 0,
+        "symptom_observed": 13,
+        "upgrade_actions": 0,
+        "both_candidates": 0,
+        "no_candidate": 0,
+        "strata": {
+          "markdown": {
+            "total": 17,
+            "original": 0,
+            "combined": 17,
+            "symptom_observed": 13
+          }
+        },
+        "fixed": {
+          "presented": 0,
+          "both_exact": 0,
+          "executable": 0,
+          "grade_counts": {},
+          "different": 0,
+          "different_without_paths": 0,
+          "affected_named": 0,
+          "affected_tested": 0,
+          "affected_detected": 0,
+          "symptom_observed": 0,
+          "symptom_on_affected": 0,
+          "measurements": 0,
+          "failed": 0
+        },
+        "example": {
+          "presented": 17,
+          "both_exact": 17,
+          "executable": 17,
+          "grade_counts": {
+            "exact": 17
+          },
+          "different": 9,
+          "different_without_paths": 9,
+          "affected_named": 6,
+          "affected_tested": 6,
+          "affected_detected": 4,
+          "symptom_observed": 13,
+          "symptom_on_affected": 5,
+          "measurements": 442,
+          "failed": 0
+        }
+      },
+      "added_symptoms": [
+        1160,
+        1079,
+        1068,
+        1049,
+        1045,
+        1040
+      ],
+      "common_readout_changed": [],
+      "examples": [
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1160,
+          "sha256": "b98a92134cd71960dd11d4b82bedb55fdc5745d4bca24644b48ed970f3103d2b",
+          "observed": [
+            "3.2.2",
+            "3.3",
+            "3.3.1",
+            "3.3.3",
+            "3.3.4"
+          ]
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1079,
+          "sha256": "4f1e39e141b44a38fe53edd3c098724810ab328f5a3d7b4e48ee49fae014c2de",
+          "observed": [
+            "3.2.2",
+            "3.3",
+            "3.3.1",
+            "3.3.3",
+            "3.3.4"
+          ]
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1068,
+          "sha256": "40930cfc334d834bfa9d57c2183badc55a3e56f900c5ad359be021face53f734",
+          "observed": [
+            "3.3",
+            "3.3.1",
+            "3.3.3"
+          ]
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1049,
+          "sha256": "82ee3737d19b263aea0cb3a005d8b02812fde6e212bbd613b6724dd1e743ad66",
+          "observed": [
+            "3.3",
+            "3.3.1"
+          ]
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1045,
+          "sha256": "2915e4ebff645d538a5c842ef8fba6bd37b102160f46774242b0d6a1ca3570c7",
+          "observed": [
+            "3.3",
+            "3.3.1"
+          ]
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1040,
+          "sha256": "a6b86fc2f6239e19b4fd92bef2d8769ce0835687006e9beba3e28855de10b1f0",
+          "observed": [
+            "3.3",
+            "3.3.1"
+          ]
+        }
+      ]
+    },
+    "mdhistory": {
+      "standard": {
+        "total": 120,
+        "withheld": 2,
+        "original": 0,
+        "combined": 21,
+        "gained": 21,
+        "lost": 0,
+        "symptom_observed": 10,
+        "upgrade_actions": 0,
+        "both_candidates": 0,
+        "no_candidate": 84,
+        "strata": {
+          "markdown": {
+            "total": 120,
+            "original": 0,
+            "combined": 21,
+            "symptom_observed": 10
+          }
+        },
+        "fixed": {
+          "presented": 0,
+          "both_exact": 0,
+          "executable": 0,
+          "grade_counts": {},
+          "different": 0,
+          "different_without_paths": 0,
+          "affected_named": 0,
+          "affected_tested": 0,
+          "affected_detected": 0,
+          "symptom_observed": 0,
+          "symptom_on_affected": 0,
+          "measurements": 0,
+          "failed": 0
+        },
+        "example": {
+          "presented": 36,
+          "both_exact": 21,
+          "executable": 21,
+          "grade_counts": {
+            "different": 8,
+            "exact": 21,
+            "illustration": 1,
+            "partial": 6
+          },
+          "different": 2,
+          "different_without_paths": 2,
+          "affected_named": 6,
+          "affected_tested": 0,
+          "affected_detected": 0,
+          "symptom_observed": 10,
+          "symptom_on_affected": 0,
+          "measurements": 576,
+          "failed": 0
+        }
+      },
+      "extended": {
+        "total": 120,
+        "withheld": 2,
+        "original": 0,
+        "combined": 21,
+        "gained": 21,
+        "lost": 0,
+        "symptom_observed": 17,
+        "upgrade_actions": 0,
+        "both_candidates": 0,
+        "no_candidate": 84,
+        "strata": {
+          "markdown": {
+            "total": 120,
+            "original": 0,
+            "combined": 21,
+            "symptom_observed": 17
+          }
+        },
+        "fixed": {
+          "presented": 0,
+          "both_exact": 0,
+          "executable": 0,
+          "grade_counts": {},
+          "different": 0,
+          "different_without_paths": 0,
+          "affected_named": 0,
+          "affected_tested": 0,
+          "affected_detected": 0,
+          "symptom_observed": 0,
+          "symptom_on_affected": 0,
+          "measurements": 0,
+          "failed": 0
+        },
+        "example": {
+          "presented": 36,
+          "both_exact": 21,
+          "executable": 21,
+          "grade_counts": {
+            "different": 8,
+            "exact": 21,
+            "illustration": 1,
+            "partial": 6
+          },
+          "different": 11,
+          "different_without_paths": 11,
+          "affected_named": 6,
+          "affected_tested": 1,
+          "affected_detected": 0,
+          "symptom_observed": 17,
+          "symptom_on_affected": 1,
+          "measurements": 936,
+          "failed": 0
+        }
+      },
+      "added_symptoms": [
+        1012,
+        1005,
+        1004,
+        979,
+        918,
+        897,
+        894
+      ],
+      "common_readout_changed": [],
+      "examples": [
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1012,
+          "sha256": "2cf83490b5ccbd0b5e515d64451a7bbd5c9fd43c8c947fef2a05cc34c14eb890",
+          "observed": [
+            "3.2.2"
+          ]
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1005,
+          "sha256": "5af9a25ec972677a8aaabdd3cbdd8557f228da919ab65608b2d4e4f9c9d91476",
+          "observed": [
+            "3.2.2"
+          ]
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 1004,
+          "sha256": "f09e183b6e5b0c10711cee1c83cc74067149051a19403649d0a75c1521e929ce",
+          "observed": [
+            "3.2.2"
+          ]
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 979,
+          "sha256": "dc8842d9f9d610aa5038df1a698b7bd9d5cb802f62ba3a670ecb16cc2b507492",
+          "observed": [
+            "3.2.2"
+          ]
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 918,
+          "sha256": "f30e6eece6dec590627b9a62d516370852f0cf0b0042e5894f429f8631c7ea67",
+          "observed": [
+            "3.2.2"
+          ]
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 897,
+          "sha256": "2a1437284ad457ddb01562bbf0f5e6aca1aef0224a364aedd2a25d8ed9fd08a5",
+          "observed": [
+            "3.2.2"
+          ]
+        },
+        {
+          "repo": "Python-Markdown/markdown",
+          "number": 894,
+          "sha256": "67ace19c177eff86e3cabd61da14a538acc8fd0e25172f8135ab77a3362e5bdf",
+          "observed": [
+            "3.2.2"
+          ]
+        }
+      ]
+    }
+  },
+  "dates": {
+    "routing": {
+      "start": "2014-06-15",
+      "end": "2022-02-18"
+    },
+    "revisited": {
+      "start": "2020-10-14",
+      "end": "2022-02-21"
+    },
+    "mdhistory": {
+      "start": "2019-06-05",
+      "end": "2020-10-07"
+    }
+  },
+  "sources": {
+    "coverage-routing.json": "21f04899312da48950c7adebb037c0448f74de02aacd8e499cefde0671f16f86",
+    "coverage-search.json": "3611e22f7227d415b8a59363359b87994382d94a21aa7a679cec49a877025421",
+    "coverage-ranking-model.json": "f3051be0f8d49faefc7295ff5b25a7efebac73de517e69d5e82a66a86610cc14",
+    "coverage-mdhistory.json": "93c272068f543cd951754c1feb52dbef71fdc6a54c558036e767c9cc2ea1342e"
+  }
+}

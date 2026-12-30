@@ -1,0 +1,170 @@
+[
+  {
+    "id": "r01",
+    "clear": "## CliRunner loses the error message\n\nI reduced the command to this.\n\n```python\n@click.command()\ndef check():\n    print(\"test\", file=sys.stderr)\n    sys.exit(17)\n```\n\n`CliRunner().invoke(check).output` comes back empty. Printing to stdout works.\n\nPython 3.12.8, pytest 8.3.2. The run that failed had `click==8.2.0` installed.",
+    "ambiguous": "## CliRunner loses the error message\n\nI reduced the command to this.\n\n```python\n@click.command()\ndef check():\n    print(\"test\", file=sys.stderr)\n    sys.exit(17)\n```\n\n`CliRunner().invoke(check).output` comes back empty. Printing to stdout works.\n\nPython 3.12.8, pytest 8.3.2. The job installs `click>=8.2.0,<8.3` and the logs stop before pip prints the installed versions.",
+    "kind": "release",
+    "probe_id": "click-exit-stderr"
+  },
+  {
+    "id": "r02",
+    "clear": "Our CLI smoke test uses CliRunner to invoke a command that prints \"test\" to stderr and calls `sys.exit(65)`. The status is right, but Result.output is missing the entire line.\n\nThis started when I upgraded Click from 8.1.8 to 8.2.0. Rolling back makes the test pass again.",
+    "ambiguous": "Our CLI smoke test uses CliRunner to invoke a command that prints \"test\" to stderr and calls `sys.exit(65)`. The status is right, but Result.output is missing the entire line.\n\nWe run against Click 8.1.8 and 8.2.0. One job failed and the report dropped the job name.",
+    "kind": "release",
+    "probe_id": "click-exit-stderr"
+  },
+  {
+    "id": "r03",
+    "clear": "**Environment**\n- CPython 3.11.9\n- pytest 8.2.1\n- Click 8.2.0 (from the fixture environment)\n\nAfter `print(\"test\", file=sys.stderr)` followed by `sys.exit(9)`, I get `''` from `result.output.strip()` instead of `'test'`. I'm using Click's CliRunner from a pytest fixture.",
+    "ambiguous": "**Environment**\n- CPython 3.11.9\n- pytest 8.2.1\n- Click 8.2.0 (from my laptop, the failure is on a hosted runner with its own virtualenv)\n\nAfter `print(\"test\", file=sys.stderr)` followed by `sys.exit(9)`, I get `''` from `result.output.strip()` instead of `'test'`. I'm using Click's CliRunner from a pytest fixture.",
+    "kind": "release",
+    "probe_id": "click-exit-stderr"
+  },
+  {
+    "id": "r04",
+    "clear": "Running Click 8.2.0 on Linux. I have a command that does `print(\"test\", file=sys.stderr)` then `sys.exit(3)`. I invoke it with CliRunner and check the result.\n\n`result.output` is missing the message. I expected the combined output to include `test`.",
+    "ambiguous": "Running Click 8.2.0 on Linux. I have a command that does `print(\"test\", file=sys.stderr)` then `sys.exit(3)`. I invoke it with CliRunner and check the result.\n\n`result.stderr` is missing the message. I see `test` in the combined `result.output`.",
+    "kind": "observable",
+    "probe_id": "click-exit-stderr"
+  },
+  {
+    "id": "r05",
+    "clear": "### Snapshot failure with click==8.2.0\n\n```python\n@click.command()\ndef lint():\n    print(\"test\", file=sys.stderr)\n    sys.exit(23)\n\nresult = CliRunner().invoke(lint)\n```\n\nThe snapshot for `result.output` expects `\"test\\n\"` and gets `\"\"`. The exit code matches.",
+    "ambiguous": "### Snapshot failure with click==8.2.0\n\n```python\n@click.command()\ndef lint():\n    print(\"test\", file=sys.stderr)\n    sys.exit(23)\n\nresult = CliRunner().invoke(lint)\n```\n\nThe snapshot for `result.output` expects `\"test\\n\"` and gets `\"test\"`. The exit code matches.",
+    "kind": "observable",
+    "probe_id": "click-exit-stderr"
+  },
+  {
+    "id": "r06",
+    "clear": "I'm testing a config error with Click 8.2.0 and CliRunner. I print \"test\" to stderr, then call `sys.exit(78)`. What surprised me is that Result.output is empty.",
+    "ambiguous": "I'm testing a config error with Click 8.2.0 and CliRunner. I print \"ready\" to stdout and then \"test\" to stderr, then call `sys.exit(78)`. What surprised me is that Result.output has both lines in reverse order.",
+    "kind": "observable",
+    "probe_id": "click-exit-stderr"
+  },
+  {
+    "id": "r07",
+    "clear": "### Can't tell how --profile was supplied\n\nI use a custom `click.ParamType` on `--profile` with a default of \"fallback\". Even with `--profile explicit`, `ctx.get_parameter_source(param.name)` is None in convert(). I'd expect COMMANDLINE there.\n\nI can reproduce this on Click 8.4.0. Our earlier pin, Click 8.3.3, returns COMMANDLINE.",
+    "ambiguous": "### Can't tell how --profile was supplied\n\nI use a custom `click.ParamType` on `--profile` with a default of \"fallback\". Even with `--profile explicit`, `ctx.get_parameter_source(param.name)` is None in convert(). I'd expect COMMANDLINE there.\n\nThe runner selects one of two lock files, one for Click 8.4.0 and one for Click 8.3.3. I lost the line showing which one ran.",
+    "kind": "release",
+    "probe_id": "click-parameter-source"
+  },
+  {
+    "id": "r08",
+    "clear": "Source unavailable when converting a default\n\n```python\nclass Channel(click.ParamType):\n    name = \"channel\"\n    def convert(self, value, param, ctx):\n        print(ctx.get_parameter_source(param.name))\n        return value\n```\n\nWith `@click.option(\"--channel\", type=Channel(), default=\"fallback\")` and no arguments, I expected DEFAULT. It prints None.\n\nThe failing build lists `click==8.4.0` and `pytest==8.4.1` in `pip freeze`.",
+    "ambiguous": "Source unavailable when converting a default\n\n```python\nclass Channel(click.ParamType):\n    name = \"channel\"\n    def convert(self, value, param, ctx):\n        print(ctx.get_parameter_source(param.name))\n        return value\n```\n\nWith `@click.option(\"--channel\", type=Channel(), default=\"fallback\")` and no arguments, I expected DEFAULT. It prints None.\n\nThe failing build lists `click~=8.4.0` and `pytest==8.4.1` in `requirements.in`. It resolves dependencies on each run.",
+    "kind": "release",
+    "probe_id": "click-parameter-source"
+  },
+  {
+    "id": "r09",
+    "clear": "My local repro uses Click 8.4.0. When I run the CLI with `--report-mode explicit`, my ParamType.convert sees None from `ctx.get_parameter_source(param.name)`. I would expect COMMANDLINE. The same lookup works later inside the command. Python 3.13.2 on macOS.",
+    "ambiguous": "The docs suggest Click 8.4.0, but I installed Click from a branch a while ago. When I run the CLI with `--report-mode explicit`, my ParamType.convert sees None from `ctx.get_parameter_source(param.name)`. I would expect COMMANDLINE. The same lookup works later inside the command. Python 3.13.2 on macOS.",
+    "kind": "release",
+    "probe_id": "click-parameter-source"
+  },
+  {
+    "id": "r10",
+    "clear": "**Click 8.4.0** on Python 3.12.10\n\nMy `--bucket` option has a custom ParamType and a default of `\"fallback\"`. I run the command without any arguments. Inside `convert`, `ctx.get_parameter_source(param.name)` gives me None. I need DEFAULT there.",
+    "ambiguous": "**Click 8.4.0** on Python 3.12.10\n\nMy `--bucket` option has a custom ParamType and a default of `\"fallback\"`. I run the command without any arguments. Inside `convert`, `ctx.get_parameter_source(param.name)` gives me DEFAULT. Later the command callback gets None from `ctx.get_parameter_source(\"bucket\")` for that default.",
+    "kind": "observable",
+    "probe_id": "click-parameter-source"
+  },
+  {
+    "id": "r11",
+    "clear": "Missing option source in ParamType.convert on click==8.4.0\n\nI've got `--locale` bound to a custom type. With `--locale explicit` on the command line I expect COMMANDLINE. During conversion, `ctx.get_parameter_source(param.name)` returns None.",
+    "ambiguous": "Missing option source in ParamType.convert on click==8.4.0\n\nI've got `--locale` bound to a custom type. With `envvar=\"TOOL_LOCALE\"`, `TOOL_LOCALE=explicit` and no command line arguments I expect ENVIRONMENT. During conversion, `ctx.get_parameter_source(param.name)` returns None.",
+    "kind": "observable",
+    "probe_id": "click-parameter-source"
+  },
+  {
+    "id": "r12",
+    "clear": "Click 8.4.0. My `--region` option uses a custom ParamType with `default=\"fallback\"`. Running without `--region` gives the right value, but inside convert() `ctx.get_parameter_source(param.name)` returns None instead of DEFAULT.",
+    "ambiguous": "Click 8.4.0. My `--region` option uses a custom ParamType with `default=\"fallback\"`. Running without `--region` gives the right value, but inside convert() `ctx.get_parameter_source(param.name)` says DEFAULT even when I supply `\"region\": \"fallback\"` through `default_map`. I expected DEFAULT_MAP.",
+    "kind": "observable",
+    "probe_id": "click-parameter-source"
+  },
+  {
+    "id": "r13",
+    "clear": "### AttributeError while making a lookup table\n\n```python\ndata = {\"items\": [{\"sku\": \"first\"}, {\"sku\": \"second\"}]}\nrows = parse(\"$.items[*].sku\").find(data)\nlookup = {row.full_path: row.value for row in rows}\n```\n\nThe dict comprehension raises `AttributeError: 'Index' object has no attribute 'index'`. The values look fine if I print them separately.\n\nThis happens after moving from jsonpath-ng 1.7.0 to 1.8.0.",
+    "ambiguous": "### AttributeError while making a lookup table\n\n```python\ndata = {\"items\": [{\"sku\": \"first\"}, {\"sku\": \"second\"}]}\nrows = parse(\"$.items[*].sku\").find(data)\nlookup = {row.full_path: row.value for row in rows}\n```\n\nThe dict comprehension raises `AttributeError: 'Index' object has no attribute 'index'`. The values look fine if I print them separately.\n\nWe have jsonpath-ng 1.7.0 in one image and 1.8.0 in the other. The traceback came from a shared log with no image tag.",
+    "kind": "release",
+    "probe_id": "jsonpath-full-path"
+  },
+  {
+    "id": "r14",
+    "clear": "I have `{\"items\":[{\"title\":\"first\"},{\"title\":\"second\"}]}`. With `$.items[*].title`, I get both matches. Trying to use each match's `full_path` as a dictionary key raises an AttributeError about a missing `index` attribute.\n\n**Setup**  \nPython 3.12.4, pluggy 1.6.0, jsonpath-ng 1.8.0 (installed)",
+    "ambiguous": "I have `{\"items\":[{\"title\":\"first\"},{\"title\":\"second\"}]}`. With `$.items[*].title`, I get both matches. Trying to use each match's `full_path` as a dictionary key raises an AttributeError about a missing `index` attribute.\n\n**Setup**  \nPython 3.12.4, pluggy 1.6.0, jsonpath-ng >=1.8.0 (our minimum requirement)",
+    "kind": "release",
+    "probe_id": "jsonpath-full-path"
+  },
+  {
+    "id": "r15",
+    "clear": "The Python 3.11.8 kernel that raised this reports `jsonpath-ng==1.8.0`.\n\nI need a dict keyed by `m.full_path` for each match from `parse(\"$.items[*].label\").find(doc)`. My doc only contains an items array with two objects, one with label \"first\" and the other \"second\". I see both strings, then the first attempt to store `out[m.full_path] = m.value` dies with `'Index' object has no attribute 'index'`.",
+    "ambiguous": "My shell reports `jsonpath-ng==1.8.0`. The notebook that raised this uses a remote Python 3.11.8 kernel and I haven’t checked its packages.\n\nI need a dict keyed by `m.full_path` for each match from `parse(\"$.items[*].label\").find(doc)`. My doc only contains an items array with two objects, one with label \"first\" and the other \"second\". I see both strings, then the first attempt to store `out[m.full_path] = m.value` dies with `'Index' object has no attribute 'index'`.",
+    "kind": "release",
+    "probe_id": "jsonpath-full-path"
+  },
+  {
+    "id": "r16",
+    "clear": "### Problem with full_path keys on jsonpath-ng 1.8.0\n\n```python\ndoc = {\"items\": [{\"alias\": \"first\"}, {\"alias\": \"second\"}]}\nhits = parse(\"$.items[*].alias\").find(doc)\nby_path = {m.full_path: m.value for m in hits}\n```\n\nI expect the two values to survive in the dictionary. Creating it raises `AttributeError` because `Index` has no attribute `index`.",
+    "ambiguous": "### Problem with full_path keys on jsonpath-ng 1.8.0\n\n```python\ndoc = {\"items\": [{\"alias\": \"first\"}, {\"alias\": \"second\"}]}\nhits = parse(\"$.items[*].alias\").find(doc)\nby_path = {m.full_path: m.value for m in hits}\n```\n\nI get both values in the dictionary. The error comes when I try to serialize it with `json.dumps(by_path)` and get a TypeError about the keys.",
+    "kind": "observable",
+    "probe_id": "jsonpath-full-path"
+  },
+  {
+    "id": "r17",
+    "clear": "Using jsonpath-ng 1.8.0, Python 3.12.7. I ran `$.items[*].code` over `{\"items\":[{\"code\":\"first\"},{\"code\":\"second\"}]}`. My export uses the full_path objects as dict keys. I can read each match value directly, but inserting a key raises `AttributeError` for `index`.",
+    "ambiguous": "Using jsonpath-ng 1.8.0, Python 3.12.7. I ran `$.items[*].code` over `{\"items\":[{\"code\":\"first\"},{\"code\":\"second\"}]}`. My export uses the full_path objects as dict keys. I get both values, but `str()` on the first key contains parentheses and breaks the text header in my export.",
+    "kind": "observable",
+    "probe_id": "jsonpath-full-path"
+  },
+  {
+    "id": "r18",
+    "clear": "I'm building a cache from jsonpath-ng 1.8.0 matches. My test query is `$.items[*].slug` and the input is `{\"items\": [{\"slug\": \"first\"}, {\"slug\": \"second\"}]}`. I use `{hit.full_path: hit.value for hit in hits}`.\n\nThe dictionary construction fails with `AttributeError` on `index`. Iterating over the values directly works.",
+    "ambiguous": "I'm building a cache from jsonpath-ng 1.8.0 matches. My test query is `$.items[*].slug` and the input is `{\"items\": [{\"slug\": \"first\"}, {\"slug\": \"second\"}]}`. I use `{hit.full_path: hit.value for hit in hits}`.\n\nThe dictionary contains both entries. Looking up a key built from a fresh parse of the same query raises `KeyError`.",
+    "kind": "observable",
+    "probe_id": "jsonpath-full-path"
+  },
+  {
+    "id": "r19",
+    "clear": "I reduced this to `parse(\"tag\").update([\"tag\"], 2)`. Since I passed a list with no named fields, I thought I'd get `[\"tag\"]` back. Instead I get a TypeError saying list indices must be integers.\n\nIt works on jsonpath-ng 1.7.0. The TypeError started with jsonpath-ng 1.8.0.",
+    "ambiguous": "I reduced this to `parse(\"tag\").update([\"tag\"], 2)`. Since I passed a list with no named fields, I thought I'd get `[\"tag\"]` back. Instead I get a TypeError saying list indices must be integers.\n\nIt came up while testing jsonpath-ng 1.7.0 and jsonpath-ng 1.8.0. The two reports have identical filenames and one overwrote the other.",
+    "kind": "release",
+    "probe_id": "jsonpath-nonmapping"
+  },
+  {
+    "id": "r20",
+    "clear": "## Field filter crashes on a string\n\n```python\nfrom jsonpath_ng import parse\nparse(\"note\").filter(lambda v: True, \"note\")\n```\n\nI expect the string \"note\" back. This gives me `TypeError: string indices must be integers`.\n\nPython 3.11.11, jsonpath-ng 1.8.0 according to `pip show` in the affected venv.",
+    "ambiguous": "## Field filter crashes on a string\n\n```python\nfrom jsonpath_ng import parse\nparse(\"note\").filter(lambda v: True, \"note\")\n```\n\nI expect the string \"note\" back. This gives me `TypeError: string indices must be integers`.\n\nPython 3.11.11, jsonpath-ng 1.8.0 according to `pip show` in the base image. The job installs its own dependencies in a venv.",
+    "kind": "release",
+    "probe_id": "jsonpath-nonmapping"
+  },
+  {
+    "id": "r21",
+    "clear": "Pinning `jsonpath-ng==1.8.0` reproduces this on Python 3.13.1.\n\nWe use `p = parse(\"stage\")` on mixed JSON. I tried `p.update(data, 2)` and `p.filter(lambda value: True, data)` separately, first for the list `[\"stage\"]` and then for the string `\"stage\"`. Both methods raise TypeError on both inputs. I'd expect each call to return its input unchanged.",
+    "ambiguous": "Our Python 3.13.1 project allows `jsonpath-ng>=1.8.0,<2`. There is no lock file for this job.\n\nWe use `p = parse(\"stage\")` on mixed JSON. I tried `p.update(data, 2)` and `p.filter(lambda value: True, data)` separately, first for the list `[\"stage\"]` and then for the string `\"stage\"`. Both methods raise TypeError on both inputs. I'd expect each call to return its input unchanged.",
+    "kind": "release",
+    "probe_id": "jsonpath-nonmapping"
+  },
+  {
+    "id": "r22",
+    "clear": "Filter on a list in jsonpath-ng 1.8.0\n\nI have `data = [\"zone\"]` and `path = parse(\"zone\")`. `path.filter(lambda v: True, data)` raises a TypeError about list indices. I expected the list to come back unchanged.",
+    "ambiguous": "Filter on a list in jsonpath-ng 1.8.0\n\nI have `data = [\"zone\"]` and `path = parse(\"zone\")`. `path.filter(lambda v: True, data)` returns `[\"zone\"]`, but `result is data` is false. I need to keep the original list object.",
+    "kind": "observable",
+    "probe_id": "jsonpath-nonmapping"
+  },
+  {
+    "id": "r23",
+    "clear": "My input is the string `\"color\"`. With jsonpath-ng 1.8.0 I'm getting a TypeError from a named field update. I expected `parse(\"color\").update(\"color\", 2)` to return the original string. It complains about item assignment.",
+    "ambiguous": "My input is the string `\"color\"`. With jsonpath-ng 1.8.0 I'm getting a TypeError from a named field update. `parse(\"color\").update(\"color\", 2)` returns the original string. Passing a function in place of 2 is what fails, with a TypeError about its arguments.",
+    "kind": "observable",
+    "probe_id": "jsonpath-nonmapping"
+  },
+  {
+    "id": "r24",
+    "clear": "### Updating a field on a list or string\n\nPython 3.12.6 and jsonpath-ng 1.8.0. I call `parse(\"unit\").update(payload, 2)` and expect the payload back unchanged. Both the list `[\"unit\"]` and the string `\"unit\"` trigger TypeError.",
+    "ambiguous": "### Updating a field on a list or string\n\nPython 3.12.6 and jsonpath-ng 1.8.0. I call `parse(\"unit\").update(payload, 2)` and expect the payload back unchanged. The list `[\"unit\"]` and the string `\"unit\"` work separately. I get TypeError only with the nested list `[[\"unit\"]]`.",
+    "kind": "observable",
+    "probe_id": "jsonpath-nonmapping"
+  }
+]

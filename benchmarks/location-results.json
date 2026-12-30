@@ -1,0 +1,3362 @@
+{
+  "schema": 1,
+  "started": "2026-12-28T19:30:52+00:00",
+  "version": "8.1.8",
+  "ref": "934813e4d421071a1b3db3973c02fe2721359a6e",
+  "total_files": 20,
+  "total_tests": 321,
+  "all": {
+    "n": 49,
+    "methods": {
+      "largest": {
+        "top1": 15,
+        "top3": 28,
+        "mrr10": 0.45873,
+        "abstained": 0
+      },
+      "keyword": {
+        "top1": 28,
+        "top3": 40,
+        "mrr10": 0.701782,
+        "abstained": 0
+      },
+      "dense": {
+        "top1": 18,
+        "top3": 30,
+        "mrr10": 0.494072,
+        "abstained": 0
+      },
+      "hybrid": {
+        "top1": 23,
+        "top3": 40,
+        "mrr10": 0.652235,
+        "abstained": 0
+      }
+    },
+    "paired": {
+      "largest": {
+        "gains": 18,
+        "losses": 6
+      },
+      "keyword": {
+        "gains": 4,
+        "losses": 4
+      },
+      "dense": {
+        "gains": 11,
+        "losses": 1
+      }
+    }
+  },
+  "novel": {
+    "n": 36,
+    "methods": {
+      "largest": {
+        "top1": 9,
+        "top3": 22,
+        "mrr10": 0.441898,
+        "abstained": 0
+      },
+      "keyword": {
+        "top1": 19,
+        "top3": 29,
+        "mrr10": 0.669555,
+        "abstained": 0
+      },
+      "dense": {
+        "top1": 14,
+        "top3": 18,
+        "mrr10": 0.464153,
+        "abstained": 0
+      },
+      "hybrid": {
+        "top1": 16,
+        "top3": 28,
+        "mrr10": 0.619246,
+        "abstained": 0
+      }
+    },
+    "paired": {
+      "largest": {
+        "gains": 12,
+        "losses": 6
+      },
+      "keyword": {
+        "gains": 2,
+        "losses": 3
+      },
+      "dense": {
+        "gains": 11,
+        "losses": 1
+      }
+    }
+  },
+  "reachable": {
+    "n": 48,
+    "methods": {
+      "largest": {
+        "top1": 15,
+        "top3": 28,
+        "mrr10": 0.468287,
+        "abstained": 0
+      },
+      "keyword": {
+        "top1": 28,
+        "top3": 40,
+        "mrr10": 0.716402,
+        "abstained": 0
+      },
+      "dense": {
+        "top1": 18,
+        "top3": 30,
+        "mrr10": 0.504365,
+        "abstained": 0
+      },
+      "hybrid": {
+        "top1": 23,
+        "top3": 40,
+        "mrr10": 0.665823,
+        "abstained": 0
+      }
+    },
+    "paired": {
+      "largest": {
+        "gains": 18,
+        "losses": 6
+      },
+      "keyword": {
+        "gains": 4,
+        "losses": 4
+      },
+      "dense": {
+        "gains": 11,
+        "losses": 1
+      }
+    }
+  },
+  "selection": {
+    "default": "keyword",
+    "exploratory": false
+  },
+  "rows": [
+    {
+      "number": 2832,
+      "url": "https://github.com/pallets/click/issues/2832",
+      "created_at": "2024-12-30T11:38:19Z",
+      "commit": "c9f7d9d8a02f0cf9b24db6210b083e687a5cf020",
+      "commit_date": "2025-03-18T17:59:12Z",
+      "commit_url": "https://github.com/pallets/click/commit/c9f7d9d8a02f0cf9b24db6210b083e687a5cf020",
+      "pr": 2840,
+      "pr_url": "https://github.com/pallets/click/pull/2840",
+      "merged_at": "2025-03-18T17:59:13Z",
+      "paths": [
+        "tests/test_options.py"
+      ],
+      "evidence": [
+        "commit:0b7a9acc63dac907088de7d9238f7f4b2afe02ea",
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_formatting.py",
+          "tests/test_options.py",
+          "tests/test_custom_classes.py",
+          "tests/test_shell_completion.py",
+          "tests/test_commands.py",
+          "tests/test_arguments.py",
+          "tests/test_testing.py",
+          "tests/test_types.py",
+          "tests/test_basic.py",
+          "tests/test_context.py"
+        ],
+        "dense": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py"
+        ],
+        "hybrid": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_formatting.py",
+          "tests/test_custom_classes.py",
+          "tests/test_commands.py",
+          "tests/test_arguments.py",
+          "tests/test_types.py",
+          "tests/test_testing.py",
+          "tests/test_basic.py",
+          "tests/test_context.py"
+        ]
+      },
+      "overlap": false,
+      "reachable": true,
+      "input_sha256": "57c9a32b03e42ad506e65c5761a797bdbc016899be259e56dc8b6c9a2234b259"
+    },
+    {
+      "number": 2836,
+      "url": "https://github.com/pallets/click/issues/2836",
+      "created_at": "2025-01-06T22:07:25Z",
+      "commit": "76552ff1e8c85837f911fc34037e702ae4327eda",
+      "commit_date": "2026-04-16T08:23:20Z",
+      "commit_url": "https://github.com/pallets/click/commit/76552ff1e8c85837f911fc34037e702ae4327eda",
+      "pr": 3328,
+      "pr_url": "https://github.com/pallets/click/pull/3328",
+      "merged_at": "2026-04-16T08:23:20Z",
+      "paths": [
+        "tests/test_options.py",
+        "tests/test_termui.py"
+      ],
+      "evidence": [
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_options.py",
+          "tests/test_termui.py",
+          "tests/test_formatting.py",
+          "tests/test_context.py",
+          "tests/test_basic.py",
+          "tests/test_defaults.py",
+          "tests/test_utils.py",
+          "tests/test_testing.py",
+          "tests/test_shell_completion.py",
+          "tests/test_commands.py"
+        ],
+        "dense": [
+          "tests/test_options.py",
+          "tests/test_utils.py",
+          "tests/test_formatting.py",
+          "tests/test_termui.py",
+          "tests/test_defaults.py",
+          "tests/test_basic.py",
+          "tests/test_types.py",
+          "tests/test_commands.py",
+          "tests/test_context.py",
+          "tests/test_shell_completion.py"
+        ],
+        "hybrid": [
+          "tests/test_options.py",
+          "tests/test_utils.py",
+          "tests/test_termui.py",
+          "tests/test_formatting.py",
+          "tests/test_basic.py",
+          "tests/test_defaults.py",
+          "tests/test_context.py",
+          "tests/test_testing.py",
+          "tests/test_commands.py",
+          "tests/test_types.py"
+        ]
+      },
+      "overlap": false,
+      "reachable": true,
+      "input_sha256": "42009d1de9a80b0014f5fa3223c30d691ba66bd57ec9dd4392ed221f28e0e77f"
+    },
+    {
+      "number": 2860,
+      "url": "https://github.com/pallets/click/issues/2860",
+      "created_at": "2025-02-19T09:55:15Z",
+      "commit": "c096a10e8b59e48f77c65372a9c17f8226c128c5",
+      "commit_date": "2025-07-24T01:35:55Z",
+      "commit_url": "https://github.com/pallets/click/commit/c096a10e8b59e48f77c65372a9c17f8226c128c5",
+      "pr": 3012,
+      "pr_url": "https://github.com/pallets/click/pull/3012",
+      "merged_at": "2025-07-24T01:35:55Z",
+      "paths": [
+        "tests/test_arguments.py",
+        "tests/test_options.py"
+      ],
+      "evidence": [
+        "commit:cc3942a4b1a092db68e8ca1e1343ae70b4115c4d",
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_options.py",
+          "tests/test_termui.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_context.py",
+          "tests/test_shell_completion.py",
+          "tests/test_formatting.py",
+          "tests/test_info_dict.py",
+          "tests/test_types.py",
+          "tests/test_testing.py"
+        ],
+        "dense": [
+          "tests/test_info_dict.py",
+          "tests/test_utils.py"
+        ],
+        "hybrid": [
+          "tests/test_options.py",
+          "tests/test_termui.py",
+          "tests/test_arguments.py",
+          "tests/test_info_dict.py",
+          "tests/test_commands.py",
+          "tests/test_context.py",
+          "tests/test_utils.py",
+          "tests/test_shell_completion.py",
+          "tests/test_formatting.py",
+          "tests/test_types.py"
+        ]
+      },
+      "overlap": false,
+      "reachable": true,
+      "input_sha256": "16fbe257ed69e3fe6c999bfe664420b79b25d13d2da99e635471e4bd0dbfd182"
+    },
+    {
+      "number": 2865,
+      "url": "https://github.com/pallets/click/issues/2865",
+      "created_at": "2025-03-04T05:59:19Z",
+      "commit": "89af4ae2d682e8ab9f14a036bad19e8990d828d4",
+      "commit_date": "2026-04-16T08:06:03Z",
+      "commit_url": "https://github.com/pallets/click/commit/89af4ae2d682e8ab9f14a036bad19e8990d828d4",
+      "pr": 3244,
+      "pr_url": "https://github.com/pallets/click/pull/3244",
+      "merged_at": "2026-04-16T08:06:04Z",
+      "paths": [
+        "tests/test_testing.py"
+      ],
+      "evidence": [
+        "commit:8762c7752cf1632d082c76922b15fef06ac3a2f1",
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_testing.py",
+          "tests/test_options.py",
+          "tests/test_commands.py",
+          "tests/test_basic.py",
+          "tests/test_chain.py",
+          "tests/test_arguments.py",
+          "tests/test_defaults.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_utils.py"
+        ],
+        "dense": [
+          "tests/test_options.py",
+          "tests/test_testing.py"
+        ],
+        "hybrid": [
+          "tests/test_testing.py",
+          "tests/test_options.py",
+          "tests/test_commands.py",
+          "tests/test_basic.py",
+          "tests/test_chain.py",
+          "tests/test_arguments.py",
+          "tests/test_defaults.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_utils.py"
+        ]
+      },
+      "overlap": true,
+      "reachable": true,
+      "input_sha256": "1b2558d57993df5f88290ee561cd69c2eb484f9c68265d21c4c13e9086aef2a5"
+    },
+    {
+      "number": 2869,
+      "url": "https://github.com/pallets/click/issues/2869",
+      "created_at": "2025-03-10T20:15:54Z",
+      "commit": "e1fd5946ab26aaf372009eaff1acf947140b40fb",
+      "commit_date": "2026-08-20T02:50:19Z",
+      "commit_url": "https://github.com/pallets/click/commit/e1fd5946ab26aaf372009eaff1acf947140b40fb",
+      "pr": 3781,
+      "pr_url": "https://github.com/pallets/click/pull/3781",
+      "merged_at": "2026-08-20T02:50:20Z",
+      "paths": [
+        "tests/test_termui.py"
+      ],
+      "evidence": [
+        "commit:a1d87858abd77fa8e3ffc204670ccd75b96c4781",
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_utils.py",
+          "tests/test_types.py",
+          "tests/test_termui.py",
+          "tests/test_arguments.py",
+          "tests/test_info_dict.py",
+          "tests/test_shell_completion.py",
+          "tests/test_parser.py",
+          "tests/test_basic.py",
+          "tests/test_options.py",
+          "tests/test_formatting.py"
+        ],
+        "dense": [
+          "tests/test_types.py",
+          "tests/test_shell_completion.py",
+          "tests/test_utils.py",
+          "tests/test_basic.py",
+          "tests/test_options.py"
+        ],
+        "hybrid": [
+          "tests/test_types.py",
+          "tests/test_utils.py",
+          "tests/test_shell_completion.py",
+          "tests/test_basic.py",
+          "tests/test_options.py",
+          "tests/test_termui.py",
+          "tests/test_arguments.py",
+          "tests/test_info_dict.py",
+          "tests/test_parser.py",
+          "tests/test_formatting.py"
+        ]
+      },
+      "overlap": false,
+      "reachable": true,
+      "input_sha256": "f3c490eb519d46b55410e8a77eb3cb9203d0393699852f3f737829171db810cf"
+    },
+    {
+      "number": 2877,
+      "url": "https://github.com/pallets/click/issues/2877",
+      "created_at": "2025-04-03T02:00:53Z",
+      "commit": "16fc00e2f4a2717a521084f193709a6058afc693",
+      "commit_date": "2026-07-03T01:11:47Z",
+      "commit_url": "https://github.com/pallets/click/commit/16fc00e2f4a2717a521084f193709a6058afc693",
+      "pr": 3642,
+      "pr_url": "https://github.com/pallets/click/pull/3642",
+      "merged_at": "2026-07-03T01:11:48Z",
+      "paths": [
+        "tests/test_types.py"
+      ],
+      "evidence": [
+        "commit:6f85d26dcd50c1745e81040ed4f2b61f8bf293cf"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_arguments.py",
+          "tests/test_utils.py",
+          "tests/test_types.py",
+          "tests/test_shell_completion.py",
+          "tests/test_options.py",
+          "tests/test_testing.py",
+          "tests/test_basic.py",
+          "tests/test_info_dict.py",
+          "tests/test_commands.py",
+          "tests/test_parser.py"
+        ],
+        "dense": [
+          "tests/test_types.py",
+          "tests/test_arguments.py",
+          "tests/test_shell_completion.py",
+          "tests/test_utils.py"
+        ],
+        "hybrid": [
+          "tests/test_arguments.py",
+          "tests/test_types.py",
+          "tests/test_utils.py",
+          "tests/test_shell_completion.py",
+          "tests/test_options.py",
+          "tests/test_testing.py",
+          "tests/test_basic.py",
+          "tests/test_info_dict.py",
+          "tests/test_commands.py",
+          "tests/test_parser.py"
+        ]
+      },
+      "overlap": false,
+      "reachable": true,
+      "input_sha256": "63f3442a0ec4cc5450b17c3887a77a3abef3fb1f322cca1cfde0c79d551a5f54"
+    },
+    {
+      "number": 2894,
+      "url": "https://github.com/pallets/click/issues/2894",
+      "created_at": "2025-05-11T07:17:28Z",
+      "commit": "884af5c20fdc95c9c7352df35c37273391464fb9",
+      "commit_date": "2025-05-20T14:55:39Z",
+      "commit_url": "https://github.com/pallets/click/commit/884af5c20fdc95c9c7352df35c37273391464fb9",
+      "pr": 2930,
+      "pr_url": "https://github.com/pallets/click/pull/2930",
+      "merged_at": "2025-05-20T14:55:39Z",
+      "paths": [
+        "tests/test_options.py"
+      ],
+      "evidence": [
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_options.py",
+          "tests/test_defaults.py",
+          "tests/test_testing.py",
+          "tests/test_shell_completion.py",
+          "tests/test_basic.py",
+          "tests/test_info_dict.py",
+          "tests/test_commands.py",
+          "tests/test_custom_classes.py",
+          "tests/test_utils.py",
+          "tests/test_context.py"
+        ],
+        "dense": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_defaults.py",
+          "tests/test_utils.py"
+        ],
+        "hybrid": [
+          "tests/test_options.py",
+          "tests/test_defaults.py",
+          "tests/test_shell_completion.py",
+          "tests/test_testing.py",
+          "tests/test_utils.py",
+          "tests/test_basic.py",
+          "tests/test_custom_classes.py",
+          "tests/test_info_dict.py",
+          "tests/test_commands.py",
+          "tests/test_context.py"
+        ]
+      },
+      "overlap": true,
+      "reachable": true,
+      "input_sha256": "ff1f58a83c44798f6540188089dfacbb44775424dad52fac94fbd93251447cd8"
+    },
+    {
+      "number": 2897,
+      "url": "https://github.com/pallets/click/issues/2897",
+      "created_at": "2025-05-11T10:58:06Z",
+      "commit": "884af5c20fdc95c9c7352df35c37273391464fb9",
+      "commit_date": "2025-05-20T14:55:39Z",
+      "commit_url": "https://github.com/pallets/click/commit/884af5c20fdc95c9c7352df35c37273391464fb9",
+      "pr": 2930,
+      "pr_url": "https://github.com/pallets/click/pull/2930",
+      "merged_at": "2025-05-20T14:55:39Z",
+      "paths": [
+        "tests/test_options.py"
+      ],
+      "evidence": [
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_options.py",
+          "tests/test_commands.py",
+          "tests/test_parser.py",
+          "tests/test_basic.py",
+          "tests/test_testing.py",
+          "tests/test_info_dict.py",
+          "tests/test_defaults.py",
+          "tests/test_termui.py",
+          "tests/test_formatting.py",
+          "tests/test_utils.py"
+        ],
+        "dense": [
+          "tests/test_options.py",
+          "tests/test_basic.py",
+          "tests/test_defaults.py",
+          "tests/test_shell_completion.py",
+          "tests/test_info_dict.py",
+          "tests/test_utils.py"
+        ],
+        "hybrid": [
+          "tests/test_options.py",
+          "tests/test_basic.py",
+          "tests/test_defaults.py",
+          "tests/test_commands.py",
+          "tests/test_parser.py",
+          "tests/test_info_dict.py",
+          "tests/test_shell_completion.py",
+          "tests/test_testing.py",
+          "tests/test_termui.py",
+          "tests/test_formatting.py"
+        ]
+      },
+      "overlap": true,
+      "reachable": true,
+      "input_sha256": "a4185b0f86dda811ba485ef453cca686a04a6ba0d281166b15b5e2d7826ac130"
+    },
+    {
+      "number": 2899,
+      "url": "https://github.com/pallets/click/issues/2899",
+      "created_at": "2025-05-11T13:11:03Z",
+      "commit": "bee33141650ce7c91551f5fac9ebfb0c8fca473e",
+      "commit_date": "2026-05-18T21:02:53Z",
+      "commit_url": "https://github.com/pallets/click/commit/bee33141650ce7c91551f5fac9ebfb0c8fca473e",
+      "pr": 3470,
+      "pr_url": "https://github.com/pallets/click/pull/3470",
+      "merged_at": "2026-05-18T21:02:53Z",
+      "paths": [
+        "tests/test_utils.py"
+      ],
+      "evidence": [
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_utils.py",
+          "tests/test_shell_completion.py",
+          "tests/test_parser.py",
+          "tests/test_arguments.py",
+          "tests/test_formatting.py",
+          "tests/test_types.py",
+          "tests/test_commands.py",
+          "tests/test_context.py",
+          "tests/test_testing.py",
+          "tests/test_basic.py"
+        ],
+        "dense": [
+          "tests/test_testing.py",
+          "tests/test_options.py",
+          "tests/test_utils.py",
+          "tests/test_formatting.py"
+        ],
+        "hybrid": [
+          "tests/test_formatting.py",
+          "tests/test_testing.py",
+          "tests/test_utils.py",
+          "tests/test_parser.py",
+          "tests/test_shell_completion.py",
+          "tests/test_options.py",
+          "tests/test_arguments.py",
+          "tests/test_types.py",
+          "tests/test_context.py",
+          "tests/test_commands.py"
+        ]
+      },
+      "overlap": false,
+      "reachable": true,
+      "input_sha256": "e005a367c63815f8f25aa05501eb23a54a65762e4f8b1c82e8fc54dba8609207"
+    },
+    {
+      "number": 2906,
+      "url": "https://github.com/pallets/click/issues/2906",
+      "created_at": "2025-05-12T11:02:27Z",
+      "commit": "b7cf06970e40a3144eb963ff34ed7c38934afb40",
+      "commit_date": "2025-05-20T20:14:36Z",
+      "commit_url": "https://github.com/pallets/click/commit/b7cf06970e40a3144eb963ff34ed7c38934afb40",
+      "pr": 2935,
+      "pr_url": "https://github.com/pallets/click/pull/2935",
+      "merged_at": "2025-05-20T20:14:37Z",
+      "paths": [
+        "tests/test_shell_completion.py"
+      ],
+      "evidence": [
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_shell_completion.py",
+          "tests/test_context.py",
+          "tests/test_arguments.py",
+          "tests/test_formatting.py",
+          "tests/test_options.py",
+          "tests/test_basic.py",
+          "tests/test_chain.py",
+          "tests/test_commands.py",
+          "tests/test_parser.py",
+          "tests/test_info_dict.py"
+        ],
+        "dense": [
+          "tests/test_arguments.py",
+          "tests/test_termui.py",
+          "tests/test_commands.py"
+        ],
+        "hybrid": [
+          "tests/test_arguments.py",
+          "tests/test_shell_completion.py",
+          "tests/test_context.py",
+          "tests/test_commands.py",
+          "tests/test_formatting.py",
+          "tests/test_chain.py",
+          "tests/test_termui.py",
+          "tests/test_options.py",
+          "tests/test_basic.py",
+          "tests/test_parser.py"
+        ]
+      },
+      "overlap": false,
+      "reachable": true,
+      "input_sha256": "8b52d99bb802c1351f1b167c9e35cc57def2d91b1f37fcd5e077bf19c3b16352"
+    },
+    {
+      "number": 2939,
+      "url": "https://github.com/pallets/click/issues/2939",
+      "created_at": "2025-05-22T15:00:22Z",
+      "commit": "2a0e3ba907927ade6951d5732b775f11b54cb766",
+      "commit_date": "2025-09-13T04:36:16Z",
+      "commit_url": "https://github.com/pallets/click/commit/2a0e3ba907927ade6951d5732b775f11b54cb766",
+      "pr": 2940,
+      "pr_url": "https://github.com/pallets/click/pull/2940",
+      "merged_at": "2025-09-13T04:36:16Z",
+      "paths": [
+        "tests/test_chain.py"
+      ],
+      "evidence": [
+        "commit:93c6966eb3a575c2b600434d1cc9f4b3aee505ac",
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_testing.py",
+          "tests/test_utils.py",
+          "tests/test_chain.py",
+          "tests/test_basic.py",
+          "tests/test_arguments.py",
+          "tests/test_types.py",
+          "tests/test_formatting.py",
+          "tests/test_termui.py",
+          "tests/test_context.py",
+          "tests/test_info_dict.py"
+        ],
+        "dense": [
+          "tests/test_testing.py",
+          "tests/test_options.py",
+          "tests/test_arguments.py",
+          "tests/test_utils.py",
+          "tests/test_formatting.py",
+          "tests/test_basic.py"
+        ],
+        "hybrid": [
+          "tests/test_testing.py",
+          "tests/test_utils.py",
+          "tests/test_basic.py",
+          "tests/test_arguments.py",
+          "tests/test_options.py",
+          "tests/test_chain.py",
+          "tests/test_formatting.py",
+          "tests/test_types.py",
+          "tests/test_termui.py",
+          "tests/test_context.py"
+        ]
+      },
+      "overlap": true,
+      "reachable": true,
+      "input_sha256": "a482acbbf7bac24d5e9247dc46e629e2e4f8c079107436d0829278ed9e5343ec"
+    },
+    {
+      "number": 2945,
+      "url": "https://github.com/pallets/click/issues/2945",
+      "created_at": "2025-05-25T21:31:27Z",
+      "commit": "b63239d657aab7c4e04667a62e7177f617b37230",
+      "commit_date": "2025-05-26T20:17:49Z",
+      "commit_url": "https://github.com/pallets/click/commit/b63239d657aab7c4e04667a62e7177f617b37230",
+      "pr": 2946,
+      "pr_url": "https://github.com/pallets/click/pull/2946",
+      "merged_at": "2025-05-26T20:17:50Z",
+      "paths": [
+        "tests/test_types.py"
+      ],
+      "evidence": [
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_utils.py",
+          "tests/test_testing.py",
+          "tests/test_types.py",
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_basic.py",
+          "tests/test_arguments.py",
+          "tests/test_formatting.py",
+          "tests/test_termui.py",
+          "tests/test_custom_classes.py"
+        ],
+        "dense": [
+          "tests/test_utils.py",
+          "tests/test_basic.py",
+          "tests/test_arguments.py",
+          "tests/test_types.py",
+          "tests/test_testing.py",
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_imports.py",
+          "tests/test_chain.py"
+        ],
+        "hybrid": [
+          "tests/test_utils.py",
+          "tests/test_testing.py",
+          "tests/test_types.py",
+          "tests/test_options.py",
+          "tests/test_basic.py",
+          "tests/test_arguments.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_imports.py",
+          "tests/test_formatting.py"
+        ]
+      },
+      "overlap": false,
+      "reachable": true,
+      "input_sha256": "00b88a790177e7ee4ae59924f359b0ab3e36b0f8864d640bd7cc3a2356ec9766"
+    },
+    {
+      "number": 2952,
+      "url": "https://github.com/pallets/click/issues/2952",
+      "created_at": "2025-05-27T11:10:23Z",
+      "commit": "565f36d5bc4a15d304337b749e113fb4477b1843",
+      "commit_date": "2025-07-01T14:46:38Z",
+      "commit_url": "https://github.com/pallets/click/commit/565f36d5bc4a15d304337b749e113fb4477b1843",
+      "pr": 2956,
+      "pr_url": "https://github.com/pallets/click/pull/2956",
+      "merged_at": "2025-07-01T14:46:39Z",
+      "paths": [
+        "tests/test_arguments.py",
+        "tests/test_basic.py",
+        "tests/test_imports.py",
+        "tests/test_options.py"
+      ],
+      "evidence": [
+        "commit:9caedb9206103dfb5465e1916bc2f13b9c10c0e4"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_options.py",
+          "tests/test_basic.py",
+          "tests/test_defaults.py",
+          "tests/test_arguments.py",
+          "tests/test_testing.py",
+          "tests/test_shell_completion.py",
+          "tests/test_context.py",
+          "tests/test_utils.py",
+          "tests/test_commands.py",
+          "tests/test_termui.py"
+        ],
+        "dense": [
+          "tests/test_options.py",
+          "tests/test_basic.py",
+          "tests/test_defaults.py",
+          "tests/test_arguments.py"
+        ],
+        "hybrid": [
+          "tests/test_options.py",
+          "tests/test_basic.py",
+          "tests/test_defaults.py",
+          "tests/test_arguments.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_shell_completion.py",
+          "tests/test_utils.py",
+          "tests/test_commands.py",
+          "tests/test_termui.py"
+        ]
+      },
+      "overlap": false,
+      "reachable": true,
+      "input_sha256": "7aab3d4abb90a777857753e8c096b466665999f0ea9916841ed95037a58028b3"
+    },
+    {
+      "number": 2968,
+      "url": "https://github.com/pallets/click/issues/2968",
+      "created_at": "2025-06-07T09:17:59Z",
+      "commit": "2468b70997a6ec27ced4b4867954c90da3f92075",
+      "commit_date": "2026-04-29T23:20:22Z",
+      "commit_url": "https://github.com/pallets/click/commit/2468b70997a6ec27ced4b4867954c90da3f92075",
+      "pr": 2969,
+      "pr_url": "https://github.com/pallets/click/pull/2969",
+      "merged_at": "2026-04-29T23:20:22Z",
+      "paths": [
+        "tests/test_utils.py"
+      ],
+      "evidence": [
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_termui.py",
+          "tests/test_formatting.py",
+          "tests/test_testing.py",
+          "tests/test_utils.py",
+          "tests/test_options.py",
+          "tests/test_arguments.py",
+          "tests/test_shell_completion.py",
+          "tests/test_types.py",
+          "tests/test_context.py",
+          "tests/test_commands.py"
+        ],
+        "dense": [
+          "tests/test_testing.py",
+          "tests/test_formatting.py",
+          "tests/test_termui.py",
+          "tests/test_context.py",
+          "tests/test_utils.py"
+        ],
+        "hybrid": [
+          "tests/test_formatting.py",
+          "tests/test_utils.py",
+          "tests/test_termui.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_options.py",
+          "tests/test_arguments.py",
+          "tests/test_shell_completion.py",
+          "tests/test_types.py",
+          "tests/test_commands.py"
+        ]
+      },
+      "overlap": false,
+      "reachable": true,
+      "input_sha256": "e6393da07722d0c542c25bedd0fcad8a64f9e1c14da1207ef7a0c52052701ed2"
+    },
+    {
+      "number": 2971,
+      "url": "https://github.com/pallets/click/issues/2971",
+      "created_at": "2025-06-07T17:11:53Z",
+      "commit": "0be2bd385064053bb75f92db317de128db729d52",
+      "commit_date": "2025-07-23T04:28:59Z",
+      "commit_url": "https://github.com/pallets/click/commit/0be2bd385064053bb75f92db317de128db729d52",
+      "pr": 2972,
+      "pr_url": "https://github.com/pallets/click/pull/2972",
+      "merged_at": "2025-07-23T04:29:00Z",
+      "paths": [
+        "tests/test_options.py"
+      ],
+      "evidence": [
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_options.py",
+          "tests/test_basic.py",
+          "tests/test_formatting.py",
+          "tests/test_arguments.py",
+          "tests/test_types.py",
+          "tests/test_termui.py",
+          "tests/test_commands.py",
+          "tests/test_utils.py",
+          "tests/test_testing.py",
+          "tests/test_info_dict.py"
+        ],
+        "dense": [
+          "tests/test_options.py",
+          "tests/test_arguments.py",
+          "tests/test_testing.py",
+          "tests/test_formatting.py",
+          "tests/test_types.py",
+          "tests/test_basic.py"
+        ],
+        "hybrid": [
+          "tests/test_options.py",
+          "tests/test_arguments.py",
+          "tests/test_formatting.py",
+          "tests/test_testing.py",
+          "tests/test_basic.py",
+          "tests/test_types.py",
+          "tests/test_termui.py",
+          "tests/test_commands.py",
+          "tests/test_utils.py",
+          "tests/test_info_dict.py"
+        ]
+      },
+      "overlap": false,
+      "reachable": true,
+      "input_sha256": "ce68669a2fe7286e5b58dedf3a2cf6e1c2e4841d71a426076073f4ab1518d60c"
+    },
+    {
+      "number": 2983,
+      "url": "https://github.com/pallets/click/issues/2983",
+      "created_at": "2025-06-21T05:05:54Z",
+      "commit": "c48021040a50c659b74e24ac2b11c9c9c6620a21",
+      "commit_date": "2026-05-28T07:30:44Z",
+      "commit_url": "https://github.com/pallets/click/commit/c48021040a50c659b74e24ac2b11c9c9c6620a21",
+      "pr": 3473,
+      "pr_url": "https://github.com/pallets/click/pull/3473",
+      "merged_at": "2026-05-28T07:30:45Z",
+      "paths": [
+        "tests/test_arguments.py",
+        "tests/test_info_dict.py"
+      ],
+      "evidence": [
+        "commit:684b3f5b5150761ec1c930bef300eb6169f483d8",
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_options.py",
+          "tests/test_info_dict.py",
+          "tests/test_formatting.py",
+          "tests/test_commands.py",
+          "tests/test_shell_completion.py",
+          "tests/test_arguments.py",
+          "tests/test_context.py",
+          "tests/test_types.py",
+          "tests/test_defaults.py",
+          "tests/test_command_decorators.py"
+        ],
+        "dense": [
+          "tests/test_options.py",
+          "tests/test_command_decorators.py",
+          "tests/test_arguments.py",
+          "tests/test_info_dict.py",
+          "tests/test_commands.py"
+        ],
+        "hybrid": [
+          "tests/test_options.py",
+          "tests/test_info_dict.py",
+          "tests/test_arguments.py",
+          "tests/test_command_decorators.py",
+          "tests/test_formatting.py",
+          "tests/test_commands.py",
+          "tests/test_shell_completion.py",
+          "tests/test_context.py",
+          "tests/test_types.py",
+          "tests/test_defaults.py"
+        ]
+      },
+      "overlap": true,
+      "reachable": true,
+      "input_sha256": "956da3f1b4f129043a2e29fe7e5a61d25dfc821823dbd00662cebcddb98b0e3a"
+    },
+    {
+      "number": 2986,
+      "url": "https://github.com/pallets/click/issues/2986",
+      "created_at": "2025-06-26T00:26:16Z",
+      "commit": "6a141c3681027e8124ce5a3c70e608dbbebffafb",
+      "commit_date": "2026-05-24T14:30:05Z",
+      "commit_url": "https://github.com/pallets/click/commit/6a141c3681027e8124ce5a3c70e608dbbebffafb",
+      "pr": 3505,
+      "pr_url": "https://github.com/pallets/click/pull/3505",
+      "merged_at": "2026-05-24T14:30:06Z",
+      "paths": [
+        "tests/test_utils.py"
+      ],
+      "evidence": [
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_utils.py",
+          "tests/test_compat.py",
+          "tests/test_formatting.py",
+          "tests/test_types.py",
+          "tests/test_options.py",
+          "tests/test_termui.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_custom_classes.py",
+          "tests/test_basic.py"
+        ],
+        "dense": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_basic.py",
+          "tests/test_termui.py",
+          "tests/test_types.py"
+        ],
+        "hybrid": [
+          "tests/test_utils.py",
+          "tests/test_formatting.py",
+          "tests/test_types.py",
+          "tests/test_compat.py",
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_basic.py",
+          "tests/test_termui.py",
+          "tests/test_testing.py",
+          "tests/test_context.py"
+        ]
+      },
+      "overlap": false,
+      "reachable": true,
+      "input_sha256": "8c14e70881dc54fbe0dc3f4d17655313dcc7d184c3943ddc4ed8db14f5b6ec60"
+    },
+    {
+      "number": 2993,
+      "url": "https://github.com/pallets/click/issues/2993",
+      "created_at": "2025-07-04T11:13:57Z",
+      "commit": "737bfbd3122d96d41924323a3f45a8021c30d4c8",
+      "commit_date": "2025-07-22T08:28:36Z",
+      "commit_url": "https://github.com/pallets/click/commit/737bfbd3122d96d41924323a3f45a8021c30d4c8",
+      "pr": 2991,
+      "pr_url": "https://github.com/pallets/click/pull/2991",
+      "merged_at": "2025-07-22T08:28:36Z",
+      "paths": [
+        "tests/test_testing.py"
+      ],
+      "evidence": [
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_testing.py",
+          "tests/test_info_dict.py",
+          "tests/test_termui.py",
+          "tests/test_types.py",
+          "tests/test_basic.py",
+          "tests/test_options.py",
+          "tests/test_arguments.py",
+          "tests/test_custom_classes.py",
+          "tests/test_commands.py",
+          "tests/test_context.py"
+        ],
+        "dense": [
+          "tests/test_testing.py",
+          "tests/test_utils.py",
+          "tests/test_basic.py",
+          "tests/test_types.py",
+          "tests/test_arguments.py",
+          "tests/test_compat.py",
+          "tests/test_options.py"
+        ],
+        "hybrid": [
+          "tests/test_testing.py",
+          "tests/test_basic.py",
+          "tests/test_info_dict.py",
+          "tests/test_arguments.py",
+          "tests/test_types.py",
+          "tests/test_utils.py",
+          "tests/test_termui.py",
+          "tests/test_options.py",
+          "tests/test_custom_classes.py",
+          "tests/test_compat.py"
+        ]
+      },
+      "overlap": false,
+      "reachable": true,
+      "input_sha256": "2ad502b4c0d50adb8b102ef7c301f99e50b5c0482ed40eab46024f7055872b1d"
+    },
+    {
+      "number": 2995,
+      "url": "https://github.com/pallets/click/issues/2995",
+      "created_at": "2025-07-05T23:01:31Z",
+      "commit": "701b313160be12752e49b3f7cea32402c0969a69",
+      "commit_date": "2025-08-09T13:43:46Z",
+      "commit_url": "https://github.com/pallets/click/commit/701b313160be12752e49b3f7cea32402c0969a69",
+      "pr": 3013,
+      "pr_url": "https://github.com/pallets/click/pull/3013",
+      "merged_at": "2025-08-09T13:43:46Z",
+      "paths": [
+        "tests/test_shell_completion.py"
+      ],
+      "evidence": [
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_shell_completion.py",
+          "tests/test_context.py",
+          "tests/test_info_dict.py",
+          "tests/test_termui.py",
+          "tests/test_arguments.py",
+          "tests/test_types.py",
+          "tests/test_options.py",
+          "tests/test_parser.py",
+          "tests/test_commands.py",
+          "tests/test_basic.py"
+        ],
+        "dense": [
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_options.py"
+        ],
+        "hybrid": [
+          "tests/test_shell_completion.py",
+          "tests/test_commands.py",
+          "tests/test_options.py",
+          "tests/test_context.py",
+          "tests/test_testing.py",
+          "tests/test_info_dict.py",
+          "tests/test_termui.py",
+          "tests/test_arguments.py",
+          "tests/test_types.py",
+          "tests/test_parser.py"
+        ]
+      },
+      "overlap": false,
+      "reachable": true,
+      "input_sha256": "00229406b52ebb95a112f1f1581ea8b12562357c56884f4b297870a75af3186a"
+    },
+    {
+      "number": 3015,
+      "url": "https://github.com/pallets/click/issues/3015",
+      "created_at": "2025-07-25T10:03:55Z",
+      "commit": "3c12ce7050bf63c9fa522e5d7b95543037da0f63",
+      "commit_date": "2026-05-19T00:03:26Z",
+      "commit_url": "https://github.com/pallets/click/commit/3c12ce7050bf63c9fa522e5d7b95543037da0f63",
+      "pr": 3471,
+      "pr_url": "https://github.com/pallets/click/pull/3471",
+      "merged_at": "2026-05-19T00:03:26Z",
+      "paths": [
+        "tests/test_shell_completion.py"
+      ],
+      "evidence": [
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_shell_completion.py",
+          "tests/test_basic.py",
+          "tests/test_context.py",
+          "tests/test_options.py",
+          "tests/test_termui.py",
+          "tests/test_arguments.py",
+          "tests/test_normalization.py",
+          "tests/test_utils.py",
+          "tests/test_types.py",
+          "tests/test_testing.py"
+        ],
+        "dense": [
+          "tests/test_basic.py",
+          "tests/test_options.py",
+          "tests/test_utils.py",
+          "tests/test_context.py"
+        ],
+        "hybrid": [
+          "tests/test_shell_completion.py",
+          "tests/test_options.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_context.py",
+          "tests/test_termui.py",
+          "tests/test_normalization.py",
+          "tests/test_arguments.py",
+          "tests/test_types.py",
+          "tests/test_testing.py"
+        ]
+      },
+      "overlap": false,
+      "reachable": true,
+      "input_sha256": "f29cdb974ac4b128f245758a2ec43436ead31ad3bd6c4875de39ba0159cf7b84"
+    },
+    {
+      "number": 3019,
+      "url": "https://github.com/pallets/click/issues/3019",
+      "created_at": "2025-07-28T21:24:41Z",
+      "commit": "8533c966b84783718e74286aa7b098f3ff1e9221",
+      "commit_date": "2025-10-02T05:56:42Z",
+      "commit_url": "https://github.com/pallets/click/commit/8533c966b84783718e74286aa7b098f3ff1e9221",
+      "pr": 3021,
+      "pr_url": "https://github.com/pallets/click/pull/3021",
+      "merged_at": "2025-10-02T05:56:42Z",
+      "paths": [
+        "tests/test_utils.py"
+      ],
+      "evidence": [
+        "commit:812b8000f79c1fbb747a2de5114fc74515558857",
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_utils.py",
+          "tests/test_context.py",
+          "tests/test_arguments.py",
+          "tests/test_shell_completion.py",
+          "tests/test_chain.py",
+          "tests/test_formatting.py",
+          "tests/test_termui.py",
+          "tests/test_options.py",
+          "tests/test_testing.py",
+          "tests/test_types.py"
+        ],
+        "dense": [
+          "tests/test_utils.py",
+          "tests/test_termui.py",
+          "tests/test_testing.py",
+          "tests/test_options.py",
+          "tests/test_context.py"
+        ],
+        "hybrid": [
+          "tests/test_utils.py",
+          "tests/test_termui.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_arguments.py",
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_chain.py",
+          "tests/test_formatting.py",
+          "tests/test_types.py"
+        ]
+      },
+      "overlap": false,
+      "reachable": true,
+      "input_sha256": "bdf4fccfc9e151a664a362ebb9b2a5f3679ee763201bbeb250dfd80450588b51"
+    },
+    {
+      "number": 3036,
+      "url": "https://github.com/pallets/click/issues/3036",
+      "created_at": "2025-08-13T12:01:19Z",
+      "commit": "e5cb12ba5e81ca382062a4b513daddb535a576e3",
+      "commit_date": "2026-09-01T18:21:57Z",
+      "commit_url": "https://github.com/pallets/click/commit/e5cb12ba5e81ca382062a4b513daddb535a576e3",
+      "pr": 3808,
+      "pr_url": "https://github.com/pallets/click/pull/3808",
+      "merged_at": "2026-09-01T18:21:58Z",
+      "paths": [
+        "tests/test_defaults.py",
+        "tests/test_options.py",
+        "tests/test_types.py"
+      ],
+      "evidence": [
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_info_dict.py",
+          "tests/test_options.py",
+          "tests/test_context.py",
+          "tests/test_basic.py",
+          "tests/test_shell_completion.py",
+          "tests/test_commands.py",
+          "tests/test_parser.py",
+          "tests/test_custom_classes.py",
+          "tests/test_utils.py",
+          "tests/test_types.py"
+        ],
+        "dense": [
+          "tests/test_imports.py",
+          "tests/test_info_dict.py",
+          "tests/test_termui.py",
+          "tests/test_utils.py"
+        ],
+        "hybrid": [
+          "tests/test_info_dict.py",
+          "tests/test_options.py",
+          "tests/test_context.py",
+          "tests/test_shell_completion.py",
+          "tests/test_commands.py",
+          "tests/test_basic.py",
+          "tests/test_imports.py",
+          "tests/test_termui.py",
+          "tests/test_utils.py",
+          "tests/test_parser.py"
+        ]
+      },
+      "overlap": false,
+      "reachable": true,
+      "input_sha256": "da0b1eaf0bc73f294f71ddf7eeabbd0d3da8335c2b727b374047ca33481b0c44"
+    },
+    {
+      "number": 3043,
+      "url": "https://github.com/pallets/click/issues/3043",
+      "created_at": "2025-08-19T05:35:06Z",
+      "commit": "19fd4d6e18bc9fce451f92f422696b11169faa57",
+      "commit_date": "2026-04-29T23:37:31Z",
+      "commit_url": "https://github.com/pallets/click/commit/19fd4d6e18bc9fce451f92f422696b11169faa57",
+      "pr": 3126,
+      "pr_url": "https://github.com/pallets/click/pull/3126",
+      "merged_at": "2026-04-29T23:37:32Z",
+      "paths": [
+        "tests/test_shell_completion.py"
+      ],
+      "evidence": [
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_options.py",
+          "tests/test_arguments.py",
+          "tests/test_formatting.py",
+          "tests/test_shell_completion.py",
+          "tests/test_types.py",
+          "tests/test_commands.py",
+          "tests/test_parser.py",
+          "tests/test_termui.py",
+          "tests/test_utils.py",
+          "tests/test_basic.py"
+        ],
+        "dense": [
+          "tests/test_utils.py",
+          "tests/test_chain.py",
+          "tests/test_shell_completion.py",
+          "tests/test_basic.py"
+        ],
+        "hybrid": [
+          "tests/test_options.py",
+          "tests/test_arguments.py",
+          "tests/test_formatting.py",
+          "tests/test_shell_completion.py",
+          "tests/test_utils.py",
+          "tests/test_basic.py",
+          "tests/test_chain.py",
+          "tests/test_types.py",
+          "tests/test_parser.py",
+          "tests/test_commands.py"
+        ]
+      },
+      "overlap": false,
+      "reachable": true,
+      "input_sha256": "733d5d3a8379dbc5c46bc65a8293bcc3b5e6ed07c58a70636a0f0d1d1fc328dc"
+    },
+    {
+      "number": 3059,
+      "url": "https://github.com/pallets/click/issues/3059",
+      "created_at": "2025-09-12T08:46:28Z",
+      "commit": "97210f24eb22399eb6db87d01bfef14f78862d01",
+      "commit_date": "2026-05-27T16:23:33Z",
+      "commit_url": "https://github.com/pallets/click/commit/97210f24eb22399eb6db87d01bfef14f78862d01",
+      "pr": 3507,
+      "pr_url": "https://github.com/pallets/click/pull/3507",
+      "merged_at": "2026-05-27T16:23:34Z",
+      "paths": [
+        "tests/test_arguments.py",
+        "tests/test_commands.py"
+      ],
+      "evidence": [
+        "commit:665736bc85a19a7a2357c071394b4a545617faa3",
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_commands.py",
+          "tests/test_chain.py",
+          "tests/test_options.py",
+          "tests/test_formatting.py",
+          "tests/test_arguments.py",
+          "tests/test_shell_completion.py",
+          "tests/test_context.py",
+          "tests/test_termui.py",
+          "tests/test_defaults.py",
+          "tests/test_testing.py"
+        ],
+        "dense": [
+          "tests/test_commands.py",
+          "tests/test_basic.py",
+          "tests/test_shell_completion.py",
+          "tests/test_arguments.py",
+          "tests/test_options.py",
+          "tests/test_info_dict.py"
+        ],
+        "hybrid": [
+          "tests/test_commands.py",
+          "tests/test_arguments.py",
+          "tests/test_chain.py",
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_basic.py",
+          "tests/test_formatting.py",
+          "tests/test_context.py",
+          "tests/test_info_dict.py",
+          "tests/test_termui.py"
+        ]
+      },
+      "overlap": true,
+      "reachable": true,
+      "input_sha256": "3264986d4c1dd4839ebedfff064c0762094d1820ca52d3de4f7feac1ddfef847"
+    },
+    {
+      "number": 3069,
+      "url": "https://github.com/pallets/click/issues/3069",
+      "created_at": "2025-09-19T13:09:06Z",
+      "commit": "8d4051e9e57be1bfb5421e3eb5a93b4b42077b0c",
+      "commit_date": "2025-10-09T02:41:28Z",
+      "commit_url": "https://github.com/pallets/click/commit/8d4051e9e57be1bfb5421e3eb5a93b4b42077b0c",
+      "pr": 3090,
+      "pr_url": "https://github.com/pallets/click/pull/3090",
+      "merged_at": "2025-10-09T02:41:28Z",
+      "paths": [
+        "tests/test_arguments.py",
+        "tests/test_options.py"
+      ],
+      "evidence": [
+        "commit:18d29196c508b249ef1111f1f29c9133e0a8b097",
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_options.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_basic.py",
+          "tests/test_parser.py",
+          "tests/test_custom_classes.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_types.py",
+          "tests/test_utils.py"
+        ],
+        "dense": [
+          "tests/test_arguments.py",
+          "tests/test_basic.py",
+          "tests/test_chain.py",
+          "tests/test_testing.py"
+        ],
+        "hybrid": [
+          "tests/test_basic.py",
+          "tests/test_options.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_parser.py",
+          "tests/test_chain.py",
+          "tests/test_custom_classes.py",
+          "tests/test_context.py",
+          "tests/test_types.py"
+        ]
+      },
+      "overlap": true,
+      "reachable": true,
+      "input_sha256": "b34492313cd2a4f22dd4db47aecbb4132fb3abb7f475123c02652b5006b017b0"
+    },
+    {
+      "number": 3071,
+      "url": "https://github.com/pallets/click/issues/3071",
+      "created_at": "2025-09-19T14:13:39Z",
+      "commit": "27aaed3fe5bcd6adedd6e91de234914af9859cf1",
+      "commit_date": "2025-09-24T17:07:42Z",
+      "commit_url": "https://github.com/pallets/click/commit/27aaed3fe5bcd6adedd6e91de234914af9859cf1",
+      "pr": 3079,
+      "pr_url": "https://github.com/pallets/click/pull/3079",
+      "merged_at": "2025-09-24T17:07:42Z",
+      "paths": [
+        "tests/test_defaults.py"
+      ],
+      "evidence": [
+        "commit:1c20dc6e724cd5625faaa17b715ba928d44c08bf",
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_options.py",
+          "tests/test_utils.py",
+          "tests/test_basic.py",
+          "tests/test_defaults.py",
+          "tests/test_commands.py",
+          "tests/test_shell_completion.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_arguments.py",
+          "tests/test_termui.py"
+        ],
+        "dense": [
+          "tests/test_options.py",
+          "tests/test_defaults.py",
+          "tests/test_shell_completion.py",
+          "tests/test_testing.py",
+          "tests/test_utils.py",
+          "tests/test_basic.py",
+          "tests/test_formatting.py"
+        ],
+        "hybrid": [
+          "tests/test_options.py",
+          "tests/test_defaults.py",
+          "tests/test_utils.py",
+          "tests/test_basic.py",
+          "tests/test_shell_completion.py",
+          "tests/test_testing.py",
+          "tests/test_commands.py",
+          "tests/test_formatting.py",
+          "tests/test_context.py",
+          "tests/test_arguments.py"
+        ]
+      },
+      "overlap": true,
+      "reachable": true,
+      "input_sha256": "b0d2d8d83410105275010bf6d6e263921d3b781c5968a55a327f96729f00d2b8"
+    },
+    {
+      "number": 3084,
+      "url": "https://github.com/pallets/click/issues/3084",
+      "created_at": "2025-09-24T09:09:09Z",
+      "commit": "ebcd548d50662bc8fa4f8b9ec7fe13cb8310bfaa",
+      "commit_date": "2025-11-20T03:49:37Z",
+      "commit_url": "https://github.com/pallets/click/commit/ebcd548d50662bc8fa4f8b9ec7fe13cb8310bfaa",
+      "pr": 3152,
+      "pr_url": "https://github.com/pallets/click/pull/3152",
+      "merged_at": "2025-11-20T03:49:38Z",
+      "paths": [
+        "tests/test_options.py"
+      ],
+      "evidence": [
+        "commit:91de59c6c8abc8251e7af551cd4546cc964288af",
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_defaults.py",
+          "tests/test_chain.py",
+          "tests/test_basic.py",
+          "tests/test_arguments.py",
+          "tests/test_termui.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_info_dict.py"
+        ],
+        "dense": [
+          "tests/test_shell_completion.py",
+          "tests/test_options.py",
+          "tests/test_defaults.py",
+          "tests/test_basic.py"
+        ],
+        "hybrid": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_defaults.py",
+          "tests/test_basic.py",
+          "tests/test_chain.py",
+          "tests/test_termui.py",
+          "tests/test_arguments.py",
+          "tests/test_testing.py",
+          "tests/test_commands.py",
+          "tests/test_info_dict.py"
+        ]
+      },
+      "overlap": true,
+      "reachable": true,
+      "input_sha256": "4a8b3300490947572f7ef1efb5c7193203c0feeae13a19e6bd5e67c5f77b5483"
+    },
+    {
+      "number": 3099,
+      "url": "https://github.com/pallets/click/issues/3099",
+      "created_at": "2025-09-30T05:07:18Z",
+      "commit": "333c28d79cd982990ee98eef61ec20ab1a4f38ba",
+      "commit_date": "2026-07-17T19:24:58Z",
+      "commit_url": "https://github.com/pallets/click/commit/333c28d79cd982990ee98eef61ec20ab1a4f38ba",
+      "pr": 3695,
+      "pr_url": "https://github.com/pallets/click/pull/3695",
+      "merged_at": "2026-07-17T19:24:58Z",
+      "paths": [
+        "tests/test_deprecations.py",
+        "tests/test_testing.py"
+      ],
+      "evidence": [
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_utils.py",
+          "tests/test_context.py",
+          "tests/test_arguments.py",
+          "tests/test_basic.py",
+          "tests/test_custom_classes.py",
+          "tests/test_options.py",
+          "tests/test_types.py",
+          "tests/test_termui.py",
+          "tests/test_testing.py",
+          "tests/test_shell_completion.py"
+        ],
+        "dense": [
+          "tests/test_utils.py",
+          "tests/test_basic.py",
+          "tests/test_imports.py",
+          "tests/test_compat.py"
+        ],
+        "hybrid": [
+          "tests/test_utils.py",
+          "tests/test_basic.py",
+          "tests/test_imports.py",
+          "tests/test_context.py",
+          "tests/test_arguments.py",
+          "tests/test_compat.py",
+          "tests/test_types.py",
+          "tests/test_custom_classes.py",
+          "tests/test_options.py",
+          "tests/test_termui.py"
+        ]
+      },
+      "overlap": false,
+      "reachable": true,
+      "input_sha256": "ceed7b50e6f8119026261066aa95bcdd2250c89fae31f3829d3a8e60fae622da"
+    },
+    {
+      "number": 3105,
+      "url": "https://github.com/pallets/click/issues/3105",
+      "created_at": "2025-10-11T22:14:26Z",
+      "commit": "fc6c7c47edd6110b6bd5a1a5297b2035214b0cd1",
+      "commit_date": "2026-05-08T13:47:47Z",
+      "commit_url": "https://github.com/pallets/click/commit/fc6c7c47edd6110b6bd5a1a5297b2035214b0cd1",
+      "pr": 3211,
+      "pr_url": "https://github.com/pallets/click/pull/3211",
+      "merged_at": "2026-05-08T13:47:48Z",
+      "paths": [
+        "tests/test_types.py"
+      ],
+      "evidence": [
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_info_dict.py",
+          "tests/test_types.py",
+          "tests/test_custom_classes.py",
+          "tests/test_arguments.py",
+          "tests/test_options.py",
+          "tests/test_commands.py",
+          "tests/test_parser.py",
+          "tests/test_formatting.py",
+          "tests/test_termui.py",
+          "tests/test_shell_completion.py"
+        ],
+        "dense": [
+          "tests/test_info_dict.py",
+          "tests/test_options.py",
+          "tests/test_context.py",
+          "tests/test_termui.py",
+          "tests/test_testing.py",
+          "tests/test_types.py"
+        ],
+        "hybrid": [
+          "tests/test_info_dict.py",
+          "tests/test_types.py",
+          "tests/test_options.py",
+          "tests/test_context.py",
+          "tests/test_custom_classes.py",
+          "tests/test_arguments.py",
+          "tests/test_termui.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_parser.py"
+        ]
+      },
+      "overlap": false,
+      "reachable": true,
+      "input_sha256": "49222fa1c9c91edaac61c1ca916e0736910a003d8c6c6089681ad3a0fc1c205d"
+    },
+    {
+      "number": 3107,
+      "url": "https://github.com/pallets/click/issues/3107",
+      "created_at": "2025-10-13T12:17:36Z",
+      "commit": "831c8f0948af519e45b90801d7430ff25451f972",
+      "commit_date": "2026-04-29T23:53:14Z",
+      "commit_url": "https://github.com/pallets/click/commit/831c8f0948af519e45b90801d7430ff25451f972",
+      "pr": 3228,
+      "pr_url": "https://github.com/pallets/click/pull/3228",
+      "merged_at": "2026-04-29T23:53:15Z",
+      "paths": [
+        "tests/test_commands.py",
+        "tests/test_options.py"
+      ],
+      "evidence": [
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_options.py",
+          "tests/test_formatting.py",
+          "tests/test_commands.py",
+          "tests/test_shell_completion.py",
+          "tests/test_arguments.py",
+          "tests/test_defaults.py",
+          "tests/test_info_dict.py",
+          "tests/test_basic.py",
+          "tests/test_types.py",
+          "tests/test_testing.py"
+        ],
+        "dense": [
+          "tests/test_commands.py",
+          "tests/test_utils.py",
+          "tests/test_shell_completion.py",
+          "tests/test_context.py"
+        ],
+        "hybrid": [
+          "tests/test_commands.py",
+          "tests/test_options.py",
+          "tests/test_formatting.py",
+          "tests/test_shell_completion.py",
+          "tests/test_utils.py",
+          "tests/test_context.py",
+          "tests/test_arguments.py",
+          "tests/test_defaults.py",
+          "tests/test_info_dict.py",
+          "tests/test_basic.py"
+        ]
+      },
+      "overlap": false,
+      "reachable": true,
+      "input_sha256": "2a6f1640339d218478a96e4f58f9e223579b8043ed65b6989209d514d827efca"
+    },
+    {
+      "number": 3121,
+      "url": "https://github.com/pallets/click/issues/3121",
+      "created_at": "2025-10-22T14:11:39Z",
+      "commit": "5850ef97230f84c74d0234ab0f30f23b398a6eee",
+      "commit_date": "2026-03-01T23:41:05Z",
+      "commit_url": "https://github.com/pallets/click/commit/5850ef97230f84c74d0234ab0f30f23b398a6eee",
+      "pr": 3225,
+      "pr_url": "https://github.com/pallets/click/pull/3225",
+      "merged_at": "2026-03-01T23:41:05Z",
+      "paths": [
+        "tests/test_defaults.py",
+        "tests/test_options.py"
+      ],
+      "evidence": [
+        "commit:546f2851f414b07413777ebcae89b2c21a685252"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_options.py",
+          "tests/test_defaults.py",
+          "tests/test_context.py",
+          "tests/test_basic.py",
+          "tests/test_shell_completion.py",
+          "tests/test_commands.py",
+          "tests/test_custom_classes.py",
+          "tests/test_termui.py",
+          "tests/test_arguments.py",
+          "tests/test_types.py"
+        ],
+        "dense": [
+          "tests/test_basic.py",
+          "tests/test_options.py",
+          "tests/test_arguments.py",
+          "tests/test_defaults.py",
+          "tests/test_utils.py"
+        ],
+        "hybrid": [
+          "tests/test_options.py",
+          "tests/test_basic.py",
+          "tests/test_defaults.py",
+          "tests/test_context.py",
+          "tests/test_arguments.py",
+          "tests/test_utils.py",
+          "tests/test_shell_completion.py",
+          "tests/test_commands.py",
+          "tests/test_custom_classes.py",
+          "tests/test_termui.py"
+        ]
+      },
+      "overlap": true,
+      "reachable": true,
+      "input_sha256": "7ed37a43a216971146932e6cca1cf17aca327a565933d8b3a9c8aed6697fe43f"
+    },
+    {
+      "number": 3128,
+      "url": "https://github.com/pallets/click/issues/3128",
+      "created_at": "2025-10-27T08:15:46Z",
+      "commit": "a92c573f3195c9da3058eadf1735d38af186d22c",
+      "commit_date": "2025-10-29T23:33:39Z",
+      "commit_url": "https://github.com/pallets/click/commit/a92c573f3195c9da3058eadf1735d38af186d22c",
+      "pr": 3129,
+      "pr_url": "https://github.com/pallets/click/pull/3129",
+      "merged_at": "2025-10-29T23:33:40Z",
+      "paths": [
+        "tests/test_termui.py"
+      ],
+      "evidence": [
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_types.py",
+          "tests/test_basic.py",
+          "tests/test_testing.py",
+          "tests/test_formatting.py",
+          "tests/test_context.py",
+          "tests/test_info_dict.py",
+          "tests/test_options.py",
+          "tests/test_termui.py"
+        ],
+        "dense": [
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_types.py",
+          "tests/test_chain.py"
+        ],
+        "hybrid": [
+          "tests/test_utils.py",
+          "tests/test_types.py",
+          "tests/test_arguments.py",
+          "tests/test_basic.py",
+          "tests/test_testing.py",
+          "tests/test_chain.py",
+          "tests/test_formatting.py",
+          "tests/test_options.py",
+          "tests/test_context.py",
+          "tests/test_info_dict.py"
+        ]
+      },
+      "overlap": false,
+      "reachable": true,
+      "input_sha256": "54c0a49cdf4ea28f39d8a4c8aefd7c0aacfa6dc1746440ab8e4204a6a56134fe"
+    },
+    {
+      "number": 3136,
+      "url": "https://github.com/pallets/click/issues/3136",
+      "created_at": "2025-11-10T05:51:07Z",
+      "commit": "b91bb9548a5617b1197add95e084d569f57149c3",
+      "commit_date": "2025-11-12T20:06:02Z",
+      "commit_url": "https://github.com/pallets/click/commit/b91bb9548a5617b1197add95e084d569f57149c3",
+      "pr": 3137,
+      "pr_url": "https://github.com/pallets/click/pull/3137",
+      "merged_at": "2025-11-12T20:06:02Z",
+      "paths": [
+        "tests/test_context.py"
+      ],
+      "evidence": [
+        "commit:437e1e3295c7ec979fc1bf285bb402ca20d847e7"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_options.py",
+          "tests/test_commands.py",
+          "tests/test_info_dict.py",
+          "tests/test_termui.py",
+          "tests/test_context.py",
+          "tests/test_basic.py",
+          "tests/test_arguments.py",
+          "tests/test_chain.py",
+          "tests/test_types.py",
+          "tests/test_custom_classes.py"
+        ],
+        "dense": [
+          "tests/test_commands.py",
+          "tests/test_options.py",
+          "tests/test_context.py",
+          "tests/test_parser.py",
+          "tests/test_shell_completion.py"
+        ],
+        "hybrid": [
+          "tests/test_commands.py",
+          "tests/test_context.py",
+          "tests/test_options.py",
+          "tests/test_info_dict.py",
+          "tests/test_parser.py",
+          "tests/test_termui.py",
+          "tests/test_shell_completion.py",
+          "tests/test_basic.py",
+          "tests/test_arguments.py",
+          "tests/test_chain.py"
+        ]
+      },
+      "overlap": true,
+      "reachable": true,
+      "input_sha256": "c2add573cdfbfa2fa943b8aa6c3a589cccadd10c8e32dc123294bfbff87d9d28"
+    },
+    {
+      "number": 3145,
+      "url": "https://github.com/pallets/click/issues/3145",
+      "created_at": "2025-11-17T18:09:49Z",
+      "commit": "b6afbf05ea6dbc8a4e7cdd448dd345c783973137",
+      "commit_date": "2026-02-27T21:14:19Z",
+      "commit_url": "https://github.com/pallets/click/commit/b6afbf05ea6dbc8a4e7cdd448dd345c783973137",
+      "pr": 3224,
+      "pr_url": "https://github.com/pallets/click/pull/3224",
+      "merged_at": "2026-02-27T21:14:19Z",
+      "paths": [
+        "tests/test_defaults.py"
+      ],
+      "evidence": [
+        "commit:aaf99a3ee6935f321f755bc7c5717a91d321cd39"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_defaults.py",
+          "tests/test_options.py",
+          "tests/test_custom_classes.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_info_dict.py",
+          "tests/test_context.py",
+          "tests/test_basic.py",
+          "tests/test_arguments.py",
+          "tests/test_termui.py"
+        ],
+        "dense": [
+          "tests/test_options.py",
+          "tests/test_types.py",
+          "tests/test_defaults.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_basic.py",
+          "tests/test_formatting.py"
+        ],
+        "hybrid": [
+          "tests/test_options.py",
+          "tests/test_defaults.py",
+          "tests/test_custom_classes.py",
+          "tests/test_testing.py",
+          "tests/test_commands.py",
+          "tests/test_info_dict.py",
+          "tests/test_types.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_context.py"
+        ]
+      },
+      "overlap": true,
+      "reachable": true,
+      "input_sha256": "e0342b6f57402dff73a43c0c2f4d6950ffcb9a87a7acbef29d661ee0c786d26b"
+    },
+    {
+      "number": 3242,
+      "url": "https://github.com/pallets/click/issues/3242",
+      "created_at": "2026-03-03T23:26:44Z",
+      "commit": "cd9bdd96a9dcc8e4ecabd45b5c244dbc70034484",
+      "commit_date": "2026-05-30T20:23:10Z",
+      "commit_url": "https://github.com/pallets/click/commit/cd9bdd96a9dcc8e4ecabd45b5c244dbc70034484",
+      "pr": 3534,
+      "pr_url": "https://github.com/pallets/click/pull/3534",
+      "merged_at": "2026-05-30T20:23:11Z",
+      "paths": [
+        "tests/test_termui.py"
+      ],
+      "evidence": [
+        "commit:399919f740bfd26cb30d544877fafd03cfcd9091",
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_utils.py",
+          "tests/test_testing.py",
+          "tests/test_termui.py",
+          "tests/test_arguments.py",
+          "tests/test_basic.py",
+          "tests/test_options.py",
+          "tests/test_formatting.py",
+          "tests/test_types.py",
+          "tests/test_imports.py",
+          "tests/test_info_dict.py"
+        ],
+        "dense": [
+          "tests/test_options.py",
+          "tests/test_testing.py",
+          "tests/test_formatting.py",
+          "tests/test_types.py",
+          "tests/test_arguments.py",
+          "tests/test_compat.py"
+        ],
+        "hybrid": [
+          "tests/test_testing.py",
+          "tests/test_utils.py",
+          "tests/test_formatting.py",
+          "tests/test_options.py",
+          "tests/test_termui.py",
+          "tests/test_types.py",
+          "tests/test_arguments.py",
+          "tests/test_basic.py",
+          "tests/test_imports.py",
+          "tests/test_compat.py"
+        ]
+      },
+      "overlap": false,
+      "reachable": true,
+      "input_sha256": "88846fbd1c4ebbedf541d6aeda878457e2383222aa69a6e8a862b00bbbc8d47f"
+    },
+    {
+      "number": 3277,
+      "url": "https://github.com/pallets/click/issues/3277",
+      "created_at": "2026-03-20T06:53:27Z",
+      "commit": "e0d1678ebc10cc663f2bc1973e0399b31415f8db",
+      "commit_date": "2026-05-18T19:16:43Z",
+      "commit_url": "https://github.com/pallets/click/commit/e0d1678ebc10cc663f2bc1973e0399b31415f8db",
+      "pr": 3466,
+      "pr_url": "https://github.com/pallets/click/pull/3466",
+      "merged_at": "2026-05-18T19:16:43Z",
+      "paths": [
+        "tests/test_shell_completion.py"
+      ],
+      "evidence": [
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_parser.py",
+          "tests/test_shell_completion.py",
+          "tests/test_commands.py",
+          "tests/test_options.py",
+          "tests/test_context.py",
+          "tests/test_testing.py",
+          "tests/test_types.py",
+          "tests/test_formatting.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py"
+        ],
+        "dense": [
+          "tests/test_utils.py",
+          "tests/test_arguments.py"
+        ],
+        "hybrid": [
+          "tests/test_parser.py",
+          "tests/test_utils.py",
+          "tests/test_shell_completion.py",
+          "tests/test_commands.py",
+          "tests/test_arguments.py",
+          "tests/test_options.py",
+          "tests/test_context.py",
+          "tests/test_testing.py",
+          "tests/test_types.py",
+          "tests/test_formatting.py"
+        ]
+      },
+      "overlap": false,
+      "reachable": true,
+      "input_sha256": "e8bfc4d992c969d45a928c6365f64a06624846aab5bf0bf8b30d092271c121e0"
+    },
+    {
+      "number": 3298,
+      "url": "https://github.com/pallets/click/issues/3298",
+      "created_at": "2026-04-01T10:56:20Z",
+      "commit": "1458800409ed12076f18451889b0857db36aa522",
+      "commit_date": "2026-04-08T21:30:46Z",
+      "commit_url": "https://github.com/pallets/click/commit/1458800409ed12076f18451889b0857db36aa522",
+      "pr": 3299,
+      "pr_url": "https://github.com/pallets/click/pull/3299",
+      "merged_at": "2026-04-08T21:30:46Z",
+      "paths": [
+        "tests/test_options.py"
+      ],
+      "evidence": [
+        "commit:d340b0c1202284a1b9d0ca892549208527d586ce",
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_options.py",
+          "tests/test_info_dict.py",
+          "tests/test_commands.py",
+          "tests/test_parser.py",
+          "tests/test_types.py",
+          "tests/test_arguments.py",
+          "tests/test_basic.py",
+          "tests/test_formatting.py",
+          "tests/test_utils.py",
+          "tests/test_custom_classes.py"
+        ],
+        "dense": [
+          "tests/test_arguments.py",
+          "tests/test_types.py",
+          "tests/test_options.py",
+          "tests/test_formatting.py",
+          "tests/test_parser.py",
+          "tests/test_utils.py"
+        ],
+        "hybrid": [
+          "tests/test_types.py",
+          "tests/test_options.py",
+          "tests/test_arguments.py",
+          "tests/test_parser.py",
+          "tests/test_formatting.py",
+          "tests/test_info_dict.py",
+          "tests/test_commands.py",
+          "tests/test_utils.py",
+          "tests/test_basic.py",
+          "tests/test_custom_classes.py"
+        ]
+      },
+      "overlap": false,
+      "reachable": true,
+      "input_sha256": "8ae0cebd7f37789c65683e01355455793a317a22a019c78f216f7fdb5b8fd8eb"
+    },
+    {
+      "number": 3360,
+      "url": "https://github.com/pallets/click/issues/3360",
+      "created_at": "2026-04-21T08:45:46Z",
+      "commit": "3bb230dcd5d751f8605b46e9df5a541639d5fd4e",
+      "commit_date": "2026-05-16T15:53:39Z",
+      "commit_url": "https://github.com/pallets/click/commit/3bb230dcd5d751f8605b46e9df5a541639d5fd4e",
+      "pr": 3434,
+      "pr_url": "https://github.com/pallets/click/pull/3434",
+      "merged_at": "2026-05-16T15:53:40Z",
+      "paths": [
+        "tests/test_formatting.py"
+      ],
+      "evidence": [
+        "commit:0551bf53588ae87f462d336f24f853a156fefe3a",
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_formatting.py",
+          "tests/test_custom_classes.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_options.py",
+          "tests/test_basic.py",
+          "tests/test_shell_completion.py",
+          "tests/test_testing.py",
+          "tests/test_chain.py"
+        ],
+        "dense": [
+          "tests/test_formatting.py",
+          "tests/test_utils.py",
+          "tests/test_testing.py",
+          "tests/test_arguments.py",
+          "tests/test_custom_classes.py",
+          "tests/test_basic.py",
+          "tests/test_termui.py",
+          "tests/test_compat.py"
+        ],
+        "hybrid": [
+          "tests/test_formatting.py",
+          "tests/test_custom_classes.py",
+          "tests/test_arguments.py",
+          "tests/test_utils.py",
+          "tests/test_basic.py",
+          "tests/test_testing.py",
+          "tests/test_commands.py",
+          "tests/test_options.py",
+          "tests/test_termui.py",
+          "tests/test_compat.py"
+        ]
+      },
+      "overlap": false,
+      "reachable": true,
+      "input_sha256": "f4540118f9986396fa6190875d1df0e968659ccc9bf423150fac83b84da27356"
+    },
+    {
+      "number": 3362,
+      "url": "https://github.com/pallets/click/issues/3362",
+      "created_at": "2026-04-21T10:23:55Z",
+      "commit": "a46a95c733d0ed72f63cd2915f2bc4a09a7179f9",
+      "commit_date": "2026-11-12T16:28:54Z",
+      "commit_url": "https://github.com/pallets/click/commit/a46a95c733d0ed72f63cd2915f2bc4a09a7179f9",
+      "pr": 3902,
+      "pr_url": "https://github.com/pallets/click/pull/3902",
+      "merged_at": "2026-11-12T16:28:55Z",
+      "paths": [
+        "tests/test_compat.py",
+        "tests/test_formatting.py"
+      ],
+      "evidence": [
+        "commit:7996a89c5a4ce1c451e2e1c9c5a00eb0c844d4ce",
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_formatting.py",
+          "tests/test_custom_classes.py",
+          "tests/test_utils.py",
+          "tests/test_commands.py",
+          "tests/test_options.py",
+          "tests/test_basic.py",
+          "tests/test_types.py",
+          "tests/test_arguments.py",
+          "tests/test_termui.py",
+          "tests/test_testing.py"
+        ],
+        "dense": [
+          "tests/test_formatting.py",
+          "tests/test_utils.py",
+          "tests/test_basic.py"
+        ],
+        "hybrid": [
+          "tests/test_formatting.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_custom_classes.py",
+          "tests/test_commands.py",
+          "tests/test_types.py",
+          "tests/test_options.py",
+          "tests/test_arguments.py",
+          "tests/test_termui.py",
+          "tests/test_testing.py"
+        ]
+      },
+      "overlap": false,
+      "reachable": true,
+      "input_sha256": "db114ec6ce8fbc3469bf3fecc523c8e3f5e55f9345bf32fbb3fe36ee53c681b4"
+    },
+    {
+      "number": 3384,
+      "url": "https://github.com/pallets/click/issues/3384",
+      "created_at": "2026-04-27T09:41:45Z",
+      "commit": "d959898db264aaf07e70ad4eafa254286f9a5185",
+      "commit_date": "2026-05-16T04:57:45Z",
+      "commit_url": "https://github.com/pallets/click/commit/d959898db264aaf07e70ad4eafa254286f9a5185",
+      "pr": 3391,
+      "pr_url": "https://github.com/pallets/click/pull/3391",
+      "merged_at": "2026-05-16T04:57:46Z",
+      "paths": [
+        "tests/test_testing.py"
+      ],
+      "evidence": [
+        "commit:ad39d749be85af02bf191636062eef51323ad5ab"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_basic.py",
+          "tests/test_arguments.py",
+          "tests/test_utils.py",
+          "tests/test_termui.py",
+          "tests/test_chain.py",
+          "tests/test_formatting.py",
+          "tests/test_commands.py",
+          "tests/test_custom_classes.py"
+        ],
+        "dense": [
+          "tests/test_testing.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_basic.py",
+          "tests/test_compat.py"
+        ],
+        "hybrid": [
+          "tests/test_arguments.py",
+          "tests/test_testing.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_context.py",
+          "tests/test_compat.py",
+          "tests/test_termui.py",
+          "tests/test_custom_classes.py",
+          "tests/test_chain.py",
+          "tests/test_formatting.py"
+        ]
+      },
+      "overlap": false,
+      "reachable": true,
+      "input_sha256": "d3f4ebe97e0c181796ba25475ba83ab74fdb4c3f525342a922ba1d6c6009751c"
+    },
+    {
+      "number": 3403,
+      "url": "https://github.com/pallets/click/issues/3403",
+      "created_at": "2026-05-03T22:37:29Z",
+      "commit": "ec8226954e2657324e7a25fec6657e4fbde33bcb",
+      "commit_date": "2026-05-16T04:44:49Z",
+      "commit_url": "https://github.com/pallets/click/commit/ec8226954e2657324e7a25fec6657e4fbde33bcb",
+      "pr": 3404,
+      "pr_url": "https://github.com/pallets/click/pull/3404",
+      "merged_at": "2026-05-16T04:44:49Z",
+      "paths": [
+        "tests/test_options.py"
+      ],
+      "evidence": [
+        "commit:0f71fe771ceefd5715b3b375c9b2e3a701c0648e"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_options.py",
+          "tests/test_basic.py",
+          "tests/test_defaults.py",
+          "tests/test_termui.py",
+          "tests/test_chain.py",
+          "tests/test_shell_completion.py",
+          "tests/test_context.py",
+          "tests/test_commands.py",
+          "tests/test_arguments.py",
+          "tests/test_utils.py"
+        ],
+        "dense": [
+          "tests/test_basic.py",
+          "tests/test_options.py",
+          "tests/test_utils.py",
+          "tests/test_defaults.py"
+        ],
+        "hybrid": [
+          "tests/test_options.py",
+          "tests/test_basic.py",
+          "tests/test_defaults.py",
+          "tests/test_utils.py",
+          "tests/test_termui.py",
+          "tests/test_chain.py",
+          "tests/test_shell_completion.py",
+          "tests/test_context.py",
+          "tests/test_commands.py",
+          "tests/test_arguments.py"
+        ]
+      },
+      "overlap": true,
+      "reachable": true,
+      "input_sha256": "feb2f8df29179d5e6c359dab452d10d972f43a35f73ef22a0ef19d37b0303558"
+    },
+    {
+      "number": 3449,
+      "url": "https://github.com/pallets/click/issues/3449",
+      "created_at": "2026-05-18T07:18:55Z",
+      "commit": "5ee8e3123d8ddece6c47eff9a7a7d4ca478c4f37",
+      "commit_date": "2026-05-22T03:40:18Z",
+      "commit_url": "https://github.com/pallets/click/commit/5ee8e3123d8ddece6c47eff9a7a7d4ca478c4f37",
+      "pr": 3482,
+      "pr_url": "https://github.com/pallets/click/pull/3482",
+      "merged_at": "2026-05-22T03:40:19Z",
+      "paths": [
+        "tests/test_termui.py",
+        "tests/test_testing.py"
+      ],
+      "evidence": [
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_utils.py",
+          "tests/test_types.py",
+          "tests/test_testing.py",
+          "tests/test_arguments.py",
+          "tests/test_basic.py",
+          "tests/test_formatting.py",
+          "tests/test_termui.py",
+          "tests/test_options.py",
+          "tests/test_chain.py",
+          "tests/test_commands.py"
+        ],
+        "dense": [
+          "tests/test_utils.py",
+          "tests/test_testing.py",
+          "tests/test_formatting.py",
+          "tests/test_chain.py",
+          "tests/test_basic.py"
+        ],
+        "hybrid": [
+          "tests/test_utils.py",
+          "tests/test_testing.py",
+          "tests/test_types.py",
+          "tests/test_formatting.py",
+          "tests/test_chain.py",
+          "tests/test_basic.py",
+          "tests/test_arguments.py",
+          "tests/test_termui.py",
+          "tests/test_options.py",
+          "tests/test_commands.py"
+        ]
+      },
+      "overlap": false,
+      "reachable": true,
+      "input_sha256": "f0ceb478e09c60ea63dd130141766b357eae14852e6bc821c5c135b0193a8525"
+    },
+    {
+      "number": 3476,
+      "url": "https://github.com/pallets/click/issues/3476",
+      "created_at": "2026-05-19T05:38:26Z",
+      "commit": "916883afad450c0c9bbc4212817900949131adbd",
+      "commit_date": "2026-06-13T19:00:09Z",
+      "commit_url": "https://github.com/pallets/click/commit/916883afad450c0c9bbc4212817900949131adbd",
+      "pr": 3591,
+      "pr_url": "https://github.com/pallets/click/pull/3591",
+      "merged_at": "2026-06-13T19:00:10Z",
+      "paths": [
+        "tests/test_options.py"
+      ],
+      "evidence": [
+        "commit:1557e265222c431b1e4d6c4dd6754006ed10dc02",
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_options.py",
+          "tests/test_context.py",
+          "tests/test_parser.py",
+          "tests/test_chain.py",
+          "tests/test_utils.py",
+          "tests/test_info_dict.py",
+          "tests/test_arguments.py",
+          "tests/test_basic.py"
+        ],
+        "dense": [
+          "tests/test_testing.py",
+          "tests/test_arguments.py",
+          "tests/test_utils.py",
+          "tests/test_parser.py",
+          "tests/test_options.py"
+        ],
+        "hybrid": [
+          "tests/test_testing.py",
+          "tests/test_parser.py",
+          "tests/test_commands.py",
+          "tests/test_context.py",
+          "tests/test_options.py",
+          "tests/test_arguments.py",
+          "tests/test_utils.py",
+          "tests/test_chain.py",
+          "tests/test_info_dict.py",
+          "tests/test_basic.py"
+        ]
+      },
+      "overlap": false,
+      "reachable": true,
+      "input_sha256": "61fff321e01380581102360857d53ea571ca7a375fedd4496caed679e9a9f857"
+    },
+    {
+      "number": 3487,
+      "url": "https://github.com/pallets/click/issues/3487",
+      "created_at": "2026-05-20T15:19:17Z",
+      "commit": "a5f5aa6d4012d256ccca24638f2642fc371e9f77",
+      "commit_date": "2026-05-21T22:46:00Z",
+      "commit_url": "https://github.com/pallets/click/commit/a5f5aa6d4012d256ccca24638f2642fc371e9f77",
+      "pr": 3493,
+      "pr_url": "https://github.com/pallets/click/pull/3493",
+      "merged_at": "2026-05-21T22:46:00Z",
+      "paths": [
+        "tests/test_utils.py"
+      ],
+      "evidence": [
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_utils.py",
+          "tests/test_basic.py",
+          "tests/test_options.py",
+          "tests/test_types.py",
+          "tests/test_arguments.py",
+          "tests/test_shell_completion.py",
+          "tests/test_testing.py",
+          "tests/test_termui.py",
+          "tests/test_info_dict.py",
+          "tests/test_chain.py"
+        ],
+        "dense": [
+          "tests/test_utils.py",
+          "tests/test_basic.py",
+          "tests/test_arguments.py",
+          "tests/test_testing.py"
+        ],
+        "hybrid": [
+          "tests/test_utils.py",
+          "tests/test_basic.py",
+          "tests/test_arguments.py",
+          "tests/test_options.py",
+          "tests/test_testing.py",
+          "tests/test_types.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_info_dict.py",
+          "tests/test_chain.py"
+        ]
+      },
+      "overlap": false,
+      "reachable": true,
+      "input_sha256": "3a3a11e7f43f68eb40da84d1eb30caa79bce50e6d7d42f1b6d281e3b3a02819b"
+    },
+    {
+      "number": 3571,
+      "url": "https://github.com/pallets/click/issues/3571",
+      "created_at": "2026-06-08T12:10:23Z",
+      "commit": "150d1071d69c5cdad7de78590013ffe56cf9e3bb",
+      "commit_date": "2026-08-15T17:56:57Z",
+      "commit_url": "https://github.com/pallets/click/commit/150d1071d69c5cdad7de78590013ffe56cf9e3bb",
+      "pr": 3769,
+      "pr_url": "https://github.com/pallets/click/pull/3769",
+      "merged_at": "2026-08-15T17:56:58Z",
+      "paths": [
+        "tests/test_termui.py"
+      ],
+      "evidence": [
+        "commit:f316d5cb3aa89b57c14aee54da6ac9062ac5bec4",
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_termui.py",
+          "tests/test_shell_completion.py",
+          "tests/test_options.py",
+          "tests/test_formatting.py",
+          "tests/test_types.py",
+          "tests/test_arguments.py",
+          "tests/test_context.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_defaults.py"
+        ],
+        "dense": [
+          "tests/test_termui.py",
+          "tests/test_shell_completion.py"
+        ],
+        "hybrid": [
+          "tests/test_termui.py",
+          "tests/test_shell_completion.py",
+          "tests/test_options.py",
+          "tests/test_formatting.py",
+          "tests/test_types.py",
+          "tests/test_arguments.py",
+          "tests/test_context.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_defaults.py"
+        ]
+      },
+      "overlap": false,
+      "reachable": true,
+      "input_sha256": "452c9f2bdd027eec0cd8e0ea7ebbb87c62334db881cedd4bb30b1d8f8b73b0f2"
+    },
+    {
+      "number": 3572,
+      "url": "https://github.com/pallets/click/issues/3572",
+      "created_at": "2026-06-08T14:41:37Z",
+      "commit": "fe3ad76e5807e7a401ed7520f051071c6ae1fa6e",
+      "commit_date": "2026-07-02T23:39:09Z",
+      "commit_url": "https://github.com/pallets/click/commit/fe3ad76e5807e7a401ed7520f051071c6ae1fa6e",
+      "pr": 3653,
+      "pr_url": "https://github.com/pallets/click/pull/3653",
+      "merged_at": "2026-07-02T23:39:10Z",
+      "paths": [
+        "tests/test_termui.py"
+      ],
+      "evidence": [
+        "commit:93ba0075f4881b858b61f89a753c7c10e330027e",
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_testing.py",
+          "tests/test_utils.py",
+          "tests/test_chain.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_custom_classes.py",
+          "tests/test_options.py",
+          "tests/test_commands.py",
+          "tests/test_compat.py",
+          "tests/test_info_dict.py"
+        ],
+        "dense": [
+          "tests/test_testing.py",
+          "tests/test_utils.py",
+          "tests/test_options.py",
+          "tests/test_termui.py"
+        ],
+        "hybrid": [
+          "tests/test_testing.py",
+          "tests/test_utils.py",
+          "tests/test_termui.py",
+          "tests/test_options.py",
+          "tests/test_chain.py",
+          "tests/test_basic.py",
+          "tests/test_custom_classes.py",
+          "tests/test_compat.py",
+          "tests/test_commands.py",
+          "tests/test_info_dict.py"
+        ]
+      },
+      "overlap": false,
+      "reachable": true,
+      "input_sha256": "b4c440f8575ad528e8715664df818f13d2b893daa7cf4ece89a5ad6d3f523918"
+    },
+    {
+      "number": 3700,
+      "url": "https://github.com/pallets/click/issues/3700",
+      "created_at": "2026-07-17T13:19:33Z",
+      "commit": "cfa01eeb7894a408af70b29d28c0b24f8680f9fb",
+      "commit_date": "2026-07-20T17:43:21Z",
+      "commit_url": "https://github.com/pallets/click/commit/cfa01eeb7894a408af70b29d28c0b24f8680f9fb",
+      "pr": 3704,
+      "pr_url": "https://github.com/pallets/click/pull/3704",
+      "merged_at": "2026-07-20T17:43:21Z",
+      "paths": [
+        "tests/test_arguments.py",
+        "tests/test_basic.py",
+        "tests/test_deprecations.py",
+        "tests/test_shell_completion.py",
+        "tests/test_testing.py"
+      ],
+      "evidence": [
+        "commit:c2ed41490baa08002714ab79afa4a41f2d67c02c",
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_testing.py",
+          "tests/test_utils.py",
+          "tests/test_basic.py",
+          "tests/test_arguments.py",
+          "tests/test_shell_completion.py",
+          "tests/test_commands.py",
+          "tests/test_parser.py",
+          "tests/test_info_dict.py",
+          "tests/test_termui.py",
+          "tests/test_formatting.py"
+        ],
+        "dense": [
+          "tests/test_testing.py",
+          "tests/test_utils.py",
+          "tests/test_info_dict.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_types.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "hybrid": [
+          "tests/test_testing.py",
+          "tests/test_utils.py",
+          "tests/test_basic.py",
+          "tests/test_arguments.py",
+          "tests/test_termui.py",
+          "tests/test_info_dict.py",
+          "tests/test_shell_completion.py",
+          "tests/test_commands.py",
+          "tests/test_parser.py",
+          "tests/test_formatting.py"
+        ]
+      },
+      "overlap": false,
+      "reachable": true,
+      "input_sha256": "d13ddfd593523bf2a439c1b49dba2e074a947e2c4c6b79f769217dd764845255"
+    },
+    {
+      "number": 3740,
+      "url": "https://github.com/pallets/click/issues/3740",
+      "created_at": "2026-07-31T16:16:15Z",
+      "commit": "8b44edfff7d9a6c895fa804148c16b3a0bc9efb5",
+      "commit_date": "2026-08-14T18:51:51Z",
+      "commit_url": "https://github.com/pallets/click/commit/8b44edfff7d9a6c895fa804148c16b3a0bc9efb5",
+      "pr": 3739,
+      "pr_url": "https://github.com/pallets/click/pull/3739",
+      "merged_at": "2026-08-14T18:51:52Z",
+      "paths": [
+        "tests/test_termui.py"
+      ],
+      "evidence": [
+        "pr"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_testing.py",
+          "tests/test_utils.py",
+          "tests/test_compat.py",
+          "tests/test_formatting.py",
+          "tests/test_basic.py",
+          "tests/test_types.py",
+          "tests/test_termui.py",
+          "tests/test_arguments.py",
+          "tests/test_options.py",
+          "tests/test_commands.py"
+        ],
+        "dense": [
+          "tests/test_utils.py",
+          "tests/test_testing.py",
+          "tests/test_compat.py",
+          "tests/test_basic.py",
+          "tests/test_arguments.py",
+          "tests/test_formatting.py",
+          "tests/test_termui.py"
+        ],
+        "hybrid": [
+          "tests/test_compat.py",
+          "tests/test_utils.py",
+          "tests/test_testing.py",
+          "tests/test_formatting.py",
+          "tests/test_basic.py",
+          "tests/test_arguments.py",
+          "tests/test_termui.py",
+          "tests/test_types.py",
+          "tests/test_options.py",
+          "tests/test_commands.py"
+        ]
+      },
+      "overlap": false,
+      "reachable": true,
+      "input_sha256": "ca10b56b3dd4f7eb83ebd0ea76e27c7503865a179046eb03ff62e6273d58ad43"
+    },
+    {
+      "number": 3802,
+      "url": "https://github.com/pallets/click/issues/3802",
+      "created_at": "2026-08-28T16:16:08Z",
+      "commit": "00f257bb8e714064bea16425007543bbc0800445",
+      "commit_date": "2026-08-31T23:42:24Z",
+      "commit_url": "https://github.com/pallets/click/commit/00f257bb8e714064bea16425007543bbc0800445",
+      "pr": 3818,
+      "pr_url": "https://github.com/pallets/click/pull/3818",
+      "merged_at": "2026-08-31T23:42:24Z",
+      "paths": [
+        "tests/test_abort_interrupt.py"
+      ],
+      "evidence": [
+        "commit:fc518e41218b447e875fe27244ae692c269bcb77"
+      ],
+      "predictions": {
+        "largest": [
+          "tests/test_options.py",
+          "tests/test_shell_completion.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_utils.py",
+          "tests/test_arguments.py",
+          "tests/test_commands.py",
+          "tests/test_testing.py",
+          "tests/test_context.py",
+          "tests/test_formatting.py"
+        ],
+        "keyword": [
+          "tests/test_utils.py",
+          "tests/test_commands.py",
+          "tests/test_termui.py",
+          "tests/test_testing.py",
+          "tests/test_compat.py",
+          "tests/test_context.py",
+          "tests/test_basic.py",
+          "tests/test_chain.py",
+          "tests/test_options.py",
+          "tests/test_types.py"
+        ],
+        "dense": [
+          "tests/test_utils.py",
+          "tests/test_termui.py",
+          "tests/test_basic.py",
+          "tests/test_arguments.py"
+        ],
+        "hybrid": [
+          "tests/test_termui.py",
+          "tests/test_utils.py",
+          "tests/test_commands.py",
+          "tests/test_basic.py",
+          "tests/test_testing.py",
+          "tests/test_arguments.py",
+          "tests/test_compat.py",
+          "tests/test_context.py",
+          "tests/test_chain.py",
+          "tests/test_options.py"
+        ]
+      },
+      "overlap": false,
+      "reachable": false,
+      "input_sha256": "e871ad2bea629757c4ac5445728fdbdb46ed8a5a7cdee16671b4c15798bc34e2"
+    }
+  ]
+}

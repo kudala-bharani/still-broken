@@ -1,0 +1,97 @@
+{
+  "records": "985e66b4097fbadd3b795f52d0702f17c7d2b9beddc4543cd35463d14f18fd0b",
+  "checks": {
+    "K01": [
+      [
+        "dependency"
+      ],
+      [
+        "dependency"
+      ]
+    ],
+    "K02": [
+      [
+        "module"
+      ],
+      [
+        "module"
+      ]
+    ],
+    "K04": [
+      [
+        "dependency"
+      ],
+      [
+        "dependency"
+      ]
+    ],
+    "K05": [
+      [],
+      []
+    ],
+    "K06": [
+      [
+        "dependency",
+        "module"
+      ],
+      [
+        "dependency",
+        "module"
+      ]
+    ],
+    "K08": [
+      [
+        "dependency"
+      ],
+      [
+        "dependency"
+      ]
+    ],
+    "K09": [
+      [],
+      []
+    ],
+    "K11": [
+      [
+        "dependency"
+      ],
+      [
+        "dependency"
+      ]
+    ],
+    "K13": [
+      [
+        "dependency"
+      ],
+      [
+        "dependency"
+      ]
+    ],
+    "K14": [
+      [],
+      []
+    ],
+    "K17": [
+      [
+        "dependency",
+        "module"
+      ],
+      [
+        "dependency",
+        "module"
+      ]
+    ],
+    "K18": [
+      [
+        "dependency"
+      ],
+      [
+        "dependency"
+      ]
+    ],
+    "K24": [
+      [],
+      []
+    ]
+  }
+}

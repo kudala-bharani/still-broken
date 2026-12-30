@@ -1,0 +1,1940 @@
+{
+  "schema_version": 1,
+  "post_hoc": true,
+  "dataset": "validation",
+  "python": "3.12.14",
+  "inputs_sha256": "7f0426d47d7e4eb5117a287a0fdf81b71edc87a5d8908fc5d1266a61e2c1013b",
+  "recording_sha256": "e46b3d7a0df63f576b2beb0fa3775cd9bd82f7e4778d92847212f5fefcf06de5",
+  "wheels_sha256": "c1601dd1e43e0b75eef3c06010db8e2148feee4c476153115f086b5b0b392146",
+  "total": 60,
+  "distinct_plans": 28,
+  "release_rows": 139,
+  "modes": {
+    "guard": {
+      "ready": 24,
+      "exact_plans": 20,
+      "upgrades": 15,
+      "exact_upgrades": 12,
+      "unsupported_upgrades": 2,
+      "clarify_upgrades": 1,
+      "altered_upgrades": 0,
+      "coincident_upgrades": 0
+    },
+    "local": {
+      "ready": 27,
+      "exact_plans": 19,
+      "upgrades": 18,
+      "exact_upgrades": 11,
+      "unsupported_upgrades": 3,
+      "clarify_upgrades": 3,
+      "altered_upgrades": 1,
+      "coincident_upgrades": 1
+    },
+    "rules": {
+      "ready": 22,
+      "exact_plans": 18,
+      "upgrades": 13,
+      "exact_upgrades": 10,
+      "unsupported_upgrades": 2,
+      "clarify_upgrades": 0,
+      "altered_upgrades": 1,
+      "coincident_upgrades": 1
+    }
+  },
+  "cases": {
+    "ambiguous-variance": {},
+    "bare-retry": {
+      "guard": {
+        "plan": 0,
+        "match": "exact",
+        "action_matches": true
+      },
+      "local": {
+        "plan": 0,
+        "match": "exact",
+        "action_matches": true
+      },
+      "rules": {
+        "plan": 0,
+        "match": "exact",
+        "action_matches": true
+      }
+    },
+    "boolean-field": {
+      "local": {
+        "plan": 1,
+        "match": "unsupported",
+        "action_matches": null
+      }
+    },
+    "boolean-prompt": {
+      "guard": {
+        "plan": 2,
+        "match": "unsupported",
+        "action_matches": null
+      },
+      "local": {
+        "plan": 2,
+        "match": "unsupported",
+        "action_matches": null
+      },
+      "rules": {
+        "plan": 2,
+        "match": "unsupported",
+        "action_matches": null
+      }
+    },
+    "callback-replaced": {},
+    "casts-which-value": {},
+    "clamp-open": {},
+    "cli-two-failures": {
+      "local": {
+        "plan": 3,
+        "match": "clarify",
+        "action_matches": null
+      }
+    },
+    "compare-expressions": {},
+    "convert-inside": {
+      "guard": {
+        "plan": 4,
+        "match": "exact",
+        "action_matches": true
+      },
+      "local": {
+        "plan": 4,
+        "match": "exact",
+        "action_matches": true
+      },
+      "rules": {
+        "plan": 4,
+        "match": "exact",
+        "action_matches": true
+      }
+    },
+    "converter-provenance": {
+      "guard": {
+        "plan": 5,
+        "match": "exact",
+        "action_matches": true
+      },
+      "local": {
+        "plan": 5,
+        "match": "exact",
+        "action_matches": true
+      },
+      "rules": {
+        "plan": 5,
+        "match": "exact",
+        "action_matches": true
+      }
+    },
+    "data-pipeline": {},
+    "dict-by-handle": {
+      "guard": {
+        "plan": 6,
+        "match": "exact",
+        "action_matches": true
+      },
+      "local": {
+        "plan": 6,
+        "match": "exact",
+        "action_matches": true
+      },
+      "rules": {
+        "plan": 6,
+        "match": "exact",
+        "action_matches": true
+      }
+    },
+    "dictionary-keys": {},
+    "early-return": {
+      "guard": {
+        "plan": 7,
+        "match": "exact",
+        "action_matches": true
+      },
+      "local": {
+        "plan": 7,
+        "match": "exact",
+        "action_matches": true
+      }
+    },
+    "exit-three": {
+      "guard": {
+        "plan": 8,
+        "match": "exact",
+        "action_matches": true
+      },
+      "local": {
+        "plan": 8,
+        "match": "exact",
+        "action_matches": true
+      },
+      "rules": {
+        "plan": 8,
+        "match": "exact",
+        "action_matches": true
+      }
+    },
+    "flag-environment": {},
+    "flask-reload": {},
+    "float-port": {
+      "guard": {
+        "plan": 9,
+        "match": "exact",
+        "action_matches": true
+      },
+      "local": {
+        "plan": 9,
+        "match": "exact",
+        "action_matches": true
+      },
+      "rules": {
+        "plan": 9,
+        "match": "exact",
+        "action_matches": true
+      }
+    },
+    "force-rebuild": {
+      "guard": {
+        "plan": 10,
+        "match": "exact",
+        "action_matches": true
+      },
+      "local": {
+        "plan": 10,
+        "match": "exact",
+        "action_matches": true
+      },
+      "rules": {
+        "plan": 10,
+        "match": "exact",
+        "action_matches": true
+      }
+    },
+    "forwarded-default": {},
+    "handler-file": {},
+    "hash-key": {
+      "guard": {
+        "plan": 11,
+        "match": "exact",
+        "action_matches": true
+      },
+      "local": {
+        "plan": 11,
+        "match": "exact",
+        "action_matches": true
+      },
+      "rules": {
+        "plan": 11,
+        "match": "exact",
+        "action_matches": true
+      }
+    },
+    "infer-switch": {
+      "guard": {
+        "plan": 12,
+        "match": "exact",
+        "action_matches": true
+      },
+      "local": {
+        "plan": 12,
+        "match": "exact",
+        "action_matches": true
+      },
+      "rules": {
+        "plan": 12,
+        "match": "exact",
+        "action_matches": true
+      }
+    },
+    "json-two-repros": {
+      "local": {
+        "plan": 13,
+        "match": "clarify",
+        "action_matches": null
+      }
+    },
+    "large-number": {},
+    "large-sequence": {},
+    "legacy-optional": {
+      "guard": {
+        "plan": 14,
+        "match": "exact",
+        "action_matches": true
+      },
+      "local": {
+        "plan": 14,
+        "match": "exact",
+        "action_matches": true
+      },
+      "rules": {
+        "plan": 14,
+        "match": "exact",
+        "action_matches": true
+      }
+    },
+    "list-or-range": {},
+    "log-integration": {},
+    "lost-declaration": {},
+    "mail-predicate": {},
+    "merged-identities": {},
+    "missing-length": {},
+    "missing-transcript": {},
+    "negative-arity": {},
+    "negative-limit": {
+      "guard": {
+        "plan": 15,
+        "match": "exact",
+        "action_matches": true
+      },
+      "local": {
+        "plan": 16,
+        "match": "altered",
+        "action_matches": true
+      },
+      "rules": {
+        "plan": 16,
+        "match": "altered",
+        "action_matches": true
+      }
+    },
+    "no-tickets": {
+      "guard": {
+        "plan": 17,
+        "match": "exact",
+        "action_matches": true
+      },
+      "local": {
+        "plan": 17,
+        "match": "exact",
+        "action_matches": true
+      },
+      "rules": {
+        "plan": 17,
+        "match": "exact",
+        "action_matches": true
+      }
+    },
+    "null-branch": {},
+    "one-element": {
+      "guard": {
+        "plan": 18,
+        "match": "exact",
+        "action_matches": true
+      },
+      "local": {
+        "plan": 18,
+        "match": "exact",
+        "action_matches": true
+      },
+      "rules": {
+        "plan": 18,
+        "match": "exact",
+        "action_matches": true
+      }
+    },
+    "option-variadic": {},
+    "oversubscribed": {
+      "guard": {
+        "plan": 19,
+        "match": "exact",
+        "action_matches": true
+      },
+      "local": {
+        "plan": 19,
+        "match": "exact",
+        "action_matches": true
+      },
+      "rules": {
+        "plan": 19,
+        "match": "exact",
+        "action_matches": true
+      }
+    },
+    "panel-filter": {},
+    "partial-origin": {},
+    "partial-query": {},
+    "past-target": {
+      "guard": {
+        "plan": 20,
+        "match": "exact",
+        "action_matches": true
+      },
+      "local": {
+        "plan": 20,
+        "match": "exact",
+        "action_matches": true
+      },
+      "rules": {
+        "plan": 20,
+        "match": "exact",
+        "action_matches": true
+      }
+    },
+    "path-use-lost": {},
+    "quoted-key": {
+      "guard": {
+        "plan": 21,
+        "match": "unsupported",
+        "action_matches": null
+      },
+      "local": {
+        "plan": 21,
+        "match": "unsupported",
+        "action_matches": null
+      },
+      "rules": {
+        "plan": 21,
+        "match": "unsupported",
+        "action_matches": null
+      }
+    },
+    "remove-tag": {
+      "guard": {
+        "plan": 22,
+        "match": "exact",
+        "action_matches": true
+      },
+      "local": {
+        "plan": 22,
+        "match": "exact",
+        "action_matches": true
+      },
+      "rules": {
+        "plan": 22,
+        "match": "exact",
+        "action_matches": true
+      }
+    },
+    "reserved-exit": {},
+    "sample-distribution": {
+      "guard": {
+        "plan": 23,
+        "match": "unsupported",
+        "action_matches": null
+      },
+      "local": {
+        "plan": 23,
+        "match": "unsupported",
+        "action_matches": null
+      },
+      "rules": {
+        "plan": 23,
+        "match": "unsupported",
+        "action_matches": null
+      }
+    },
+    "signed-clamp": {
+      "guard": {
+        "plan": 24,
+        "match": "exact",
+        "action_matches": true
+      },
+      "local": {
+        "plan": 24,
+        "match": "exact",
+        "action_matches": true
+      },
+      "rules": {
+        "plan": 24,
+        "match": "exact",
+        "action_matches": true
+      }
+    },
+    "sorted-position": {},
+    "stderr-separated": {},
+    "stepped-search": {
+      "guard": {
+        "plan": 25,
+        "match": "exact",
+        "action_matches": true
+      },
+      "local": {
+        "plan": 25,
+        "match": "exact",
+        "action_matches": true
+      },
+      "rules": {
+        "plan": 25,
+        "match": "exact",
+        "action_matches": true
+      }
+    },
+    "two-packages": {},
+    "unclear-method": {
+      "guard": {
+        "plan": 26,
+        "match": "clarify",
+        "action_matches": null
+      },
+      "local": {
+        "plan": 26,
+        "match": "clarify",
+        "action_matches": null
+      }
+    },
+    "unknown-search": {},
+    "unset-cast": {},
+    "update-text": {
+      "guard": {
+        "plan": 27,
+        "match": "exact",
+        "action_matches": true
+      },
+      "local": {
+        "plan": 27,
+        "match": "exact",
+        "action_matches": true
+      },
+      "rules": {
+        "plan": 27,
+        "match": "exact",
+        "action_matches": true
+      }
+    }
+  },
+  "plans": [
+    {
+      "probe_id": "click-optional-value",
+      "params": {
+        "name": "retry",
+        "kind": "integer"
+      },
+      "reported": "8.3.1",
+      "code": "verified",
+      "candidate": "8.3.2",
+      "releases": {
+        "8.2.1": {
+          "status": "pass",
+          "observed": {
+            "bare": "1",
+            "omitted": "0",
+            "explicit": "77"
+          }
+        },
+        "8.3.0": {
+          "status": "fail",
+          "observed": {
+            "bare": "Error: Option '--retry' requires an argument.",
+            "omitted": "0",
+            "explicit": "77"
+          }
+        },
+        "8.3.1": {
+          "status": "fail",
+          "observed": {
+            "bare": "Error: Option '--retry' requires an argument.",
+            "omitted": "0",
+            "explicit": "77"
+          }
+        },
+        "8.3.2": {
+          "status": "pass",
+          "observed": {
+            "bare": "1",
+            "omitted": "0",
+            "explicit": "77"
+          }
+        },
+        "8.5.1": {
+          "status": "pass",
+          "observed": {
+            "bare": "1",
+            "omitted": "0",
+            "explicit": "77"
+          }
+        }
+      }
+    },
+    {
+      "probe_id": "jsonpath-nonmapping",
+      "params": {
+        "field": "c",
+        "operations": "update",
+        "inputs": "list"
+      },
+      "reported": null,
+      "code": "verified",
+      "candidate": "1.9.1",
+      "releases": {
+        "1.7.0": {
+          "status": "fail",
+          "observed": {
+            "update-list": "TypeError: list indices must be integers or slices, not str",
+            "update-dict": "{'c': 2}"
+          }
+        },
+        "1.8.0": {
+          "status": "fail",
+          "observed": {
+            "update-list": "TypeError: list indices must be integers or slices, not str",
+            "update-dict": "{'c': 2}"
+          }
+        },
+        "1.9.0": {
+          "status": "pass",
+          "observed": {
+            "update-list": "['c']",
+            "update-dict": "{'c': 2}"
+          }
+        },
+        "1.9.1": {
+          "status": "pass",
+          "observed": {
+            "update-list": "['c']",
+            "update-dict": "{'c': 2}"
+          }
+        },
+        "1.18.0": {
+          "status": "pass",
+          "observed": {
+            "update-list": "['c']",
+            "update-dict": "{'c': 2}"
+          }
+        }
+      }
+    },
+    {
+      "probe_id": "click-typed-flag",
+      "params": {
+        "name": "verbose",
+        "typed": true
+      },
+      "reported": null,
+      "code": "verified",
+      "candidate": "8.2.1",
+      "releases": {
+        "8.1.8": {
+          "status": "pass",
+          "observed": {
+            "supplied": "True",
+            "omitted": "False",
+            "inferred": "True"
+          }
+        },
+        "8.2.0": {
+          "status": "fail",
+          "observed": {
+            "supplied": "False",
+            "omitted": "False",
+            "inferred": "True"
+          }
+        },
+        "8.2.1": {
+          "status": "pass",
+          "observed": {
+            "supplied": "True",
+            "omitted": "False",
+            "inferred": "True"
+          }
+        },
+        "8.3.2": {
+          "status": "pass",
+          "observed": {
+            "supplied": "True",
+            "omitted": "False",
+            "inferred": "True"
+          }
+        },
+        "8.5.1": {
+          "status": "pass",
+          "observed": {
+            "supplied": "True",
+            "omitted": "False",
+            "inferred": "True"
+          }
+        }
+      }
+    },
+    {
+      "probe_id": "click-typed-flag",
+      "params": {
+        "name": "fast",
+        "typed": true
+      },
+      "reported": "8.2.0",
+      "code": "verified",
+      "candidate": "8.2.1",
+      "releases": {
+        "8.1.8": {
+          "status": "pass",
+          "observed": {
+            "supplied": "True",
+            "omitted": "False",
+            "inferred": "True"
+          }
+        },
+        "8.2.0": {
+          "status": "fail",
+          "observed": {
+            "supplied": "False",
+            "omitted": "False",
+            "inferred": "True"
+          }
+        },
+        "8.2.1": {
+          "status": "pass",
+          "observed": {
+            "supplied": "True",
+            "omitted": "False",
+            "inferred": "True"
+          }
+        },
+        "8.3.2": {
+          "status": "pass",
+          "observed": {
+            "supplied": "True",
+            "omitted": "False",
+            "inferred": "True"
+          }
+        },
+        "8.5.1": {
+          "status": "pass",
+          "observed": {
+            "supplied": "True",
+            "omitted": "False",
+            "inferred": "True"
+          }
+        }
+      }
+    },
+    {
+      "probe_id": "click-parameter-source",
+      "params": {
+        "name": "cluster"
+      },
+      "reported": "8.4.0",
+      "code": "verified",
+      "candidate": "8.4.1",
+      "releases": {
+        "8.3.3": {
+          "status": "pass",
+          "observed": {
+            "default": "DEFAULT",
+            "supplied": "COMMANDLINE",
+            "callback": "COMMANDLINE"
+          }
+        },
+        "8.4.0": {
+          "status": "fail",
+          "observed": {
+            "default": "None",
+            "supplied": "None",
+            "callback": "COMMANDLINE"
+          }
+        },
+        "8.4.1": {
+          "status": "pass",
+          "observed": {
+            "default": "DEFAULT",
+            "supplied": "COMMANDLINE",
+            "callback": "COMMANDLINE"
+          }
+        },
+        "8.4.2": {
+          "status": "pass",
+          "observed": {
+            "default": "DEFAULT",
+            "supplied": "COMMANDLINE",
+            "callback": "COMMANDLINE"
+          }
+        },
+        "8.5.0": {
+          "status": "pass",
+          "observed": {
+            "default": "DEFAULT",
+            "supplied": "COMMANDLINE",
+            "callback": "COMMANDLINE"
+          }
+        },
+        "8.5.1": {
+          "status": "pass",
+          "observed": {
+            "default": "DEFAULT",
+            "supplied": "COMMANDLINE",
+            "callback": "COMMANDLINE"
+          }
+        }
+      }
+    },
+    {
+      "probe_id": "click-parameter-source",
+      "params": {
+        "name": "zone"
+      },
+      "reported": "8.4.0",
+      "code": "verified",
+      "candidate": "8.4.1",
+      "releases": {
+        "8.3.3": {
+          "status": "pass",
+          "observed": {
+            "default": "DEFAULT",
+            "supplied": "COMMANDLINE",
+            "callback": "COMMANDLINE"
+          }
+        },
+        "8.4.0": {
+          "status": "fail",
+          "observed": {
+            "default": "None",
+            "supplied": "None",
+            "callback": "COMMANDLINE"
+          }
+        },
+        "8.4.1": {
+          "status": "pass",
+          "observed": {
+            "default": "DEFAULT",
+            "supplied": "COMMANDLINE",
+            "callback": "COMMANDLINE"
+          }
+        },
+        "8.4.2": {
+          "status": "pass",
+          "observed": {
+            "default": "DEFAULT",
+            "supplied": "COMMANDLINE",
+            "callback": "COMMANDLINE"
+          }
+        },
+        "8.5.0": {
+          "status": "pass",
+          "observed": {
+            "default": "DEFAULT",
+            "supplied": "COMMANDLINE",
+            "callback": "COMMANDLINE"
+          }
+        },
+        "8.5.1": {
+          "status": "pass",
+          "observed": {
+            "default": "DEFAULT",
+            "supplied": "COMMANDLINE",
+            "callback": "COMMANDLINE"
+          }
+        }
+      }
+    },
+    {
+      "probe_id": "jsonpath-full-path",
+      "params": {
+        "field": "handle"
+      },
+      "reported": "1.8.0",
+      "code": "verified",
+      "candidate": "1.9.1",
+      "releases": {
+        "1.7.0": {
+          "status": "pass",
+          "observed": {
+            "key": "['first', 'second']",
+            "values": "['first', 'second']"
+          }
+        },
+        "1.8.0": {
+          "status": "fail",
+          "observed": {
+            "key": "AttributeError: 'Index' object has no attribute 'index'",
+            "values": "['first', 'second']"
+          }
+        },
+        "1.9.0": {
+          "status": "pass",
+          "observed": {
+            "key": "['first', 'second']",
+            "values": "['first', 'second']"
+          }
+        },
+        "1.9.1": {
+          "status": "pass",
+          "observed": {
+            "key": "['first', 'second']",
+            "values": "['first', 'second']"
+          }
+        },
+        "1.18.0": {
+          "status": "pass",
+          "observed": {
+            "key": "['first', 'second']",
+            "values": "['first', 'second']"
+          }
+        }
+      }
+    },
+    {
+      "probe_id": "click-exit-stderr",
+      "params": {
+        "exit_code": 64
+      },
+      "reported": null,
+      "code": "verified",
+      "candidate": "8.2.1",
+      "releases": {
+        "8.1.8": {
+          "status": "pass",
+          "observed": {
+            "stderr": "'test'",
+            "stdout": "'test'"
+          }
+        },
+        "8.2.0": {
+          "status": "fail",
+          "observed": {
+            "stderr": "''",
+            "stdout": "'test'"
+          }
+        },
+        "8.2.1": {
+          "status": "pass",
+          "observed": {
+            "stderr": "'test'",
+            "stdout": "'test'"
+          }
+        },
+        "8.3.2": {
+          "status": "pass",
+          "observed": {
+            "stderr": "'test'",
+            "stdout": "'test'"
+          }
+        },
+        "8.5.1": {
+          "status": "pass",
+          "observed": {
+            "stderr": "'test'",
+            "stdout": "'test'"
+          }
+        }
+      }
+    },
+    {
+      "probe_id": "click-exit-stderr",
+      "params": {
+        "exit_code": 3
+      },
+      "reported": "8.2.0",
+      "code": "verified",
+      "candidate": "8.2.1",
+      "releases": {
+        "8.1.8": {
+          "status": "pass",
+          "observed": {
+            "stderr": "'test'",
+            "stdout": "'test'"
+          }
+        },
+        "8.2.0": {
+          "status": "fail",
+          "observed": {
+            "stderr": "''",
+            "stdout": "'test'"
+          }
+        },
+        "8.2.1": {
+          "status": "pass",
+          "observed": {
+            "stderr": "'test'",
+            "stdout": "'test'"
+          }
+        },
+        "8.3.2": {
+          "status": "pass",
+          "observed": {
+            "stderr": "'test'",
+            "stdout": "'test'"
+          }
+        },
+        "8.5.1": {
+          "status": "pass",
+          "observed": {
+            "stderr": "'test'",
+            "stdout": "'test'"
+          }
+        }
+      }
+    },
+    {
+      "probe_id": "click-float-clamp",
+      "params": {
+        "minimum": 1,
+        "maximum": 16
+      },
+      "reported": null,
+      "code": "reproduced",
+      "candidate": null,
+      "releases": {
+        "8.3.3": {
+          "status": "fail",
+          "observed": {
+            "upper": "16 (int)",
+            "lower": "1 (int)",
+            "middle": "8.5 (float)"
+          }
+        },
+        "8.4.0": {
+          "status": "fail",
+          "observed": {
+            "upper": "16 (int)",
+            "lower": "1 (int)",
+            "middle": "8.5 (float)"
+          }
+        },
+        "8.4.1": {
+          "status": "fail",
+          "observed": {
+            "upper": "16 (int)",
+            "lower": "1 (int)",
+            "middle": "8.5 (float)"
+          }
+        },
+        "8.4.2": {
+          "status": "fail",
+          "observed": {
+            "upper": "16 (int)",
+            "lower": "1 (int)",
+            "middle": "8.5 (float)"
+          }
+        },
+        "8.5.0": {
+          "status": "fail",
+          "observed": {
+            "upper": "16 (int)",
+            "lower": "1 (int)",
+            "middle": "8.5 (float)"
+          }
+        },
+        "8.5.1": {
+          "status": "fail",
+          "observed": {
+            "upper": "16 (int)",
+            "lower": "1 (int)",
+            "middle": "8.5 (float)"
+          }
+        }
+      }
+    },
+    {
+      "probe_id": "click-typed-flag",
+      "params": {
+        "name": "rebuild",
+        "typed": true
+      },
+      "reported": "8.2.0",
+      "code": "verified",
+      "candidate": "8.2.1",
+      "releases": {
+        "8.1.8": {
+          "status": "pass",
+          "observed": {
+            "supplied": "True",
+            "omitted": "False",
+            "inferred": "True"
+          }
+        },
+        "8.2.0": {
+          "status": "fail",
+          "observed": {
+            "supplied": "False",
+            "omitted": "False",
+            "inferred": "True"
+          }
+        },
+        "8.2.1": {
+          "status": "pass",
+          "observed": {
+            "supplied": "True",
+            "omitted": "False",
+            "inferred": "True"
+          }
+        },
+        "8.3.2": {
+          "status": "pass",
+          "observed": {
+            "supplied": "True",
+            "omitted": "False",
+            "inferred": "True"
+          }
+        },
+        "8.5.1": {
+          "status": "pass",
+          "observed": {
+            "supplied": "True",
+            "omitted": "False",
+            "inferred": "True"
+          }
+        }
+      }
+    },
+    {
+      "probe_id": "jsonpath-full-path",
+      "params": {
+        "field": "score"
+      },
+      "reported": null,
+      "code": "verified",
+      "candidate": "1.9.1",
+      "releases": {
+        "1.7.0": {
+          "status": "pass",
+          "observed": {
+            "key": "['first', 'second']",
+            "values": "['first', 'second']"
+          }
+        },
+        "1.8.0": {
+          "status": "fail",
+          "observed": {
+            "key": "AttributeError: 'Index' object has no attribute 'index'",
+            "values": "['first', 'second']"
+          }
+        },
+        "1.9.0": {
+          "status": "pass",
+          "observed": {
+            "key": "['first', 'second']",
+            "values": "['first', 'second']"
+          }
+        },
+        "1.9.1": {
+          "status": "pass",
+          "observed": {
+            "key": "['first', 'second']",
+            "values": "['first', 'second']"
+          }
+        },
+        "1.18.0": {
+          "status": "pass",
+          "observed": {
+            "key": "['first', 'second']",
+            "values": "['first', 'second']"
+          }
+        }
+      }
+    },
+    {
+      "probe_id": "click-typed-flag",
+      "params": {
+        "name": "quiet",
+        "typed": false
+      },
+      "reported": null,
+      "code": "not_reproduced",
+      "candidate": null,
+      "releases": {
+        "8.1.8": {
+          "status": "pass",
+          "observed": {
+            "supplied": "True",
+            "omitted": "False"
+          }
+        },
+        "8.2.0": {
+          "status": "pass",
+          "observed": {
+            "supplied": "True",
+            "omitted": "False"
+          }
+        },
+        "8.2.1": {
+          "status": "pass",
+          "observed": {
+            "supplied": "True",
+            "omitted": "False"
+          }
+        },
+        "8.3.2": {
+          "status": "pass",
+          "observed": {
+            "supplied": "True",
+            "omitted": "False"
+          }
+        },
+        "8.5.1": {
+          "status": "pass",
+          "observed": {
+            "supplied": "True",
+            "omitted": "False"
+          }
+        }
+      }
+    },
+    {
+      "probe_id": "jsonpath-full-path",
+      "params": {
+        "field": "key"
+      },
+      "reported": null,
+      "code": "verified",
+      "candidate": "1.9.1",
+      "releases": {
+        "1.7.0": {
+          "status": "pass",
+          "observed": {
+            "key": "['first', 'second']",
+            "values": "['first', 'second']"
+          }
+        },
+        "1.8.0": {
+          "status": "fail",
+          "observed": {
+            "key": "AttributeError: 'Index' object has no attribute 'index'",
+            "values": "['first', 'second']"
+          }
+        },
+        "1.9.0": {
+          "status": "pass",
+          "observed": {
+            "key": "['first', 'second']",
+            "values": "['first', 'second']"
+          }
+        },
+        "1.9.1": {
+          "status": "pass",
+          "observed": {
+            "key": "['first', 'second']",
+            "values": "['first', 'second']"
+          }
+        },
+        "1.18.0": {
+          "status": "pass",
+          "observed": {
+            "key": "['first', 'second']",
+            "values": "['first', 'second']"
+          }
+        }
+      }
+    },
+    {
+      "probe_id": "click-optional-value",
+      "params": {
+        "name": "name",
+        "kind": "string"
+      },
+      "reported": "8.0.3",
+      "code": "inconclusive",
+      "candidate": null,
+      "releases": {
+        "8.2.1": {
+          "status": "pass",
+          "observed": {
+            "bare": "Flag",
+            "omitted": "Default",
+            "explicit": "Ada"
+          }
+        },
+        "8.3.0": {
+          "status": "fail",
+          "observed": {
+            "bare": "Error: Option '--name' requires an argument.",
+            "omitted": "Default",
+            "explicit": "Ada"
+          }
+        },
+        "8.3.1": {
+          "status": "fail",
+          "observed": {
+            "bare": "Error: Option '--name' requires an argument.",
+            "omitted": "Default",
+            "explicit": "Ada"
+          }
+        },
+        "8.3.2": {
+          "status": "pass",
+          "observed": {
+            "bare": "Flag",
+            "omitted": "Default",
+            "explicit": "Ada"
+          }
+        },
+        "8.5.1": {
+          "status": "pass",
+          "observed": {
+            "bare": "Flag",
+            "omitted": "Default",
+            "explicit": "Ada"
+          }
+        }
+      }
+    },
+    {
+      "probe_id": "jsonpath-negative-index",
+      "params": {
+        "size": 5,
+        "index": -8
+      },
+      "reported": "1.8.0",
+      "code": "verified",
+      "candidate": "1.9.1",
+      "releases": {
+        "1.7.0": {
+          "status": "fail",
+          "observed": {
+            "negative": "IndexError: list index out of range",
+            "first": "[0]",
+            "last": "[4]",
+            "past-end": "[]"
+          }
+        },
+        "1.8.0": {
+          "status": "fail",
+          "observed": {
+            "negative": "IndexError: list index out of range",
+            "first": "[0]",
+            "last": "[4]",
+            "past-end": "[]"
+          }
+        },
+        "1.9.0": {
+          "status": "pass",
+          "observed": {
+            "negative": "[]",
+            "first": "[0]",
+            "last": "[4]",
+            "past-end": "[]"
+          }
+        },
+        "1.9.1": {
+          "status": "pass",
+          "observed": {
+            "negative": "[]",
+            "first": "[0]",
+            "last": "[4]",
+            "past-end": "[]"
+          }
+        },
+        "1.18.0": {
+          "status": "pass",
+          "observed": {
+            "negative": "[]",
+            "first": "[0]",
+            "last": "[4]",
+            "past-end": "[]"
+          }
+        }
+      }
+    },
+    {
+      "probe_id": "jsonpath-negative-index",
+      "params": {
+        "size": 1,
+        "index": -8
+      },
+      "reported": "1.8.0",
+      "code": "verified",
+      "candidate": "1.9.1",
+      "releases": {
+        "1.7.0": {
+          "status": "fail",
+          "observed": {
+            "negative": "IndexError: list index out of range",
+            "first": "[0]",
+            "last": "[0]",
+            "past-end": "[]"
+          }
+        },
+        "1.8.0": {
+          "status": "fail",
+          "observed": {
+            "negative": "IndexError: list index out of range",
+            "first": "[0]",
+            "last": "[0]",
+            "past-end": "[]"
+          }
+        },
+        "1.9.0": {
+          "status": "pass",
+          "observed": {
+            "negative": "[]",
+            "first": "[0]",
+            "last": "[0]",
+            "past-end": "[]"
+          }
+        },
+        "1.9.1": {
+          "status": "pass",
+          "observed": {
+            "negative": "[]",
+            "first": "[0]",
+            "last": "[0]",
+            "past-end": "[]"
+          }
+        },
+        "1.18.0": {
+          "status": "pass",
+          "observed": {
+            "negative": "[]",
+            "first": "[0]",
+            "last": "[0]",
+            "past-end": "[]"
+          }
+        }
+      }
+    },
+    {
+      "probe_id": "pydash-sample-size",
+      "params": {
+        "size": 2,
+        "count": 0
+      },
+      "reported": "8.0.5",
+      "code": "reproduced",
+      "candidate": null,
+      "releases": {
+        "8.0.4": {
+          "status": "fail",
+          "observed": {
+            "list": "1",
+            "tuple": "1",
+            "omitted": "1",
+            "empty": "0"
+          }
+        },
+        "8.0.5": {
+          "status": "fail",
+          "observed": {
+            "list": "1",
+            "tuple": "1",
+            "omitted": "1",
+            "empty": "0"
+          }
+        },
+        "8.0.6": {
+          "status": "fail",
+          "observed": {
+            "list": "1",
+            "tuple": "1",
+            "omitted": "1",
+            "empty": "0"
+          }
+        },
+        "8.1.0": {
+          "status": "fail",
+          "observed": {
+            "list": "1",
+            "tuple": "1",
+            "omitted": "1",
+            "empty": "0"
+          }
+        }
+      }
+    },
+    {
+      "probe_id": "jsonpath-negative-index",
+      "params": {
+        "size": 1,
+        "index": -2
+      },
+      "reported": null,
+      "code": "verified",
+      "candidate": "1.9.1",
+      "releases": {
+        "1.7.0": {
+          "status": "fail",
+          "observed": {
+            "negative": "IndexError: list index out of range",
+            "first": "[0]",
+            "last": "[0]",
+            "past-end": "[]"
+          }
+        },
+        "1.8.0": {
+          "status": "fail",
+          "observed": {
+            "negative": "IndexError: list index out of range",
+            "first": "[0]",
+            "last": "[0]",
+            "past-end": "[]"
+          }
+        },
+        "1.9.0": {
+          "status": "pass",
+          "observed": {
+            "negative": "[]",
+            "first": "[0]",
+            "last": "[0]",
+            "past-end": "[]"
+          }
+        },
+        "1.9.1": {
+          "status": "pass",
+          "observed": {
+            "negative": "[]",
+            "first": "[0]",
+            "last": "[0]",
+            "past-end": "[]"
+          }
+        },
+        "1.18.0": {
+          "status": "pass",
+          "observed": {
+            "negative": "[]",
+            "first": "[0]",
+            "last": "[0]",
+            "past-end": "[]"
+          }
+        }
+      }
+    },
+    {
+      "probe_id": "pydash-sample-size",
+      "params": {
+        "size": 6,
+        "count": 11
+      },
+      "reported": null,
+      "code": "not_reproduced",
+      "candidate": null,
+      "releases": {
+        "8.0.4": {
+          "status": "pass",
+          "observed": {
+            "list": "6",
+            "tuple": "6",
+            "omitted": "1",
+            "empty": "0"
+          }
+        },
+        "8.0.5": {
+          "status": "pass",
+          "observed": {
+            "list": "6",
+            "tuple": "6",
+            "omitted": "1",
+            "empty": "0"
+          }
+        },
+        "8.0.6": {
+          "status": "pass",
+          "observed": {
+            "list": "6",
+            "tuple": "6",
+            "omitted": "1",
+            "empty": "0"
+          }
+        },
+        "8.1.0": {
+          "status": "pass",
+          "observed": {
+            "list": "6",
+            "tuple": "6",
+            "omitted": "1",
+            "empty": "0"
+          }
+        }
+      }
+    },
+    {
+      "probe_id": "pydash-range-index",
+      "params": {
+        "start": -6,
+        "stop": 12,
+        "step": 3,
+        "target": 0,
+        "from_index": 4
+      },
+      "reported": "8.0.4",
+      "code": "reproduced",
+      "candidate": null,
+      "releases": {
+        "8.0.4": {
+          "status": "fail",
+          "observed": {
+            "range-base": "TypeError: range.index() takes exactly one argument (2 given)",
+            "range-offset": "TypeError: range.index() takes exactly one argument (2 given)",
+            "list-base": "2",
+            "list-offset": "-1"
+          }
+        },
+        "8.0.5": {
+          "status": "fail",
+          "observed": {
+            "range-base": "TypeError: range.index() takes exactly one argument (2 given)",
+            "range-offset": "TypeError: range.index() takes exactly one argument (2 given)",
+            "list-base": "2",
+            "list-offset": "-1"
+          }
+        },
+        "8.0.6": {
+          "status": "fail",
+          "observed": {
+            "range-base": "TypeError: range.index() takes exactly one argument (2 given)",
+            "range-offset": "TypeError: range.index() takes exactly one argument (2 given)",
+            "list-base": "2",
+            "list-offset": "-1"
+          }
+        },
+        "8.1.0": {
+          "status": "fail",
+          "observed": {
+            "range-base": "TypeError: range.index() takes exactly one argument (2 given)",
+            "range-offset": "TypeError: range.index() takes exactly one argument (2 given)",
+            "list-base": "2",
+            "list-offset": "-1"
+          }
+        }
+      }
+    },
+    {
+      "probe_id": "jsonpath-full-path",
+      "params": {
+        "field": "name"
+      },
+      "reported": "1.8.0",
+      "code": "verified",
+      "candidate": "1.9.1",
+      "releases": {
+        "1.7.0": {
+          "status": "pass",
+          "observed": {
+            "key": "['first', 'second']",
+            "values": "['first', 'second']"
+          }
+        },
+        "1.8.0": {
+          "status": "fail",
+          "observed": {
+            "key": "AttributeError: 'Index' object has no attribute 'index'",
+            "values": "['first', 'second']"
+          }
+        },
+        "1.9.0": {
+          "status": "pass",
+          "observed": {
+            "key": "['first', 'second']",
+            "values": "['first', 'second']"
+          }
+        },
+        "1.9.1": {
+          "status": "pass",
+          "observed": {
+            "key": "['first', 'second']",
+            "values": "['first', 'second']"
+          }
+        },
+        "1.18.0": {
+          "status": "pass",
+          "observed": {
+            "key": "['first', 'second']",
+            "values": "['first', 'second']"
+          }
+        }
+      }
+    },
+    {
+      "probe_id": "jsonpath-nonmapping",
+      "params": {
+        "field": "region",
+        "operations": "filter",
+        "inputs": "list"
+      },
+      "reported": "1.7.0",
+      "code": "verified",
+      "candidate": "1.8.0",
+      "releases": {
+        "1.7.0": {
+          "status": "fail",
+          "observed": {
+            "filter-list": "TypeError: list indices must be integers or slices, not str",
+            "filter-dict": "{}"
+          }
+        },
+        "1.8.0": {
+          "status": "pass",
+          "observed": {
+            "filter-list": "['region']",
+            "filter-dict": "{}"
+          }
+        },
+        "1.9.0": {
+          "status": "pass",
+          "observed": {
+            "filter-list": "['region']",
+            "filter-dict": "{}"
+          }
+        },
+        "1.9.1": {
+          "status": "pass",
+          "observed": {
+            "filter-list": "['region']",
+            "filter-dict": "{}"
+          }
+        },
+        "1.18.0": {
+          "status": "pass",
+          "observed": {
+            "filter-list": "['region']",
+            "filter-dict": "{}"
+          }
+        }
+      }
+    },
+    {
+      "probe_id": "pydash-sample-size",
+      "params": {
+        "size": 3,
+        "count": 2
+      },
+      "reported": null,
+      "code": "not_reproduced",
+      "candidate": null,
+      "releases": {
+        "8.0.4": {
+          "status": "pass",
+          "observed": {
+            "list": "2",
+            "tuple": "2",
+            "omitted": "1",
+            "empty": "0"
+          }
+        },
+        "8.0.5": {
+          "status": "pass",
+          "observed": {
+            "list": "2",
+            "tuple": "2",
+            "omitted": "1",
+            "empty": "0"
+          }
+        },
+        "8.0.6": {
+          "status": "pass",
+          "observed": {
+            "list": "2",
+            "tuple": "2",
+            "omitted": "1",
+            "empty": "0"
+          }
+        },
+        "8.1.0": {
+          "status": "pass",
+          "observed": {
+            "list": "2",
+            "tuple": "2",
+            "omitted": "1",
+            "empty": "0"
+          }
+        }
+      }
+    },
+    {
+      "probe_id": "click-float-clamp",
+      "params": {
+        "minimum": -10,
+        "maximum": 30
+      },
+      "reported": "8.5.0",
+      "code": "reproduced",
+      "candidate": null,
+      "releases": {
+        "8.3.3": {
+          "status": "fail",
+          "observed": {
+            "upper": "30 (int)",
+            "lower": "-10 (int)",
+            "middle": "10.0 (float)"
+          }
+        },
+        "8.4.0": {
+          "status": "fail",
+          "observed": {
+            "upper": "30 (int)",
+            "lower": "-10 (int)",
+            "middle": "10.0 (float)"
+          }
+        },
+        "8.4.1": {
+          "status": "fail",
+          "observed": {
+            "upper": "30 (int)",
+            "lower": "-10 (int)",
+            "middle": "10.0 (float)"
+          }
+        },
+        "8.4.2": {
+          "status": "fail",
+          "observed": {
+            "upper": "30 (int)",
+            "lower": "-10 (int)",
+            "middle": "10.0 (float)"
+          }
+        },
+        "8.5.0": {
+          "status": "fail",
+          "observed": {
+            "upper": "30 (int)",
+            "lower": "-10 (int)",
+            "middle": "10.0 (float)"
+          }
+        },
+        "8.5.1": {
+          "status": "fail",
+          "observed": {
+            "upper": "30 (int)",
+            "lower": "-10 (int)",
+            "middle": "10.0 (float)"
+          }
+        }
+      }
+    },
+    {
+      "probe_id": "pydash-range-index",
+      "params": {
+        "start": 5,
+        "stop": 30,
+        "step": 5,
+        "target": 20,
+        "from_index": 1
+      },
+      "reported": "8.1.0",
+      "code": "reproduced",
+      "candidate": null,
+      "releases": {
+        "8.0.4": {
+          "status": "fail",
+          "observed": {
+            "range-base": "TypeError: range.index() takes exactly one argument (2 given)",
+            "range-offset": "TypeError: range.index() takes exactly one argument (2 given)",
+            "list-base": "3",
+            "list-offset": "3"
+          }
+        },
+        "8.0.5": {
+          "status": "fail",
+          "observed": {
+            "range-base": "TypeError: range.index() takes exactly one argument (2 given)",
+            "range-offset": "TypeError: range.index() takes exactly one argument (2 given)",
+            "list-base": "3",
+            "list-offset": "3"
+          }
+        },
+        "8.0.6": {
+          "status": "fail",
+          "observed": {
+            "range-base": "TypeError: range.index() takes exactly one argument (2 given)",
+            "range-offset": "TypeError: range.index() takes exactly one argument (2 given)",
+            "list-base": "3",
+            "list-offset": "3"
+          }
+        },
+        "8.1.0": {
+          "status": "fail",
+          "observed": {
+            "range-base": "TypeError: range.index() takes exactly one argument (2 given)",
+            "range-offset": "TypeError: range.index() takes exactly one argument (2 given)",
+            "list-base": "3",
+            "list-offset": "3"
+          }
+        }
+      }
+    },
+    {
+      "probe_id": "jsonpath-nonmapping",
+      "params": {
+        "field": "code",
+        "operations": "both",
+        "inputs": "string"
+      },
+      "reported": null,
+      "code": "verified",
+      "candidate": "1.9.1",
+      "releases": {
+        "1.7.0": {
+          "status": "fail",
+          "observed": {
+            "update-string": "TypeError: 'str' object does not support item assignment",
+            "filter-string": "TypeError: string indices must be integers, not 'str'",
+            "update-dict": "{'code': 2}",
+            "filter-dict": "{}"
+          }
+        },
+        "1.8.0": {
+          "status": "partial",
+          "observed": {
+            "update-string": "TypeError: 'str' object does not support item assignment",
+            "filter-string": "'code'",
+            "update-dict": "{'code': 2}",
+            "filter-dict": "{}"
+          }
+        },
+        "1.9.0": {
+          "status": "pass",
+          "observed": {
+            "update-string": "'code'",
+            "filter-string": "'code'",
+            "update-dict": "{'code': 2}",
+            "filter-dict": "{}"
+          }
+        },
+        "1.9.1": {
+          "status": "pass",
+          "observed": {
+            "update-string": "'code'",
+            "filter-string": "'code'",
+            "update-dict": "{'code': 2}",
+            "filter-dict": "{}"
+          }
+        },
+        "1.18.0": {
+          "status": "pass",
+          "observed": {
+            "update-string": "'code'",
+            "filter-string": "'code'",
+            "update-dict": "{'code': 2}",
+            "filter-dict": "{}"
+          }
+        }
+      }
+    },
+    {
+      "probe_id": "jsonpath-nonmapping",
+      "params": {
+        "field": "id",
+        "operations": "update",
+        "inputs": "string"
+      },
+      "reported": "1.7.0",
+      "code": "verified",
+      "candidate": "1.9.1",
+      "releases": {
+        "1.7.0": {
+          "status": "fail",
+          "observed": {
+            "update-string": "TypeError: 'str' object does not support item assignment",
+            "update-dict": "{'id': 2}"
+          }
+        },
+        "1.8.0": {
+          "status": "fail",
+          "observed": {
+            "update-string": "TypeError: 'str' object does not support item assignment",
+            "update-dict": "{'id': 2}"
+          }
+        },
+        "1.9.0": {
+          "status": "pass",
+          "observed": {
+            "update-string": "'id'",
+            "update-dict": "{'id': 2}"
+          }
+        },
+        "1.9.1": {
+          "status": "pass",
+          "observed": {
+            "update-string": "'id'",
+            "update-dict": "{'id': 2}"
+          }
+        },
+        "1.18.0": {
+          "status": "pass",
+          "observed": {
+            "update-string": "'id'",
+            "update-dict": "{'id': 2}"
+          }
+        }
+      }
+    }
+  ]
+}

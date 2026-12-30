@@ -1,0 +1,482 @@
+[
+  {
+    "id": "T01",
+    "title": "Preview puts a blank caption inside quote marks",
+    "body": "Steps to see it\n1. Enter a hash with two spaces on each side.\n2. Open the preview.\n3. The placeholder shows up as a pair of quotes.\n\nIn the shell I now see clean_caption(\"  #  \") returning '\"\"'. The correct return is '', a string of length zero. Why did it change?",
+    "call": "clean_caption(\"  #  \")"
+  },
+  {
+    "id": "T02",
+    "title": "Relay tags with two at signs lose the final segment",
+    "body": "I got a report that the last segment vanishes after a round trip. Reduced it to the following.\n\n```\nroute = split_relay(\"red@ship@sea\")\nassert route == (\"red\", \"ship@sea\")\n```\n\nThe tuple in this test is the required return value. The UI just displays both fields side by side.",
+    "call": "split_relay(\"red@ship@sea\")"
+  },
+  {
+    "id": "T03",
+    "title": "Negative time deltas lose their sign at the first checkpoint",
+    "body": "A trace from the rehearsal starts at 00:04 and jumps back to 00:01. This used to show up in the adjustments column.\n\n    self.assertIs(type(tick_delta(\"00:04\", \"00:01\")), int)\n    self.assertEqual(tick_delta(\"00:04\", \"00:01\"), -3)\n\nBoth assertions above are the contract. At the moment the second one fails. For traces that cross midnight we're waiting for the clock vendor's answer.",
+    "call": "tick_delta(\"00:04\", \"00:01\")"
+  },
+  {
+    "id": "T04",
+    "title": "End of the label runs into the next job",
+    "body": "I send each banner directly to the spooler with no extra line feeds.\n\nPython reproduction\n    print(repr(wrap_banner(\"ECHO\", 6)))\n    # ' ECHO \\n------'\n\nThe first row looks right. The divider and line ending depend on the printer. We still need to agree on those.",
+    "call": "wrap_banner(\"ECHO\", 6)"
+  },
+  {
+    "id": "T05",
+    "title": "Truncated page marker reads past end of stream",
+    "body": "The single escape byte is enough to reproduce it. No need to load the whole page.\n\nCurrent result: the scanner spins forever.\nDesired result: scan_marker(b\"\\x1b\") should finish within 50 ms.\n\nI also saw a version of the scanner spit out a zero byte when it hit the same input.",
+    "call": "scan_marker(b\"\\x1b\")"
+  },
+  {
+    "id": "T06",
+    "title": "Contents panel collapses both blank lines into a single row",
+    "body": "My sample chapter contains a heading and two empty lines.\n\nsection_rows(\"Map\\n\\n\\n\")\n\nFor this input please return the following Python object exactly, preserving row order.\n\n    [{\"name\": \"Map\", \"rows\": [\"\", \"\"]}]\n\nThe trailing line terminator doesn't start a fourth line.",
+    "call": "section_rows(\"Map\\n\\n\\n \")"
+  },
+  {
+    "id": "T07",
+    "title": "Old suffix reappears in a counter after switching languages",
+    "body": "The language switch refreshes the toolbar but leaves a plural suffix in the counter.\n\nI added this row to the French acceptance examples:\n\n    observed = unit_label(1, locale=\"fr\")\n    expected = \"1 essai\"\n\nCould you make the call return the expected string above? The short version of the counter uses a separate locale code.",
+    "call": "unit_label(1, locale=\"fr-short\")"
+  },
+  {
+    "id": "T08",
+    "title": "Missing ingredient code crashes the recipe importer",
+    "body": "We have some rows with a unit but no ingredient code. I reduced the failing row to a single key.\n\nExpected behavior for ingredient_id({\"unit\": \"g\"}): raise KeyError. The caller can then flag the row and keep going.\n\nRight now the importer dies partway through a batch, so I don't have the actual output.",
+    "call": "ingredient_id({\"unit\": \"g\"})"
+  },
+  {
+    "id": "T09",
+    "title": "Zero spacing brings down the grid editor",
+    "body": "The editor calls this when you drag two guides together. It currently freezes on our tablets.\n\n  operation    step_inverse(0)\n  desired      raise either ZeroDivisionError or ValueError, both are handled\n  fallback     display the last valid grid\n\nWe already have a handler around the operation. The fallback is entirely in the editor.",
+    "call": "step_inverse(0)"
+  },
+  {
+    "id": "T10",
+    "title": "Path index skips the overlapping token pair",
+    "body": "Our breadcrumbs search can find a/b but can't find b/c. The failing test is parametrized so the output in CI is a little hard to read.\n\n    case = (\"a/b/c\", 2, [(\"a\", \"b\"), (\"b\", \"c\")])\n    path, width, wanted = case\n    got = path_pairs(path, width=width)\n    assert got == wanted\n\nWe need the exact list of tuples from the test. Only the width of two is covered by our indexing spec.",
+    "call": "path_pairs(\"a/b/c\", width=2)"
+  },
+  {
+    "id": "T11",
+    "title": "Counting a repeated delimiter triggers a schema warning",
+    "body": "I need a second pair of eyes on this export. The first row of the file has a run of colons and finishes with another separator. The header is built from a separate template.\n\n    count = field_count(\"a::::b::\", profile=\"aux\")\n    assert type(count) is int\n    assert count >= 2\n\nThose assertions are the entire contract. The header looks wrong to me too.",
+    "call": "field_count(\"a::::b::\", profile=\"aux\")"
+  },
+  {
+    "id": "T12",
+    "title": "A string that looks like a null gets swallowed by the exporter",
+    "body": "The literal word in our source file is getting treated as a missing value. This is the exact test I'd like to pass:\n\n    token = display_token(\"None\")\n    assert type(token) is str\n    assert token == \"None\"\n\nThe case where the argument is an actual Python null goes through a separate formatter.",
+    "call": "display_token(None)"
+  },
+  {
+    "id": "T13",
+    "title": "End of the label runs into the next job",
+    "body": "I send each banner directly to the spooler with no extra line feeds.\n\nPython reproduction\n    print(repr(wrap_banner(\"ECHO\", 6)))\n    # ' ECHO \\n------'\n\nThe first row looks right. The complete return string should be ' ECHO \\n------\\n', including the last LF.",
+    "call": "wrap_banner(\"ECHO\", 6)"
+  },
+  {
+    "id": "T14",
+    "title": "Preview puts a blank caption inside quote marks",
+    "body": "Steps to see it\n1. Enter a hash with two spaces on each side.\n2. Open the preview.\n3. The placeholder shows up as a pair of quotes.\n\nIn the shell I now see clean_caption(\"  #  \") returning '\"\"'. The preview should have no caption at all, whether the renderer gets None or an empty string. Why did it change?",
+    "call": "clean_caption(\"  #  \")"
+  },
+  {
+    "id": "T15",
+    "title": "An offline bay still shows a green light",
+    "body": "This may be in the badge service or in the client. I tracked the call down to can_dock(\"B8\", status=\"offline\").\n\nIn our capture the function returns True. For this call I need it to return False. The client also knows how to display a grey badge for None.",
+    "call": "can_dock(\"B8\", status=\"offline\")"
+  },
+  {
+    "id": "T16",
+    "title": "Unknown quarters escape the validation screen",
+    "body": "Enter 2030-Q5 on a new form and tab out. The UI closes.\n\nLast part of the traceback:\n\n    >>> read_quarter(\"2030-Q5\")\n    Traceback (most recent call last):\n    IndexError: tuple index out of range\n\nThe form should stay open and highlight the quarter field. Our form wraps all validation errors for display.",
+    "call": "read_quarter(\"2030-Q5\")"
+  },
+  {
+    "id": "T17",
+    "title": "Share links changed for accented event names",
+    "body": "A bunch of our festival links stopped resolving after the upgrade. This is the one I put in the migration test.\n\n>>> mail_stub(\"Fête / Río\", ascii_only=True)\n'fete-rio'\n\nThat's the result we need back. Today we get 'fte-ro'. We haven't settled on the spelling for the Unicode mode yet.",
+    "call": "mail_stub(\"Fête / Río\", ascii_only=False)"
+  },
+  {
+    "id": "T18",
+    "title": "Checkbox values sneak into the retry count",
+    "body": "This came up while moving the settings editor to native checkboxes. Checking the box sets the limit to one.\n\nThe new requirement for retry_limit(True) is to raise TypeError. Can we add that to the tests?\n\nThe editor also sends the integer 1 sometimes, and the migration guide doesn't mention integer inputs.",
+    "call": "retry_limit(1)"
+  },
+  {
+    "id": "T19",
+    "title": "Counter import accepts a typographic minus",
+    "body": "Pasting from a PDF inserts U+2212. The parser silently gives me 2, and our bad-row handler never fires.\n\nHere's the regression test I want to land. The exception class must match exactly.\n\n```python\nwith pytest.raises(ValueError) as exc:\n    parse_count(\"−2\")\nassert exc.type is ValueError\n```\n\nWe handle an ASCII minus on a separate path.",
+    "call": "parse_count(\"-2\")"
+  },
+  {
+    "id": "T20",
+    "title": "Empty stencil input closes the print preview",
+    "body": "The crash happens even with a brand new sheet. The preview calls first_stencil([]) once before anything has been drawn.\n\nWhat I want from that call is the Python value None. The string \"None\" ends up getting printed as part of the sheet.",
+    "call": "first_stencil([])"
+  },
+  {
+    "id": "T21",
+    "title": "Single selection loses its container on round trip",
+    "body": "Selecting one bin and reopening the form breaks keyboard navigation. The reproduction only needs one code.\n\n    got = selected_codes(\"A9\")\n    assert got == (\"A9\",)\n\nWe rely on this exact tuple. A scalar gets iterated one character at a time.",
+    "call": "selected_codes(\"A9\")"
+  },
+  {
+    "id": "T22",
+    "title": "Passing a folder where a track is expected hides the whole album",
+    "body": "Click Import on the demo folder instead of opening it. In the console:\n\n    >>> load_track(\"demo/\")\n    False\n\nThe underlying filesystem reader raises IsADirectoryError, but the public API guide is silent on how load_track translates errors. This happens before the first file is read.",
+    "call": "load_track(\"demo/\")"
+  },
+  {
+    "id": "T23",
+    "title": "Range picker paints one extra day",
+    "body": "The calendar code takes an immutable tuple of pairs. Here is a copy of the input and the two traces.\n\n    day_runs([0, 1, 2, 5, 6])\n    A   ((0, 3), (5, 7))\n    B   ((0, 2), (5, 6))\n\nA and B come from different branches. The team hasn't decided which endpoint convention the widget should use. The paint bug may be in the widget itself.",
+    "call": "day_runs([0, 1, 2, 5, 6])"
+  },
+  {
+    "id": "T24",
+    "title": "Compare desktop and web defaults when an options line is blank",
+    "body": "These are literal Python return values from the same sample config. I've pasted the whole output, including the braces.\n\n    line_options(\"\")\n      desktop: {}\n      web:     {\"mode\": \"auto\"}\n\nWe found the difference while chasing a toolbar flicker. Both applications currently read these mappings without an error.",
+    "call": "line_options(\"\")"
+  },
+  {
+    "id": "T25",
+    "title": "Old suffix reappears in a counter after switching languages",
+    "body": "The language switch refreshes the toolbar but leaves a plural suffix in the counter.\n\nI added this row to the French acceptance examples:\n\n    observed = unit_label(1, locale=\"fr\")\n    expected = \"1 essai\"\n\nCould you make the call return the expected string above? The short version of the counter uses a separate locale code.",
+    "call": "unit_label(1, locale=\"fr\")"
+  },
+  {
+    "id": "T26",
+    "title": "Checkbox values sneak into the retry count",
+    "body": "This came up while moving the settings editor to native checkboxes. Checking the box sets the limit to one.\n\nThe new requirement for retry_limit(True) is to raise TypeError. Can we add that to the tests?\n\nThe editor also sends the integer 1 sometimes, and the migration guide doesn't mention integer inputs.",
+    "call": "retry_limit(True)"
+  },
+  {
+    "id": "T27",
+    "title": "Counting a repeated delimiter triggers a schema warning",
+    "body": "I need a second pair of eyes on this export. The first row of the file has a run of colons and finishes with another separator. The header is built from a separate template.\n\n    count = field_count(\"a::::b::\", profile=\"aux\")\n    assert type(count) is int\n    assert count == 2\n\nThose assertions are the entire contract. The header looks wrong to me too.",
+    "call": "field_count(\"a::::b::\", profile=\"aux\")"
+  },
+  {
+    "id": "T28",
+    "title": "Last stop gets dropped when a route ends in a separator",
+    "body": "After importing the night route the bus shows two stops instead of three.\n\n```py\nread_stops(b\"7|3|\")  # [7, 3] in the current build\n```\n\nPlease use the dispatcher’s fixture as the required result for this row: [7, 3, None]. An empty bay used to be encoded as 0 in some of the older exports.",
+    "call": "read_stops(b\"7|3|\")"
+  },
+  {
+    "id": "T29",
+    "title": "An offline bay still shows a green light",
+    "body": "This may be in the badge service or in the client. I tracked the call down to can_dock(\"B8\", status=\"offline\").\n\nIn our capture the function returns True. I'm trying to find out whether the client expects False or None for this call. The client also knows how to display a grey badge for None.",
+    "call": "can_dock(\"B8\", status=\"offline\")"
+  },
+  {
+    "id": "T30",
+    "title": "Relay tags with two at signs lose the final segment",
+    "body": "I got a report that the last segment vanishes after a round trip. Reduced it to the following.\n\n```\nroute = split_relay(\"red@ship@sea\")\nassert route == (\"red\", \"ship@sea\")\n```\n\nThis assertion records what our installed build does. The ticket only specifies that no segment should disappear. The UI just displays both fields side by side.",
+    "call": "split_relay(\"red@ship@sea\")"
+  },
+  {
+    "id": "T31",
+    "title": "Single selection loses its container on round trip",
+    "body": "Selecting one bin and reopening the form breaks keyboard navigation. The reproduction only needs one code.\n\n    got = selected_codes(\"A9\")\n    assert list(got) == [\"A9\"]\n\nWe rely on getting an iterable with that one code. A scalar gets iterated one character at a time.",
+    "call": "selected_codes(\"A9\")"
+  },
+  {
+    "id": "T32",
+    "title": "Builder reuses the previous tile after a size check fails",
+    "body": "I put this into the reproducer. The message can be anything, but the exception type is part of the public API.\n\n```python\nwith self.assertRaises(ValueError):\n    make_tile(3, 0)\n```\n\nThat's the exact error we need for a zero height. The width path has a different validator.",
+    "call": "make_tile(3, 0)"
+  },
+  {
+    "id": "T33",
+    "title": "Import summary treats a skipped tile as a failed tile",
+    "body": "Screenshot transcription from our QA notes:\n\nA. {'ok': False, 'retry': False, 'details': None}\nB. {'ok': None, 'retry': False, 'details': []}\n\nFor tile_status(\"skip\") the second dictionary is the one to copy verbatim. The first is from yesterday's build. The renderer uses the distinction to decide which icon to show.",
+    "call": "tile_status(\"skip\")"
+  },
+  {
+    "id": "T34",
+    "title": "Share links changed for accented event names",
+    "body": "A bunch of our festival links stopped resolving after the upgrade. This is the one I put in the migration test.\n\n>>> mail_stub(\"Fête / Río\", ascii_only=True)\n'fete-rio'\n\nThat's the result we need back. Today we get 'fte-ro'. We haven't settled on the spelling for the Unicode mode yet.",
+    "call": "mail_stub(\"Fête / Río\", ascii_only=True)"
+  },
+  {
+    "id": "T35",
+    "title": "A pasted cell jumps down a line in the miniature table",
+    "body": "In the small table I need visible escape sequences. I tried pasting a tab between a and b and pressing Return once.\n\nThis is what the Python function should give back:\n\n    >>> cell_preview(\"a\\tb\\n\")\n    'a\\\\tb\\\\n'\n\nI copied that using repr. The large editor is allowed to display the original control characters.",
+    "call": "cell_preview(\"a\\\\tb\\\\n\")"
+  },
+  {
+    "id": "T36",
+    "title": "Splitting an even load flips the column type",
+    "body": "If I ask for four bins, the schema inferred for this row isn't stable across releases.\n\n>>> share_load(8, 4)\n2\n\nThe database adapter distinguishes integers and floats. Both 2 and 2.0 work for the arithmetic. Which Python type should the adapter receive?",
+    "call": "share_load(8, 4)"
+  },
+  {
+    "id": "T37",
+    "title": "The graph labels a small loss as zero",
+    "body": "Open the weekly chart with a final count of 7 and a starting count of 8. It shows zero.\n\nAt the Python boundary, margin_change(7, 8) must return a float between -0.13 and -0.12. Any point in that interval is fine. The chart formatter takes care of the percent sign.",
+    "call": "margin_change(7, 8)"
+  },
+  {
+    "id": "T38",
+    "title": "Import summary treats a skipped tile as a failed tile",
+    "body": "Screenshot transcription from our QA notes:\n\nA. {'ok': False, 'retry': False, 'details': None}\nB. {'ok': None, 'retry': False, 'details': []}\n\nFor tile_status(\"skip\") the second dictionary is from this morning's build. The first is from yesterday's build. The renderer uses the distinction to decide which icon to show.",
+    "call": "tile_status(\"skip\")"
+  },
+  {
+    "id": "T39",
+    "title": "The price wraps across two lines on small receipts",
+    "body": "The template passes amount_text(1200, unit=\"kr\") straight to the printer. It currently produces '12 kr' with an ordinary space.\n\nThe till team signed off on the exact string '12\\xa0kr' (shown with repr). There was another proposal to use '12\\u202fkr' to save space. Which font the printer uses shouldn't matter here.",
+    "call": "amount_text(1200, unit=\"kr\")"
+  },
+  {
+    "id": "T40",
+    "title": "Passing a folder where a track is expected hides the whole album",
+    "body": "Click Import on the demo folder instead of opening it. In the console:\n\n    >>> load_track(\"demo/\")\n    False\n\nOur API guide says this exact input must raise IsADirectoryError. This happens before the first file is read.",
+    "call": "load_track(\"demo/\")"
+  },
+  {
+    "id": "T41",
+    "title": "Use the desktop defaults when an options line is blank",
+    "body": "These are literal Python return values from the same sample config. I've pasted the whole output, including the braces.\n\n    line_options(\"\")\n      desktop: {}\n      web:     {\"mode\": \"auto\"}\n\nWe found the difference while chasing a toolbar flicker. Both applications currently read these mappings without an error.",
+    "call": "line_options(\"\")"
+  },
+  {
+    "id": "T42",
+    "title": "Last stop gets dropped when a route ends in a separator",
+    "body": "After importing the night route the bus shows two stops instead of three.\n\n```py\nread_stops(b\"7|3|\")  # [7, 3] in the current build\n```\n\nThe dispatcher’s fixture contains [7, 3, None], but we haven't decided whether to keep that placeholder or use 0. An empty bay used to be encoded as 0 in some of the older exports.",
+    "call": "read_stops(b\"7|3|\")"
+  },
+  {
+    "id": "T43",
+    "title": "Out-of-range meter reading turns into a small positive number",
+    "body": "An old meter sent us 65537 and the driver recorded 1. The wire format only has two bytes.\n\n| public call | required behavior |\n|---|---|\n| write_meter(65537) | raise OverflowError |\n\nA separate batch process will handle the rejected readings. We don't want a wrapped reading in the log.",
+    "call": "write_meter(65537)"
+  },
+  {
+    "id": "T44",
+    "title": "Runner-up disappears when two boats are tied",
+    "body": "I simplified the race data to finish times in seconds. These are snapshots of the Python lists, in display order.\n\nInput call   podium([43, 44, 44])\nBefore       [43, 44, 44]\nAfter        [43, 44]\n\nPlease use the Before list as the expected result. The photo finish screen draws the ties separately.",
+    "call": "podium([43, 44, 44])"
+  },
+  {
+    "id": "T45",
+    "title": "Escaping in a sample command doubles the quotes",
+    "body": "Our help panel displays the generated command. The shell itself isn't involved at this point.\n\n    arg_text(\"don't\")\n\nThe expected return value, copied from repr, is '\"don\\'t\"'. The apostrophe is part of the word and there should be one double quote at either end.",
+    "call": "arg_text(\"don't\")"
+  },
+  {
+    "id": "T46",
+    "title": "Please restore the recorder's original mapping for an idle channel",
+    "body": "Input from the idle channel is always the three characters G:0. I caught two versions of unpack_lamp(\"G:0\") in the upgrade logs.\n\n    original recorder  => {\"color\": \"G\", \"lit\": False, \"level\": 0}\n    pilot recorder     => {\"color\": \"G\", \"lit\": None, \"level\": 0}\n\nThese are the actual Python dictionaries straight from the debugger. I can send a capture if it helps.",
+    "call": "unpack_lamp(\"G:0\")"
+  },
+  {
+    "id": "T47",
+    "title": "Missing ingredient code crashes the recipe importer",
+    "body": "We have some rows with a unit but no ingredient code. I reduced the failing row to a single key.\n\nExpected behavior for ingredient_id({\"unit\": \"g\"}): raise an exception that the importer can catch. The caller can then flag the row and keep going.\n\nRight now the importer dies partway through a batch, so I don't have the actual output.",
+    "call": "ingredient_id({\"unit\": \"g\"})"
+  },
+  {
+    "id": "T48",
+    "title": "Range picker paints one extra day",
+    "body": "The calendar code takes an immutable tuple of pairs. Here is a copy of the input and the two traces.\n\n    day_runs([0, 1, 2, 5, 6])\n    A   ((0, 3), (5, 7))\n    B   ((0, 2), (5, 6))\n\nA is the approved result for the call above. B comes from a local experiment. The paint bug may be in the widget itself.",
+    "call": "day_runs([0, 1, 2, 5, 6])"
+  },
+  {
+    "id": "T49",
+    "title": "Truncated page marker reads past end of stream",
+    "body": "The single escape byte is enough to reproduce it. No need to load the whole page.\n\nCurrent result: the scanner spins forever.\nDesired result: scan_marker(b\"\\x1b\") should raise EOFError.\n\nI also saw a version of the scanner spit out a zero byte when it hit the same input.",
+    "call": "scan_marker(b\"\\x1b\")"
+  },
+  {
+    "id": "T50",
+    "title": "The price wraps across two lines on small receipts",
+    "body": "The template passes amount_text(1200, unit=\"kr\") straight to the printer. It currently produces '12 kr' with an ordinary space.\n\nThe till team is still considering the exact string '12\\xa0kr' (shown with repr). There was another proposal to use '12\\u202fkr' to save space. Which font the printer uses shouldn't matter here.",
+    "call": "amount_text(1200, unit=\"kr\")"
+  },
+  {
+    "id": "T51",
+    "title": "Desk lamp goes dark when blue is at maximum",
+    "body": "Repro from the lamp demo:\n\n    data = pack_levels(0, 255)\n    packet = add_header(data)\n    device.send(packet)\n\nFor this run the exact bytes I expect in packet are b'\\x00\\xff'. The firmware team gave me just one sample. I don't have a description of the wire format.",
+    "call": "pack_levels(0, 255)"
+  },
+  {
+    "id": "T52",
+    "title": "Builder reuses the previous tile after a size check fails",
+    "body": "I put this into the reproducer. The message can be anything, but the exception type is part of the public API.\n\n```python\nwith self.assertRaises(ValueError):\n    make_tile(3, 0)\n```\n\nThat's the exact error we need for a zero height. The width path has a different validator.",
+    "call": "make_tile(0, 3)"
+  },
+  {
+    "id": "T53",
+    "title": "Please document why the two recorders disagree on an idle channel",
+    "body": "Input from the idle channel is always the three characters G:0. I caught two versions of unpack_lamp(\"G:0\") in the upgrade logs.\n\n    original recorder  => {\"color\": \"G\", \"lit\": False, \"level\": 0}\n    pilot recorder     => {\"color\": \"G\", \"lit\": None, \"level\": 0}\n\nThese are the actual Python dictionaries straight from the debugger. I can send a capture if it helps.",
+    "call": "unpack_lamp(\"G:0\")"
+  },
+  {
+    "id": "T54",
+    "title": "Unknown quarters escape the validation screen",
+    "body": "Enter 2030-Q5 on a new form and tab out. The UI closes.\n\nLast part of the traceback:\n\n    >>> read_quarter(\"2030-Q5\")\n    Traceback (most recent call last):\n    IndexError: tuple index out of range\n\nThe parser should raise ValueError here. Our form wraps all validation errors for display.",
+    "call": "read_quarter(\"2030-Q5\")"
+  },
+  {
+    "id": "T55",
+    "title": "Clearing an owner brings back the default team",
+    "body": "Editing a ticket to clear its owner sets a JSON null. Leaving the field out is a different operation.\n\nPlease make this pass again:\n\n    assert fallback_owner({\"owner\": None}) is None\n\nThe UI currently shows 'dispatch'. I'll file a separate issue about missing fields once product picks a default.",
+    "call": "fallback_owner({})"
+  },
+  {
+    "id": "T56",
+    "title": "Zero spacing brings down the grid editor",
+    "body": "The editor calls this when you drag two guides together. It currently freezes on our tablets.\n\n  operation    step_inverse(0)\n  desired      raise ZeroDivisionError\n  fallback     display the last valid grid\n\nWe already have a handler around the operation. The fallback is entirely in the editor.",
+    "call": "step_inverse(0)"
+  },
+  {
+    "id": "T57",
+    "title": "High contrast flag disappears on a sponsored badge",
+    "body": "I saved the fixture using the spelling from the public API. Running the following locally returns the integer 1.\n\n    has_outline(\"sponsor\", contrast=\"high\")\n\nThe badge schema requires a truthy result here and has no type restriction. Is the C extension returning a status code directly?",
+    "call": "has_outline(\"sponsor\", contrast=\"high\")"
+  },
+  {
+    "id": "T58",
+    "title": "Archive search sends an empty folder to the error page",
+    "body": "After the last tab is hidden, opening the archive gives a 500. The handler delegates to find_tabs(\"archive\", hidden=False).\n\nI wrote down the response we need as a Python list, [].\n\nThat list is what find_tabs itself must return, before the view does any filtering. The view removes a few internal tabs too.",
+    "call": "find_tabs(\"archive\", hidden=False)"
+  },
+  {
+    "id": "T59",
+    "title": "Runner-up disappears when two boats are tied",
+    "body": "I simplified the race data to finish times in seconds. These are snapshots of the Python lists, in display order.\n\nInput call   podium([43, 44, 44])\nBefore       [43, 44, 44]\nAfter        [43, 44]\n\nEither list is acceptable to the caller as long as both tied boats are visible in the end. The photo finish screen draws the ties separately.",
+    "call": "podium([43, 44, 44])"
+  },
+  {
+    "id": "T60",
+    "title": "A pasted cell jumps down a line in the miniature table",
+    "body": "In the small table I need visible escape sequences. I tried pasting a tab between a and b and pressing Return once.\n\nThis is what the Python function should give back:\n\n    >>> cell_preview(\"a\\tb\\n\")\n    'a\\\\tb\\\\n'\n\nI copied that using repr. The large editor is allowed to display the original control characters.",
+    "call": "cell_preview(\"a\\tb\\n\")"
+  },
+  {
+    "id": "T61",
+    "title": "Bilingual shelf tags put the translations on the same line",
+    "body": "The old tags were readable even at a distance. On the latest build the two labels share one line and the second one is clipped.\n\nFor this particular tag I'd like shelf_tag(\"Tea\", \"茶\") to give me either \"Tea\\n茶\" or \"茶\\nTea\" as a Python string. Order is up to the shop. No extra whitespace around the labels.",
+    "call": "shelf_tag(\"Tea\", \"茶\")"
+  },
+  {
+    "id": "T62",
+    "title": "Escaping in a sample command doubles the quotes",
+    "body": "Our help panel displays the generated command. The shell itself isn't involved at this point.\n\n    arg_text(\"don't\")\n\nThe expected text after the panel adds its own formatting, copied from repr, is '\"don\\'t\"'. The apostrophe is part of the word and there should be one double quote at either end.",
+    "call": "arg_text(\"don't\")"
+  },
+  {
+    "id": "T63",
+    "title": "Empty stencil input closes the print preview",
+    "body": "The crash happens even with a brand new sheet. The preview calls first_stencil([]) once before anything has been drawn.\n\nWhat I want is a preview that stays open, whatever the function returns. The string \"None\" ends up getting printed as part of the sheet.",
+    "call": "first_stencil([])"
+  },
+  {
+    "id": "T64",
+    "title": "Abbreviation from the index won't match the imported key",
+    "body": "The values look identical in the index preview. Here's what the debugger sees when I copy the key.\n\n    short_mark(\"Åland\", width=1)\n    local small index: 'A\\u030a'\n    shared index:      '\\u00c5'\n\nWe can rebuild either index, so both spellings are still on the table. It would help to show the escape sequences in the diff too.",
+    "call": "short_mark(\"Åland\", width=1)"
+  },
+  {
+    "id": "T65",
+    "title": "Desk lamp goes dark when blue is at maximum",
+    "body": "Repro from the lamp demo:\n\n    data = pack_levels(0, 255)\n    packet = add_header(data)\n    device.send(packet)\n\nFor this run the exact bytes I expect in data are b'\\x00\\xff'. The firmware team gave me just one sample. I don't have a description of the wire format.",
+    "call": "pack_levels(0, 255)"
+  },
+  {
+    "id": "T66",
+    "title": "Splitting an even load flips the column type",
+    "body": "If I ask for four bins, the schema inferred for this row isn't stable across releases.\n\n>>> share_load(8, 4)\n2\n\nThe database adapter distinguishes integers and floats. My expected Python result is 2.0, specifically a float.",
+    "call": "share_load(8, 4)"
+  },
+  {
+    "id": "T67",
+    "title": "Contents panel collapses both blank lines into a single row",
+    "body": "My sample chapter contains a heading and two empty lines.\n\nsection_rows(\"Map\\n\\n\\n\")\n\nFor this input please return the following Python object exactly, preserving row order.\n\n    [{\"name\": \"Map\", \"rows\": [\"\", \"\"]}]\n\nThe trailing line terminator doesn't start a fourth line.",
+    "call": "section_rows(\"Map\\n\\n\\n\")"
+  },
+  {
+    "id": "T68",
+    "title": "Path index skips the overlapping token pair",
+    "body": "Our breadcrumbs search can find a/b but can't find b/c. The failing test is parametrized so the output in CI is a little hard to read.\n\n    case = (\"a/b/c\", 2, [(\"a\", \"b\"), (\"b\", \"c\")])\n    path, width, wanted = case\n    got = path_pairs(path, width=width)\n    assert got == wanted\n\nWe need the exact list of tuples from the test. Only the width of two is covered by our indexing spec.",
+    "call": "path_pairs(\"a/b/c\", width=3)"
+  },
+  {
+    "id": "T69",
+    "title": "The graph labels a small loss as zero",
+    "body": "Open the weekly chart with a final count of 7 and a starting count of 8. It shows zero.\n\nAt the Python boundary, margin_change(7, 8) must return the float -0.125. The chart formatter takes care of the percent sign.",
+    "call": "margin_change(7, 8)"
+  },
+  {
+    "id": "T70",
+    "title": "Archive search sends an empty folder to the error page",
+    "body": "After the last tab is hidden, opening the archive gives a 500. The handler delegates to find_tabs(\"archive\", hidden=False).\n\nI wrote down the response we need as a Python list, [].\n\nThat list is what the view should render after filtering the result from find_tabs. The view removes a few internal tabs too.",
+    "call": "find_tabs(\"archive\", hidden=False)"
+  },
+  {
+    "id": "T71",
+    "title": "Clearing an owner brings back the default team",
+    "body": "Editing a ticket to clear its owner sets a JSON null. Leaving the field out is a different operation.\n\nPlease make this pass again:\n\n    assert fallback_owner({\"owner\": None}) is None\n\nThe UI currently shows 'dispatch'. I'll file a separate issue about missing fields once product picks a default.",
+    "call": "fallback_owner({\"owner\": None})"
+  },
+  {
+    "id": "T72",
+    "title": "Row prefix gets interpreted as a carriage return",
+    "body": "One-byte input, no extra columns. To reproduce:\n\n    >>> row_prefix(b\"\\r\")\n    b'\\r'\n\nThe output has to be the two literal bytes b'\\\\r', backslash followed by lowercase r. The logger just renders whatever the function returns.",
+    "call": "row_prefix(b\"\\\\r\")"
+  },
+  {
+    "id": "T73",
+    "title": "Out-of-range meter reading turns into a small positive number",
+    "body": "An old meter sent us 65537 and the driver recorded 1. The wire format only has two bytes.\n\n| public call | behavior of a retired experimental driver |\n|---|---|\n| write_meter(65537) | raise OverflowError |\n\nA separate batch process will handle the rejected readings. We don't want a wrapped reading in the log.",
+    "call": "write_meter(65537)"
+  },
+  {
+    "id": "T74",
+    "title": "A string that looks like a null gets swallowed by the exporter",
+    "body": "The literal word in our source file is getting treated as a missing value. This is the exact test I'd like to pass:\n\n    token = display_token(\"None\")\n    assert type(token) is str\n    assert token == \"None\"\n\nThe case where the argument is an actual Python null goes through a separate formatter.",
+    "call": "display_token(\"None\")"
+  },
+  {
+    "id": "T75",
+    "title": "Bilingual shelf tags put the translations on the same line",
+    "body": "The old tags were readable even at a distance. On the latest build the two labels share one line and the second one is clipped.\n\nFor this particular tag I'd like shelf_tag(\"Tea\", \"茶\") to give me exactly \"Tea\\n茶\" as a Python string. No extra whitespace around the labels.",
+    "call": "shelf_tag(\"Tea\", \"茶\")"
+  },
+  {
+    "id": "T76",
+    "title": "Negative time deltas lose their sign at the first checkpoint",
+    "body": "A trace from the rehearsal starts at 00:04 and jumps back to 00:01. This used to show up in the adjustments column.\n\n    self.assertIs(type(tick_delta(\"00:04\", \"00:01\")), int)\n    self.assertEqual(tick_delta(\"00:04\", \"00:01\"), -3)\n\nBoth assertions above are the contract. At the moment the second one fails. For traces that cross midnight we're waiting for the clock vendor's answer.",
+    "call": "tick_delta(\"23:59\", \"00:01\")"
+  },
+  {
+    "id": "T77",
+    "title": "Counter import accepts a typographic minus",
+    "body": "Pasting from a PDF inserts U+2212. The parser silently gives me 2, and our bad-row handler never fires.\n\nHere's the regression test I want to land. The exception class must match exactly.\n\n```python\nwith pytest.raises(ValueError) as exc:\n    parse_count(\"−2\")\nassert exc.type is ValueError\n```\n\nWe handle an ASCII minus on a separate path.",
+    "call": "parse_count(\"−2\")"
+  },
+  {
+    "id": "T78",
+    "title": "High contrast flag disappears on a sponsored badge",
+    "body": "I saved the fixture using the spelling from the public API. Running the following locally returns the integer 1.\n\n    has_outline(\"sponsor\", contrast=\"high\")\n\nThe badge schema requires the Boolean True here. Is the C extension returning a status code directly?",
+    "call": "has_outline(\"sponsor\", contrast=\"high\")"
+  },
+  {
+    "id": "T79",
+    "title": "Abbreviation from the index won't match the imported key",
+    "body": "The values look identical in the index preview. Here's what the debugger sees when I copy the key.\n\n    short_mark(\"Åland\", width=1)\n    local small index: 'A\\u030a'\n    shared index:      '\\u00c5'\n\nWe must match the shared index exactly, down to the code points. It would help to show the escape sequences in the diff too.",
+    "call": "short_mark(\"Åland\", width=1)"
+  },
+  {
+    "id": "T80",
+    "title": "Row prefix gets interpreted as a carriage return",
+    "body": "One-byte input, no extra columns. To reproduce:\n\n    >>> row_prefix(b\"\\r\")\n    b'\\r'\n\nThe output has to be the two literal bytes b'\\\\r', backslash followed by lowercase r. The logger just renders whatever the function returns.",
+    "call": "row_prefix(b\"\\r\")"
+  }
+]

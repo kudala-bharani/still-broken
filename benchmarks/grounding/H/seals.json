@@ -1,0 +1,27 @@
+{
+  "planner": "69dc3928b4feec949dfa76f4772a0a2bb915262ac67261ca053616b3905e468a",
+  "sample": "f3ccd860ec41aa0eba8a4fbf2af7abe91114a5c50a24754a7727c5c5ea476760",
+  "stages": {
+    "decisions": {
+      "sha256": "b62daac038b158b790ffa271de8109bd1c262f96141dc2b4403156ffcbf5bf1e",
+      "at": "2026-12-29T19:10:58+00:00"
+    },
+    "blinding": {
+      "sha256": "a1e7351525a59011dd812f6a50b7ea3b42d9d409da19421e2c8ec4ce4f19e977",
+      "at": "2026-12-29T19:10:58+00:00"
+    },
+    "reviews": {
+      "sha256": "f2984f09ac889704a513a6c87065b6a82b16e9cecb2f6bb88420d0f710c0e741",
+      "at": "2026-12-29T19:11:47+00:00"
+    },
+    "runs": {
+      "sha256": "2f32922a60d0ce8161e485cc141f7fcfcf6839d5b976e072d8f40ccb100636ca",
+      "at": "2026-12-29T19:12:15+00:00"
+    }
+  },
+  "files": {
+    "cases.json": "c2afdb0c50beffda6a1e8682ce894c1423d059beffe62e78d88ca958ddc867cc",
+    "records.json": "8888adda0a942f9ae53ac924aeabf5f435de5f12b964236e2a29f9d9d0ad4ec2",
+    "summary.json": "5c3a88c0c6b86408275057dd6dd307d598ce51ef4ec1877c1d1db4d4c9c9d130"
+  }
+}

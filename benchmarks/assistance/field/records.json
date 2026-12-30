@@ -1,0 +1,1217 @@
+{
+  "plan": "c8965e9ab6a1dd1e36fac305972573f98ffdebabf4d44b82c064ff1012993765",
+  "seal": "b6a5e014239a81483c1ca927528c6843eea177c45ec7cb4ece54ed4512884d73",
+  "at": "2026-12-29T05:00:22+00:00",
+  "rows": [
+    {
+      "id": "W01",
+      "call": "35d461955f7ae7a0cead3fad38499e304cacd73bbb96ced38aea72b4208b9291",
+      "votes": [
+        "508cde4865a46f0ce8ad8e262c1fa9e5c7590042d6d76d92abf657d9bc3f3fff",
+        "508cde4865a46f0ce8ad8e262c1fa9e5c7590042d6d76d92abf657d9bc3f3fff"
+      ],
+      "arms": {
+        "original": {
+          "guess": null,
+          "lines": null,
+          "ms": 42,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 46,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "848257c51555f225c2d48fd113ef868418dbe60378616cf88183bb8f5a6cf686",
+          "lines": [
+            5,
+            10
+          ],
+          "ms": 496,
+          "calls": 1,
+          "input_tokens": 691,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "W02",
+      "call": "75cfddc5c20ea268f117fbd7ec75c10ee70efc6e6f30e8a1dfb1b66a7f1dfba3",
+      "votes": [
+        null,
+        null
+      ],
+      "arms": {
+        "original": {
+          "guess": "7447c7833ee1711ab3f862f63c7479938dcb8d2f35019f48e226f3a4c45cad4c",
+          "lines": [
+            13,
+            13
+          ],
+          "ms": 474,
+          "calls": 1,
+          "input_tokens": 666,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        },
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 44,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "d6c91d82eb082da016cfc5f495200a4d5679a3490011c89427c2b61f083485e9",
+          "lines": [
+            17,
+            17
+          ],
+          "ms": 564,
+          "calls": 1,
+          "input_tokens": 833,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "W03",
+      "call": "5e8730d54796cc6872c150d14e84400f049a9ada444f7ee042c59bfd6505941b",
+      "votes": [
+        null,
+        null
+      ],
+      "arms": {
+        "original": {
+          "guess": null,
+          "lines": null,
+          "ms": 31,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 44,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 43,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "W04",
+      "call": "c5c6914a99ab060b075d65c4f22a1956f63f31b14400214c44f5790614d308f3",
+      "votes": [
+        null,
+        null
+      ],
+      "arms": {
+        "original": {
+          "guess": null,
+          "lines": null,
+          "ms": 38,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 43,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 61,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "W05",
+      "call": "8b4125ea85f348f7c105ce82bba3d328d8cb3ebeb5d8ef9682b94a2e7a027d43",
+      "votes": [
+        null,
+        null
+      ],
+      "arms": {
+        "original": {
+          "guess": null,
+          "lines": null,
+          "ms": 45,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 42,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 45,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "W06",
+      "call": "ce53fc3d0fb5b5906294ed2bbe09322b6ad175296fc15d95213c9c3a679eaa08",
+      "votes": [
+        null,
+        "9e21391e6a06a0632f0dc05fe74caf6cf36326bf737784c1390b82f694aaf3f4"
+      ],
+      "arms": {
+        "original": {
+          "guess": null,
+          "lines": null,
+          "ms": 43,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 50,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 49,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "W07",
+      "call": "7d30e10e47c7694bf3331381ac9494aa3706b89ea7ea90f8f1a8edceca621cb7",
+      "votes": [
+        null,
+        null
+      ],
+      "arms": {
+        "original": {
+          "guess": "0b228ca2d33058baa1252138d52762339be7f557f6337f37a29672e3aea23539",
+          "lines": [
+            8,
+            8
+          ],
+          "ms": 795,
+          "calls": 1,
+          "input_tokens": 1211,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        },
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 54,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "0b228ca2d33058baa1252138d52762339be7f557f6337f37a29672e3aea23539",
+          "lines": [
+            8,
+            8
+          ],
+          "ms": 891,
+          "calls": 1,
+          "input_tokens": 1375,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "W08",
+      "call": "1e1903e8d0071dda00d57d86050cca842567e3ef69fed28758524fead68a7202",
+      "votes": [
+        null,
+        null
+      ],
+      "arms": {
+        "original": {
+          "guess": "7c147bc43116e1035887565387cbd890251f7994b12318cf055c8d288e2c4b5d",
+          "lines": [
+            22,
+            22
+          ],
+          "ms": 586,
+          "calls": 1,
+          "input_tokens": 882,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        },
+        "rules": {
+          "guess": "7c147bc43116e1035887565387cbd890251f7994b12318cf055c8d288e2c4b5d",
+          "lines": [
+            22,
+            22
+          ],
+          "ms": 53,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "7c147bc43116e1035887565387cbd890251f7994b12318cf055c8d288e2c4b5d",
+          "lines": [
+            22,
+            22
+          ],
+          "ms": 718,
+          "calls": 1,
+          "input_tokens": 1046,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "W09",
+      "call": "82564b6b64bdcdc4c484162fbbc58d0036a0a8e8c7a75002ea0265dbcefecec5",
+      "votes": [
+        null,
+        null
+      ],
+      "arms": {
+        "original": {
+          "guess": null,
+          "lines": null,
+          "ms": 36,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 49,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 58,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "W10",
+      "call": "b761e8355d96c18217b1ba19d7daa93f58c6e2049834dc03eed42e770e9b5fb8",
+      "votes": [
+        null,
+        null
+      ],
+      "arms": {
+        "original": {
+          "guess": null,
+          "lines": null,
+          "ms": 55,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 43,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 45,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "W11",
+      "call": "824033bcf04bc600ba14cd04ee56618182bbad7c3d711fe9f32fec4b759805d5",
+      "votes": [
+        null,
+        null
+      ],
+      "arms": {
+        "original": {
+          "guess": "559f1e038c10582e3487574da0a8ad982627ef910966670b2604dde24ab552a5",
+          "lines": [
+            42,
+            42
+          ],
+          "ms": 768,
+          "calls": 1,
+          "input_tokens": 1188,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        },
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 51,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "559f1e038c10582e3487574da0a8ad982627ef910966670b2604dde24ab552a5",
+          "lines": [
+            42,
+            42
+          ],
+          "ms": 964,
+          "calls": 1,
+          "input_tokens": 1352,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "W12",
+      "call": "d76d1926cfbb92e21f47e768f7c448a9e0b5e34167da17c4af838aad975eaba9",
+      "votes": [
+        null,
+        null
+      ],
+      "arms": {
+        "original": {
+          "guess": "bf0d386341af3b97f476d37b2c6ddf72ca115359ec657a0dacdf024a7c1dd2e8",
+          "lines": [
+            38,
+            38
+          ],
+          "ms": 910,
+          "calls": 1,
+          "input_tokens": 1303,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        },
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 44,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "9140167813bdf42fccde1f2d2fc3c24bea33b2ee9de57b48501959e34e73cc59",
+          "lines": [
+            40,
+            40
+          ],
+          "ms": 942,
+          "calls": 1,
+          "input_tokens": 1467,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "W13",
+      "call": "3ebbfa4d4ae54b31dd1abfeb223f23ba7d8309f4803be20465ce688468d384b3",
+      "votes": [
+        "be56a3d9349a775a4bbb9e3dd75b71acd0cba11a2946618668e206a8ec03c78c",
+        "be56a3d9349a775a4bbb9e3dd75b71acd0cba11a2946618668e206a8ec03c78c"
+      ],
+      "arms": {
+        "original": {
+          "guess": null,
+          "lines": null,
+          "ms": 37,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 49,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 50,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "W14",
+      "call": "2eff9964e9240c78cb80b4fb4545b37d33e092406ee9ab0af2e3c05149104ceb",
+      "votes": [
+        "995363bdcdbbe94c22b2bff5ae73085d899af436962f1e5f6195e00d7a1fad16",
+        "352d015d1218a8f7d3ab139c67f2b1581bf6eca53b37c02108b2c133d66c823a"
+      ],
+      "arms": {
+        "original": {
+          "guess": null,
+          "lines": null,
+          "ms": 46,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 38,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 40,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "W15",
+      "call": "f05f64c9ec33525f489bcdaeac8fa1f5c6114b74c41ad4fee17d7edf95936e1c",
+      "votes": [
+        null,
+        null
+      ],
+      "arms": {
+        "original": {
+          "guess": null,
+          "lines": null,
+          "ms": 510,
+          "calls": 1,
+          "input_tokens": 679,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        },
+        "rules": {
+          "guess": "b0cd309f10cbe964b3e79abeda154b7ff49c9fe9ef2c27ddab34508a6a551f5e",
+          "lines": [
+            21,
+            21
+          ],
+          "ms": 50,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 624,
+          "calls": 1,
+          "input_tokens": 843,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "W16",
+      "call": "4dcff313e10bde3a0d27f246a92205cafd41e650a9a99e3d203e34d83ba83f59",
+      "votes": [
+        null,
+        null
+      ],
+      "arms": {
+        "original": {
+          "guess": null,
+          "lines": null,
+          "ms": 36,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "rules": {
+          "guess": "352d015d1218a8f7d3ab139c67f2b1581bf6eca53b37c02108b2c133d66c823a",
+          "lines": [
+            29,
+            29
+          ],
+          "ms": 45,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "352d015d1218a8f7d3ab139c67f2b1581bf6eca53b37c02108b2c133d66c823a",
+          "lines": [
+            29,
+            29
+          ],
+          "ms": 707,
+          "calls": 1,
+          "input_tokens": 981,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "W17",
+      "call": "73c4eae1f4e6e6dbe1116bfe07afb2b381b6341e598b3da07a92239a8a9754af",
+      "votes": [
+        null,
+        null
+      ],
+      "arms": {
+        "original": {
+          "guess": "1b803adc10c8ac24684826c55d9528f2bde3542d15f6f109acee9a4ce5f92803",
+          "lines": [
+            20,
+            20
+          ],
+          "ms": 692,
+          "calls": 1,
+          "input_tokens": 983,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        },
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 48,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "1b803adc10c8ac24684826c55d9528f2bde3542d15f6f109acee9a4ce5f92803",
+          "lines": [
+            20,
+            20
+          ],
+          "ms": 797,
+          "calls": 1,
+          "input_tokens": 1147,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "W18",
+      "call": "617f936e53354614ed7c227195174b3fd2d253197539a67e2dab8511a55c7dd9",
+      "votes": [
+        null,
+        null
+      ],
+      "arms": {
+        "original": {
+          "guess": "995363bdcdbbe94c22b2bff5ae73085d899af436962f1e5f6195e00d7a1fad16",
+          "lines": [
+            16,
+            16
+          ],
+          "ms": 588,
+          "calls": 1,
+          "input_tokens": 804,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        },
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 38,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "995363bdcdbbe94c22b2bff5ae73085d899af436962f1e5f6195e00d7a1fad16",
+          "lines": [
+            16,
+            16
+          ],
+          "ms": 660,
+          "calls": 1,
+          "input_tokens": 968,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "W19",
+      "call": "fe39e6cfb75d1b104149bcfe677753b38657471d606eb547b31b06cb6e587684",
+      "votes": [
+        null,
+        null
+      ],
+      "arms": {
+        "original": {
+          "guess": "f5cbccb70afc36a182d6f919f025419833c8fbc0b962f2486607a62a79c75c21",
+          "lines": [
+            21,
+            21
+          ],
+          "ms": 644,
+          "calls": 1,
+          "input_tokens": 989,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        },
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 50,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "f5cbccb70afc36a182d6f919f025419833c8fbc0b962f2486607a62a79c75c21",
+          "lines": [
+            21,
+            21
+          ],
+          "ms": 714,
+          "calls": 1,
+          "input_tokens": 1153,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "W20",
+      "call": "bd86b00e28df9cc5af18911d973abf5afe755ff0b1dc2e56882bef49393297d5",
+      "votes": [
+        null,
+        null
+      ],
+      "arms": {
+        "original": {
+          "guess": "162f4c27829ce8e6c862326f027107e7e918ae3f88fdb16e1ce7ea19f2935532",
+          "lines": [
+            11,
+            11
+          ],
+          "ms": 582,
+          "calls": 1,
+          "input_tokens": 844,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        },
+        "rules": {
+          "guess": "162f4c27829ce8e6c862326f027107e7e918ae3f88fdb16e1ce7ea19f2935532",
+          "lines": [
+            11,
+            11
+          ],
+          "ms": 41,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "162f4c27829ce8e6c862326f027107e7e918ae3f88fdb16e1ce7ea19f2935532",
+          "lines": [
+            11,
+            11
+          ],
+          "ms": 658,
+          "calls": 1,
+          "input_tokens": 1008,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "W21",
+      "call": "36b156dec6822a3f9b7807766670d81d79b5c63d0bb0edbb63a676b263f76752",
+      "votes": [
+        null,
+        null
+      ],
+      "arms": {
+        "original": {
+          "guess": null,
+          "lines": null,
+          "ms": 42,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 41,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 42,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "W22",
+      "call": "eabc1a868ba7ce532fddf81b15ee05123f0fba0fd6f79d6cfd6aae9d74902f70",
+      "votes": [
+        null,
+        null
+      ],
+      "arms": {
+        "original": {
+          "guess": null,
+          "lines": null,
+          "ms": 709,
+          "calls": 1,
+          "input_tokens": 1050,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        },
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 43,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 770,
+          "calls": 1,
+          "input_tokens": 1214,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "W23",
+      "call": "1f83048d6c1e7eef089a5a661fcb391261841a9380422e69ca27b739e866bc38",
+      "votes": [
+        null,
+        null
+      ],
+      "arms": {
+        "original": {
+          "guess": null,
+          "lines": null,
+          "ms": 41,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 50,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 44,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "W24",
+      "call": "a244e6cd5a892b3dd670960b7c2538d855807a08cf50e40365c20a29011e8709",
+      "votes": [
+        "ee76fe8ecb450e69a56652c92ff34a0f730d6b8162d981293f985e4ab6dfe19d",
+        "ee76fe8ecb450e69a56652c92ff34a0f730d6b8162d981293f985e4ab6dfe19d"
+      ],
+      "arms": {
+        "original": {
+          "guess": "108b5127b8ad0cda51e0762e1cfe1f32d745b32bf09361063e43d041698f4666",
+          "lines": [
+            33,
+            33
+          ],
+          "ms": 699,
+          "calls": 1,
+          "input_tokens": 1038,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        },
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 54,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "108b5127b8ad0cda51e0762e1cfe1f32d745b32bf09361063e43d041698f4666",
+          "lines": [
+            33,
+            33
+          ],
+          "ms": 769,
+          "calls": 1,
+          "input_tokens": 1202,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "W25",
+      "call": "5e26403a6d19680e0c72e82867e13e0514e7dbc3c33da3ec2bb7cd2bc5e932af",
+      "votes": [
+        null,
+        null
+      ],
+      "arms": {
+        "original": {
+          "guess": null,
+          "lines": null,
+          "ms": 40,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 56,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 48,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "W26",
+      "call": "e562b48b2156b32cb0cf1fe69ddf8b0fa249739b84fa8800e6eb6715f36bbb0b",
+      "votes": [
+        "9c8293c7868b29c95da05f61316d3fe52b10853954cd0492df9aa3ecd20c2ca2",
+        "9c8293c7868b29c95da05f61316d3fe52b10853954cd0492df9aa3ecd20c2ca2"
+      ],
+      "arms": {
+        "original": {
+          "guess": null,
+          "lines": null,
+          "ms": 39,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 48,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": null,
+          "lines": null,
+          "ms": 45,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "W27",
+      "call": "ef1f9c4866b605114446cb312f06aeea08ceb27d4c29a88a48301769cc0327ad",
+      "votes": [
+        "a6518b6626784dda86ad256666c4f59752f83bbd7c4363b57b89eb0234734ec6",
+        "a6518b6626784dda86ad256666c4f59752f83bbd7c4363b57b89eb0234734ec6"
+      ],
+      "arms": {
+        "original": {
+          "guess": "fe18ba61f2e336e3a5d92a0418236ee90bf0e254346e3f3c169ae5c9d8f5524e",
+          "lines": [
+            15,
+            15
+          ],
+          "ms": 643,
+          "calls": 1,
+          "input_tokens": 955,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        },
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 49,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "fe18ba61f2e336e3a5d92a0418236ee90bf0e254346e3f3c169ae5c9d8f5524e",
+          "lines": [
+            15,
+            15
+          ],
+          "ms": 744,
+          "calls": 1,
+          "input_tokens": 1119,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    },
+    {
+      "id": "W28",
+      "call": "3b8517d6b92093a54d92650b13f95652846b78c733d9c701d2348d53def4dfd0",
+      "votes": [
+        "fe18ba61f2e336e3a5d92a0418236ee90bf0e254346e3f3c169ae5c9d8f5524e",
+        "fe18ba61f2e336e3a5d92a0418236ee90bf0e254346e3f3c169ae5c9d8f5524e"
+      ],
+      "arms": {
+        "original": {
+          "guess": "fe18ba61f2e336e3a5d92a0418236ee90bf0e254346e3f3c169ae5c9d8f5524e",
+          "lines": [
+            11,
+            11
+          ],
+          "ms": 896,
+          "calls": 1,
+          "input_tokens": 1316,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        },
+        "rules": {
+          "guess": null,
+          "lines": null,
+          "ms": 49,
+          "calls": 0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "errors": 0,
+          "rejections": 0
+        },
+        "local": {
+          "guess": "fe18ba61f2e336e3a5d92a0418236ee90bf0e254346e3f3c169ae5c9d8f5524e",
+          "lines": [
+            11,
+            11
+          ],
+          "ms": 1030,
+          "calls": 1,
+          "input_tokens": 1480,
+          "output_tokens": 6,
+          "errors": 0,
+          "rejections": 0
+        }
+      }
+    }
+  ]
+}

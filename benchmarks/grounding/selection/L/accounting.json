@@ -1,0 +1,72 @@
+{
+  "strata": {
+    "new": {
+      "requested": 45,
+      "empty": 0,
+      "ranked": 10762,
+      "fetched_references": 1699,
+      "metadata": 11577,
+      "inversions": 6,
+      "exhaustive": 43,
+      "strict": 2,
+      "screened": 10644,
+      "references": 1681,
+      "without_references": 6601,
+      "guarded": 2597,
+      "participating": 4,
+      "pre_diff": 9,
+      "admitted": 7
+    },
+    "returning": {
+      "requested": 41,
+      "empty": 32,
+      "ranked": 1985,
+      "fetched_references": 333,
+      "metadata": 22851,
+      "inversions": 12,
+      "exhaustive": 39,
+      "strict": 0,
+      "participating": 1,
+      "omitted": 2,
+      "skip_prior_denial": 2,
+      "screened": 1985,
+      "without_references": 1421,
+      "guarded": 260,
+      "references": 333,
+      "pre_diff": 1,
+      "admitted": 1
+    }
+  },
+  "release_support": {
+    "unknown": 3,
+    "confirmed": 5
+  },
+  "release_decisions": {
+    "no_compatible_wheel": 3,
+    "candidate": 5
+  },
+  "dispositions": {
+    "excluded": 602,
+    "scope": 620,
+    "setup": 349,
+    "not_issue": 130,
+    "new": 186,
+    "after_fix": 14,
+    "not_failure": 14,
+    "omitted": 27,
+    "no_input": 25,
+    "ambiguous": 1,
+    "not_earlier": 30,
+    "no_expectation": 7,
+    "selected": 8,
+    "prior_text": 1
+  },
+  "pre_diff_rejections": {
+    "omitted": 2
+  },
+  "assertion_types": {
+    "exception": 2,
+    "value": 5,
+    "assertion": 1
+  }
+}

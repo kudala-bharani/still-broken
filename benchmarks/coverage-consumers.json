@@ -1,0 +1,1126 @@
+{
+  "started": "2026-12-29T00:24:10+00:00",
+  "finished": "2026-12-29T00:24:19+00:00",
+  "groups": {
+    "click": [
+      {
+        "repo": "sima-neat/sima-cli",
+        "number": 533,
+        "created_at": "2026-12-28T22:07:49Z",
+        "sha256": "00ac03d48aa084bda114f33160bdd9649fba85eccc401bac555cca5318deda4c",
+        "skip": false,
+        "stratum": "downstream",
+        "baseline": "unsupported",
+        "upgrade": null
+      },
+      {
+        "repo": "sectrend-cn/pluvy",
+        "number": 152,
+        "created_at": "2026-12-27T01:48:15Z",
+        "sha256": "8c5dec17f69a7a348006b92024895d197f2fc9106f6c7455c4ebcb0c5d8dec0c",
+        "skip": false,
+        "stratum": "downstream",
+        "baseline": "clarify",
+        "upgrade": null
+      }
+    ],
+    "jsonpath-ng": [],
+    "pydash": [
+      {
+        "repo": "jiwanizakir-autopr-practice/pydash-281",
+        "number": 1,
+        "created_at": "2026-10-14T14:52:41Z",
+        "sha256": "25b3ede12431eff9134db2c90cc82e154a8b61f0664a65a8821690bc695c3726",
+        "skip": false,
+        "stratum": "downstream",
+        "baseline": "unsupported",
+        "upgrade": null,
+        "example": {
+          "key": "91316f7ab33f",
+          "package": "pydash",
+          "operation": "truncate",
+          "input_sha256": "22d2eefca6cd7001c70a28ded25bc7b41e3151fc7173b0d449105742125766e8",
+          "readout_sha256": "fa63bb768350e2a5d8dae48c11e89a4918f63652d58097e85ebfdc1c5e5b5088",
+          "observed": [
+            "5.0.1",
+            "6.0.2",
+            "7.0.7",
+            "8.0.4",
+            "8.0.5",
+            "8.0.6",
+            "8.1.0"
+          ],
+          "failed": [],
+          "variants": 1,
+          "variants_without_paths": 1,
+          "reported": null,
+          "reviews": [
+            {
+              "fit": "exact",
+              "version": "none",
+              "symptom": [
+                "5.0.1",
+                "6.0.2",
+                "7.0.7",
+                "8.0.4",
+                "8.0.5",
+                "8.0.6",
+                "8.1.0"
+              ]
+            },
+            {
+              "fit": "exact",
+              "version": "none",
+              "symptom": [
+                "5.0.1",
+                "6.0.2",
+                "7.0.7",
+                "8.0.4",
+                "8.0.5",
+                "8.0.6",
+                "8.1.0"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "markdown": [
+      {
+        "repo": "eslint/markdown",
+        "number": 796,
+        "created_at": "2026-12-27T12:46:44Z",
+        "sha256": "69d86a00cf83afe4e73bdca6a918ad91d1bb49680e345e11395e7929230a1b75",
+        "skip": false,
+        "stratum": "downstream",
+        "baseline": "clarify",
+        "upgrade": null,
+        "example": {
+          "key": "ed871e10b433",
+          "package": "markdown",
+          "operation": "render",
+          "input_sha256": "8ddb891e248720b5bcf55b0ef842c35e264d15015dd16bfd703f60e602541f6b",
+          "readout_sha256": "61ae648a1014af52a7a3a7e669066722e6c22cb80645a57ee4b953814170ebb8",
+          "observed": [
+            "3.4.4",
+            "3.5.2",
+            "3.6",
+            "3.7",
+            "3.8.2",
+            "3.9",
+            "3.10",
+            "3.10.1",
+            "3.10.2",
+            "3.10.3",
+            "3.11",
+            "3.11.1",
+            "3.11.2",
+            "3.11.3",
+            "3.11.4",
+            "3.11.5"
+          ],
+          "failed": [],
+          "variants": 3,
+          "variants_without_paths": 3,
+          "reported": null,
+          "reviews": [
+            {
+              "fit": "different",
+              "version": "none"
+            },
+            {
+              "fit": "different",
+              "version": "none"
+            }
+          ]
+        }
+      }
+    ],
+    "python-dateutil": [
+      {
+        "repo": "TigreGotico/chronologia",
+        "number": 2324,
+        "created_at": "2026-12-28T01:29:12Z",
+        "sha256": "6c7ad9304e2593a1f77ea723746fd87748b94ab06aa16bb55c4fa78506eb7071",
+        "skip": false,
+        "stratum": "downstream",
+        "baseline": "unsupported",
+        "upgrade": null
+      },
+      {
+        "repo": "IBM/python-sdk-core",
+        "number": 262,
+        "created_at": "2026-12-24T07:03:04Z",
+        "sha256": "36972c15c46185533b939dc81810da208829056df2d8fbab295bf01de171179b",
+        "skip": false,
+        "stratum": "downstream",
+        "baseline": "unsupported",
+        "upgrade": null,
+        "example": {
+          "key": "5ecebe886daa",
+          "package": "python-dateutil",
+          "operation": "series",
+          "input_sha256": "cce9e3c2680d70e702128ef52fc9fe0f459020381a55f7bf28f3500f66db7248",
+          "readout_sha256": "7fa0512316bebc6a6aae77bf67a469dfdc8feedee4c1b528f148705ef252242a",
+          "observed": [
+            "2.7.0",
+            "2.7.5",
+            "2.8.0",
+            "2.8.1",
+            "2.8.2",
+            "2.9.0",
+            "2.9.0.post0",
+            "3.0.0",
+            "4.0.0"
+          ],
+          "failed": [],
+          "variants": 1,
+          "variants_without_paths": 1,
+          "reported": "3.0.0",
+          "reviews": [
+            {
+              "fit": "illustration",
+              "version": "3.0.0"
+            },
+            {
+              "fit": "partial",
+              "version": "3.0.0"
+            }
+          ]
+        }
+      },
+      {
+        "repo": "AnvarB05/Padel-analytics",
+        "number": 1,
+        "created_at": "2026-12-19T20:52:54Z",
+        "sha256": "4e39dcf8a2d3b0901908abd93fd86b6c90ff103962488e98cb49a9b153081bf3",
+        "skip": false,
+        "stratum": "downstream",
+        "baseline": "unsupported",
+        "upgrade": null
+      },
+      {
+        "repo": "PrefectHQ/prefect",
+        "number": 24460,
+        "created_at": "2026-12-16T17:42:46Z",
+        "sha256": "84c87ea1935d0d6e63b6c639f99663895b69f9d091c91b423a602b990bddf038",
+        "skip": false,
+        "stratum": "downstream",
+        "baseline": "unsupported",
+        "upgrade": null,
+        "example": {
+          "key": "e148f0104e1c",
+          "package": "python-dateutil",
+          "operation": "parse",
+          "input_sha256": "fd130b222e3bc0b57ca72f39603d453fcbb0963af89cb22c025e8571b552a50e",
+          "readout_sha256": "af5f395a342e9e1bf21c42108812bbc37be9c8bdf891461d00b2b561579fed98",
+          "observed": [
+            "2.7.0",
+            "2.7.5",
+            "2.8.0",
+            "2.8.1",
+            "2.8.2",
+            "2.9.0",
+            "2.9.0.post0",
+            "3.0.0",
+            "4.0.0"
+          ],
+          "failed": [],
+          "variants": 1,
+          "variants_without_paths": 1,
+          "reported": null,
+          "reviews": [
+            {
+              "fit": "different",
+              "version": "none"
+            },
+            {
+              "fit": "different",
+              "version": "none"
+            }
+          ]
+        }
+      },
+      {
+        "repo": "boto/boto3",
+        "number": 4890,
+        "created_at": "2026-12-14T21:39:32Z",
+        "sha256": "cf8a1e34e23990ecf4c5f7ffd7bb19e8b5efa7ed1dbb7e5e19370c8087fcfb73",
+        "skip": false,
+        "stratum": "downstream",
+        "baseline": "clarify",
+        "upgrade": null
+      },
+      {
+        "repo": "vacanza/holidays",
+        "number": 4588,
+        "created_at": "2026-12-14T14:29:25Z",
+        "sha256": "98426f9c3b9e0a07464e50230a311fc510f381ad4d1d959cfd1d879c43f4fc16",
+        "skip": false,
+        "stratum": "downstream",
+        "baseline": "clarify",
+        "upgrade": null
+      },
+      {
+        "repo": "anufrievroman/calcure",
+        "number": 178,
+        "created_at": "2026-12-10T04:39:12Z",
+        "sha256": "b736d6c5e44b15e41db64642b2a3b50579a1df5e2bf9e96fb5cac540d4f43899",
+        "skip": false,
+        "stratum": "downstream",
+        "baseline": "clarify",
+        "upgrade": null
+      },
+      {
+        "repo": "LorenFrankLab/trodes_to_nwb",
+        "number": 216,
+        "created_at": "2026-12-09T03:33:50Z",
+        "sha256": "74e7f7cdb6fb67d8962be563704e0d80da3d0f67a8a95e6fb34c82fa65d20347",
+        "skip": false,
+        "stratum": "downstream",
+        "baseline": "unsupported",
+        "upgrade": null
+      },
+      {
+        "repo": "astral-sh/ty",
+        "number": 5200,
+        "created_at": "2026-12-02T17:28:51Z",
+        "sha256": "452140f5fd523338ecbe3107c32b5a5c295f06fc811fcd91b4d0d93def307705",
+        "skip": false,
+        "stratum": "downstream",
+        "baseline": "clarify",
+        "upgrade": null
+      },
+      {
+        "repo": "OpenVoiceOS/ovos-utils",
+        "number": 477,
+        "created_at": "2026-11-27T07:23:41Z",
+        "sha256": "996a405a3edf04bd7fc59836591b348610b931481122a63243e5d35605f49e48",
+        "skip": false,
+        "stratum": "downstream",
+        "baseline": "unsupported",
+        "upgrade": null,
+        "example": {
+          "key": "0f5e9f5743a8",
+          "package": "python-dateutil",
+          "operation": "parse",
+          "input_sha256": "f9069d46d844714a148c606fb1ee5fd7e970186a8dadec70cd8fc683659f5156",
+          "readout_sha256": "9cfec4f25d5c08084a5687e5fbeae5d2577086b2b6f68ea25cf921efc3ba86d4",
+          "observed": [
+            "2.7.0",
+            "2.7.5",
+            "2.8.0",
+            "2.8.1",
+            "2.8.2",
+            "2.9.0",
+            "2.9.0.post0",
+            "3.0.0",
+            "4.0.0"
+          ],
+          "failed": [],
+          "variants": 1,
+          "variants_without_paths": 1,
+          "reported": null,
+          "reviews": [
+            {
+              "fit": "exact",
+              "version": "none",
+              "symptom": [
+                "2.7.0",
+                "2.7.5",
+                "2.8.0",
+                "2.8.1",
+                "2.8.2",
+                "2.9.0",
+                "2.9.0.post0",
+                "3.0.0",
+                "4.0.0"
+              ]
+            },
+            {
+              "fit": "exact",
+              "version": "none",
+              "symptom": [
+                "2.7.0",
+                "2.7.5",
+                "2.8.0",
+                "2.8.1",
+                "2.8.2",
+                "2.9.0",
+                "2.9.0.post0",
+                "3.0.0",
+                "4.0.0"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "repo": "TigreGotico/chronologia",
+        "number": 1431,
+        "created_at": "2026-11-26T03:23:35Z",
+        "sha256": "688ca8381064230b48b7f7b937d89c7baeba4ccdb5036ce9f615f4bdd9c67ae6",
+        "skip": false,
+        "stratum": "downstream",
+        "baseline": "clarify",
+        "upgrade": null
+      },
+      {
+        "repo": "rueckstiess/mtools",
+        "number": 988,
+        "created_at": "2026-11-23T10:52:51Z",
+        "sha256": "b4573cf1fd508ea344b075e1876693e33eb96707b26e0f4c1348ca10ec1da897",
+        "skip": false,
+        "stratum": "downstream",
+        "baseline": "unsupported",
+        "upgrade": null
+      },
+      {
+        "repo": "PyCalendar/icalendar",
+        "number": 2142,
+        "created_at": "2026-11-17T17:13:08Z",
+        "sha256": "748ff83153903bbd1094b5fd2bf7f61ff4ce11e8e0f037a693bf91889de9b51f",
+        "skip": false,
+        "stratum": "downstream",
+        "baseline": "unsupported",
+        "upgrade": null
+      },
+      {
+        "repo": "rajanjava/dateutil-private",
+        "number": 2,
+        "created_at": "2026-11-17T07:49:45Z",
+        "sha256": "8554cedd060326f0b6e2a20a85be8b1d93ef130c8bb9dc1d13fbe3bc1fa5fafd",
+        "skip": false,
+        "stratum": "downstream",
+        "baseline": "unsupported",
+        "upgrade": null,
+        "example": {
+          "key": "cdb8d1d3c666",
+          "package": "python-dateutil",
+          "operation": "rrulestr",
+          "input_sha256": "eae1f7c3d065691bca3f231ecc19d63d6ecc3346a97ad614b3f407c8ced10041",
+          "readout_sha256": "f51e044c992e078048e7db471ba2e622f8f92ede4fbfbf8113345805fe4894ca",
+          "observed": [
+            "2.7.0",
+            "2.7.5",
+            "2.8.0",
+            "2.8.1",
+            "2.8.2",
+            "2.9.0",
+            "2.9.0.post0",
+            "3.0.0",
+            "4.0.0"
+          ],
+          "failed": [],
+          "variants": 1,
+          "variants_without_paths": 1,
+          "reported": null,
+          "reviews": [
+            {
+              "fit": "exact",
+              "version": "none",
+              "symptom": [
+                "2.7.0",
+                "2.7.5",
+                "2.8.0",
+                "2.8.1",
+                "2.8.2",
+                "2.9.0",
+                "2.9.0.post0",
+                "3.0.0",
+                "4.0.0"
+              ]
+            },
+            {
+              "fit": "exact",
+              "version": "none",
+              "symptom": [
+                "2.7.0",
+                "2.7.5",
+                "2.8.0",
+                "2.8.1",
+                "2.8.2",
+                "2.9.0",
+                "2.9.0.post0",
+                "3.0.0",
+                "4.0.0"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "repo": "python/typeshed",
+        "number": 16817,
+        "created_at": "2026-11-16T05:16:27Z",
+        "sha256": "0673a6afd1b7fc68be67f2b4f303f9344d2d89562dccdc1a324e435a3b1d736a",
+        "skip": false,
+        "stratum": "downstream",
+        "baseline": "unsupported",
+        "upgrade": null,
+        "example": {
+          "key": "5cc4d3fe5629",
+          "package": "python-dateutil",
+          "operation": "parse",
+          "input_sha256": "8494d02a1e3d520c3d8c39e2987a6fa0ed62a5cff16c866f85893f9cf2a3d164",
+          "readout_sha256": "97764e372c9eeefe2ee9a0d942ee92ca98a3f82c2827d78b2fb30d59e737474e",
+          "observed": [
+            "2.7.0",
+            "2.7.5",
+            "2.8.0",
+            "2.8.1",
+            "2.8.2",
+            "2.9.0",
+            "2.9.0.post0",
+            "3.0.0",
+            "4.0.0"
+          ],
+          "failed": [],
+          "variants": 2,
+          "variants_without_paths": 2,
+          "reported": "2.9.0.post0",
+          "reviews": [
+            {
+              "fit": "different",
+              "version": "2.9.0.post0"
+            },
+            {
+              "fit": "different",
+              "version": "2.9.0.post0"
+            }
+          ]
+        }
+      },
+      {
+        "repo": "PrefectHQ/prefect",
+        "number": 23887,
+        "created_at": "2026-11-13T17:15:57Z",
+        "sha256": "89b0b3fced161b01b99c802415933b889ab29e82d99fc577838556100430bec0",
+        "skip": false,
+        "stratum": "downstream",
+        "baseline": "unsupported",
+        "upgrade": null
+      },
+      {
+        "repo": "NatLabRockies/infrasys",
+        "number": 188,
+        "created_at": "2026-11-12T00:06:31Z",
+        "sha256": "9c08b72612b72bec4c11c71599a3097e490c2410e2c380a5ba8a11709934dee2",
+        "skip": false,
+        "stratum": "downstream",
+        "baseline": "unsupported",
+        "upgrade": null
+      },
+      {
+        "repo": "pst-group/pysystemtrade",
+        "number": 1698,
+        "created_at": "2026-11-03T05:21:15Z",
+        "sha256": "62e277b6c3da40319191083e1d96aeeff10b96795dacb6eb9279583bd7391e32",
+        "skip": false,
+        "stratum": "downstream",
+        "baseline": "unsupported",
+        "upgrade": null,
+        "example": {
+          "key": "af9e26da0bf0",
+          "package": "python-dateutil",
+          "operation": "parse",
+          "input_sha256": "093321cb9bc44146c5e4fa4643cdf2471c0052a6fee72bd2d8b5f500931515c5",
+          "readout_sha256": "29a1e8803b8dba86cb339cf0fae22c320a52716a12c133ea2562193c5b6f5e15",
+          "observed": [
+            "2.7.0",
+            "2.7.5",
+            "2.8.0",
+            "2.8.1",
+            "2.8.2",
+            "2.9.0",
+            "2.9.0.post0",
+            "3.0.0",
+            "4.0.0"
+          ],
+          "failed": [],
+          "variants": 1,
+          "variants_without_paths": 1,
+          "reported": null,
+          "reviews": [
+            {
+              "fit": "different",
+              "version": "none"
+            },
+            {
+              "fit": "different",
+              "version": "none"
+            }
+          ]
+        }
+      },
+      {
+        "repo": "matrixorigin/matrixone",
+        "number": 31967,
+        "created_at": "2026-11-01T03:33:51Z",
+        "sha256": "bb383b1ccad35822e521f3ccfd69217eface70ffe09efc98d9c2659ecc1df087",
+        "skip": true,
+        "stratum": "downstream",
+        "baseline": "withheld",
+        "upgrade": null
+      },
+      {
+        "repo": "smartsheet/smartsheet-python-sdk",
+        "number": 174,
+        "created_at": "2026-10-28T21:02:58Z",
+        "sha256": "8adb4e93a369407e547d17a02c9a78919f2905b19106dc0d2a639062f3d683bf",
+        "skip": false,
+        "stratum": "downstream",
+        "baseline": "unsupported",
+        "upgrade": null
+      }
+    ]
+  },
+  "lock": "9b56e6a8e1bd1404eaa0567db430ef19b6c341eb06068841649397530a6988f3",
+  "packet_hashes": {
+    "fit.json": "9c5bbe111ed99a39ca95b75555ce9f46e084d0fad885bb05bf03fa00357b7a45",
+    "outputs.json": "87efff81a7157d27729d2a4f1e068244f1fdb6aae16b55a9f8b515c3af7fddc9",
+    "predictions.json": "f171981945dbb8e465956a4ebcc091ef22606d7f2c5b42bdc92143338c78cd79",
+    "fit-a.json": "57e36c11f3a1319afa059d4cfc3c91bfa7cad288d01ecd13ef6e4c5fd755d19d",
+    "fit-b.json": "fafa606a16bccd45929258db4209697da6e0303caf8110c2963ce5dbfc6372cf",
+    "symptoms.json": "f260a7bd364c30fae0471114f3de705deadbb15abdad8583a92fcc7a0e13f4b6",
+    "observed-a.json": "3d43237c01b42910d78634314028891c4b2f59d2a1f3916bc84d635615096844",
+    "observed-b.json": "3d43237c01b42910d78634314028891c4b2f59d2a1f3916bc84d635615096844"
+  },
+  "scores": {
+    "click": {
+      "previous": {
+        "total": 2,
+        "withheld": 0,
+        "original": 0,
+        "combined": 0,
+        "gained": 0,
+        "lost": 0,
+        "symptom_observed": 0,
+        "upgrade_actions": 0,
+        "both_candidates": 0,
+        "no_candidate": 2,
+        "strata": {
+          "downstream": {
+            "total": 2,
+            "original": 0,
+            "combined": 0,
+            "symptom_observed": 0
+          }
+        },
+        "fixed": {
+          "presented": 0,
+          "both_exact": 0,
+          "executable": 0,
+          "grade_counts": {},
+          "different": 0,
+          "different_without_paths": 0,
+          "affected_named": 0,
+          "affected_tested": 0,
+          "affected_detected": 0,
+          "symptom_observed": 0,
+          "symptom_on_affected": 0,
+          "measurements": 0,
+          "failed": 0
+        },
+        "example": {
+          "presented": 0,
+          "both_exact": 0,
+          "executable": 0,
+          "grade_counts": {},
+          "different": 0,
+          "different_without_paths": 0,
+          "affected_named": 0,
+          "affected_tested": 0,
+          "affected_detected": 0,
+          "symptom_observed": 0,
+          "symptom_on_affected": 0,
+          "measurements": 0,
+          "failed": 0
+        }
+      },
+      "revised": {
+        "total": 2,
+        "withheld": 0,
+        "original": 0,
+        "combined": 0,
+        "gained": 0,
+        "lost": 0,
+        "symptom_observed": 0,
+        "upgrade_actions": 0,
+        "both_candidates": 0,
+        "no_candidate": 2,
+        "strata": {
+          "downstream": {
+            "total": 2,
+            "original": 0,
+            "combined": 0,
+            "symptom_observed": 0
+          }
+        },
+        "fixed": {
+          "presented": 0,
+          "both_exact": 0,
+          "executable": 0,
+          "grade_counts": {},
+          "different": 0,
+          "different_without_paths": 0,
+          "affected_named": 0,
+          "affected_tested": 0,
+          "affected_detected": 0,
+          "symptom_observed": 0,
+          "symptom_on_affected": 0,
+          "measurements": 0,
+          "failed": 0
+        },
+        "example": {
+          "presented": 0,
+          "both_exact": 0,
+          "executable": 0,
+          "grade_counts": {},
+          "different": 0,
+          "different_without_paths": 0,
+          "affected_named": 0,
+          "affected_tested": 0,
+          "affected_detected": 0,
+          "symptom_observed": 0,
+          "symptom_on_affected": 0,
+          "measurements": 0,
+          "failed": 0
+        }
+      },
+      "paired": {
+        "kept": 0,
+        "gained": 0,
+        "lost": 0,
+        "neither": 2
+      }
+    },
+    "jsonpath-ng": {
+      "previous": {
+        "total": 0,
+        "withheld": 0,
+        "original": 0,
+        "combined": 0,
+        "gained": 0,
+        "lost": 0,
+        "symptom_observed": 0,
+        "upgrade_actions": 0,
+        "both_candidates": 0,
+        "no_candidate": 0,
+        "strata": {},
+        "fixed": {
+          "presented": 0,
+          "both_exact": 0,
+          "executable": 0,
+          "grade_counts": {},
+          "different": 0,
+          "different_without_paths": 0,
+          "affected_named": 0,
+          "affected_tested": 0,
+          "affected_detected": 0,
+          "symptom_observed": 0,
+          "symptom_on_affected": 0,
+          "measurements": 0,
+          "failed": 0
+        },
+        "example": {
+          "presented": 0,
+          "both_exact": 0,
+          "executable": 0,
+          "grade_counts": {},
+          "different": 0,
+          "different_without_paths": 0,
+          "affected_named": 0,
+          "affected_tested": 0,
+          "affected_detected": 0,
+          "symptom_observed": 0,
+          "symptom_on_affected": 0,
+          "measurements": 0,
+          "failed": 0
+        }
+      },
+      "revised": {
+        "total": 0,
+        "withheld": 0,
+        "original": 0,
+        "combined": 0,
+        "gained": 0,
+        "lost": 0,
+        "symptom_observed": 0,
+        "upgrade_actions": 0,
+        "both_candidates": 0,
+        "no_candidate": 0,
+        "strata": {},
+        "fixed": {
+          "presented": 0,
+          "both_exact": 0,
+          "executable": 0,
+          "grade_counts": {},
+          "different": 0,
+          "different_without_paths": 0,
+          "affected_named": 0,
+          "affected_tested": 0,
+          "affected_detected": 0,
+          "symptom_observed": 0,
+          "symptom_on_affected": 0,
+          "measurements": 0,
+          "failed": 0
+        },
+        "example": {
+          "presented": 0,
+          "both_exact": 0,
+          "executable": 0,
+          "grade_counts": {},
+          "different": 0,
+          "different_without_paths": 0,
+          "affected_named": 0,
+          "affected_tested": 0,
+          "affected_detected": 0,
+          "symptom_observed": 0,
+          "symptom_on_affected": 0,
+          "measurements": 0,
+          "failed": 0
+        }
+      },
+      "paired": {
+        "kept": 0,
+        "gained": 0,
+        "lost": 0,
+        "neither": 0
+      }
+    },
+    "pydash": {
+      "previous": {
+        "total": 1,
+        "withheld": 0,
+        "original": 0,
+        "combined": 0,
+        "gained": 0,
+        "lost": 0,
+        "symptom_observed": 0,
+        "upgrade_actions": 0,
+        "both_candidates": 0,
+        "no_candidate": 1,
+        "strata": {
+          "downstream": {
+            "total": 1,
+            "original": 0,
+            "combined": 0,
+            "symptom_observed": 0
+          }
+        },
+        "fixed": {
+          "presented": 0,
+          "both_exact": 0,
+          "executable": 0,
+          "grade_counts": {},
+          "different": 0,
+          "different_without_paths": 0,
+          "affected_named": 0,
+          "affected_tested": 0,
+          "affected_detected": 0,
+          "symptom_observed": 0,
+          "symptom_on_affected": 0,
+          "measurements": 0,
+          "failed": 0
+        },
+        "example": {
+          "presented": 0,
+          "both_exact": 0,
+          "executable": 0,
+          "grade_counts": {},
+          "different": 0,
+          "different_without_paths": 0,
+          "affected_named": 0,
+          "affected_tested": 0,
+          "affected_detected": 0,
+          "symptom_observed": 0,
+          "symptom_on_affected": 0,
+          "measurements": 0,
+          "failed": 0
+        }
+      },
+      "revised": {
+        "total": 1,
+        "withheld": 0,
+        "original": 0,
+        "combined": 1,
+        "gained": 1,
+        "lost": 0,
+        "symptom_observed": 1,
+        "upgrade_actions": 0,
+        "both_candidates": 0,
+        "no_candidate": 0,
+        "strata": {
+          "downstream": {
+            "total": 1,
+            "original": 0,
+            "combined": 1,
+            "symptom_observed": 1
+          }
+        },
+        "fixed": {
+          "presented": 0,
+          "both_exact": 0,
+          "executable": 0,
+          "grade_counts": {},
+          "different": 0,
+          "different_without_paths": 0,
+          "affected_named": 0,
+          "affected_tested": 0,
+          "affected_detected": 0,
+          "symptom_observed": 0,
+          "symptom_on_affected": 0,
+          "measurements": 0,
+          "failed": 0
+        },
+        "example": {
+          "presented": 1,
+          "both_exact": 1,
+          "executable": 1,
+          "grade_counts": {
+            "exact": 1
+          },
+          "different": 0,
+          "different_without_paths": 0,
+          "affected_named": 0,
+          "affected_tested": 0,
+          "affected_detected": 0,
+          "symptom_observed": 1,
+          "symptom_on_affected": 0,
+          "measurements": 7,
+          "failed": 0
+        }
+      },
+      "paired": {
+        "kept": 0,
+        "gained": 1,
+        "lost": 0,
+        "neither": 0
+      }
+    },
+    "markdown": {
+      "previous": {
+        "total": 1,
+        "withheld": 0,
+        "original": 0,
+        "combined": 0,
+        "gained": 0,
+        "lost": 0,
+        "symptom_observed": 0,
+        "upgrade_actions": 0,
+        "both_candidates": 0,
+        "no_candidate": 1,
+        "strata": {
+          "downstream": {
+            "total": 1,
+            "original": 0,
+            "combined": 0,
+            "symptom_observed": 0
+          }
+        },
+        "fixed": {
+          "presented": 0,
+          "both_exact": 0,
+          "executable": 0,
+          "grade_counts": {},
+          "different": 0,
+          "different_without_paths": 0,
+          "affected_named": 0,
+          "affected_tested": 0,
+          "affected_detected": 0,
+          "symptom_observed": 0,
+          "symptom_on_affected": 0,
+          "measurements": 0,
+          "failed": 0
+        },
+        "example": {
+          "presented": 0,
+          "both_exact": 0,
+          "executable": 0,
+          "grade_counts": {},
+          "different": 0,
+          "different_without_paths": 0,
+          "affected_named": 0,
+          "affected_tested": 0,
+          "affected_detected": 0,
+          "symptom_observed": 0,
+          "symptom_on_affected": 0,
+          "measurements": 0,
+          "failed": 0
+        }
+      },
+      "revised": {
+        "total": 1,
+        "withheld": 0,
+        "original": 0,
+        "combined": 0,
+        "gained": 0,
+        "lost": 0,
+        "symptom_observed": 0,
+        "upgrade_actions": 0,
+        "both_candidates": 0,
+        "no_candidate": 0,
+        "strata": {
+          "downstream": {
+            "total": 1,
+            "original": 0,
+            "combined": 0,
+            "symptom_observed": 0
+          }
+        },
+        "fixed": {
+          "presented": 0,
+          "both_exact": 0,
+          "executable": 0,
+          "grade_counts": {},
+          "different": 0,
+          "different_without_paths": 0,
+          "affected_named": 0,
+          "affected_tested": 0,
+          "affected_detected": 0,
+          "symptom_observed": 0,
+          "symptom_on_affected": 0,
+          "measurements": 0,
+          "failed": 0
+        },
+        "example": {
+          "presented": 1,
+          "both_exact": 0,
+          "executable": 0,
+          "grade_counts": {
+            "different": 1
+          },
+          "different": 0,
+          "different_without_paths": 0,
+          "affected_named": 0,
+          "affected_tested": 0,
+          "affected_detected": 0,
+          "symptom_observed": 0,
+          "symptom_on_affected": 0,
+          "measurements": 16,
+          "failed": 0
+        }
+      },
+      "paired": {
+        "kept": 0,
+        "gained": 0,
+        "lost": 0,
+        "neither": 1
+      }
+    },
+    "python-dateutil": {
+      "previous": {
+        "total": 20,
+        "withheld": 1,
+        "original": 0,
+        "combined": 0,
+        "gained": 0,
+        "lost": 0,
+        "symptom_observed": 0,
+        "upgrade_actions": 0,
+        "both_candidates": 0,
+        "no_candidate": 20,
+        "strata": {
+          "downstream": {
+            "total": 20,
+            "original": 0,
+            "combined": 0,
+            "symptom_observed": 0
+          }
+        },
+        "fixed": {
+          "presented": 0,
+          "both_exact": 0,
+          "executable": 0,
+          "grade_counts": {},
+          "different": 0,
+          "different_without_paths": 0,
+          "affected_named": 0,
+          "affected_tested": 0,
+          "affected_detected": 0,
+          "symptom_observed": 0,
+          "symptom_on_affected": 0,
+          "measurements": 0,
+          "failed": 0
+        },
+        "example": {
+          "presented": 0,
+          "both_exact": 0,
+          "executable": 0,
+          "grade_counts": {},
+          "different": 0,
+          "different_without_paths": 0,
+          "affected_named": 0,
+          "affected_tested": 0,
+          "affected_detected": 0,
+          "symptom_observed": 0,
+          "symptom_on_affected": 0,
+          "measurements": 0,
+          "failed": 0
+        }
+      },
+      "revised": {
+        "total": 20,
+        "withheld": 1,
+        "original": 0,
+        "combined": 2,
+        "gained": 2,
+        "lost": 0,
+        "symptom_observed": 2,
+        "upgrade_actions": 0,
+        "both_candidates": 0,
+        "no_candidate": 14,
+        "strata": {
+          "downstream": {
+            "total": 20,
+            "original": 0,
+            "combined": 2,
+            "symptom_observed": 2
+          }
+        },
+        "fixed": {
+          "presented": 0,
+          "both_exact": 0,
+          "executable": 0,
+          "grade_counts": {},
+          "different": 0,
+          "different_without_paths": 0,
+          "affected_named": 0,
+          "affected_tested": 0,
+          "affected_detected": 0,
+          "symptom_observed": 0,
+          "symptom_on_affected": 0,
+          "measurements": 0,
+          "failed": 0
+        },
+        "example": {
+          "presented": 6,
+          "both_exact": 2,
+          "executable": 2,
+          "grade_counts": {
+            "different": 3,
+            "disputed": 1,
+            "exact": 2
+          },
+          "different": 0,
+          "different_without_paths": 0,
+          "affected_named": 0,
+          "affected_tested": 0,
+          "affected_detected": 0,
+          "symptom_observed": 2,
+          "symptom_on_affected": 0,
+          "measurements": 54,
+          "failed": 0
+        }
+      },
+      "paired": {
+        "kept": 0,
+        "gained": 2,
+        "lost": 0,
+        "neither": 18
+      }
+    }
+  },
+  "scored": "2026-12-29T00:29:15+00:00"
+}

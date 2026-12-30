@@ -1,0 +1,2309 @@
+{
+  "15r10nk/inline-snapshot": [
+    202
+  ],
+  "3dem/relion": [
+    1301
+  ],
+  "abataloff/spool": [
+    36
+  ],
+  "aboutcode-org/commoncode": [
+    85
+  ],
+  "aboutcode-org/scancode-toolkit": [
+    4369,
+    4573
+  ],
+  "acepeak/naturo": [
+    1154
+  ],
+  "agent-fox-dev/agent-fox-legacy": [
+    818
+  ],
+  "aicha-synopsys/ticket": [
+    3,
+    6,
+    9,
+    12,
+    15,
+    28,
+    67,
+    133,
+    224,
+    252,
+    272,
+    317
+  ],
+  "aigora-de/rdf-construct": [
+    233
+  ],
+  "aiidateam/aiida-core": [
+    6885
+  ],
+  "aio-libs/aiobotocore": [
+    1071
+  ],
+  "ajanderson1/agent-toolkit-cli": [
+    413
+  ],
+  "akalikong/minionerec": [
+    5
+  ],
+  "alan-turing-institute/data-safe-haven": [
+    2439
+  ],
+  "albanandrieu/nabla-hooks": [
+    60
+  ],
+  "alberto-codes/vramfit": [
+    293
+  ],
+  "alexwolson/building-image-triplet-model": [
+    40
+  ],
+  "allencellmodeling/napari-aicsimageio": [
+    85
+  ],
+  "amd-agi/hyperloom": [
+    2753,
+    2814
+  ],
+  "andrewbolster/mcp.bolster.online": [
+    9
+  ],
+  "ansible-collections/community.vmware": [
+    2411
+  ],
+  "ansys/pymapdl": [
+    4285,
+    4298
+  ],
+  "ansys/saf": [
+    620
+  ],
+  "apache/airflow": [
+    51381,
+    52746
+  ],
+  "apache/arrow": [
+    55161
+  ],
+  "apphammer/monday-cli": [
+    52
+  ],
+  "appium/java-client": [
+    1772
+  ],
+  "ardatan/graphql-mesh": [
+    2704
+  ],
+  "astral-sh/ty": [
+    3169
+  ],
+  "awakeniing/espacenet-cli": [
+    2
+  ],
+  "aws/aws-sdk-pandas": [
+    2349
+  ],
+  "axolotl-ai-cloud/axolotl": [
+    3133
+  ],
+  "azure/azure-kusto-python": [
+    514
+  ],
+  "azure/azure-sdk-for-python": [
+    25328,
+    45835
+  ],
+  "baloise/gitopscli": [
+    181
+  ],
+  "band-ai/codeband": [
+    9
+  ],
+  "baobabsoluciones/mango": [
+    225
+  ],
+  "bee-san/pywhat": [
+    291
+  ],
+  "bernard357/duckdb-vectors": [
+    64
+  ],
+  "bihandu-de-silva/dcheck": [
+    5
+  ],
+  "bio-comp/circuit-ci": [
+    12
+  ],
+  "bloomberg/causal-ts": [
+    243
+  ],
+  "breachsafe/qureddy": [
+    16
+  ],
+  "breakthrough/pyscenedetect": [
+    521
+  ],
+  "bridge2ai/data-sheets-schema": [
+    1669,
+    1723
+  ],
+  "browser-use/browser-use": [
+    1637
+  ],
+  "burtharris/specify-playground": [
+    10
+  ],
+  "bytedance/trae-agent": [
+    477,
+    487,
+    602
+  ],
+  "callowayproject/bump-my-version": [
+    370,
+    377
+  ],
+  "catafal/seam": [
+    223
+  ],
+  "causalailab/causal-gymnasium": [
+    19
+  ],
+  "celery/celery": [
+    9960
+  ],
+  "chaostoolkit/chaostoolkit": [
+    92
+  ],
+  "clarkperkins/click-shell": [
+    24
+  ],
+  "click-contrib/click-plugins": [
+    38
+  ],
+  "click-contrib/click-repl": [
+    128
+  ],
+  "click-contrib/sphinx-click": [
+    145
+  ],
+  "clientcaptain/clientcaptain": [
+    21
+  ],
+  "cloud-custodian/cloud-custodian": [
+    10143,
+    10185
+  ],
+  "cloudbees-oss/smart-tests-cli": [
+    1006
+  ],
+  "comfy-org/comfyui": [
+    7941
+  ],
+  "community-scripts/proxmoxve": [
+    7802
+  ],
+  "conan-io/conan-center-index": [
+    28485
+  ],
+  "concerto/concerto": [
+    2019
+  ],
+  "conda-forge/conda-recipe-manager-feedstock": [
+    21
+  ],
+  "conda-forge/htcondor-feedstock": [
+    88
+  ],
+  "conda-forge/pvlib-python-feedstock": [
+    49
+  ],
+  "conda-forge/ray-packages-feedstock": [
+    291
+  ],
+  "conda/conda": [
+    9297,
+    14871
+  ],
+  "congruentsys/yurtle-kanban": [
+    1021
+  ],
+  "crewaiinc/crewai": [
+    9456,
+    11017
+  ],
+  "cs-si/eodag": [
+    2077
+  ],
+  "dallinger/dallinger": [
+    5094
+  ],
+  "dandi/dandi-cli": [
+    1631
+  ],
+  "danielraffel/shipyard": [
+    198
+  ],
+  "dankermu/shud-nwm": [
+    2454
+  ],
+  "data-centric-ai-community/fg-data-profiling": [
+    602,
+    1523
+  ],
+  "datacanvasio/hypergbm": [
+    107
+  ],
+  "datadog/dd-trace-py": [
+    8687
+  ],
+  "datafund/datacortex": [
+    17
+  ],
+  "datahelix-platform/mosaic": [
+    70
+  ],
+  "datalab-to/marker": [
+    690
+  ],
+  "dazzletools/notepad-cleanup": [
+    24
+  ],
+  "dbt-labs/dbt": [
+    12305
+  ],
+  "deltares/ddlpy": [
+    134
+  ],
+  "deltares/hatyan": [
+    392
+  ],
+  "den-sq/mctutil": [
+    76
+  ],
+  "detail-embedding/detail": [
+    33
+  ],
+  "devolutions/unigetui": [
+    1616
+  ],
+  "dgilland/pydash": [
+    2,
+    17,
+    37,
+    60,
+    61,
+    62,
+    63,
+    64,
+    66,
+    71,
+    76,
+    78,
+    80,
+    90,
+    92,
+    93,
+    95,
+    96,
+    99,
+    100,
+    101,
+    102,
+    105,
+    108,
+    109,
+    110,
+    112,
+    113,
+    115,
+    116,
+    117,
+    118,
+    119,
+    121,
+    122,
+    124,
+    125,
+    126,
+    129,
+    130,
+    132,
+    133,
+    135,
+    136,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    160,
+    161,
+    162,
+    163,
+    165,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    179,
+    180,
+    184,
+    187,
+    189,
+    190,
+    192,
+    193,
+    197,
+    199,
+    200,
+    202,
+    204,
+    205,
+    206,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    217,
+    219,
+    220,
+    225,
+    226,
+    227,
+    228,
+    229,
+    231,
+    234,
+    235,
+    236,
+    237,
+    239,
+    240,
+    242,
+    249,
+    278,
+    281,
+    289,
+    290,
+    291,
+    308,
+    309,
+    312,
+    313,
+    316,
+    322,
+    323,
+    335,
+    336,
+    340,
+    341,
+    344,
+    345,
+    349,
+    352,
+    353,
+    357,
+    358,
+    362,
+    366,
+    367,
+    372,
+    373,
+    385,
+    388,
+    391,
+    394,
+    401,
+    402,
+    403,
+    408,
+    411,
+    414,
+    416,
+    418,
+    421,
+    427,
+    430,
+    432,
+    434,
+    436,
+    438,
+    441,
+    443,
+    445,
+    446,
+    449,
+    451,
+    454,
+    457,
+    460,
+    461,
+    464,
+    465,
+    468,
+    471,
+    473,
+    475,
+    477,
+    479,
+    481,
+    483,
+    486,
+    489,
+    492,
+    499,
+    504,
+    526,
+    527,
+    528,
+    535,
+    536,
+    548,
+    550,
+    561,
+    585,
+    592
+  ],
+  "diamondlightsource/httomo": [
+    587
+  ],
+  "diaoul/subliminal": [
+    1320
+  ],
+  "dimamend/openclaw": [
+    27
+  ],
+  "docling-project/docling": [
+    1578,
+    2552
+  ],
+  "don200/itmo_test_click": [
+    1
+  ],
+  "dottxt-ai/outlines": [
+    1720
+  ],
+  "drivendataorg/zamba": [
+    384
+  ],
+  "earthobservations/wetterdienst": [
+    3826
+  ],
+  "elastic/kibana": [
+    135772
+  ],
+  "elckarow/better-emr-phone": [
+    11
+  ],
+  "emredjan/airflow-ldap-auth-manager": [
+    12
+  ],
+  "endavis/infrafoundry": [
+    144,
+    489
+  ],
+  "ento/elm-doc": [
+    15
+  ],
+  "epitools/epitools": [
+    145
+  ],
+  "equinor/ecalc": [
+    889
+  ],
+  "erseco/python-moodle": [
+    42
+  ],
+  "ethyca/fides": [
+    1687,
+    1689
+  ],
+  "everyvoicetts/everyvoice": [
+    651
+  ],
+  "ewels/rich-click": [
+    223
+  ],
+  "exploide/bhcli": [
+    7
+  ],
+  "explosion/spacy": [
+    13879
+  ],
+  "expo/expo": [
+    17548,
+    17559,
+    22572,
+    37327
+  ],
+  "facebookresearch/neuraldb": [
+    13
+  ],
+  "fastapi/typer": [
+    282,
+    330,
+    986
+  ],
+  "fastlane/fastlane": [
+    9115
+  ],
+  "feather-tools/feather-flow": [
+    40
+  ],
+  "fiboa/cli": [
+    163
+  ],
+  "flyteorg/flyte": [
+    5962
+  ],
+  "fmatter/lingdocs": [
+    7
+  ],
+  "frappe/bench": [
+    1717
+  ],
+  "future-agi/future-agi": [
+    1610
+  ],
+  "fzj-iek3-vsa/geokit": [
+    245
+  ],
+  "gbulicanu/quickwork": [
+    35,
+    36
+  ],
+  "getmoto/moto": [
+    10078
+  ],
+  "getoptimum/optimum-keysync": [
+    24
+  ],
+  "getsentry/sentry-python": [
+    3219,
+    3352
+  ],
+  "gfduszynski/cm-rgb": [
+    22,
+    23
+  ],
+  "gharib89/crm": [
+    24
+  ],
+  "gitguardian/ggshield": [
+    1266
+  ],
+  "gmphto/tera": [
+    33,
+    60
+  ],
+  "grafana/sentry-datasource": [
+    617
+  ],
+  "guardrails-ai/guardrails": [
+    547,
+    1505
+  ],
+  "hamtoy/test": [
+    91
+  ],
+  "hellblazer/nexus": [
+    537
+  ],
+  "hexdoc-dev/hexdoc": [
+    88
+  ],
+  "holoviz/panel": [
+    2464
+  ],
+  "huggingface/lighteval": [
+    1004
+  ],
+  "huggingface/transformers": [
+    37989
+  ],
+  "hymetry/hymetry": [
+    5
+  ],
+  "ibm-granite/granite.build": [
+    315
+  ],
+  "ibm/mcp-context-forge": [
+    123,
+    636
+  ],
+  "iiasa/message-ix-models": [
+    344
+  ],
+  "instructlab/instructlab": [
+    2266,
+    3368,
+    3484
+  ],
+  "invertase/react-native-firebase": [
+    5093
+  ],
+  "isadambailey/black-circles": [
+    17
+  ],
+  "itisfoundation/osparc-ops-environments": [
+    1213
+  ],
+  "ivrdoljak/sw_factory": [
+    18
+  ],
+  "jacksonburns/astartes": [
+    184
+  ],
+  "jainal09/envdrift": [
+    654
+  ],
+  "jakehukkanen/jishyn": [
+    84
+  ],
+  "janluke/cloup": [
+    213
+  ],
+  "jatinsingh1603/source-code-review-tool-tiet": [
+    162
+  ],
+  "jgeraigery/dromedary": [
+    7
+  ],
+  "jgeraigery/tritonserver-buildkit": [
+    11,
+    40
+  ],
+  "jmfontaine/agent-discogs": [
+    173
+  ],
+  "johannes-kutsch/pycastle": [
+    2032
+  ],
+  "joshua-jingu-lee/ante": [
+    1515,
+    1534,
+    1539,
+    2641,
+    2664,
+    2738,
+    3252
+  ],
+  "jpshackelford/ohtv": [
+    161
+  ],
+  "jsonpath-ng/jsonpath-ng": [
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    22,
+    27,
+    28,
+    29,
+    30,
+    32,
+    33,
+    35,
+    36,
+    37,
+    38,
+    42,
+    44,
+    46,
+    47,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    56,
+    57,
+    58,
+    59,
+    60,
+    63,
+    64,
+    65,
+    66,
+    67,
+    73,
+    75,
+    79,
+    82,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    100,
+    103,
+    104,
+    105,
+    107,
+    108,
+    111,
+    113,
+    114,
+    116,
+    117,
+    120,
+    121,
+    123,
+    124,
+    125,
+    126,
+    127,
+    129,
+    131,
+    140,
+    141,
+    144,
+    150,
+    151,
+    152,
+    153,
+    157,
+    158,
+    159,
+    160,
+    162,
+    163,
+    164,
+    166,
+    167,
+    169,
+    170,
+    171,
+    174,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    184,
+    185,
+    187,
+    188,
+    192,
+    193,
+    195,
+    196,
+    198,
+    200,
+    203,
+    206,
+    211,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    223,
+    224,
+    227,
+    233,
+    243,
+    266,
+    270,
+    282,
+    320,
+    342,
+    352
+  ],
+  "junglegim/pydash_builder": [
+    4
+  ],
+  "jupyterlab/jupyter-ai": [
+    1374
+  ],
+  "kabukisensei/coop-sql-review": [
+    27
+  ],
+  "kandji-inc/kst": [
+    19
+  ],
+  "kantord/seagoat": [
+    1021
+  ],
+  "kdeldycke/click-extra": [
+    1264
+  ],
+  "kedro-org/kedro": [
+    4939
+  ],
+  "keyboardsamurai/mutagate": [
+    120
+  ],
+  "khive-ai/pydapter": [
+    113
+  ],
+  "kijai/comfyui-hunyuanvideowrapper": [
+    485
+  ],
+  "knplabs/kitipy": [
+    23
+  ],
+  "kohya-ss/musubi-tuner": [
+    279
+  ],
+  "langchain-ai/langchain": [
+    9761,
+    33300
+  ],
+  "langchain-ai/langgraph": [
+    6241,
+    6330,
+    6335,
+    6336,
+    6346,
+    6362,
+    6363
+  ],
+  "langgenius/dify-official-plugins": [
+    4149
+  ],
+  "lbedner/aegis-stack": [
+    1821
+  ],
+  "lfreleng-actions/lftools-uv": [
+    908,
+    938,
+    1020
+  ],
+  "lgtm-hq/winnow": [
+    191
+  ],
+  "librechat-ai/librechat": [
+    7459
+  ],
+  "lightning-ai/pytorch-lightning": [
+    20851
+  ],
+  "linkml/linkml": [
+    2563,
+    3239
+  ],
+  "linkml/linkml-map": [
+    295
+  ],
+  "lockdwn20/workmain": [
+    220,
+    225
+  ],
+  "ls1intum/edutelligence": [
+    274
+  ],
+  "luiscarbonel1991/nlp2sql": [
+    128
+  ],
+  "m-bain/whisperx": [
+    1267
+  ],
+  "mafrosis/jira-offline": [
+    152
+  ],
+  "makazhanalpamys/soup": [
+    1468,
+    2906,
+    2997
+  ],
+  "manimcommunity/manim": [
+    4255
+  ],
+  "manimcommunity/manim-voiceover": [
+    99
+  ],
+  "marcusfrdk/click-extended": [
+    4
+  ],
+  "marimo-team/marimo": [
+    4868,
+    4880,
+    4885,
+    4907,
+    4926,
+    4927,
+    4943,
+    4967,
+    4979,
+    6436,
+    6453,
+    6456,
+    6461,
+    6462,
+    6463,
+    6490,
+    6499,
+    6501,
+    6509,
+    6510,
+    6533,
+    6536,
+    6555,
+    6601,
+    6624,
+    6641,
+    6647,
+    6656,
+    6667,
+    6677,
+    6691,
+    6697,
+    6700,
+    6704,
+    6717,
+    6718,
+    6719,
+    6723,
+    6734,
+    6741,
+    6743,
+    6762,
+    6771,
+    6781,
+    6788,
+    6807,
+    6814,
+    6820,
+    6834,
+    6838,
+    6847,
+    6852,
+    6854,
+    6858,
+    6861,
+    6872,
+    6875,
+    6882,
+    6893,
+    6898,
+    6899,
+    6903,
+    6913,
+    6920,
+    6932,
+    6938,
+    6960,
+    6988,
+    6999,
+    7007,
+    7014,
+    7032,
+    7049,
+    10334,
+    10705
+  ],
+  "marqov-dev/marqov-capsule": [
+    99
+  ],
+  "marqov-dev/marqov-sdk": [
+    148
+  ],
+  "maycon/treco": [
+    36
+  ],
+  "memtomem/memtomem-stm": [
+    1492
+  ],
+  "mercator-ocean/copernicus-marine-toolbox": [
+    466
+  ],
+  "meridianlabs-ai/inspect_ai": [
+    306,
+    619
+  ],
+  "mervinpraison/praisonai": [
+    2820
+  ],
+  "meta/pyre-check": [
+    988
+  ],
+  "michelcaradec/horsebox": [
+    3
+  ],
+  "mick-gsk/drift": [
+    506
+  ],
+  "microsasa/cli-tools": [
+    454
+  ],
+  "microsoft/autogen": [
+    1139
+  ],
+  "microsoft/fabric-cicd": [
+    1142
+  ],
+  "microsoft/promptflow": [
+    961
+  ],
+  "microsoft/pylance-release": [
+    838
+  ],
+  "mistersilver-uk/fabricate": [
+    800
+  ],
+  "mit-han-lab/data-efficient-gans": [
+    99
+  ],
+  "mkdocs-ng/mkdocs": [
+    59
+  ],
+  "mkdocs/mkdocs-click": [
+    89
+  ],
+  "mlflow/mlflow": [
+    20953,
+    21050
+  ],
+  "moeadmin2/party-game": [
+    15
+  ],
+  "mosaicml/composer": [
+    3860
+  ],
+  "mosaicml/llm-foundry": [
+    1828
+  ],
+  "mouadja02/dacli": [
+    77
+  ],
+  "mozilla/multi-account-containers": [
+    2800
+  ],
+  "mpesavento/swarmbus": [
+    31,
+    44
+  ],
+  "mrsixw/breakfast": [
+    233
+  ],
+  "mshirel/song-history": [
+    99
+  ],
+  "mui/mui-public": [
+    398
+  ],
+  "mwcraig/bandaid": [
+    58
+  ],
+  "natecostello/tide-predictor": [
+    2
+  ],
+  "nebari-dev/nebari": [
+    3050
+  ],
+  "nedbat/scriv": [
+    138
+  ],
+  "neptune-ai/neptune-client": [
+    640
+  ],
+  "netascode/nac-sanitizer": [
+    137
+  ],
+  "nexmo-community/in-app-voice-calling-firebase-android": [
+    1
+  ],
+  "ni/nidaqmx-python": [
+    862
+  ],
+  "nicolargo/glances": [
+    3176
+  ],
+  "niklasrosenstein/pydoc-markdown": [
+    102
+  ],
+  "niko1221/strata": [
+    7462
+  ],
+  "nineninesix-ai/kani-mlx": [
+    1
+  ],
+  "nolar/kopf": [
+    789
+  ],
+  "nordscope-fi/discord-stoat-ferry": [
+    1435
+  ],
+  "nteract/papermill": [
+    553
+  ],
+  "nv-morpheus/morpheus": [
+    2086,
+    2219
+  ],
+  "nvidia-nemo/speech": [
+    4276
+  ],
+  "nvidia/cudf": [
+    3589,
+    5694,
+    7086,
+    7088,
+    7091,
+    7197,
+    7206,
+    7218,
+    7284,
+    7293,
+    8688,
+    8690,
+    13771,
+    13961,
+    14169,
+    14200,
+    20178
+  ],
+  "nvidia/cuml": [
+    5555,
+    5690,
+    7276,
+    7283,
+    7341
+  ],
+  "nvlabs/stylegan3": [
+    127
+  ],
+  "oktolabsai/okto-neuron": [
+    31
+  ],
+  "omnilib/ufmt": [
+    259
+  ],
+  "open-jarvis/openjarvis": [
+    1115
+  ],
+  "open-webui/open-webui": [
+    15270
+  ],
+  "openapi-generators/openapi-python-client": [
+    1308
+  ],
+  "opendatacube/eo-datasets": [
+    411
+  ],
+  "openedx/tutor-contrib-aspects": [
+    1371
+  ],
+  "openemr/openemr": [
+    16931
+  ],
+  "openfreeenergy/openfe": [
+    1272
+  ],
+  "opengvlab/internvl": [
+    1055
+  ],
+  "opentidehq/opentide": [
+    617
+  ],
+  "opsmill/infrahub-sdk-python": [
+    406
+  ],
+  "oruscam/river": [
+    262
+  ],
+  "osgeo/ogc-cite-runner": [
+    108
+  ],
+  "oskar-j/walsh-hadamard-transform": [
+    58
+  ],
+  "overhangio/tutor": [
+    1276
+  ],
+  "pallets/click": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    8,
+    10,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    23,
+    42,
+    95,
+    140,
+    164,
+    195,
+    217,
+    268,
+    272,
+    321,
+    326,
+    346,
+    362,
+    443,
+    450,
+    466,
+    526,
+    528,
+    549,
+    564,
+    628,
+    688,
+    712,
+    737,
+    765,
+    779,
+    790,
+    795,
+    796,
+    800,
+    816,
+    836,
+    848,
+    870,
+    888,
+    939,
+    970,
+    1029,
+    1030,
+    1041,
+    1062,
+    1109,
+    1110,
+    1134,
+    1164,
+    1166,
+    1193,
+    1211,
+    1212,
+    1224,
+    1234,
+    1271,
+    1283,
+    1387,
+    1397,
+    1412,
+    1435,
+    1438,
+    1457,
+    1472,
+    1473,
+    1487,
+    1494,
+    1495,
+    1500,
+    1506,
+    1511,
+    1512,
+    1514,
+    1516,
+    1522,
+    1528,
+    1533,
+    1536,
+    1539,
+    1550,
+    1552,
+    1553,
+    1556,
+    1557,
+    1559,
+    1565,
+    1567,
+    1568,
+    1569,
+    1570,
+    1574,
+    1578,
+    1596,
+    1597,
+    1612,
+    1616,
+    1624,
+    1626,
+    1639,
+    1649,
+    1660,
+    1663,
+    1664,
+    1667,
+    1669,
+    1670,
+    1672,
+    1678,
+    1680,
+    1682,
+    1684,
+    1688,
+    1691,
+    1699,
+    1708,
+    1710,
+    1714,
+    1717,
+    1718,
+    1730,
+    1732,
+    1733,
+    1734,
+    1751,
+    1752,
+    1756,
+    1759,
+    1761,
+    1765,
+    1773,
+    1775,
+    1776,
+    1791,
+    1802,
+    1808,
+    1811,
+    1812,
+    1833,
+    1844,
+    1882,
+    1884,
+    1885,
+    1886,
+    1888,
+    1891,
+    1892,
+    1893,
+    1895,
+    1899,
+    1903,
+    1905,
+    1921,
+    1922,
+    1924,
+    1925,
+    1927,
+    1933,
+    1940,
+    1945,
+    1947,
+    1951,
+    1954,
+    1956,
+    1957,
+    1958,
+    1960,
+    1967,
+    1969,
+    1973,
+    1976,
+    1978,
+    1980,
+    1984,
+    1992,
+    1996,
+    1997,
+    1999,
+    2000,
+    2001,
+    2007,
+    2010,
+    2011,
+    2012,
+    2015,
+    2017,
+    2018,
+    2020,
+    2035,
+    2040,
+    2043,
+    2044,
+    2049,
+    2055,
+    2056,
+    2060,
+    2062,
+    2066,
+    2072,
+    2073,
+    2080,
+    2081,
+    2085,
+    2088,
+    2089,
+    2090,
+    2091,
+    2092,
+    2097,
+    2101,
+    2102,
+    2104,
+    2105,
+    2110,
+    2115,
+    2116,
+    2121,
+    2123,
+    2124,
+    2128,
+    2133,
+    2135,
+    2136,
+    2140,
+    2146,
+    2153,
+    2154,
+    2156,
+    2157,
+    2166,
+    2168,
+    2172,
+    2174,
+    2176,
+    2179,
+    2193,
+    2194,
+    2195,
+    2222,
+    2225,
+    2227,
+    2228,
+    2229,
+    2230,
+    2232,
+    2244,
+    2246,
+    2249,
+    2250,
+    2255,
+    2264,
+    2274,
+    2276,
+    2284,
+    2287,
+    2292,
+    2295,
+    2296,
+    2306,
+    2307,
+    2309,
+    2316,
+    2326,
+    2332,
+    2343,
+    2347,
+    2351,
+    2356,
+    2357,
+    2360,
+    2368,
+    2379,
+    2384,
+    2392,
+    2393,
+    2395,
+    2396,
+    2403,
+    2411,
+    2412,
+    2416,
+    2431,
+    2437,
+    2447,
+    2461,
+    2465,
+    2468,
+    2475,
+    2481,
+    2486,
+    2492,
+    2495,
+    2497,
+    2498,
+    2500,
+    2514,
+    2519,
+    2521,
+    2522,
+    2536,
+    2558,
+    2567,
+    2574,
+    2584,
+    2594,
+    2597,
+    2610,
+    2612,
+    2614,
+    2615,
+    2624,
+    2626,
+    2629,
+    2632,
+    2636,
+    2638,
+    2647,
+    2650,
+    2653,
+    2662,
+    2667,
+    2669,
+    2672,
+    2674,
+    2675,
+    2676,
+    2678,
+    2679,
+    2682,
+    2683,
+    2687,
+    2688,
+    2689,
+    2691,
+    2693,
+    2695,
+    2697,
+    2701,
+    2703,
+    2705,
+    2706,
+    2707,
+    2709,
+    2710,
+    2713,
+    2717,
+    2732,
+    2735,
+    2740,
+    2741,
+    2742,
+    2743,
+    2745,
+    2746,
+    2748,
+    2751,
+    2753,
+    2754,
+    2755,
+    2757,
+    2761,
+    2762,
+    2764,
+    2765,
+    2768,
+    2771,
+    2773,
+    2776,
+    2777,
+    2778,
+    2779,
+    2781,
+    2782,
+    2783,
+    2786,
+    2787,
+    2789,
+    2790,
+    2791,
+    2793,
+    2794,
+    2795,
+    2801,
+    2802,
+    2806,
+    2809,
+    2810,
+    2813,
+    2817,
+    2819,
+    2822,
+    2823,
+    2824,
+    2827,
+    2832,
+    2834,
+    2835,
+    2836,
+    2839,
+    2841,
+    2847,
+    2849,
+    2851,
+    2853,
+    2856,
+    2860,
+    2865,
+    2866,
+    2867,
+    2868,
+    2869,
+    2871,
+    2872,
+    2874,
+    2875,
+    2876,
+    2877,
+    2879,
+    2881,
+    2882,
+    2886,
+    2888,
+    2891,
+    2894,
+    2896,
+    2897,
+    2899,
+    2900,
+    2901,
+    2903,
+    2904,
+    2905,
+    2906,
+    2908,
+    2909,
+    2910,
+    2911,
+    2913,
+    2914,
+    2915,
+    2916,
+    2917,
+    2920,
+    2926,
+    2932,
+    2937,
+    2939,
+    2943,
+    2945,
+    2952,
+    2955,
+    2959,
+    2961,
+    2963,
+    2964,
+    2967,
+    2968,
+    2970,
+    2971,
+    2975,
+    2981,
+    2983,
+    2984,
+    2985,
+    2986,
+    2992,
+    2993,
+    2994,
+    2995,
+    2999,
+    3000,
+    3002,
+    3003,
+    3005,
+    3010,
+    3015,
+    3016,
+    3019,
+    3022,
+    3024,
+    3025,
+    3027,
+    3028,
+    3036,
+    3038,
+    3039,
+    3040,
+    3043,
+    3044,
+    3045,
+    3050,
+    3052,
+    3054,
+    3059,
+    3065,
+    3066,
+    3067,
+    3069,
+    3071,
+    3076,
+    3077,
+    3081,
+    3084,
+    3085,
+    3087,
+    3088,
+    3089,
+    3094,
+    3096,
+    3097,
+    3098,
+    3099,
+    3100,
+    3105,
+    3107,
+    3110,
+    3111,
+    3113,
+    3121,
+    3123,
+    3125,
+    3128,
+    3130,
+    3131,
+    3132,
+    3133,
+    3135,
+    3136,
+    3145,
+    3154,
+    3155,
+    3156,
+    3157,
+    3161,
+    3163,
+    3164,
+    3167,
+    3168,
+    3175,
+    3176,
+    3184,
+    3185,
+    3188,
+    3189,
+    3193,
+    3196,
+    3205,
+    3206,
+    3242,
+    3258,
+    3263,
+    3272,
+    3277,
+    3285,
+    3286,
+    3298,
+    3336,
+    3342,
+    3347,
+    3349,
+    3360,
+    3362,
+    3384,
+    3403,
+    3406,
+    3417,
+    3435,
+    3449,
+    3458,
+    3476,
+    3481,
+    3487,
+    3489,
+    3497,
+    3501,
+    3502,
+    3547,
+    3571,
+    3572,
+    3612,
+    3628,
+    3652,
+    3662,
+    3696,
+    3700,
+    3702,
+    3716,
+    3718,
+    3731,
+    3732,
+    3740,
+    3756,
+    3759,
+    3760,
+    3766,
+    3786,
+    3788,
+    3802,
+    3822,
+    3824,
+    3831,
+    3832,
+    3838,
+    3840,
+    3841,
+    3843,
+    3846,
+    3847,
+    3875,
+    3879,
+    3881,
+    3882,
+    3885,
+    3886,
+    3887,
+    3888,
+    3890,
+    3891,
+    3892,
+    3893,
+    3894,
+    3895,
+    3903,
+    3904,
+    3907,
+    3914,
+    3915,
+    3922,
+    3923,
+    3925,
+    3926,
+    3927,
+    3928,
+    3930,
+    3931,
+    3932,
+    3933,
+    3937,
+    98765
+  ],
+  "paulgessinger/mtng": [
+    20
+  ],
+  "perfexionists/perun": [
+    311
+  ],
+  "perrygeo/python-rasterstats": [
+    254,
+    307
+  ],
+  "pettingllms-ai/pettingllms": [
+    9
+  ],
+  "phil65/clapshim": [
+    18
+  ],
+  "phil65/clinspector": [
+    26,
+    54,
+    71,
+    78
+  ],
+  "phil65/t3client-rs": [
+    15,
+    18,
+    33
+  ],
+  "pimutils/todoman": [
+    596
+  ],
+  "prestashop/prestashop": [
+    38125
+  ],
+  "priv-kweihmann/meta-sca": [
+    12689
+  ],
+  "promptdriven/pdd": [
+    500,
+    2191
+  ],
+  "pvardanis/slipstream": [
+    126
+  ],
+  "pyav-org/pyav": [
+    597
+  ],
+  "pyhub-apps/pyhub-office-automation": [
+    20
+  ],
+  "pyinstaller/pyinstaller": [
+    9230
+  ],
+  "pypa/hatch": [
+    2050,
+    2123
+  ],
+  "pypa/pip-tools": [
+    983,
+    2238
+  ],
+  "python/typeshed": [
+    1238
+  ],
+  "pyupio/safety": [
+    746
+  ],
+  "q00/ouroboros": [
+    1826,
+    2541
+  ],
+  "quantconnect/lean": [
+    9039
+  ],
+  "qubitrenegade/clickwork": [
+    16,
+    17
+  ],
+  "qwenlm/qwen3": [
+    1434
+  ],
+  "rapidsai/rmm": [
+    1362
+  ],
+  "ray-project/ray": [
+    30324,
+    56747
+  ],
+  "reconsumeralization/autogem": [
+    4
+  ],
+  "rennerdo30/pdf-translator": [
+    20
+  ],
+  "rennerdo30/watch-together": [
+    47
+  ],
+  "robin-moser/tabsplid": [
+    4
+  ],
+  "robotcodedev/robotcode": [
+    613
+  ],
+  "rocne/release-ci": [
+    4
+  ],
+  "roeniss/dhlottery-api": [
+    130
+  ],
+  "roger8b/llm-wiki-cli": [
+    198
+  ],
+  "rq/rq": [
+    2253
+  ],
+  "rsalesc/rbx": [
+    878
+  ],
+  "rstcheck/rstcheck": [
+    128
+  ],
+  "rucio/rucio": [
+    8780
+  ],
+  "rugsofteng/2018-pydash.io": [
+    380
+  ],
+  "run-llama/llama_index": [
+    7747,
+    9415,
+    10324,
+    10352
+  ],
+  "runscope/mcp-bzm-apitest": [
+    10
+  ],
+  "rytilahti/python-miio": [
+    2031,
+    2048
+  ],
+  "sammy-xxiv/brood-click": [
+    1
+  ],
+  "sapristi/mmuxer": [
+    8
+  ],
+  "scalableminds/webknossos-libs": [
+    1304
+  ],
+  "scientific-python/spin": [
+    293
+  ],
+  "scverse/anndata": [
+    2193
+  ],
+  "sdebruyn/fabric-dw-mcp-cli": [
+    591
+  ],
+  "seandavi/scriptorium": [
+    120
+  ],
+  "seonho12-54/qodo-coderabbit-benchmark": [
+    5400
+  ],
+  "shmuelronen/comfyui-framepackwrapper_plus": [
+    5
+  ],
+  "shreshthmohan/self": [
+    1
+  ],
+  "simonw/datasette": [
+    2048
+  ],
+  "simonw/llm": [
+    1024,
+    1293
+  ],
+  "simonw/symbex": [
+    48
+  ],
+  "simulationcraft/simc": [
+    5093
+  ],
+  "sjawhar/pivot": [
+    72
+  ],
+  "sky-shift/skyshift": [
+    69
+  ],
+  "skypilot-org/skypilot": [
+    5596
+  ],
+  "snowdensb/openclaw_2": [
+    31
+  ],
+  "sonic-net/dash": [
+    697
+  ],
+  "sonic-net/sonic-buildimage": [
+    25859
+  ],
+  "sonic-net/sonic-utilities": [
+    4327
+  ],
+  "sovereignsquad/general-design-system": [
+    801
+  ],
+  "spesmilo/electrum": [
+    6334
+  ],
+  "spinje/pflow": [
+    426
+  ],
+  "spyder-ide/spyder": [
+    24954,
+    25006,
+    25188,
+    25276
+  ],
+  "sqlfluff/sqlfluff": [
+    6676
+  ],
+  "stavxyz/graftpunk": [
+    70
+  ],
+  "stevenengland/nextlabs_rest_api": [
+    217
+  ],
+  "stoplightio/spectral": [
+    2964
+  ],
+  "sudzxd/mockapi-server": [
+    49
+  ],
+  "sul-dlss/rialto-airflow": [
+    972
+  ],
+  "sveltejs/svelte": [
+    18810,
+    18811
+  ],
+  "szaghi/flap": [
+    11,
+    113
+  ],
+  "tackgnol/pop_crunch": [
+    1
+  ],
+  "talmolab/sleap": [
+    2432
+  ],
+  "tbrandenburg/flow-studio": [
+    1
+  ],
+  "teng-lin/notebooklm-py": [
+    1391
+  ],
+  "tensorflow/tfx": [
+    6817
+  ],
+  "textualize/rich-cli": [
+    99
+  ],
+  "textx/textx": [
+    394,
+    433
+  ],
+  "thaynestudio/orcest": [
+    113,
+    228
+  ],
+  "the-vibey-project/vibey": [
+    420,
+    423,
+    462,
+    734,
+    751
+  ],
+  "theselftaughtdev42/mysk": [
+    126
+  ],
+  "theskumar/python-dotenv": [
+    560
+  ],
+  "thlucas1/homeassistantcomponent_spotifyplus": [
+    117
+  ],
+  "thomo1318/gitcommitgenerator": [
+    254
+  ],
+  "timvink/mkdocs-git-revision-date-localized-plugin": [
+    186
+  ],
+  "toblerity/fiona": [
+    414,
+    635
+  ],
+  "toloka/tolokaforge": [
+    67,
+    966,
+    1964
+  ],
+  "tonycondone/project-niv": [
+    4
+  ],
+  "toskaman/anticipate-codegeist-2026": [
+    225
+  ],
+  "tox-dev/tox": [
+    1781
+  ],
+  "toyama0919/ghswarm": [
+    25
+  ],
+  "traigent/traigent": [
+    2928
+  ],
+  "trystianfx/dataforge-cli": [
+    6
+  ],
+  "twisted/twisted": [
+    12458
+  ],
+  "ultimatehackingkeyboard/firmware": [
+    121
+  ],
+  "uploadista/uploadista-sdk": [
+    3
+  ],
+  "valory-xyz/open-aea": [
+    798
+  ],
+  "veertuinc/robotframework-jsonlib": [
+    2
+  ],
+  "videojs/video.js": [
+    8446
+  ],
+  "viridale/bend-cli": [
+    10
+  ],
+  "vitejs/devtools": [
+    585
+  ],
+  "vonage-community/demo-verify-kotlin-node-2fa": [
+    18
+  ],
+  "vonage-community/demo-voice-webmcp-prompt_api-pizzeria": [
+    2
+  ],
+  "vonage-community/devfest-florida-2026-webxr-voice-workshop": [
+    2
+  ],
+  "vonage-community/sample-hackathon-video-babymonitor": [
+    5
+  ],
+  "vonage-community/tutorial-interactive_tutorials": [
+    99
+  ],
+  "whoopinc/snowflake-semantic-tools": [
+    21
+  ],
+  "wolph/python-utils": [
+    38
+  ],
+  "xorbitsai/inference": [
+    5932
+  ],
+  "yan97ao/argus": [
+    59
+  ],
+  "yandexmobile/yandex-ads-sdk-android": [
+    399
+  ],
+  "ytreister/gibr": [
+    46
+  ],
+  "yuliya65/autoagents": [
+    31
+  ],
+  "yuyu1815/pumpkin": [
+    7
+  ],
+  "zaplang-io/cli": [
+    4
+  ],
+  "zendevve/wyvern-drive": [
+    1
+  ],
+  "zhmcclient/zhmccli": [
+    784
+  ],
+  "zjykzj/dataflow-cv": [
+    36
+  ],
+  "zmkfirmware/zmk-cli": [
+    25
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "frozen_at": "2026-12-28T19:23:14+00:00",
+  "challenge_sha256": "3990f9151d33d871124a8a11359024d997e1e7f8601b4f447c34be5da4780d9c",
+  "public_raw_sha256": "9273a85797c913da06abc0e7ab04ed74c7a2f0e4143523895c3ff1fa8638b8d3",
+  "source_sha256": "810d04fcc1b04532c15595642d05b19b1a0d708ba9a54470ee10a984c937c235",
+  "files": {
+    "docs/prospective.md": "ede6c8932ae9be1996207bbabe8cd7a9cee1f10de2a6bfeb8f906434346d6771",
+    "benchmarks/claim_study.py": "25cf938b89e5374c660e88098076ff3da6998f38244ff750a7fa0bff82198bb9",
+    "stillbroken/guard.py": "0ce1a0bf7c3f8e40defe0f8711e82e3bff8df09d2eb8b80787b9773071d74b3f",
+    "stillbroken/runner/_catalog.py": "103c7c2fbbacdfb6f9d7d74c286bbf9073bd7aabc77575131fe3dba9c259e570",
+    "stillbroken/runner/_recipes.py": "12fc13442661d248eaae813af3fa7f90c5ca89ea9afab23bdd523399d43b985c",
+    "stillbroken/runner/wheels.lock.json": "df809632e7612d2050ee8c2b0a5eaa2d5f49f9bffd7ba109d81d7665dcfbc806",
+    "stillbroken/decision.py": "d0c6c04cb4a77c0345046947998934b154bbf37d1a08363c039e27f0899116b8",
+    "stillbroken/planner/__init__.py": "cb7c964d1df539bf6b8a449ab52cc11b6b9344d707309a485261b8f7c34f15ba",
+    "stillbroken/planner/_examples.py": "553105f99c8b57f18c2190379cc4ac707e77a6758485be878d9455d8f346d3c7",
+    "stillbroken/planner/_extract.py": "60f6068dc2308a55463af644fe87f21bcbc86eaced45c94e69224c1fda415f02",
+    "stillbroken/planner/_focus.py": "113d4da5402b6e75c5be7e7ab4d8ba8b447df6c89c488c3e80084cef863dc395",
+    "stillbroken/planner/_policy.py": "c726909030c58b82a2879bf783e41a4b5f6af989a06a76dae661685ab20562eb",
+    "stillbroken/planner/_provider.py": "df9aae43d7ca1acb6f5ce38ba58aa23379a837bbdae628ee3e1e7579ab067819",
+    "stillbroken/planner/_ranker.py": "4a203cb40897b6ebe8a716ee5cd59f1bb8a1ab55196e084bf831fb85b10d93a6",
+    "stillbroken/planner/_versions.py": "151c36043fd83acb7ef19aa340310fb6651bf08c5680cde47cd2ab88a6f60fd8",
+    "stillbroken/claim/__init__.py": "917bfe43b85ab134eb30140efb309bc77d35c40560f06141ee388fcfae469e2b",
+    "stillbroken/claim/_contracts.py": "5b9dfec5bce693182f3d51d2e90dc7d2389aec4118f35baa04ae879b788fea53",
+    "stillbroken/claim/_contrast.py": "cc5b216110018f6daed0da3aedb092ce95a5954482b358b19846a6c6cbf5adcc",
+    "stillbroken/claim/_inputs.py": "f58e14c5e34270edb5b4dab82773c3be24cd6e6b09b1794cbdac3ae4a505af23",
+    "stillbroken/claim/_intent.py": "fe6afe4230a29eda8780025e1c792e7184a989039e3c41648ff833dee8bcd908",
+    "stillbroken/claim/_pairs.py": "bf06d9f88cdb533d39c24f8796012256f121704d5640d49e8e17d4ad59f8c36b"
+  }
+}

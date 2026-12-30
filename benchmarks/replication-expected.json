@@ -1,0 +1,182 @@
+{
+  "r01": {
+    "probe_id": "click-exit-stderr",
+    "params": {
+      "exit_code": 17
+    },
+    "reported_version": "8.2.0"
+  },
+  "r02": {
+    "probe_id": "click-exit-stderr",
+    "params": {
+      "exit_code": 65
+    },
+    "reported_version": "8.2.0"
+  },
+  "r03": {
+    "probe_id": "click-exit-stderr",
+    "params": {
+      "exit_code": 9
+    },
+    "reported_version": "8.2.0"
+  },
+  "r04": {
+    "probe_id": "click-exit-stderr",
+    "params": {
+      "exit_code": 3
+    },
+    "reported_version": "8.2.0"
+  },
+  "r05": {
+    "probe_id": "click-exit-stderr",
+    "params": {
+      "exit_code": 23
+    },
+    "reported_version": "8.2.0"
+  },
+  "r06": {
+    "probe_id": "click-exit-stderr",
+    "params": {
+      "exit_code": 78
+    },
+    "reported_version": "8.2.0"
+  },
+  "r07": {
+    "probe_id": "click-parameter-source",
+    "params": {
+      "name": "profile"
+    },
+    "reported_version": "8.4.0"
+  },
+  "r08": {
+    "probe_id": "click-parameter-source",
+    "params": {
+      "name": "channel"
+    },
+    "reported_version": "8.4.0"
+  },
+  "r09": {
+    "probe_id": "click-parameter-source",
+    "params": {
+      "name": "report-mode"
+    },
+    "reported_version": "8.4.0"
+  },
+  "r10": {
+    "probe_id": "click-parameter-source",
+    "params": {
+      "name": "bucket"
+    },
+    "reported_version": "8.4.0"
+  },
+  "r11": {
+    "probe_id": "click-parameter-source",
+    "params": {
+      "name": "locale"
+    },
+    "reported_version": "8.4.0"
+  },
+  "r12": {
+    "probe_id": "click-parameter-source",
+    "params": {
+      "name": "region"
+    },
+    "reported_version": "8.4.0"
+  },
+  "r13": {
+    "probe_id": "jsonpath-full-path",
+    "params": {
+      "field": "sku"
+    },
+    "reported_version": "1.8.0"
+  },
+  "r14": {
+    "probe_id": "jsonpath-full-path",
+    "params": {
+      "field": "title"
+    },
+    "reported_version": "1.8.0"
+  },
+  "r15": {
+    "probe_id": "jsonpath-full-path",
+    "params": {
+      "field": "label"
+    },
+    "reported_version": "1.8.0"
+  },
+  "r16": {
+    "probe_id": "jsonpath-full-path",
+    "params": {
+      "field": "alias"
+    },
+    "reported_version": "1.8.0"
+  },
+  "r17": {
+    "probe_id": "jsonpath-full-path",
+    "params": {
+      "field": "code"
+    },
+    "reported_version": "1.8.0"
+  },
+  "r18": {
+    "probe_id": "jsonpath-full-path",
+    "params": {
+      "field": "slug"
+    },
+    "reported_version": "1.8.0"
+  },
+  "r19": {
+    "probe_id": "jsonpath-nonmapping",
+    "params": {
+      "field": "tag",
+      "operations": "update",
+      "inputs": "list"
+    },
+    "reported_version": "1.8.0"
+  },
+  "r20": {
+    "probe_id": "jsonpath-nonmapping",
+    "params": {
+      "field": "note",
+      "operations": "filter",
+      "inputs": "string"
+    },
+    "reported_version": "1.8.0"
+  },
+  "r21": {
+    "probe_id": "jsonpath-nonmapping",
+    "params": {
+      "field": "stage",
+      "operations": "both",
+      "inputs": "both"
+    },
+    "reported_version": "1.8.0"
+  },
+  "r22": {
+    "probe_id": "jsonpath-nonmapping",
+    "params": {
+      "field": "zone",
+      "operations": "filter",
+      "inputs": "list"
+    },
+    "reported_version": "1.8.0"
+  },
+  "r23": {
+    "probe_id": "jsonpath-nonmapping",
+    "params": {
+      "field": "color",
+      "operations": "update",
+      "inputs": "string"
+    },
+    "reported_version": "1.8.0"
+  },
+  "r24": {
+    "probe_id": "jsonpath-nonmapping",
+    "params": {
+      "field": "unit",
+      "operations": "update",
+      "inputs": "both"
+    },
+    "reported_version": "1.8.0"
+  }
+}

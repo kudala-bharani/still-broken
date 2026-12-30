@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "package": "jsonpath-ng",
+  "probe_id": "jsonpath-nonmapping",
+  "params": {
+    "field": "c",
+    "operations": "both",
+    "inputs": "both"
+  },
+  "pr_url": "https://github.com/jsonpath-ng/jsonpath-ng/pull/259",
+  "python": "3.12.14",
+  "repeats": 3,
+  "recording_sha256": "1416ab7b33126eaa86188577cadba3a6656756c275e7e16da4e5e191545496bd",
+  "wheels": {
+    "1.8.0": "b8dde192f8af58d646fc031fac9c99fe4d00326afc4148f1f043c601a8cfe138",
+    "1.9.1": "a820147664d759ef233357592d86dba7dc345a53c65aea19791f8c0372635627"
+  },
+  "checks": [
+    {
+      "id": "update-list",
+      "label": "Update a list",
+      "kind": "symptom",
+      "suite": "recipe",
+      "expected": "['c']"
+    },
+    {
+      "id": "update-string",
+      "label": "Update a string",
+      "kind": "symptom",
+      "suite": "recipe",
+      "expected": "'c'"
+    },
+    {
+      "id": "filter-list",
+      "label": "Filter a list",
+      "kind": "symptom",
+      "suite": "recipe",
+      "expected": "['c']"
+    },
+    {
+      "id": "filter-string",
+      "label": "Filter a string",
+      "kind": "symptom",
+      "suite": "recipe",
+      "expected": "'c'"
+    },
+    {
+      "id": "update-dict",
+      "label": "Update a dictionary",
+      "kind": "control",
+      "suite": "recipe",
+      "expected": "{'c': 2}"
+    },
+    {
+      "id": "filter-dict",
+      "label": "Filter a dictionary",
+      "kind": "control",
+      "suite": "recipe",
+      "expected": "{}"
+    },
+    {
+      "id": "update-userdict",
+      "label": "Update a UserDict",
+      "kind": "control",
+      "suite": "extra",
+      "expected": "{'c': 2}"
+    }
+  ],
+  "variants": [
+    {
+      "id": "original",
+      "label": "Original release",
+      "version": "1.8.0",
+      "kind": "release",
+      "observed": {
+        "update-list": "TypeError: list indices must be integers or slices, not str",
+        "update-string": "TypeError: 'str' object does not support item assignment",
+        "filter-list": "['c']",
+        "filter-string": "'c'",
+        "update-dict": "{'c': 2}",
+        "filter-dict": "{}",
+        "update-userdict": "{'c': 2}"
+      },
+      "recipe_passed": 4,
+      "extra_passed": 1
+    },
+    {
+      "id": "pr-guard",
+      "label": "PR #259 guard only",
+      "version": "1.8.0",
+      "kind": "simulation",
+      "observed": {
+        "update-list": "['c']",
+        "update-string": "'c'",
+        "filter-list": "['c']",
+        "filter-string": "'c'",
+        "update-dict": "{'c': 2}",
+        "filter-dict": "{}",
+        "update-userdict": "{'c': 2}"
+      },
+      "recipe_passed": 6,
+      "extra_passed": 1
+    },
+    {
+      "id": "dict-only",
+      "label": "Only update dicts",
+      "version": "1.8.0",
+      "kind": "mutant",
+      "observed": {
+        "update-list": "['c']",
+        "update-string": "'c'",
+        "filter-list": "['c']",
+        "filter-string": "'c'",
+        "update-dict": "{'c': 2}",
+        "filter-dict": "{}",
+        "update-userdict": "{'c': 1}"
+      },
+      "recipe_passed": 6,
+      "extra_passed": 0
+    },
+    {
+      "id": "no-update",
+      "label": "Skip every update",
+      "version": "1.8.0",
+      "kind": "mutant",
+      "observed": {
+        "update-list": "['c']",
+        "update-string": "'c'",
+        "filter-list": "['c']",
+        "filter-string": "'c'",
+        "update-dict": "{'c': 1}",
+        "filter-dict": "{}",
+        "update-userdict": "{'c': 1}"
+      },
+      "recipe_passed": 5,
+      "extra_passed": 0
+    },
+    {
+      "id": "released",
+      "label": "Released fix",
+      "version": "1.9.1",
+      "kind": "release",
+      "observed": {
+        "update-list": "['c']",
+        "update-string": "'c'",
+        "filter-list": "['c']",
+        "filter-string": "'c'",
+        "update-dict": "{'c': 2}",
+        "filter-dict": "{}",
+        "update-userdict": "{'c': 2}"
+      },
+      "recipe_passed": 6,
+      "extra_passed": 1
+    },
+    {
+      "id": "bypass",
+      "label": "Bypass the guard",
+      "version": "1.9.1",
+      "kind": "mutant",
+      "observed": {
+        "update-list": "TypeError: list indices must be integers or slices, not str",
+        "update-string": "TypeError: 'str' object does not support item assignment",
+        "filter-list": "['c']",
+        "filter-string": "'c'",
+        "update-dict": "{'c': 2}",
+        "filter-dict": "{}",
+        "update-userdict": "{'c': 2}"
+      },
+      "recipe_passed": 4,
+      "extra_passed": 1
+    }
+  ]
+}

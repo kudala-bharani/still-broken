@@ -1,0 +1,172 @@
+{
+  "study": "Independent upstream public queue",
+  "protocol_sha256": "6b2d64cb3787a81e0371897375628b90c086471fab261ae10c7284ae45903fa6",
+  "cutoff": "2026-12-28T22:10:51Z",
+  "source": "GitHub connector search_issues",
+  "sort": "created",
+  "order": "desc",
+  "topn": 100,
+  "states": [
+    "open",
+    "closed"
+  ],
+  "sort_and_paging": "Start at inclusive UTC cutoff and continue at the oldest creation timestamp. Verify short pages with a strict older query. Deduplicate page overlaps by repository and issue number. Select by descending UTC creation time, then descending issue number, then repository order. Output grouped by repository.",
+  "quota_per_repository": 60,
+  "redistribution": false,
+  "expected_total": 180,
+  "selected": 138,
+  "skipped": 2,
+  "ordinary": 136,
+  "shortfall": 42,
+  "inputs": "Original public title and body only. Null bodies become empty. No issue comments, linked context, or code execution.",
+  "intake": "Apply stillbroken/intake.py character limits and text validation to the connector fields. Exclude nonmatching issue identity, PRs and invalid inputs. See protocol.txt.",
+  "identity_exclusion": "Union of every benchmarks/*exclusions.json map and the public identities in all groups of benchmarks/recheck-results.json. Keep other group digests, including controls, for text matching.",
+  "identity_exclusions_total": 1411,
+  "identity_exclusions_upstream": 846,
+  "normalization": "UTF-8 SHA-256 of title and body separately stripped of Python whitespace, nonempty parts joined by two LF characters. Case and internal line endings preserved.",
+  "digest_exclusion": "Benchmark report and input digest fields, available benchmark texts and combinations of prior title plus text, and unique normalized hashes from excluded IDs appearing in this search. Deduplicate against retained rows across repositories.",
+  "benchmark_digests": 1572,
+  "additional_encountered_prior_digests": 81,
+  "prior_digests_total": 1653,
+  "sensitive_handling": "Conservative checks for sensitive subjects or apparent secrets before file output. Flagged rows occupy quota and are withheld from processing with empty title and body. Screening is heuristic.",
+  "limitations": [
+    "GitHub search exposes indexed public results at retrieval time. The creation cutoff does not fix historical edits, removals or index changes. The connector does not expose an authoritative total or completeness flag.",
+    "Connector results support text checks, not a raw HTTP response byte limit.",
+    "Some prior identities have no published normalized digest. They remain excluded by identity. Digest deduplication covers available hashes and excluded reports encountered here.",
+    "One repository exhausted searchable history below the quota. No reassignment."
+  ],
+  "repositories": [
+    {
+      "repo": "pallets/click",
+      "exclusions": 587,
+      "pages": [
+        {
+          "query": "repo:pallets/click is:issue created:<=2026-12-28T22:10:51Z",
+          "received": 100,
+          "unique_new_ids": 100,
+          "eligible_before_digest_check": 1,
+          "oldest": "2025-12-25T21:42:24Z"
+        },
+        {
+          "query": "repo:pallets/click is:issue created:<=2025-12-25T21:42:24Z",
+          "received": 100,
+          "unique_new_ids": 99,
+          "eligible_before_digest_check": 0,
+          "oldest": "2025-05-14T15:51:46Z"
+        },
+        {
+          "query": "repo:pallets/click is:issue created:<=2025-05-14T15:51:46Z",
+          "received": 100,
+          "unique_new_ids": 99,
+          "eligible_before_digest_check": 48,
+          "oldest": "2024-04-16T08:33:31Z"
+        },
+        {
+          "query": "repo:pallets/click is:issue created:<=2024-04-16T08:33:31Z",
+          "received": 100,
+          "unique_new_ids": 99,
+          "eligible_before_digest_check": 61,
+          "oldest": "2023-04-09T18:26:45Z"
+        }
+      ],
+      "received": 400,
+      "page_repeats": 3,
+      "unavailable_identity_or_pr": 0,
+      "unique_public_ids": 397,
+      "prior_ids": 287,
+      "invalid_intake": 0,
+      "eligible_before_digest_check": 110,
+      "previous_text": 1,
+      "duplicate_text": 0,
+      "below_quota_cutoff": 49,
+      "selected": 60,
+      "sensitive_skips": 2,
+      "ordinary": 58,
+      "shortfall": 0,
+      "stop": "quota met with older results present",
+      "newest_selected": "2025-05-11T19:12:34Z",
+      "oldest_selected": "2024-02-07T07:52:49Z"
+    },
+    {
+      "repo": "jsonpath-ng/jsonpath-ng",
+      "exclusions": 124,
+      "pages": [
+        {
+          "query": "repo:jsonpath-ng/jsonpath-ng is:issue created:<=2026-12-28T22:10:51Z",
+          "received": 100,
+          "unique_new_ids": 100,
+          "eligible_before_digest_check": 2,
+          "oldest": "2020-12-02T16:34:35Z"
+        },
+        {
+          "query": "repo:jsonpath-ng/jsonpath-ng is:issue created:<=2020-12-02T16:34:35Z",
+          "received": 43,
+          "unique_new_ids": 42,
+          "eligible_before_digest_check": 16,
+          "oldest": "2017-09-01T09:56:38Z"
+        },
+        {
+          "query": "repo:jsonpath-ng/jsonpath-ng is:issue created:<2017-09-01T09:56:38Z",
+          "received": 0,
+          "unique_new_ids": 0,
+          "eligible_before_digest_check": 0,
+          "oldest": null
+        }
+      ],
+      "received": 143,
+      "page_repeats": 1,
+      "unavailable_identity_or_pr": 0,
+      "unique_public_ids": 142,
+      "prior_ids": 124,
+      "invalid_intake": 0,
+      "eligible_before_digest_check": 18,
+      "previous_text": 0,
+      "duplicate_text": 0,
+      "below_quota_cutoff": 0,
+      "selected": 18,
+      "sensitive_skips": 0,
+      "ordinary": 18,
+      "shortfall": 42,
+      "stop": "strict older search exhausted",
+      "newest_selected": "2021-01-29T22:19:47Z",
+      "oldest_selected": "2017-09-08T15:43:36Z"
+    },
+    {
+      "repo": "dgilland/pydash",
+      "exclusions": 135,
+      "pages": [
+        {
+          "query": "repo:dgilland/pydash is:issue created:<=2026-12-28T22:10:51Z",
+          "received": 100,
+          "unique_new_ids": 100,
+          "eligible_before_digest_check": 3,
+          "oldest": "2023-11-16T15:47:14Z"
+        },
+        {
+          "query": "repo:dgilland/pydash is:issue created:<=2023-11-16T15:47:14Z",
+          "received": 100,
+          "unique_new_ids": 99,
+          "eligible_before_digest_check": 65,
+          "oldest": "2015-01-20T22:06:01Z"
+        }
+      ],
+      "received": 200,
+      "page_repeats": 1,
+      "unavailable_identity_or_pr": 0,
+      "unique_public_ids": 199,
+      "prior_ids": 131,
+      "invalid_intake": 0,
+      "eligible_before_digest_check": 68,
+      "previous_text": 0,
+      "duplicate_text": 0,
+      "below_quota_cutoff": 8,
+      "selected": 60,
+      "sensitive_skips": 0,
+      "ordinary": 60,
+      "shortfall": 0,
+      "stop": "quota met with older results present",
+      "newest_selected": "2024-02-09T21:55:02Z",
+      "oldest_selected": "2016-03-16T19:13:36Z"
+    }
+  ]
+}

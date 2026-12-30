@@ -1,0 +1,150 @@
+{
+  "started": "2026-12-28T21:50:55+00:00",
+  "finished": "2026-12-28T21:51:33+00:00",
+  "comparisons": 990,
+  "files": {
+    "stillbroken/report_fit.py": "f7130adfc383e1721bde03a1f8d01c516a82a4da1c46b317afc47def8a4ccc7d",
+    "stillbroken/releases.py": "ea2a9f16b331d30f7f69cd695acfc82282121113b93281cd6ad71d5f75939a38",
+    "stillbroken/installation.py": "b1d4f65f434843b0180730a99310db1c4a00210d0ed5abb77c049ca7fa771dd9",
+    "benchmarks/editor_update.py": "4ca7118c7f7d1bda124d1f98cce3ca3e06f0de3d27dc3b32a1608125643d90ed",
+    "benchmarks/recheck-lock.json": "f585b2ca2856bfcb195de1d27b15f127fffce0d0011120dfd98107d17ee422ee",
+    "benchmarks/recheck-results.json": "98fbe27f905be8192bf7b5908368cbc30d42b7611212c6f88cde35a81ac671a9"
+  },
+  "changes": [
+    {
+      "group": "stress",
+      "sha256": "a0c47468d67bc60a54747b32f810019964a6b2a07a707fbfd616c2be65399be5",
+      "before": {
+        "status": "clarify",
+        "finding": "Output formatting"
+      },
+      "after": {
+        "status": "allowed",
+        "run": {
+          "probe_id": "click-exit-stderr",
+          "params": {
+            "exit_code": 2
+          },
+          "reported": "8.2.0",
+          "versions": [
+            "8.1.8",
+            "8.2.0",
+            "8.2.1",
+            "8.3.2",
+            "8.5.1"
+          ],
+          "target_python": "3.12"
+        },
+        "code": "verified",
+        "measured": "8.2.1",
+        "candidate": "8.2.1"
+      }
+    },
+    {
+      "group": "final_pairs",
+      "sha256": "2655a3c61e207d8559786c0071188c1c825194dad7674d3de246f7a33bf5f29b",
+      "before": {
+        "status": "clarify",
+        "finding": "Unattributed release"
+      },
+      "after": {
+        "status": "review",
+        "run": {
+          "probe_id": "click-exit-stderr",
+          "params": {
+            "exit_code": 64
+          },
+          "reported": "8.2.0",
+          "versions": [
+            "8.1.8",
+            "8.2.0",
+            "8.2.1",
+            "8.3.2",
+            "8.5.1"
+          ],
+          "target_python": "3.12"
+        },
+        "code": "verified",
+        "measured": "8.2.1",
+        "candidate": null
+      }
+    },
+    {
+      "group": "final_pairs",
+      "sha256": "9840dc026735d76564b5f8d3bb8c192a13b701c39363a976c2879b4a699b29cc",
+      "before": {
+        "status": "clarify",
+        "finding": "Output formatting"
+      },
+      "after": {
+        "status": "clarify",
+        "finding": "Unresolved requirement"
+      }
+    },
+    {
+      "group": "topic",
+      "sha256": "59785aae9b30bb62c7dd398eb809acd31de9fda947b64608f2bc539fd371f8df",
+      "before": {
+        "status": "clarify",
+        "finding": "Unresolved requirement"
+      },
+      "after": {
+        "status": "clarify",
+        "finding": "Conversion count"
+      }
+    },
+    {
+      "group": "downstream",
+      "sha256": "c2e9ac1e48c0588fb91b1940ff732c6192c3e01ce398c3b2e5f69eefe7e85412",
+      "before": {
+        "status": "clarify",
+        "finding": "Unresolved requirement"
+      },
+      "after": {
+        "status": "clarify",
+        "finding": "Output formatting"
+      }
+    },
+    {
+      "group": "downstream",
+      "sha256": "d5d6998858b148403fc035aa32951ad27306ae6c109de4cb0667568f86d5a041",
+      "before": {
+        "status": "clarify",
+        "finding": "Output formatting"
+      },
+      "after": {
+        "status": "clarify",
+        "finding": "Output contents"
+      }
+    },
+    {
+      "group": "downstream",
+      "sha256": "98a33cc6409bcaad09059b0de352338bfe8556ea3e7435934dc7d603f5ab75b6",
+      "before": {
+        "status": "clarify",
+        "finding": "Output formatting"
+      },
+      "after": {
+        "status": "review",
+        "run": {
+          "probe_id": "click-exit-stderr",
+          "params": {
+            "exit_code": 1
+          },
+          "reported": null,
+          "versions": [
+            "8.1.8",
+            "8.2.0",
+            "8.2.1",
+            "8.3.2",
+            "8.5.1"
+          ],
+          "target_python": "3.12"
+        },
+        "code": "verified",
+        "measured": "8.2.1",
+        "candidate": null
+      }
+    }
+  ]
+}

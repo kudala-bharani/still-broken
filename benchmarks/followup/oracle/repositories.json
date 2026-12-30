@@ -1,0 +1,18 @@
+[
+  "pypa/packaging",
+  "python-humanize/humanize",
+  "more-itertools/more-itertools",
+  "pyparsing/pyparsing",
+  "jquast/wcwidth",
+  "python-semver/python-semver",
+  "Python-Markdown/markdown",
+  "pallets/click",
+  "dateutil/dateutil",
+  "python-jsonschema/jsonschema",
+  "python-babel/babel",
+  "marshmallow-code/marshmallow",
+  "Delgan/loguru",
+  "PyCQA/pycodestyle",
+  "python-pillow/Pillow",
+  "pydata/numexpr"
+]

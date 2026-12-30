@@ -1,0 +1,242 @@
+{
+  "u01": {
+    "probe_id": "click-exit-stderr",
+    "params": {
+      "exit_code": 23
+    },
+    "reported_version": "8.2.0"
+  },
+  "u02": {
+    "probe_id": "jsonpath-full-path",
+    "params": {
+      "field": "aisle"
+    },
+    "reported_version": "1.8.0"
+  },
+  "u03": {
+    "probe_id": "click-parameter-source",
+    "params": {
+      "name": "cache-dir"
+    },
+    "reported_version": "8.4.0"
+  },
+  "u04": {
+    "probe_id": "jsonpath-nonmapping",
+    "params": {
+      "field": "ruby",
+      "operations": "filter",
+      "inputs": "list"
+    },
+    "reported_version": "1.8.0"
+  },
+  "u05": {
+    "probe_id": "click-exit-stderr",
+    "params": {
+      "exit_code": 4
+    },
+    "reported_version": "8.2.0"
+  },
+  "u06": {
+    "probe_id": "click-parameter-source",
+    "params": {
+      "name": "edition"
+    },
+    "reported_version": "8.4.0"
+  },
+  "u07": {
+    "probe_id": "jsonpath-nonmapping",
+    "params": {
+      "field": "blend",
+      "operations": "update",
+      "inputs": "string"
+    },
+    "reported_version": "1.8.0"
+  },
+  "u08": {
+    "probe_id": "jsonpath-full-path",
+    "params": {
+      "field": "rack_id"
+    },
+    "reported_version": "1.8.0"
+  },
+  "u09": {
+    "probe_id": "click-parameter-source",
+    "params": {
+      "name": "flavor"
+    },
+    "reported_version": "8.4.0"
+  },
+  "u10": {
+    "probe_id": "jsonpath-nonmapping",
+    "params": {
+      "field": "token2",
+      "operations": "filter",
+      "inputs": "both"
+    },
+    "reported_version": "1.8.0"
+  },
+  "u11": {
+    "probe_id": "click-exit-stderr",
+    "params": {
+      "exit_code": 71
+    },
+    "reported_version": "8.2.0"
+  },
+  "u12": {
+    "probe_id": "jsonpath-full-path",
+    "params": {
+      "field": "sector"
+    },
+    "reported_version": "1.8.0"
+  },
+  "u13": {
+    "probe_id": "jsonpath-nonmapping",
+    "params": {
+      "field": "beam",
+      "operations": "update",
+      "inputs": "list"
+    },
+    "reported_version": "1.8.0"
+  },
+  "u14": {
+    "probe_id": "click-exit-stderr",
+    "params": {
+      "exit_code": 12
+    },
+    "reported_version": "8.2.0"
+  },
+  "u15": {
+    "probe_id": "jsonpath-full-path",
+    "params": {
+      "field": "folio"
+    },
+    "reported_version": "1.8.0"
+  },
+  "u16": {
+    "probe_id": "click-parameter-source",
+    "params": {
+      "name": "region2"
+    },
+    "reported_version": "8.4.0"
+  },
+  "u17": {
+    "probe_id": "jsonpath-full-path",
+    "params": {
+      "field": "stamp"
+    },
+    "reported_version": "1.8.0"
+  },
+  "u18": {
+    "probe_id": "click-parameter-source",
+    "params": {
+      "name": "pool"
+    },
+    "reported_version": "8.4.0"
+  },
+  "u19": {
+    "probe_id": "jsonpath-nonmapping",
+    "params": {
+      "field": "lime",
+      "operations": "both",
+      "inputs": "list"
+    },
+    "reported_version": "1.8.0"
+  },
+  "u20": {
+    "probe_id": "click-exit-stderr",
+    "params": {
+      "exit_code": 65
+    },
+    "reported_version": "8.2.0"
+  },
+  "u21": {
+    "probe_id": "click-exit-stderr",
+    "params": {
+      "exit_code": 9
+    },
+    "reported_version": "8.2.0"
+  },
+  "u22": {
+    "probe_id": "jsonpath-nonmapping",
+    "params": {
+      "field": "moss",
+      "operations": "filter",
+      "inputs": "string"
+    },
+    "reported_version": "1.8.0"
+  },
+  "u23": {
+    "probe_id": "click-parameter-source",
+    "params": {
+      "name": "dialect"
+    },
+    "reported_version": "8.4.0"
+  },
+  "u24": {
+    "probe_id": "jsonpath-full-path",
+    "params": {
+      "field": "zone_code"
+    },
+    "reported_version": "1.8.0"
+  },
+  "u25": {
+    "probe_id": "jsonpath-nonmapping",
+    "params": {
+      "field": "oak",
+      "operations": "update",
+      "inputs": "both"
+    },
+    "reported_version": "1.8.0"
+  },
+  "u26": {
+    "probe_id": "click-parameter-source",
+    "params": {
+      "name": "site-code"
+    },
+    "reported_version": "8.4.0"
+  },
+  "u27": {
+    "probe_id": "click-exit-stderr",
+    "params": {
+      "exit_code": 31
+    },
+    "reported_version": "8.2.0"
+  },
+  "u28": {
+    "probe_id": "jsonpath-full-path",
+    "params": {
+      "field": "recipient"
+    },
+    "reported_version": "1.8.0"
+  },
+  "u29": {
+    "probe_id": "click-exit-stderr",
+    "params": {
+      "exit_code": 2
+    },
+    "reported_version": "8.2.0"
+  },
+  "u30": {
+    "probe_id": "jsonpath-full-path",
+    "params": {
+      "field": "parcel"
+    },
+    "reported_version": "1.8.0"
+  },
+  "u31": {
+    "probe_id": "jsonpath-nonmapping",
+    "params": {
+      "field": "reed",
+      "operations": "both",
+      "inputs": "string"
+    },
+    "reported_version": "1.8.0"
+  },
+  "u32": {
+    "probe_id": "click-parameter-source",
+    "params": {
+      "name": "bucket"
+    },
+    "reported_version": "8.4.0"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "name": "still-broken-workbench",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@11.25.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "tsc --noEmit && vite build",
+    "check": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test tests/*.test.mjs",
+    "format": "prettier --write src tests demo tour index.html",
+    "format:check": "prettier --check src tests demo tour index.html",
+    "e2e": "node tests/smoke.mjs && node tests/boundaries.mjs && node tests/enhancements.mjs && node tests/pilot.mjs && node tests/replay.mjs && node tests/repository.mjs && node tests/evaluation.mjs && node tests/cases.mjs",
+    "cases": "node tests/cases.mjs",
+    "evaluation": "node tests/evaluation.mjs",
+    "screens:lab": "node tests/lab-shots.mjs",
+    "repository": "node tests/repository.mjs",
+    "tour": "node tests/tour.mjs",
+    "screens": "node tests/capture.mjs --retina",
+    "cover": "node demo/cover.mjs",
+    "demo": "node demo/record.mjs --repository --encode",
+    "demo:releases": "node demo/record.mjs --encode"
+  },
+  "engines": {
+    "node": ">=22.14"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "^5.2.5",
+    "@fontsource-variable/geist-mono": "^5.2.5",
+    "lucide-react": "^0.577.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.11.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "playwright-core": "^1.56.0",
+    "prettier": "^3.10.3",
+    "typescript": "^5.9.3",
+    "vite": "^8.0.0"
+  }
+}

@@ -1,0 +1,346 @@
+[
+  {
+    "case": "L01",
+    "repo": "icholy/durationpy",
+    "number": 11,
+    "url": "https://github.com/icholy/durationpy/issues/11",
+    "created_at": "2023-12-07T02:02:49Z",
+    "sha256": "d22b7bedada07e23eb8de12e3734cfad433f9e8149f249f7cd0e8a1e7380be6a",
+    "skip": false,
+    "base": "37ac61938fd8ef7a214aa27d723f5077123f6980",
+    "merge": "3803cd27099e084411d23cc2aed898857b46fb69",
+    "pr": 12,
+    "runtime": [
+      "durationpy/duration.py"
+    ],
+    "tests": [
+      "test.py"
+    ],
+    "assertions": [
+      [
+        "test.py",
+        90
+      ]
+    ],
+    "context": [
+      [
+        "test.py",
+        69
+      ],
+      [
+        "test.py",
+        91
+      ]
+    ],
+    "before_digest": "fa735aa36a5b4cdb5736e5b07655e04a2afa3a979b4c0858c76d2f004363b5c9",
+    "after_digest": "2d7a06d4b5ea1ac825af74ad8c2896802a9f4c357308d11908ecedb7895b416b",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "L02",
+    "repo": "nhairs/python-json-logger",
+    "number": 91,
+    "url": "https://github.com/nhairs/python-json-logger/issues/91",
+    "created_at": "2026-10-17T12:42:05Z",
+    "sha256": "4e0d55bd2a68d8f48f84bf527b71a89c3acd8b65314a7afed94977142f3c3266",
+    "skip": false,
+    "base": "4529e5f66c3e131e2c359977764e0e8a446bef65",
+    "merge": "384a4576687f8f0fa5b9ed57fee9ae69cb357dd7",
+    "pr": 92,
+    "runtime": [
+      "src/pythonjsonlogger/core.py"
+    ],
+    "tests": [
+      "tests/test_formatters.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_formatters.py",
+        286
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_formatters.py",
+        267
+      ],
+      [
+        "tests/test_formatters.py",
+        270
+      ],
+      [
+        "tests/test_formatters.py",
+        273
+      ],
+      [
+        "tests/test_formatters.py",
+        285
+      ]
+    ],
+    "before_digest": "d980fba93312f8e65f86abd5eb88277a04f9bafbbfd8581810fe677bad8e217b",
+    "after_digest": "80f55873673979698cc72553884b183393862ceb2b90f88ff4fa992ccaed80c0",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "L03",
+    "repo": "nhairs/python-json-logger",
+    "number": 74,
+    "url": "https://github.com/nhairs/python-json-logger/issues/74",
+    "created_at": "2026-09-03T19:57:55Z",
+    "sha256": "d1b4f2bc9e4314f8704e42b6ea0c91204383a5f9ed1d4be84dfb1a5cf59b166d",
+    "skip": false,
+    "base": "806dba9d9642fbec4c8538b625494c96b288ce59",
+    "merge": "453913a51dcdaced1d2343ec8148a771a6174e4a",
+    "pr": 75,
+    "runtime": [
+      "src/pythonjsonlogger/core.py"
+    ],
+    "tests": [
+      "tests/test_formatters.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_formatters.py",
+        207
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_formatters.py",
+        197
+      ],
+      [
+        "tests/test_formatters.py",
+        198
+      ]
+    ],
+    "before_digest": "92542c16b4738c76c52a46cc6fc50a5976a25ea70d959104859da5659cecabfa",
+    "after_digest": "a826ffaba0f53785cb76e8b7f32c011edca166eb568c11091b1e0f8e8ce84ad3",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "L04",
+    "repo": "networkx/networkx",
+    "number": 2973,
+    "url": "https://github.com/networkx/networkx/issues/2973",
+    "created_at": "2018-05-13T22:21:26Z",
+    "sha256": "f1e3a8b4c42e952a32745c1214575bef2eaad005ad0a430c8f97fd68f3a688a1",
+    "skip": false,
+    "base": "bfbd88500f222aade4767b28773b8b67e655cc22",
+    "merge": "f2cafeb0e69aa2d720ef1811a24b7450a8ae83fb",
+    "pr": 3072,
+    "runtime": [
+      "networkx/algorithms/operators/all.py"
+    ],
+    "tests": [
+      "networkx/algorithms/operators/tests/test_all.py"
+    ],
+    "assertions": [
+      [
+        "networkx/algorithms/operators/tests/test_all.py",
+        204
+      ]
+    ],
+    "context": [
+      [
+        "networkx/algorithms/operators/tests/test_all.py",
+        206
+      ]
+    ],
+    "before_digest": "56c3c812a7715549ded945f51b60dec2adfae21414135239b9f04fd6dd5b1c67",
+    "after_digest": "25e1187092fb31680db874f03305d88af81ceec90881db2b9bfb22b2f0218f33",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "L05",
+    "repo": "rr-/docstring_parser",
+    "number": 242,
+    "url": "https://github.com/rr-/docstring_parser/issues/242",
+    "created_at": "2026-12-26T07:34:31Z",
+    "sha256": "15a652b6c9063c7a75a4dfb5883c096e77487a5458e189cf0083097396d8cb69",
+    "skip": false,
+    "base": "d820c02db4a0db9202de1b08c9eb8d0476787813",
+    "merge": "44c7c0b97da45caacf7c6696734004683e3d4ed9",
+    "pr": 243,
+    "runtime": [
+      "docstring_parser/google.py"
+    ],
+    "tests": [
+      "docstring_parser/tests/test_google.py"
+    ],
+    "assertions": [
+      [
+        "docstring_parser/tests/test_google.py",
+        409
+      ],
+      [
+        "docstring_parser/tests/test_google.py",
+        410
+      ]
+    ],
+    "context": [
+      [
+        "docstring_parser/tests/test_google.py",
+        399
+      ],
+      [
+        "docstring_parser/tests/test_google.py",
+        407
+      ]
+    ],
+    "before_digest": "9329921f0ebc2a2a95e5fb2b61a1c6e090b404e4241aafd6a7c3a96bf3570315",
+    "after_digest": "5662bfd6b0ef37681652bfb132b4c523e9b6d37e618f0608b01fabc2c3a2c319",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "L06",
+    "repo": "rr-/docstring_parser",
+    "number": 97,
+    "url": "https://github.com/rr-/docstring_parser/issues/97",
+    "created_at": "2025-07-07T08:55:32Z",
+    "sha256": "dd4b3c1211ea1c43ca98e3ddcf967bc93b9352628f5f5486b85ba139f4171777",
+    "skip": false,
+    "base": "80034b89a819285cec731a541f4621dd8dd2dbdc",
+    "merge": "fbe533672a4bc980edb607598d0b407b4990fed5",
+    "pr": 98,
+    "runtime": [
+      "docstring_parser/google.py"
+    ],
+    "tests": [
+      "docstring_parser/tests/test_google.py"
+    ],
+    "assertions": [
+      [
+        "docstring_parser/tests/test_google.py",
+        51
+      ]
+    ],
+    "context": [
+      [
+        "docstring_parser/tests/test_google.py",
+        35
+      ],
+      [
+        "docstring_parser/tests/test_google.py",
+        39
+      ],
+      [
+        "docstring_parser/tests/test_google.py",
+        40
+      ]
+    ],
+    "before_digest": "060e4f6cb14b1254747cbefc9e77c2312e91fa69eb0f986ad49bc0353781593d",
+    "after_digest": "1849298c66cc5a8cb874b4fc57ae1d0dbfbe059c568b1f002e3c61537235ccdb",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "L07",
+    "repo": "prometheus/client_python",
+    "number": 1257,
+    "url": "https://github.com/prometheus/client_python/issues/1257",
+    "created_at": "2026-11-16T02:21:09Z",
+    "sha256": "1811d28b29205e2f8559603afddbb537bfd6964103f2726ddb81a0fc6ef66c4d",
+    "skip": false,
+    "base": "13c01946b2ec0e7b6654564814f941b334566380",
+    "merge": "c2c0c6bd97f83b6ad2a113af8bbe26ac2ab1e8f6",
+    "pr": 1260,
+    "runtime": [
+      "prometheus_client/openmetrics/parser.py"
+    ],
+    "tests": [
+      "tests/openmetrics/test_parser.py"
+    ],
+    "assertions": [
+      [
+        "tests/openmetrics/test_parser.py",
+        682
+      ]
+    ],
+    "context": [
+      [
+        "tests/openmetrics/test_parser.py",
+        670
+      ],
+      [
+        "tests/openmetrics/test_parser.py",
+        677
+      ]
+    ],
+    "before_digest": "a54bb51973ec66d118e21fa38a48e58fc2db87a1206290c96ef7c4c2af71db8f",
+    "after_digest": "796cb2d9b57466ff7fc4c186fc973d32da806ad7adf2956ba0552a87bdcac7a2",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "L08",
+    "repo": "prometheus/client_python",
+    "number": 79,
+    "url": "https://github.com/prometheus/client_python/issues/79",
+    "created_at": "2016-04-28T08:21:55Z",
+    "sha256": "abe7f9269eb7efab2a7be394a18dfb5fbae8e2ebdc9a28e67cbdd6a1e1fd1bb1",
+    "skip": false,
+    "base": "5e9b0b1b4ad441a4243da92e0a163898d6c9a6a3",
+    "merge": "facada34ff211d917ec5f0cedef3ff841d7e7253",
+    "pr": 111,
+    "runtime": [
+      "prometheus_client/parser.py"
+    ],
+    "tests": [
+      "tests/test_parser.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_parser.py",
+        81
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_parser.py",
+        73
+      ],
+      [
+        "tests/test_parser.py",
+        74
+      ],
+      [
+        "tests/test_parser.py",
+        77
+      ],
+      [
+        "tests/test_parser.py",
+        78
+      ],
+      [
+        "tests/test_parser.py",
+        79
+      ]
+    ],
+    "before_digest": "0154c6b51081447f3ec2620c07f1ece80614ad453288ab500143ce0af53c4160",
+    "after_digest": "b6658f782dedaad9ddbd69ee373540721ff02e46805c8d096f13f655e4b8231a",
+    "partial": [
+      false,
+      false
+    ]
+  }
+]

@@ -1,0 +1,163 @@
+{
+  "sealed_at": "2026-12-29T23:40:46Z",
+  "precommit": "efb2ee6e0406cb92e89cb279e67dd539791178b9530151b3ded94c49559ec3dc",
+  "K_freeze": "96497ee6504ec9db7d6e05bb185312b8826b39a6dbc10651918eacc74532d355",
+  "M_freeze": "2d3a8016319b9afc56d8c5c94a1afceeadf048b3ea36b2f3a40027f5df190019",
+  "M_bound": "907000fdc5fd471c54d3bd4d0bd98494f470c85be6f8c4725d3efee357278ec6",
+  "M_precommit": "caa133bf17bf3177eba34444b7a8b98c8b931dc1623bc64a3a34143d41e217ee",
+  "K_export": "bf0bf1fba745b0480bcd9bda6b39a0607128bb4cd3c344b594850cd26c18e53f",
+  "prior_files": {
+    ".work/flagship/sample/sample-lock.json": "5fed5a1e308d74dbd9ba813afd2b2dbb38f7be2baa4ef966994482ec7298c0f0",
+    ".work/flagship/sample/private/runtime.json": "4132c9120bca094e78ee38df07f3acb76919c584351003617d949a00670973be",
+    ".work/flagship/sample/private/labels.json": "242c2b81efe24a6814a922b33f263b3b936f59ccb9b7ca54a61f1672e80b95f2",
+    ".work/flagship/replication/sample-lock.json": "b3337f547a9a54520354e6c89ffc87e606e96647cec1a3abd7b8a36f9237da98",
+    ".work/flagship/replication/private/runtime.json": "d7624248b2dd3c0f036cd64cbe859591d519ad0892d59687990db3f1725479a0",
+    ".work/flagship/replication/private/labels.json": "562310bd4b3122ed5f4bff0418adb3ff5e62a0d242440b9f18b3828cee644bf9",
+    ".work/flagship/transfer/freeze.json": "865fc576ab6b73888dfe606ba0d0ec460bc2f1ded5d006247e1db3099c25d2eb",
+    ".work/flagship/transfer/private/runtime.json": "8089b00373c8e58742e029179845c4d21a04589fc1d0cfb7edf05ebeddf08438",
+    ".work/flagship/transfer/private/labels.json": "70f0a504a9d4fe4da1684fa8f86533e4389269e90e864e00e34d86fc312da300",
+    ".work/flagship/oracle/freeze.json": "65414a0da1b58cb4638e0d57bda04551a89e952e0761b485e5e9c066fc770cfb",
+    ".work/flagship/oracle/private/runtime.json": "2028b0673f679b5607ed3ed461f73c060cf2e2d98732eb4efa9b0f6e85d36bf3",
+    ".work/flagship/oracle/private/labels.json": "7e967203f3821640b6b4010c4fc122999b125fbf2c041523300e7c40064614a3",
+    ".work/flagship/precise/freeze.json": "2aef70ae3164d66bc4c13211b1793222858061237565fb012d456963bacb2b54",
+    ".work/flagship/precise/private/runtime.json": "dd680da3e07e23cbddff616c7d3b0159cceb26ab5808ac8503226cbe70ec0aa9",
+    ".work/flagship/precise/private/labels.json": "13a8b2a613fd83f4ae18dc254741a1b8fa5256a1ee1e070dd4109691712e3f6e",
+    ".work/flagship/structured/freeze.json": "aa6a4957fa2a0439412a71c7162696e3829d0022ebbe673fb57a5eea1c5011b0",
+    ".work/flagship/structured/private/runtime.json": "4f21a04c2b7f7d58745650c5b256c1d0f79fca8d8741c5548dbd9240ca018b77",
+    ".work/flagship/structured/private/labels.json": "874c1c649c5d519218359901734140f0ecf8b67f5c114ccf02da0941d4e4c756",
+    ".work/improve/sampling-H/freeze.json": "f3ccd860ec41aa0eba8a4fbf2af7abe91114a5c50a24754a7727c5c5ea476760",
+    ".work/improve/sampling-H/private/runtime.json": "203dee7f4aa941f7f9e1b33b5e90f64a111181558bd79b7b1d5c1ced7dad0d47",
+    ".work/improve/sampling-H/private/labels.json": "475f074ffaf781d4b2172f29e51d86751ee69837f79f5eef917fbfbad32bdde1",
+    ".work/improve/sampling-H/manifest.json": "feb38687ef2ff71c61fffde92bfa82b3e77fe3d5d960bfe53b157ee777ce9e5f",
+    ".work/improve/sampling-I/freeze.json": "531e524a17201baedcf64e59270420dc94f0aa9d8919fcda4e668e7e0b40789d",
+    ".work/improve/sampling-I/private/runtime.json": "c2131d1da2b020dfaad6bcd43190d768dfbd73eb9698473e4de20ad34e41b9a2",
+    ".work/improve/sampling-I/private/labels.json": "8a5ea03be4fb96823655a794faa8d32754380d9a7653e2ca7834a4b3131f9264",
+    ".work/improve/sampling-I/manifest.json": "e4b1af87f82dffd26d451fd8f020512f6087c0d29fcab40650460e63eb4e976a",
+    ".work/improve/sampling-J/freeze.json": "545900d0ec4344d0e7ee649d28bad6d3a1755e61518fa3840ba3fb91c0e93783",
+    ".work/improve/sampling-J/private/runtime.json": "ade1795b4b62c8e4f3986473a73b9757c92616c717f65804bfda44ae03cfafbb",
+    ".work/improve/sampling-J/private/labels.json": "10176841d7c51ed90b4a60be9f01478780dc0d2444e60726624479d97951936a",
+    ".work/improve/sampling-J/manifest.json": "06c7af27edd905f82dca2309a27cb65871e36f2c40a4e643d50f6f9e335604cc",
+    ".work/improve/sampling-K/private/runtime.json": "497cccb553394a2523f7abfc14c6544d994d00d650952d4f947a57cfa014019d",
+    ".work/improve/sampling-K/private/labels.json": "62495b66d836f90fb36ae61e66ec41619ab404a3bfd89e243a86ef14d371dc93",
+    ".work/improve/sampling-K/manifest.json": "adff6ea78fc7f389a15caab1b3016e385f901451d3fa5faac2d506b1b0e8b43a",
+    "benchmarks/repository/linked.json": "9c7781c5f518564b2066a9a2df21b5fadcf736470a7e216ca5ffb5d6411809a6",
+    "benchmarks/followup/D/linked.json": "28ae292a72497196df0775e878ce5b7e784153a72c20fb7e7cb5c73b3d5f4b89",
+    "benchmarks/followup/E/linked.json": "6b52a2cb2899623f0f2b8ee8408bbf0487afc188510efb2ceaa3ba41979fb9fb",
+    "benchmarks/followup/F/linked.json": "9c01c72c1a8153e0984faeb1065b0bced4c13961531fa166e3ec43c2783bbcff",
+    "benchmarks/followup/G/linked.json": "da14ccb137e9bb7e184bd88ebffa439fc1090ea3172407ee112ddc318e7da9f6",
+    ".work/flagship/assist-real/reports.json": "c56b44d510ced167f7badbbed550641eba580d94bf3b7af93e762472d1165aa6",
+    ".work/flagship/editor-field/reports.json": "4b3612143d051d18d789b242a0e97c28ad763f1ae58831962289ff2647a5ce49"
+  },
+  "available": {
+    "AB": {
+      "records": 82,
+      "raw": 80,
+      "labels": 10,
+      "linked": 10
+    },
+    "C": {
+      "records": 25,
+      "raw": 25,
+      "labels": 25,
+      "linked": 25
+    },
+    "D": {
+      "records": 22,
+      "raw": 22,
+      "labels": 22,
+      "linked": 22
+    },
+    "E": {
+      "records": 20,
+      "raw": 20,
+      "labels": 20,
+      "linked": 20
+    },
+    "F": {
+      "records": 32,
+      "raw": 32,
+      "labels": 32,
+      "linked": 32
+    },
+    "G": {
+      "records": 16,
+      "raw": 16,
+      "labels": 16,
+      "linked": 16
+    },
+    "H": {
+      "records": 28,
+      "raw": 28,
+      "labels": 28,
+      "linked": 28
+    },
+    "I": {
+      "records": 14,
+      "raw": 14,
+      "labels": 14,
+      "linked": 14
+    },
+    "J": {
+      "records": 20,
+      "raw": 20,
+      "labels": 20,
+      "linked": 20
+    },
+    "K": {
+      "records": 24,
+      "raw": 24,
+      "labels": 24,
+      "linked": 24
+    },
+    "BC_coordinates": {
+      "linked": 35
+    },
+    "D_coordinates": {
+      "linked": 22
+    },
+    "E_coordinates": {
+      "linked": 20
+    },
+    "F_coordinates": {
+      "linked": 32
+    },
+    "G_coordinates": {
+      "linked": 16
+    },
+    "assist-real": {
+      "records": 14,
+      "raw": 14
+    },
+    "editor-field": {
+      "records": 28,
+      "raw": 28
+    }
+  },
+  "earlier": {
+    "text_digests": 19818,
+    "raw": 324,
+    "merges": 226,
+    "identities": 15738
+  },
+  "counts": {
+    "missing_projects": 39,
+    "projects": 224,
+    "ranked": 71107,
+    "not_nominated": 44847,
+    "nominated": 26260,
+    "previous_pair": 24,
+    "fresh_nominations": 26236,
+    "fresh_projects": 211,
+    "previous_stop_position": 16,
+    "previous_requests": 47,
+    "initial_source_position": 17,
+    "excluded_projects": 16,
+    "excluded_other_merges": 0,
+    "continuation_nominations": 23219,
+    "continuation_projects": 195,
+    "remaining_M_positions_in_prefix": 176,
+    "scheduled": 384,
+    "scheduled_projects": 195
+  },
+  "schedule_sha256": "0d76459df2387b99fd8459a967c847f51dce2f5f97d30ae9137da5a2484c0550"
+}

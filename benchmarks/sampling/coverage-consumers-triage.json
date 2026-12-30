@@ -1,0 +1,122 @@
+[
+  {
+    "repo": "sima-neat/sima-cli",
+    "number": 533,
+    "category": "integration"
+  },
+  {
+    "repo": "sectrend-cn/pluvy",
+    "number": 152,
+    "category": "testable"
+  },
+  {
+    "repo": "jiwanizakir-autopr-practice/pydash-281",
+    "number": 1,
+    "category": "testable"
+  },
+  {
+    "repo": "eslint/markdown",
+    "number": 796,
+    "category": "integration"
+  },
+  {
+    "repo": "TigreGotico/chronologia",
+    "number": 2324,
+    "category": "testable"
+  },
+  {
+    "repo": "IBM/python-sdk-core",
+    "number": 262,
+    "category": "testable"
+  },
+  {
+    "repo": "AnvarB05/Padel-analytics",
+    "number": 1,
+    "category": "other"
+  },
+  {
+    "repo": "PrefectHQ/prefect",
+    "number": 24460,
+    "category": "testable"
+  },
+  {
+    "repo": "boto/boto3",
+    "number": 4890,
+    "category": "integration"
+  },
+  {
+    "repo": "vacanza/holidays",
+    "number": 4588,
+    "category": "testable"
+  },
+  {
+    "repo": "anufrievroman/calcure",
+    "number": 178,
+    "category": "testable"
+  },
+  {
+    "repo": "LorenFrankLab/trodes_to_nwb",
+    "number": 216,
+    "category": "testable"
+  },
+  {
+    "repo": "astral-sh/ty",
+    "number": 5200,
+    "category": "integration"
+  },
+  {
+    "repo": "OpenVoiceOS/ovos-utils",
+    "number": 477,
+    "category": "testable"
+  },
+  {
+    "repo": "TigreGotico/chronologia",
+    "number": 1431,
+    "category": "testable"
+  },
+  {
+    "repo": "rueckstiess/mtools",
+    "number": 988,
+    "category": "testable"
+  },
+  {
+    "repo": "PyCalendar/icalendar",
+    "number": 2142,
+    "category": "integration"
+  },
+  {
+    "repo": "rajanjava/dateutil-private",
+    "number": 2,
+    "category": "testable"
+  },
+  {
+    "repo": "python/typeshed",
+    "number": 16817,
+    "category": "testable"
+  },
+  {
+    "repo": "PrefectHQ/prefect",
+    "number": 23887,
+    "category": "testable"
+  },
+  {
+    "repo": "NatLabRockies/infrasys",
+    "number": 188,
+    "category": "integration"
+  },
+  {
+    "repo": "pst-group/pysystemtrade",
+    "number": 1698,
+    "category": "testable"
+  },
+  {
+    "repo": "matrixorigin/matrixone",
+    "number": 31967,
+    "category": "withheld"
+  },
+  {
+    "repo": "smartsheet/smartsheet-python-sdk",
+    "number": 174,
+    "category": "testable"
+  }
+]

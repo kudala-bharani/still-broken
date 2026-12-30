@@ -1,0 +1,1101 @@
+[
+  {
+    "case": "L01",
+    "arm": "repo-v4",
+    "status": "ok",
+    "decision": "697dfcdd6591ba5734a56ccbd6b2efebd266a4dca1deeb1503de7cf11bea288c",
+    "proposal": "97df2fcd4c4984e8",
+    "ms": 2923,
+    "turns": 1,
+    "input_tokens": 1187,
+    "output_tokens": 10,
+    "votes": [
+      [
+        "yes",
+        "open"
+      ],
+      [
+        "yes",
+        "open"
+      ]
+    ],
+    "scope": "open",
+    "stable": [
+      false,
+      true
+    ],
+    "matches": [
+      null,
+      null
+    ],
+    "verdict": "inconclusive",
+    "replay": [
+      null,
+      null
+    ],
+    "verified": false,
+    "artifact": null,
+    "receipt": "a836aaaf806d66073c693112b967a4676fd437e6f0cc70aa98c68a921c39cdec"
+  },
+  {
+    "case": "L01",
+    "arm": "repo-v10",
+    "status": "ok",
+    "decision": "019608bdb433617675c253b5870695f2bcd008301e43bca2d426a640d30022ed",
+    "proposal": "b5fe9caae4bab70d",
+    "ms": 1398,
+    "turns": 1,
+    "input_tokens": 1187,
+    "output_tokens": 10,
+    "votes": [
+      [
+        "yes",
+        "yes"
+      ],
+      [
+        "yes",
+        "yes"
+      ]
+    ],
+    "scope": "exception",
+    "stable": [
+      true,
+      true
+    ],
+    "matches": [
+      false,
+      true
+    ],
+    "verdict": "changed_to_expected",
+    "replay": [
+      "fail",
+      "pass"
+    ],
+    "verified": true,
+    "artifact": "2ee213acbfd8b00378fdab59451339d4d1ff865b950e91387328f82c3827dd53",
+    "receipt": "5ac4dc60c02c484e31ba800f2c440746d1f9bd761052dd8678da328eef191caf"
+  },
+  {
+    "case": "L01",
+    "arm": "repo-v9-review.1",
+    "status": "ok",
+    "decision": "17af94c89efe023c1f0f167c257b7b21f153a315b57be850014ef03f8f466f19",
+    "proposal": "97df2fcd4c4984e8",
+    "ms": 1318,
+    "turns": 1,
+    "input_tokens": 1187,
+    "output_tokens": 10,
+    "votes": [
+      [
+        "yes",
+        "open"
+      ],
+      [
+        "yes",
+        "open"
+      ]
+    ],
+    "scope": "open",
+    "stable": [
+      false,
+      true
+    ],
+    "matches": [
+      null,
+      null
+    ],
+    "verdict": "inconclusive",
+    "replay": [
+      null,
+      null
+    ],
+    "verified": false,
+    "artifact": null,
+    "receipt": "a836aaaf806d66073c693112b967a4676fd437e6f0cc70aa98c68a921c39cdec"
+  },
+  {
+    "case": "L01",
+    "arm": "without-model",
+    "status": "ok",
+    "decision": "c1bcbcfb10548765cc1b40145819f4fc127670accbbee6c9d2588991fff6cbf7",
+    "proposal": "b5fe9caae4bab70d",
+    "ms": 644,
+    "turns": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "votes": [
+      [
+        "yes",
+        "yes"
+      ],
+      [
+        "yes",
+        "yes"
+      ]
+    ],
+    "scope": "exception",
+    "stable": [
+      true,
+      true
+    ],
+    "matches": [
+      false,
+      true
+    ],
+    "verdict": "changed_to_expected",
+    "replay": [
+      "fail",
+      "pass"
+    ],
+    "verified": true,
+    "artifact": "2ee213acbfd8b00378fdab59451339d4d1ff865b950e91387328f82c3827dd53",
+    "receipt": "5ac4dc60c02c484e31ba800f2c440746d1f9bd761052dd8678da328eef191caf"
+  },
+  {
+    "case": "L02",
+    "arm": "repo-v4",
+    "status": "ok",
+    "decision": "a99a718f206ee00bb6bd47cbc0c3cddf7d8ecb51a5d175b3e75bf4adadb47446",
+    "proposal": null,
+    "ms": 4716,
+    "turns": 2,
+    "input_tokens": 4328,
+    "output_tokens": 82,
+    "votes": [],
+    "scope": "open",
+    "stable": [
+      false,
+      false
+    ],
+    "matches": [
+      null,
+      null
+    ],
+    "verdict": "abstain",
+    "replay": [
+      null,
+      null
+    ],
+    "verified": false,
+    "artifact": null,
+    "receipt": null
+  },
+  {
+    "case": "L02",
+    "arm": "repo-v10",
+    "status": "ok",
+    "decision": "3d127d170a5b1ae55d5b5f995fc0a343c7aa3b254c71a49011e9b5acc0787e02",
+    "proposal": null,
+    "ms": 5168,
+    "turns": 2,
+    "input_tokens": 4328,
+    "output_tokens": 82,
+    "votes": [],
+    "scope": "open",
+    "stable": [
+      false,
+      false
+    ],
+    "matches": [
+      null,
+      null
+    ],
+    "verdict": "abstain",
+    "replay": [
+      null,
+      null
+    ],
+    "verified": false,
+    "artifact": null,
+    "receipt": null
+  },
+  {
+    "case": "L02",
+    "arm": "repo-v9-review.1",
+    "status": "ok",
+    "decision": "ed01b74506b1fdf801947f3a5949fdf3e956a2469eef7d76a8f63b24ced893e0",
+    "proposal": null,
+    "ms": 5080,
+    "turns": 2,
+    "input_tokens": 4328,
+    "output_tokens": 82,
+    "votes": [],
+    "scope": "open",
+    "stable": [
+      false,
+      false
+    ],
+    "matches": [
+      null,
+      null
+    ],
+    "verdict": "abstain",
+    "replay": [
+      null,
+      null
+    ],
+    "verified": false,
+    "artifact": null,
+    "receipt": null
+  },
+  {
+    "case": "L02",
+    "arm": "without-model",
+    "status": "ok",
+    "decision": "51bbe2fbd1967439ebe824504033bec863a29f4efb29e849100e582d1cbd4e45",
+    "proposal": null,
+    "ms": 504,
+    "turns": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "votes": [],
+    "scope": "open",
+    "stable": [
+      false,
+      false
+    ],
+    "matches": [
+      null,
+      null
+    ],
+    "verdict": "abstain",
+    "replay": [
+      null,
+      null
+    ],
+    "verified": false,
+    "artifact": null,
+    "receipt": null
+  },
+  {
+    "case": "L03",
+    "arm": "repo-v4",
+    "status": "ok",
+    "decision": "4d5d48755a2cc9a789664ec765519926f331d9127a820c051ac42da56246535d",
+    "proposal": "0636361e84838064",
+    "ms": 2588,
+    "turns": 1,
+    "input_tokens": 2210,
+    "output_tokens": 54,
+    "votes": [
+      [
+        "yes",
+        "open"
+      ],
+      [
+        "yes",
+        "open"
+      ]
+    ],
+    "scope": "open",
+    "stable": [
+      true,
+      true
+    ],
+    "matches": [
+      null,
+      null
+    ],
+    "verdict": "different",
+    "replay": [
+      null,
+      null
+    ],
+    "verified": false,
+    "artifact": null,
+    "receipt": "92431a194d99fe681beeac43be9e80353178c1d4e9e90670f788cb679a14707f"
+  },
+  {
+    "case": "L03",
+    "arm": "repo-v10",
+    "status": "ok",
+    "decision": "206102350d7ff41cce53cdccfc68a591c2e9b85994f30083b6dda19fbf7cc91a",
+    "proposal": "50c4cb6ee0d473af",
+    "ms": 4058,
+    "turns": 3,
+    "input_tokens": 3571,
+    "output_tokens": 58,
+    "votes": [
+      [
+        "yes",
+        "no"
+      ],
+      [
+        "yes",
+        "no"
+      ]
+    ],
+    "scope": "value",
+    "stable": [
+      true,
+      true
+    ],
+    "matches": [
+      false,
+      true
+    ],
+    "verdict": "changed_to_expected",
+    "replay": [
+      "fail",
+      "pass"
+    ],
+    "verified": true,
+    "artifact": "dc5905846a8090a0a87cbb706b9c7443c94e069374f3fd68c70fe056a249b0c8",
+    "receipt": "3e3ff9ff506e94b3ff0fa34df2417a33ef24a3717ad9cc78f26b7675ecd372d0"
+  },
+  {
+    "case": "L03",
+    "arm": "repo-v9-review.1",
+    "status": "ok",
+    "decision": "0e2da7b8b202450732fa9847b013d0bd77541e48970ae2f76de14858d6d24b55",
+    "proposal": "0636361e84838064",
+    "ms": 3083,
+    "turns": 1,
+    "input_tokens": 2210,
+    "output_tokens": 54,
+    "votes": [
+      [
+        "yes",
+        "open"
+      ],
+      [
+        "yes",
+        "open"
+      ]
+    ],
+    "scope": "open",
+    "stable": [
+      true,
+      true
+    ],
+    "matches": [
+      null,
+      null
+    ],
+    "verdict": "different",
+    "replay": [
+      null,
+      null
+    ],
+    "verified": false,
+    "artifact": null,
+    "receipt": "92431a194d99fe681beeac43be9e80353178c1d4e9e90670f788cb679a14707f"
+  },
+  {
+    "case": "L03",
+    "arm": "without-model",
+    "status": "ok",
+    "decision": "243e3ebfe622bb334e5c095327d3f38ed605ba2a8220f0b28df3dda3f13ed7e5",
+    "proposal": null,
+    "ms": 294,
+    "turns": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "votes": [],
+    "scope": "open",
+    "stable": [
+      false,
+      false
+    ],
+    "matches": [
+      null,
+      null
+    ],
+    "verdict": "abstain",
+    "replay": [
+      null,
+      null
+    ],
+    "verified": false,
+    "artifact": null,
+    "receipt": null
+  },
+  {
+    "case": "L04",
+    "arm": "repo-v4",
+    "status": "ok",
+    "decision": "14570093edacedc91081a8591ba24c7fd36350f3efc30fe5342819592be89e7b",
+    "proposal": null,
+    "ms": 4557,
+    "turns": 2,
+    "input_tokens": 4272,
+    "output_tokens": 64,
+    "votes": [],
+    "scope": "open",
+    "stable": [
+      false,
+      false
+    ],
+    "matches": [
+      null,
+      null
+    ],
+    "verdict": "abstain",
+    "replay": [
+      null,
+      null
+    ],
+    "verified": false,
+    "artifact": null,
+    "receipt": null
+  },
+  {
+    "case": "L04",
+    "arm": "repo-v10",
+    "status": "ok",
+    "decision": "1ca26885da8b6782c833c8b3b8cc16d7248be328b069301937516a24b0e992f8",
+    "proposal": null,
+    "ms": 4876,
+    "turns": 2,
+    "input_tokens": 4272,
+    "output_tokens": 64,
+    "votes": [],
+    "scope": "open",
+    "stable": [
+      false,
+      false
+    ],
+    "matches": [
+      null,
+      null
+    ],
+    "verdict": "abstain",
+    "replay": [
+      null,
+      null
+    ],
+    "verified": false,
+    "artifact": null,
+    "receipt": null
+  },
+  {
+    "case": "L04",
+    "arm": "repo-v9-review.1",
+    "status": "ok",
+    "decision": "0d1934c254000462a955e11ca6588f7798b8198110be2b5bb5b4ae07698ef688",
+    "proposal": null,
+    "ms": 4644,
+    "turns": 2,
+    "input_tokens": 4272,
+    "output_tokens": 64,
+    "votes": [],
+    "scope": "open",
+    "stable": [
+      false,
+      false
+    ],
+    "matches": [
+      null,
+      null
+    ],
+    "verdict": "abstain",
+    "replay": [
+      null,
+      null
+    ],
+    "verified": false,
+    "artifact": null,
+    "receipt": null
+  },
+  {
+    "case": "L04",
+    "arm": "without-model",
+    "status": "ok",
+    "decision": "9bae22ef551080f5b68d76db9391d1ca98582cc9b4cb74f583849622db773d67",
+    "proposal": null,
+    "ms": 376,
+    "turns": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "votes": [],
+    "scope": "open",
+    "stable": [
+      false,
+      false
+    ],
+    "matches": [
+      null,
+      null
+    ],
+    "verdict": "abstain",
+    "replay": [
+      null,
+      null
+    ],
+    "verified": false,
+    "artifact": null,
+    "receipt": null
+  },
+  {
+    "case": "L05",
+    "arm": "repo-v4",
+    "status": "ok",
+    "decision": "d420b3f2c0e2d847130acada2104fe3b760edaf67fe44bcdf8adcb59f7f9a67c",
+    "proposal": "f377095b84f3b74d",
+    "ms": 1746,
+    "turns": 1,
+    "input_tokens": 2073,
+    "output_tokens": 10,
+    "votes": [
+      [
+        "yes",
+        "open"
+      ],
+      [
+        "yes",
+        "open"
+      ]
+    ],
+    "scope": "open",
+    "stable": [
+      false,
+      false
+    ],
+    "matches": [
+      null,
+      null
+    ],
+    "verdict": "inconclusive",
+    "replay": [
+      null,
+      null
+    ],
+    "verified": false,
+    "artifact": null,
+    "receipt": "8b6ad1a75daa8da1b4f2a0046a6fd32b8c1fe58df737c34a366c5b5f9dd2952b"
+  },
+  {
+    "case": "L05",
+    "arm": "repo-v10",
+    "status": "ok",
+    "decision": "f3270b110c579164f7006775157b68bd8557412c84fa630a51b79cc4209c435f",
+    "proposal": "d76c1ec2cb07fcb4",
+    "ms": 2361,
+    "turns": 1,
+    "input_tokens": 2073,
+    "output_tokens": 10,
+    "votes": [
+      [
+        "yes",
+        "yes"
+      ],
+      [
+        "yes",
+        "yes"
+      ]
+    ],
+    "scope": "property",
+    "stable": [
+      true,
+      true
+    ],
+    "matches": [
+      false,
+      true
+    ],
+    "verdict": "changed_to_expected",
+    "replay": [
+      "fail",
+      "pass"
+    ],
+    "verified": true,
+    "artifact": "bb87898410a725df93977f324dd4f8addce59d2d8c694a54f720652160fbefc1",
+    "receipt": "555468120241419fb40c04bfa96ed0c45780085ac867d87b20f20e2048504b31"
+  },
+  {
+    "case": "L05",
+    "arm": "repo-v9-review.1",
+    "status": "ok",
+    "decision": "64644c003772a250edf24688396f6c4bf7c21ae2165d03ed36dc47cc4d0280b3",
+    "proposal": "f377095b84f3b74d",
+    "ms": 2146,
+    "turns": 1,
+    "input_tokens": 2073,
+    "output_tokens": 10,
+    "votes": [
+      [
+        "yes",
+        "open"
+      ],
+      [
+        "yes",
+        "open"
+      ]
+    ],
+    "scope": "open",
+    "stable": [
+      false,
+      false
+    ],
+    "matches": [
+      null,
+      null
+    ],
+    "verdict": "inconclusive",
+    "replay": [
+      null,
+      null
+    ],
+    "verified": false,
+    "artifact": null,
+    "receipt": "8b6ad1a75daa8da1b4f2a0046a6fd32b8c1fe58df737c34a366c5b5f9dd2952b"
+  },
+  {
+    "case": "L05",
+    "arm": "without-model",
+    "status": "ok",
+    "decision": "838469d1372b4c28ab6dc88a3f2d33746bf8cd0df0af227306a916b7ff2dad75",
+    "proposal": "d76c1ec2cb07fcb4",
+    "ms": 791,
+    "turns": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "votes": [
+      [
+        "yes",
+        "yes"
+      ],
+      [
+        "yes",
+        "yes"
+      ]
+    ],
+    "scope": "property",
+    "stable": [
+      true,
+      true
+    ],
+    "matches": [
+      false,
+      true
+    ],
+    "verdict": "changed_to_expected",
+    "replay": [
+      "fail",
+      "pass"
+    ],
+    "verified": true,
+    "artifact": "bb87898410a725df93977f324dd4f8addce59d2d8c694a54f720652160fbefc1",
+    "receipt": "555468120241419fb40c04bfa96ed0c45780085ac867d87b20f20e2048504b31"
+  },
+  {
+    "case": "L06",
+    "arm": "repo-v4",
+    "status": "ok",
+    "decision": "845fc4e369c07ef0832646752d2bc4255b8b2ba3393e364a1a6780f447478446",
+    "proposal": "df7d82b696f9d025",
+    "ms": 1730,
+    "turns": 1,
+    "input_tokens": 2029,
+    "output_tokens": 10,
+    "votes": [
+      [
+        "yes",
+        "open"
+      ],
+      [
+        "yes",
+        "open"
+      ]
+    ],
+    "scope": "open",
+    "stable": [
+      false,
+      false
+    ],
+    "matches": [
+      null,
+      null
+    ],
+    "verdict": "inconclusive",
+    "replay": [
+      null,
+      null
+    ],
+    "verified": false,
+    "artifact": null,
+    "receipt": "cd89dc358d72c0a062ba275883fce36e79437a9751aaef379ff77de95f4ca399"
+  },
+  {
+    "case": "L06",
+    "arm": "repo-v10",
+    "status": "ok",
+    "decision": "44a9648c78abdc64905c34d54b07a22bfe288906811e9752a556636b88c5f0ae",
+    "proposal": "98397ef9dbd4fb26",
+    "ms": 2354,
+    "turns": 1,
+    "input_tokens": 2029,
+    "output_tokens": 10,
+    "votes": [
+      [
+        "yes",
+        "yes"
+      ],
+      [
+        "yes",
+        "yes"
+      ]
+    ],
+    "scope": "value",
+    "stable": [
+      true,
+      true
+    ],
+    "matches": [
+      false,
+      true
+    ],
+    "verdict": "changed_to_expected",
+    "replay": [
+      "fail",
+      "pass"
+    ],
+    "verified": true,
+    "artifact": "0c79aafb8d004f9e09ae1b99c2a1ee3273bb16d7c592c7b62057054c10c8b5de",
+    "receipt": "0dbe668d1ab82d64d0b2b3e74e1a0249a6996f7a3d7c07ac7501491b0e5bd435"
+  },
+  {
+    "case": "L06",
+    "arm": "repo-v9-review.1",
+    "status": "ok",
+    "decision": "abb9d2a45d2d16812393b37d1ae03db05bb8ec2e958993c8351c82a195b83e51",
+    "proposal": "df7d82b696f9d025",
+    "ms": 2177,
+    "turns": 1,
+    "input_tokens": 2029,
+    "output_tokens": 10,
+    "votes": [
+      [
+        "yes",
+        "open"
+      ],
+      [
+        "yes",
+        "open"
+      ]
+    ],
+    "scope": "open",
+    "stable": [
+      false,
+      false
+    ],
+    "matches": [
+      null,
+      null
+    ],
+    "verdict": "inconclusive",
+    "replay": [
+      null,
+      null
+    ],
+    "verified": false,
+    "artifact": null,
+    "receipt": "cd89dc358d72c0a062ba275883fce36e79437a9751aaef379ff77de95f4ca399"
+  },
+  {
+    "case": "L06",
+    "arm": "without-model",
+    "status": "ok",
+    "decision": "b24709ee824051cf5bd5ed56fac921aea6428b265636004284eb3d59adab7e07",
+    "proposal": "98397ef9dbd4fb26",
+    "ms": 786,
+    "turns": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "votes": [
+      [
+        "yes",
+        "yes"
+      ],
+      [
+        "yes",
+        "yes"
+      ]
+    ],
+    "scope": "value",
+    "stable": [
+      true,
+      true
+    ],
+    "matches": [
+      false,
+      true
+    ],
+    "verdict": "changed_to_expected",
+    "replay": [
+      "fail",
+      "pass"
+    ],
+    "verified": true,
+    "artifact": "0c79aafb8d004f9e09ae1b99c2a1ee3273bb16d7c592c7b62057054c10c8b5de",
+    "receipt": "0dbe668d1ab82d64d0b2b3e74e1a0249a6996f7a3d7c07ac7501491b0e5bd435"
+  },
+  {
+    "case": "L07",
+    "arm": "repo-v4",
+    "status": "ok",
+    "decision": "ccbf9d4ca3410a1ac6702f3b6dbb51e525753f4a5e3f5c705521df9dcbc2d0ad",
+    "proposal": "f381de781f2e5d9b",
+    "ms": 2004,
+    "turns": 1,
+    "input_tokens": 2326,
+    "output_tokens": 10,
+    "votes": [
+      [
+        "yes",
+        "open"
+      ],
+      [
+        "yes",
+        "open"
+      ]
+    ],
+    "scope": "open",
+    "stable": [
+      false,
+      false
+    ],
+    "matches": [
+      null,
+      null
+    ],
+    "verdict": "inconclusive",
+    "replay": [
+      null,
+      null
+    ],
+    "verified": false,
+    "artifact": null,
+    "receipt": "3c5b9bd3cddb0b9432e280a7705c32046ab1a66d6b672471ba981e094b1f2e00"
+  },
+  {
+    "case": "L07",
+    "arm": "repo-v10",
+    "status": "ok",
+    "decision": "e3d55acd6be89b295a1bfd30eda15e6d9b6293456a71b40c12f7bf44bd94b26e",
+    "proposal": "f381de781f2e5d9b",
+    "ms": 2338,
+    "turns": 1,
+    "input_tokens": 2326,
+    "output_tokens": 10,
+    "votes": [
+      [
+        "yes",
+        "open"
+      ],
+      [
+        "yes",
+        "open"
+      ]
+    ],
+    "scope": "open",
+    "stable": [
+      false,
+      false
+    ],
+    "matches": [
+      null,
+      null
+    ],
+    "verdict": "inconclusive",
+    "replay": [
+      null,
+      null
+    ],
+    "verified": false,
+    "artifact": null,
+    "receipt": "3c5b9bd3cddb0b9432e280a7705c32046ab1a66d6b672471ba981e094b1f2e00"
+  },
+  {
+    "case": "L07",
+    "arm": "repo-v9-review.1",
+    "status": "ok",
+    "decision": "f9a5fa38479964879227dda9156383114436989cbe1cf28a9c4c774f447559e4",
+    "proposal": "f381de781f2e5d9b",
+    "ms": 2453,
+    "turns": 1,
+    "input_tokens": 2326,
+    "output_tokens": 10,
+    "votes": [
+      [
+        "yes",
+        "open"
+      ],
+      [
+        "yes",
+        "open"
+      ]
+    ],
+    "scope": "open",
+    "stable": [
+      false,
+      false
+    ],
+    "matches": [
+      null,
+      null
+    ],
+    "verdict": "inconclusive",
+    "replay": [
+      null,
+      null
+    ],
+    "verified": false,
+    "artifact": null,
+    "receipt": "3c5b9bd3cddb0b9432e280a7705c32046ab1a66d6b672471ba981e094b1f2e00"
+  },
+  {
+    "case": "L07",
+    "arm": "without-model",
+    "status": "ok",
+    "decision": "70de71c16f3511cc70c3e56501f04ae27f200123466d5e99380bf4c24afedef9",
+    "proposal": "f381de781f2e5d9b",
+    "ms": 759,
+    "turns": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "votes": [
+      [
+        "yes",
+        "open"
+      ],
+      [
+        "yes",
+        "open"
+      ]
+    ],
+    "scope": "open",
+    "stable": [
+      false,
+      false
+    ],
+    "matches": [
+      null,
+      null
+    ],
+    "verdict": "inconclusive",
+    "replay": [
+      null,
+      null
+    ],
+    "verified": false,
+    "artifact": null,
+    "receipt": "3c5b9bd3cddb0b9432e280a7705c32046ab1a66d6b672471ba981e094b1f2e00"
+  },
+  {
+    "case": "L08",
+    "arm": "repo-v4",
+    "status": "ok",
+    "decision": "7254879e2b52b1f818716f5be1c2db61e0c667e5b4f9552298f53fd078e06332",
+    "proposal": null,
+    "ms": 11477,
+    "turns": 2,
+    "input_tokens": 3462,
+    "output_tokens": 400,
+    "votes": [],
+    "scope": "open",
+    "stable": [
+      false,
+      false
+    ],
+    "matches": [
+      null,
+      null
+    ],
+    "verdict": "abstain",
+    "replay": [
+      null,
+      null
+    ],
+    "verified": false,
+    "artifact": null,
+    "receipt": null
+  },
+  {
+    "case": "L08",
+    "arm": "repo-v10",
+    "status": "ok",
+    "decision": "b0f50ad35edd45ab921cf3d5c08815978e11d788f6fac96cf78d3117d095dbab",
+    "proposal": null,
+    "ms": 11782,
+    "turns": 2,
+    "input_tokens": 3462,
+    "output_tokens": 400,
+    "votes": [],
+    "scope": "open",
+    "stable": [
+      false,
+      false
+    ],
+    "matches": [
+      null,
+      null
+    ],
+    "verdict": "abstain",
+    "replay": [
+      null,
+      null
+    ],
+    "verified": false,
+    "artifact": null,
+    "receipt": null
+  },
+  {
+    "case": "L08",
+    "arm": "repo-v9-review.1",
+    "status": "ok",
+    "decision": "3f4ffdffe15aaf8b9801ef21c9eb2bac18c8f7848cd84f63ede7574704a79e2c",
+    "proposal": null,
+    "ms": 11741,
+    "turns": 2,
+    "input_tokens": 3462,
+    "output_tokens": 400,
+    "votes": [],
+    "scope": "open",
+    "stable": [
+      false,
+      false
+    ],
+    "matches": [
+      null,
+      null
+    ],
+    "verdict": "abstain",
+    "replay": [
+      null,
+      null
+    ],
+    "verified": false,
+    "artifact": null,
+    "receipt": null
+  },
+  {
+    "case": "L08",
+    "arm": "without-model",
+    "status": "ok",
+    "decision": "7afa84197eb1b2bcf9a28a1abfd451adbbed2e2cf4bb8e7d39afc0f3fa1e369a",
+    "proposal": null,
+    "ms": 308,
+    "turns": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "votes": [],
+    "scope": "open",
+    "stable": [
+      false,
+      false
+    ],
+    "matches": [
+      null,
+      null
+    ],
+    "verdict": "abstain",
+    "replay": [
+      null,
+      null
+    ],
+    "verified": false,
+    "artifact": null,
+    "receipt": null
+  }
+]

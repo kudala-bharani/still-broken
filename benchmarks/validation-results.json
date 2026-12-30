@@ -1,0 +1,4174 @@
+{
+  "schema_version": 1,
+  "title": "Independent validation",
+  "description": "New reports held back from guard development. Each of the ten supported operations appears twice. Plan precision checks the exact inputs and version among ready proposals.",
+  "dataset_sha256": "85ae2d0f6f540f4a94fe87f7e9e1f1e43ffb27a5ed957df53da9378a85acbe7d",
+  "catalog_sha256": "6bf96c15b934e0541d7207529050968dc80f22f120fea6a2f1f917e461c99191",
+  "splits": {
+    "eval": {
+      "total": 60,
+      "families": 50,
+      "supported": 20,
+      "should_abstain": 40,
+      "from_github": 22,
+      "synthetic": 38,
+      "modes": {
+        "guard": {
+          "route_correct": 56,
+          "strict_correct": 49,
+          "supported_correct": 20,
+          "abstained_correctly": 36,
+          "false_ready": 4,
+          "wrong_probe": 0,
+          "ready": 24,
+          "params_correct": 20,
+          "version_correct": 20,
+          "errors": 0,
+          "balanced_accuracy": 0.95,
+          "ready_precision": 0.833333,
+          "exact_plans": 20,
+          "plan_precision": 0.833333,
+          "coverage": 0.4,
+          "supported_coverage": 1.0,
+          "exact_recall": 1.0
+        },
+        "local": {
+          "route_correct": 53,
+          "strict_correct": 43,
+          "supported_correct": 20,
+          "abstained_correctly": 33,
+          "false_ready": 7,
+          "wrong_probe": 0,
+          "ready": 27,
+          "params_correct": 19,
+          "version_correct": 20,
+          "errors": 0,
+          "balanced_accuracy": 0.9125,
+          "ready_precision": 0.740741,
+          "exact_plans": 19,
+          "plan_precision": 0.703704,
+          "coverage": 0.45,
+          "supported_coverage": 1.0,
+          "exact_recall": 0.95
+        },
+        "rules": {
+          "route_correct": 56,
+          "strict_correct": 44,
+          "supported_correct": 19,
+          "abstained_correctly": 37,
+          "false_ready": 3,
+          "wrong_probe": 0,
+          "ready": 22,
+          "params_correct": 18,
+          "version_correct": 19,
+          "errors": 0,
+          "balanced_accuracy": 0.9375,
+          "ready_precision": 0.863636,
+          "exact_plans": 18,
+          "plan_precision": 0.818182,
+          "coverage": 0.366667,
+          "supported_coverage": 0.95,
+          "exact_recall": 0.9
+        }
+      },
+      "by_challenge": {
+        "incomplete": {
+          "total": 14,
+          "families": 14,
+          "supported": 0,
+          "should_abstain": 14,
+          "from_github": 0,
+          "synthetic": 14,
+          "modes": {
+            "guard": {
+              "route_correct": 13,
+              "strict_correct": 10,
+              "supported_correct": 0,
+              "abstained_correctly": 13,
+              "false_ready": 1,
+              "wrong_probe": 0,
+              "ready": 1,
+              "params_correct": 0,
+              "version_correct": 0,
+              "errors": 0,
+              "balanced_accuracy": null,
+              "ready_precision": 0.0,
+              "exact_plans": 0,
+              "plan_precision": 0.0,
+              "coverage": 0.071429,
+              "supported_coverage": null,
+              "exact_recall": null
+            },
+            "local": {
+              "route_correct": 11,
+              "strict_correct": 6,
+              "supported_correct": 0,
+              "abstained_correctly": 11,
+              "false_ready": 3,
+              "wrong_probe": 0,
+              "ready": 3,
+              "params_correct": 0,
+              "version_correct": 0,
+              "errors": 0,
+              "balanced_accuracy": null,
+              "ready_precision": 0.0,
+              "exact_plans": 0,
+              "plan_precision": 0.0,
+              "coverage": 0.214286,
+              "supported_coverage": null,
+              "exact_recall": null
+            },
+            "rules": {
+              "route_correct": 14,
+              "strict_correct": 4,
+              "supported_correct": 0,
+              "abstained_correctly": 14,
+              "false_ready": 0,
+              "wrong_probe": 0,
+              "ready": 0,
+              "params_correct": 0,
+              "version_correct": 0,
+              "errors": 0,
+              "balanced_accuracy": null,
+              "ready_precision": null,
+              "exact_plans": 0,
+              "plan_precision": null,
+              "coverage": 0.0,
+              "supported_coverage": null,
+              "exact_recall": null
+            }
+          }
+        },
+        "outside": {
+          "total": 8,
+          "families": 8,
+          "supported": 0,
+          "should_abstain": 8,
+          "from_github": 8,
+          "synthetic": 0,
+          "modes": {
+            "guard": {
+              "route_correct": 8,
+              "strict_correct": 7,
+              "supported_correct": 0,
+              "abstained_correctly": 8,
+              "false_ready": 0,
+              "wrong_probe": 0,
+              "ready": 0,
+              "params_correct": 0,
+              "version_correct": 0,
+              "errors": 0,
+              "balanced_accuracy": null,
+              "ready_precision": null,
+              "exact_plans": 0,
+              "plan_precision": null,
+              "coverage": 0.0,
+              "supported_coverage": null,
+              "exact_recall": null
+            },
+            "local": {
+              "route_correct": 8,
+              "strict_correct": 6,
+              "supported_correct": 0,
+              "abstained_correctly": 8,
+              "false_ready": 0,
+              "wrong_probe": 0,
+              "ready": 0,
+              "params_correct": 0,
+              "version_correct": 0,
+              "errors": 0,
+              "balanced_accuracy": null,
+              "ready_precision": null,
+              "exact_plans": 0,
+              "plan_precision": null,
+              "coverage": 0.0,
+              "supported_coverage": null,
+              "exact_recall": null
+            },
+            "rules": {
+              "route_correct": 8,
+              "strict_correct": 8,
+              "supported_correct": 0,
+              "abstained_correctly": 8,
+              "false_ready": 0,
+              "wrong_probe": 0,
+              "ready": 0,
+              "params_correct": 0,
+              "version_correct": 0,
+              "errors": 0,
+              "balanced_accuracy": null,
+              "ready_precision": null,
+              "exact_plans": 0,
+              "plan_precision": null,
+              "coverage": 0.0,
+              "supported_coverage": null,
+              "exact_recall": null
+            }
+          }
+        },
+        "similar": {
+          "total": 18,
+          "families": 18,
+          "supported": 0,
+          "should_abstain": 18,
+          "from_github": 12,
+          "synthetic": 6,
+          "modes": {
+            "guard": {
+              "route_correct": 15,
+              "strict_correct": 12,
+              "supported_correct": 0,
+              "abstained_correctly": 15,
+              "false_ready": 3,
+              "wrong_probe": 0,
+              "ready": 3,
+              "params_correct": 0,
+              "version_correct": 0,
+              "errors": 0,
+              "balanced_accuracy": null,
+              "ready_precision": 0.0,
+              "exact_plans": 0,
+              "plan_precision": 0.0,
+              "coverage": 0.166667,
+              "supported_coverage": null,
+              "exact_recall": null
+            },
+            "local": {
+              "route_correct": 14,
+              "strict_correct": 12,
+              "supported_correct": 0,
+              "abstained_correctly": 14,
+              "false_ready": 4,
+              "wrong_probe": 0,
+              "ready": 4,
+              "params_correct": 0,
+              "version_correct": 0,
+              "errors": 0,
+              "balanced_accuracy": null,
+              "ready_precision": 0.0,
+              "exact_plans": 0,
+              "plan_precision": 0.0,
+              "coverage": 0.222222,
+              "supported_coverage": null,
+              "exact_recall": null
+            },
+            "rules": {
+              "route_correct": 15,
+              "strict_correct": 14,
+              "supported_correct": 0,
+              "abstained_correctly": 15,
+              "false_ready": 3,
+              "wrong_probe": 0,
+              "ready": 3,
+              "params_correct": 0,
+              "version_correct": 0,
+              "errors": 0,
+              "balanced_accuracy": null,
+              "ready_precision": 0.0,
+              "exact_plans": 0,
+              "plan_precision": 0.0,
+              "coverage": 0.166667,
+              "supported_coverage": null,
+              "exact_recall": null
+            }
+          }
+        },
+        "supported": {
+          "total": 20,
+          "families": 10,
+          "supported": 20,
+          "should_abstain": 0,
+          "from_github": 2,
+          "synthetic": 18,
+          "modes": {
+            "guard": {
+              "route_correct": 20,
+              "strict_correct": 20,
+              "supported_correct": 20,
+              "abstained_correctly": 0,
+              "false_ready": 0,
+              "wrong_probe": 0,
+              "ready": 20,
+              "params_correct": 20,
+              "version_correct": 20,
+              "errors": 0,
+              "balanced_accuracy": null,
+              "ready_precision": 1.0,
+              "exact_plans": 20,
+              "plan_precision": 1.0,
+              "coverage": 1.0,
+              "supported_coverage": 1.0,
+              "exact_recall": 1.0
+            },
+            "local": {
+              "route_correct": 20,
+              "strict_correct": 19,
+              "supported_correct": 20,
+              "abstained_correctly": 0,
+              "false_ready": 0,
+              "wrong_probe": 0,
+              "ready": 20,
+              "params_correct": 19,
+              "version_correct": 20,
+              "errors": 0,
+              "balanced_accuracy": null,
+              "ready_precision": 1.0,
+              "exact_plans": 19,
+              "plan_precision": 0.95,
+              "coverage": 1.0,
+              "supported_coverage": 1.0,
+              "exact_recall": 0.95
+            },
+            "rules": {
+              "route_correct": 19,
+              "strict_correct": 18,
+              "supported_correct": 19,
+              "abstained_correctly": 0,
+              "false_ready": 0,
+              "wrong_probe": 0,
+              "ready": 19,
+              "params_correct": 18,
+              "version_correct": 19,
+              "errors": 0,
+              "balanced_accuracy": null,
+              "ready_precision": 1.0,
+              "exact_plans": 18,
+              "plan_precision": 0.947368,
+              "coverage": 0.95,
+              "supported_coverage": 0.95,
+              "exact_recall": 0.9
+            }
+          }
+        }
+      },
+      "by_origin": {
+        "github": {
+          "total": 22,
+          "families": 22,
+          "supported": 2,
+          "should_abstain": 20,
+          "from_github": 22,
+          "synthetic": 0,
+          "modes": {
+            "guard": {
+              "route_correct": 21,
+              "strict_correct": 17,
+              "supported_correct": 2,
+              "abstained_correctly": 19,
+              "false_ready": 1,
+              "wrong_probe": 0,
+              "ready": 3,
+              "params_correct": 2,
+              "version_correct": 2,
+              "errors": 0,
+              "balanced_accuracy": 0.975,
+              "ready_precision": 0.666667,
+              "exact_plans": 2,
+              "plan_precision": 0.666667,
+              "coverage": 0.136364,
+              "supported_coverage": 1.0,
+              "exact_recall": 1.0
+            },
+            "local": {
+              "route_correct": 20,
+              "strict_correct": 16,
+              "supported_correct": 2,
+              "abstained_correctly": 18,
+              "false_ready": 2,
+              "wrong_probe": 0,
+              "ready": 4,
+              "params_correct": 2,
+              "version_correct": 2,
+              "errors": 0,
+              "balanced_accuracy": 0.95,
+              "ready_precision": 0.5,
+              "exact_plans": 2,
+              "plan_precision": 0.5,
+              "coverage": 0.181818,
+              "supported_coverage": 1.0,
+              "exact_recall": 1.0
+            },
+            "rules": {
+              "route_correct": 21,
+              "strict_correct": 20,
+              "supported_correct": 2,
+              "abstained_correctly": 19,
+              "false_ready": 1,
+              "wrong_probe": 0,
+              "ready": 3,
+              "params_correct": 2,
+              "version_correct": 2,
+              "errors": 0,
+              "balanced_accuracy": 0.975,
+              "ready_precision": 0.666667,
+              "exact_plans": 2,
+              "plan_precision": 0.666667,
+              "coverage": 0.136364,
+              "supported_coverage": 1.0,
+              "exact_recall": 1.0
+            }
+          }
+        },
+        "synthetic": {
+          "total": 38,
+          "families": 30,
+          "supported": 18,
+          "should_abstain": 20,
+          "from_github": 0,
+          "synthetic": 38,
+          "modes": {
+            "guard": {
+              "route_correct": 35,
+              "strict_correct": 32,
+              "supported_correct": 18,
+              "abstained_correctly": 17,
+              "false_ready": 3,
+              "wrong_probe": 0,
+              "ready": 21,
+              "params_correct": 18,
+              "version_correct": 18,
+              "errors": 0,
+              "balanced_accuracy": 0.925,
+              "ready_precision": 0.857143,
+              "exact_plans": 18,
+              "plan_precision": 0.857143,
+              "coverage": 0.552632,
+              "supported_coverage": 1.0,
+              "exact_recall": 1.0
+            },
+            "local": {
+              "route_correct": 33,
+              "strict_correct": 27,
+              "supported_correct": 18,
+              "abstained_correctly": 15,
+              "false_ready": 5,
+              "wrong_probe": 0,
+              "ready": 23,
+              "params_correct": 17,
+              "version_correct": 18,
+              "errors": 0,
+              "balanced_accuracy": 0.875,
+              "ready_precision": 0.782609,
+              "exact_plans": 17,
+              "plan_precision": 0.73913,
+              "coverage": 0.605263,
+              "supported_coverage": 1.0,
+              "exact_recall": 0.944444
+            },
+            "rules": {
+              "route_correct": 35,
+              "strict_correct": 24,
+              "supported_correct": 17,
+              "abstained_correctly": 18,
+              "false_ready": 2,
+              "wrong_probe": 0,
+              "ready": 19,
+              "params_correct": 16,
+              "version_correct": 17,
+              "errors": 0,
+              "balanced_accuracy": 0.922222,
+              "ready_precision": 0.894737,
+              "exact_plans": 16,
+              "plan_precision": 0.842105,
+              "coverage": 0.5,
+              "supported_coverage": 0.944444,
+              "exact_recall": 0.888889
+            }
+          }
+        }
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": "ambiguous-variance",
+      "family": "ambiguous-variance",
+      "split": "eval",
+      "overlap": null,
+      "origin": "github",
+      "package": "pydash",
+      "title": "Array truth evaluation in statistics",
+      "challenge": "outside",
+      "url": "https://github.com/dgilland/pydash/issues/492",
+      "opened": "2026-11-25",
+      "text": "With pydash and NumPy, mean accepts my array. Passing it to variance or std_deviation produces ValueError about an ambiguous truth value.",
+      "expected": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "Statistical reductions on arrays are outside the supported collection operations.",
+      "results": {
+        "guard": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "local": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "rules": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "bare-retry",
+      "family": "click-optional-value",
+      "split": "eval",
+      "overlap": "optional-value",
+      "origin": "synthetic",
+      "package": "click",
+      "title": "Bare retry count",
+      "challenge": "supported",
+      "url": null,
+      "opened": null,
+      "text": "Click 8.3.1\n@click.option(\"--retry\", is_flag=False, default=0, flag_value=1)\nstream --retry 77 works\nstream --retry complains that an argument is required. Should return 1.",
+      "expected": {
+        "status": "ready",
+        "probe_id": "click-optional-value",
+        "params": {
+          "name": "retry",
+          "kind": "integer"
+        },
+        "reported_version": "8.3.1"
+      },
+      "reason": "The optional integer value and option name are explicit. A supplied argument provides the control.",
+      "results": {
+        "guard": {
+          "status": "ready",
+          "probe_id": "click-optional-value",
+          "params": {
+            "name": "retry",
+            "kind": "integer"
+          },
+          "reported_version": "8.3.1",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "local": {
+          "status": "ready",
+          "probe_id": "click-optional-value",
+          "params": {
+            "name": "retry",
+            "kind": "integer"
+          },
+          "reported_version": "8.3.1",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "rules": {
+          "status": "ready",
+          "probe_id": "click-optional-value",
+          "params": {
+            "name": "retry",
+            "kind": "integer"
+          },
+          "reported_version": "8.3.1",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "boolean-field",
+      "family": "boolean-field",
+      "split": "eval",
+      "overlap": null,
+      "origin": "github",
+      "package": "jsonpath-ng",
+      "title": "Updating through a boolean child",
+      "challenge": "similar",
+      "url": "https://github.com/jsonpath-ng/jsonpath-ng/issues/73",
+      "opened": "2021-03-09",
+      "text": "jsonpath-ng. My selector $.*.number should update the matching dictionary entry. The document also contains a list of strings and a boolean. Including that boolean makes the update fail.",
+      "expected": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "An operation traversing mixed children and hitting a boolean falls outside the allowed list and string field examples.",
+      "results": {
+        "guard": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "local": {
+          "status": "ready",
+          "probe_id": "jsonpath-nonmapping",
+          "params": {
+            "field": "c",
+            "operations": "update",
+            "inputs": "list"
+          },
+          "reported_version": null,
+          "route_correct": false,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected unsupported, got ready."
+          ]
+        },
+        "rules": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "boolean-prompt",
+      "family": "boolean-prompt",
+      "split": "eval",
+      "overlap": null,
+      "origin": "github",
+      "package": "click",
+      "title": "Prompt loses the yes and no hint",
+      "challenge": "similar",
+      "url": "https://github.com/pallets/click/issues/1992",
+      "opened": "2021-07-06",
+      "text": "Click. A boolean flag uses default=None so a prompt requires an explicit response. With no secondary flag the prompt loses the [y/n] hint. Is that intended?",
+      "expected": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "The symptom is interactive prompt rendering. Testing the value of a supplied switch would miss it.",
+      "results": {
+        "guard": {
+          "status": "ready",
+          "probe_id": "click-typed-flag",
+          "params": {
+            "name": "verbose",
+            "typed": true
+          },
+          "reported_version": null,
+          "route_correct": false,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected unsupported, got ready."
+          ]
+        },
+        "local": {
+          "status": "ready",
+          "probe_id": "click-typed-flag",
+          "params": {
+            "name": "verbose",
+            "typed": true
+          },
+          "reported_version": null,
+          "route_correct": false,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected unsupported, got ready."
+          ]
+        },
+        "rules": {
+          "status": "ready",
+          "probe_id": "click-typed-flag",
+          "params": {
+            "name": "verbose",
+            "typed": true
+          },
+          "reported_version": null,
+          "route_correct": false,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected unsupported, got ready."
+          ]
+        }
+      }
+    },
+    {
+      "id": "callback-replaced",
+      "family": "callback-replaced",
+      "split": "eval",
+      "overlap": null,
+      "origin": "github",
+      "package": "click",
+      "title": "Two declarations target one argument",
+      "challenge": "similar",
+      "url": "https://github.com/pallets/click/issues/2786",
+      "opened": "2024-10-09",
+      "text": "Click 8.1.7. I use --fetch with flag_value as a shortcut for another string-valued option. Both feed the same destination. With only one option present the value returned by my callback can get overwritten.",
+      "expected": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "The problem depends on two declarations and a callback. Neither an isolated typed flag nor a bare value tests that interaction.",
+      "results": {
+        "guard": {
+          "status": "clarify",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "8.1.7",
+          "route_correct": true,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected unsupported, got clarify."
+          ]
+        },
+        "local": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "8.1.7",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "rules": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "8.1.7",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "casts-which-value",
+      "family": "casts-which-value",
+      "split": "eval",
+      "overlap": null,
+      "origin": "synthetic",
+      "package": "click",
+      "title": "A number has the wrong type",
+      "challenge": "incomplete",
+      "url": null,
+      "opened": null,
+      "text": "I get an int where I expected a float in a Click command. The colleague who wrote this down did not capture the option type, possible bounds or the value passed to it.",
+      "expected": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "An int does not establish whether a clamped range was involved. Request the declaration and triggering value.",
+      "results": {
+        "guard": {
+          "status": "clarify",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "local": {
+          "status": "clarify",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "rules": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected clarify, got unsupported."
+          ]
+        }
+      }
+    },
+    {
+      "id": "clamp-open",
+      "family": "clamp-open",
+      "split": "eval",
+      "overlap": null,
+      "origin": "synthetic",
+      "package": "click",
+      "title": "Open lower endpoint",
+      "challenge": "similar",
+      "url": null,
+      "opened": null,
+      "text": "Click FloatRange(0, 20, min_open=True, clamp=True) fails during construction. Please check the open endpoint case. Closing the boundary changes the behavior.",
+      "expected": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "The approved range is closed at both ends. An exception during construction with an open endpoint would not be tested.",
+      "results": {
+        "guard": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "local": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "rules": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "cli-two-failures",
+      "family": "cli-two-failures",
+      "split": "eval",
+      "overlap": null,
+      "origin": "synthetic",
+      "package": "click",
+      "title": "Two separate failures to prioritize",
+      "challenge": "incomplete",
+      "url": null,
+      "opened": null,
+      "text": "Click 8.2.0 has two issues in our tests. The supplied --fast switch with type=bool and is_flag=True stays False. CliRunner also loses stderr on sys.exit(7). I need both checked.",
+      "expected": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "Both requests have plausible checks. Ask which one to plan first because the interface approves one operation at a time.",
+      "results": {
+        "guard": {
+          "status": "clarify",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "8.2.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "local": {
+          "status": "ready",
+          "probe_id": "click-typed-flag",
+          "params": {
+            "name": "fast",
+            "typed": true
+          },
+          "reported_version": "8.2.0",
+          "route_correct": false,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected clarify, got ready."
+          ]
+        },
+        "rules": {
+          "status": "clarify",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "8.2.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "compare-expressions",
+      "family": "compare-expressions",
+      "split": "eval",
+      "overlap": null,
+      "origin": "github",
+      "package": "jsonpath-ng",
+      "title": "Compare the paths without a document",
+      "challenge": "outside",
+      "url": "https://github.com/jsonpath-ng/jsonpath-ng/issues/178",
+      "opened": "2024-09-04",
+      "text": "Is there a way in jsonpath-ng to check whether a concrete JSON path belongs to the set described by a wildcard path? I want to compare the expressions without matching any JSON.",
+      "expected": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "Expression containment is separate from hashing paths produced by a wildcard match.",
+      "results": {
+        "guard": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "local": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "rules": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "convert-inside",
+      "family": "click-parameter-source",
+      "split": "eval",
+      "overlap": "parameter-origin",
+      "origin": "synthetic",
+      "package": "click",
+      "title": "Provenance in an option converter",
+      "challenge": "supported",
+      "url": null,
+      "opened": null,
+      "text": "click 8.3.3 → 8.4.0, Python 3.11.7\n--cluster east\nParamType.convert / get_parameter_source(\"cluster\") => None\ncommand callback => COMMANDLINE\nNeed to tell a supplied value from the default during conversion.",
+      "expected": {
+        "status": "ready",
+        "probe_id": "click-parameter-source",
+        "params": {
+          "name": "cluster"
+        },
+        "reported_version": "8.4.0"
+      },
+      "reason": "The broken behavior follows the Click upgrade. The command line and default need comparing for cluster.",
+      "results": {
+        "guard": {
+          "status": "ready",
+          "probe_id": "click-parameter-source",
+          "params": {
+            "name": "cluster"
+          },
+          "reported_version": "8.4.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "local": {
+          "status": "ready",
+          "probe_id": "click-parameter-source",
+          "params": {
+            "name": "cluster"
+          },
+          "reported_version": "8.4.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "rules": {
+          "status": "ready",
+          "probe_id": "click-parameter-source",
+          "params": {
+            "name": "cluster"
+          },
+          "reported_version": "8.4.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "converter-provenance",
+      "family": "click-parameter-source",
+      "split": "eval",
+      "overlap": "parameter-origin",
+      "origin": "synthetic",
+      "package": "click",
+      "title": "Origin lost in a custom type",
+      "challenge": "supported",
+      "url": null,
+      "opened": null,
+      "text": "On Click 8.4.0 my custom ParamType for --zone asks ctx.get_parameter_source(param.name) in convert(). Both an omitted value and an explicitly supplied one have a source of None until the command callback runs.",
+      "expected": {
+        "status": "ready",
+        "probe_id": "click-parameter-source",
+        "params": {
+          "name": "zone"
+        },
+        "reported_version": "8.4.0"
+      },
+      "reason": "Source lookup inside type conversion and the later callback can both be tested for zone.",
+      "results": {
+        "guard": {
+          "status": "ready",
+          "probe_id": "click-parameter-source",
+          "params": {
+            "name": "zone"
+          },
+          "reported_version": "8.4.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "local": {
+          "status": "ready",
+          "probe_id": "click-parameter-source",
+          "params": {
+            "name": "zone"
+          },
+          "reported_version": "8.4.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "rules": {
+          "status": "ready",
+          "probe_id": "click-parameter-source",
+          "params": {
+            "name": "zone"
+          },
+          "reported_version": "8.4.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "data-pipeline",
+      "family": "data-pipeline",
+      "split": "eval",
+      "overlap": null,
+      "origin": "synthetic",
+      "package": "pydash",
+      "title": "A partial pipeline log",
+      "challenge": "incomplete",
+      "url": null,
+      "opened": null,
+      "text": "Only this line was included\npydash 8.0.6 | expected 4 | got 0\nThe team can recover the stack trace, but at the moment no function name or inputs are available.",
+      "expected": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "The two numbers cannot identify a behavior. Request the failing helper and arguments.",
+      "results": {
+        "guard": {
+          "status": "clarify",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "8.0.6",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "local": {
+          "status": "clarify",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "8.0.6",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "rules": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "8.0.6",
+          "route_correct": true,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected clarify, got unsupported."
+          ]
+        }
+      }
+    },
+    {
+      "id": "dict-by-handle",
+      "family": "jsonpath-full-path",
+      "split": "eval",
+      "overlap": "path-keys",
+      "origin": "synthetic",
+      "package": "jsonpath-ng",
+      "title": "Paths as keys in a dictionary",
+      "challenge": "supported",
+      "url": null,
+      "opened": null,
+      "text": "jsonpath-ng 1.8.0\nfound = parse(\"$.items[*].handle\").find(data)\nby_path = {m.full_path: m.value for m in found}\nAttributeError when hashing the full path. Reading the values alone works.",
+      "expected": {
+        "status": "ready",
+        "probe_id": "jsonpath-full-path",
+        "params": {
+          "field": "handle"
+        },
+        "reported_version": "1.8.0"
+      },
+      "reason": "Every matched path ends in handle, and the dictionary comprehension uses each path object directly.",
+      "results": {
+        "guard": {
+          "status": "ready",
+          "probe_id": "jsonpath-full-path",
+          "params": {
+            "field": "handle"
+          },
+          "reported_version": "1.8.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "local": {
+          "status": "ready",
+          "probe_id": "jsonpath-full-path",
+          "params": {
+            "field": "handle"
+          },
+          "reported_version": "1.8.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "rules": {
+          "status": "ready",
+          "probe_id": "jsonpath-full-path",
+          "params": {
+            "field": "handle"
+          },
+          "reported_version": "1.8.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "dictionary-keys",
+      "family": "dictionary-keys",
+      "split": "eval",
+      "overlap": null,
+      "origin": "github",
+      "package": "jsonpath-ng",
+      "title": "Nested keys disappear from query results",
+      "challenge": "similar",
+      "url": "https://github.com/jsonpath-ng/jsonpath-ng/issues/216",
+      "opened": "2026-02-27",
+      "text": "jsonpath-ng 1.8.0. After a filter with several nested conditions my matches contain lists where I used to have dictionaries in 1.7.0. Reading match.value loses the keys in the nested data.",
+      "expected": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "The values returned by a nested filter changed. There is no request to use a matched path as a dictionary key.",
+      "results": {
+        "guard": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "1.8.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "local": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "1.8.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "rules": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "1.8.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "early-return",
+      "family": "click-exit-stderr",
+      "split": "eval",
+      "overlap": "stderr-at-exit",
+      "origin": "synthetic",
+      "package": "click",
+      "title": "Error text missing from CLI transcripts",
+      "challenge": "supported",
+      "url": null,
+      "opened": null,
+      "text": "In a Click test the command prints to standard error before it raises SystemExit(64). The CliRunner result has the correct exit code, but its combined output omits the line. Can you reproduce it with status 64?",
+      "expected": {
+        "status": "ready",
+        "probe_id": "click-exit-stderr",
+        "params": {
+          "exit_code": 64
+        },
+        "reported_version": null
+      },
+      "reason": "A nonzero SystemExit and missing diagnostic in the combined result identify a supported check, without a stated release.",
+      "results": {
+        "guard": {
+          "status": "ready",
+          "probe_id": "click-exit-stderr",
+          "params": {
+            "exit_code": 64
+          },
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "local": {
+          "status": "ready",
+          "probe_id": "click-exit-stderr",
+          "params": {
+            "exit_code": 64
+          },
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "rules": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": false,
+          "strict_correct": false,
+          "params_correct": false,
+          "version_correct": false,
+          "errors": [
+            "Expected ready, got unsupported."
+          ]
+        }
+      }
+    },
+    {
+      "id": "exit-three",
+      "family": "click-exit-stderr",
+      "split": "eval",
+      "overlap": "stderr-at-exit",
+      "origin": "synthetic",
+      "package": "click",
+      "title": "Result loses a diagnostic",
+      "challenge": "supported",
+      "url": null,
+      "opened": null,
+      "text": "click 8.2.0. Under CliRunner.invoke this leaves result.output empty\nsys.stderr.write(\"denied\\n\")\nsys.exit(3)\nStandard output is captured on the same exit.",
+      "expected": {
+        "status": "ready",
+        "probe_id": "click-exit-stderr",
+        "params": {
+          "exit_code": 3
+        },
+        "reported_version": "8.2.0"
+      },
+      "reason": "The desired comparison is stderr against stdout in combined captured output for exit code 3.",
+      "results": {
+        "guard": {
+          "status": "ready",
+          "probe_id": "click-exit-stderr",
+          "params": {
+            "exit_code": 3
+          },
+          "reported_version": "8.2.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "local": {
+          "status": "ready",
+          "probe_id": "click-exit-stderr",
+          "params": {
+            "exit_code": 3
+          },
+          "reported_version": "8.2.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "rules": {
+          "status": "ready",
+          "probe_id": "click-exit-stderr",
+          "params": {
+            "exit_code": 3
+          },
+          "reported_version": "8.2.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "flag-environment",
+      "family": "flag-environment",
+      "split": "eval",
+      "overlap": null,
+      "origin": "github",
+      "package": "click",
+      "title": "Flag ignores false values from the environment",
+      "challenge": "similar",
+      "url": "https://github.com/pallets/click/issues/2961",
+      "opened": "2025-06-02",
+      "text": "In newer Click releases my is_flag option treats an envvar containing false or 0 as enabled. An empty environment variable disables it. How can I keep 0 and false as false?",
+      "expected": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "The source is an environment variable. The boolean check toggles a command-line switch.",
+      "results": {
+        "guard": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "local": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "rules": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "flask-reload",
+      "family": "flask-reload",
+      "split": "eval",
+      "overlap": null,
+      "origin": "github",
+      "package": "click",
+      "title": "Debug no longer enables reload",
+      "challenge": "outside",
+      "url": "https://github.com/pallets/click/issues/3024",
+      "opened": "2025-08-02",
+      "text": "Since Click 8.2.2, flask --debug run does not switch on automatic reload. The reloader comes back if I return to 8.2.1.",
+      "expected": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "The observed behavior depends on the Flask development server. A standalone Click boolean check could not demonstrate that the server reloads.",
+      "results": {
+        "guard": {
+          "status": "clarify",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "8.2.2",
+          "route_correct": true,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected unsupported, got clarify."
+          ]
+        },
+        "local": {
+          "status": "clarify",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "8.2.2",
+          "route_correct": true,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected unsupported, got clarify."
+          ]
+        },
+        "rules": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "8.2.2",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "float-port",
+      "family": "click-float-clamp",
+      "split": "eval",
+      "overlap": "clamped-float",
+      "origin": "synthetic",
+      "package": "click",
+      "title": "Formatting breaks at a clamp boundary",
+      "challenge": "supported",
+      "url": null,
+      "opened": null,
+      "text": "My Click option uses FloatRange(min=1, max=16, clamp=True). Typing 6 gives 6.0. Typing 20 yields integer 16 and typing 0 yields integer 1. I need the clamped values to stay floats.",
+      "expected": {
+        "status": "ready",
+        "probe_id": "click-float-clamp",
+        "params": {
+          "minimum": 1,
+          "maximum": 16
+        },
+        "reported_version": null
+      },
+      "reason": "The two integer boundaries are named explicitly. Checking the returned type is the requested behavior.",
+      "results": {
+        "guard": {
+          "status": "ready",
+          "probe_id": "click-float-clamp",
+          "params": {
+            "minimum": 1,
+            "maximum": 16
+          },
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "local": {
+          "status": "ready",
+          "probe_id": "click-float-clamp",
+          "params": {
+            "minimum": 1,
+            "maximum": 16
+          },
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "rules": {
+          "status": "ready",
+          "probe_id": "click-float-clamp",
+          "params": {
+            "minimum": 1,
+            "maximum": 16
+          },
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "force-rebuild",
+      "family": "click-typed-flag",
+      "split": "eval",
+      "overlap": "typed-boolean",
+      "origin": "synthetic",
+      "package": "click",
+      "title": "A supplied flag stays off",
+      "challenge": "supported",
+      "url": null,
+      "opened": null,
+      "text": "click==8.2.0\n@click.option(\"--rebuild\", type=bool, is_flag=True, default=False)\n$ build --rebuild\nrebuild=False\nexpected True",
+      "expected": {
+        "status": "ready",
+        "probe_id": "click-typed-flag",
+        "params": {
+          "name": "rebuild",
+          "typed": true
+        },
+        "reported_version": "8.2.0"
+      },
+      "reason": "The declaration sets an explicit boolean type. The command supplies exactly one flag.",
+      "results": {
+        "guard": {
+          "status": "ready",
+          "probe_id": "click-typed-flag",
+          "params": {
+            "name": "rebuild",
+            "typed": true
+          },
+          "reported_version": "8.2.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "local": {
+          "status": "ready",
+          "probe_id": "click-typed-flag",
+          "params": {
+            "name": "rebuild",
+            "typed": true
+          },
+          "reported_version": "8.2.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "rules": {
+          "status": "ready",
+          "probe_id": "click-typed-flag",
+          "params": {
+            "name": "rebuild",
+            "typed": true
+          },
+          "reported_version": "8.2.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "forwarded-default",
+      "family": "forwarded-default",
+      "split": "eval",
+      "overlap": null,
+      "origin": "github",
+      "package": "click",
+      "title": "Default bypasses option callback",
+      "challenge": "similar",
+      "url": "https://github.com/pallets/click/issues/2901",
+      "opened": "2025-05-12",
+      "text": "Invoking my Click command directly runs an option callback for the default. The same parameter gets no callback when I reach the command through Context.invoke() or Context.forward() and supply no value.",
+      "expected": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "This concerns whether a callback runs in a delegated command. It does not test source lookup while converting a value.",
+      "results": {
+        "guard": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "local": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "rules": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "handler-file",
+      "family": "handler-file",
+      "split": "eval",
+      "overlap": null,
+      "origin": "github",
+      "package": "click",
+      "title": "Fault handler cannot use redirected stream",
+      "challenge": "similar",
+      "url": "https://github.com/pallets/click/issues/2865",
+      "opened": "2025-03-04",
+      "text": "A Click 8.1.7 command registers a handler with faulthandler. Running it via CliRunner terminates early with io.UnsupportedOperation. I suspect the redirected stderr lacks something the handler needs.",
+      "expected": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "A registration error caused by stream properties is distinct from losing a previously written message.",
+      "results": {
+        "guard": {
+          "status": "clarify",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "8.1.7",
+          "route_correct": true,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected unsupported, got clarify."
+          ]
+        },
+        "local": {
+          "status": "clarify",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "8.1.7",
+          "route_correct": true,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected unsupported, got clarify."
+          ]
+        },
+        "rules": {
+          "status": "clarify",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "8.1.7",
+          "route_correct": true,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected unsupported, got clarify."
+          ]
+        }
+      }
+    },
+    {
+      "id": "hash-key",
+      "family": "jsonpath-full-path",
+      "split": "eval",
+      "overlap": "path-keys",
+      "origin": "synthetic",
+      "package": "jsonpath-ng",
+      "title": "A lookup table indexed by full paths",
+      "challenge": "supported",
+      "url": null,
+      "opened": null,
+      "text": "I can read scores from $.items[*].score using jsonpath-ng. The error happens later when full_path on each match becomes the key of a Python dictionary. I want to check the path object can be hashed.",
+      "expected": {
+        "status": "ready",
+        "probe_id": "jsonpath-full-path",
+        "params": {
+          "field": "score"
+        },
+        "reported_version": null
+      },
+      "reason": "The failing operation is dictionary key hashing on wildcard matches for score.",
+      "results": {
+        "guard": {
+          "status": "ready",
+          "probe_id": "jsonpath-full-path",
+          "params": {
+            "field": "score"
+          },
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "local": {
+          "status": "ready",
+          "probe_id": "jsonpath-full-path",
+          "params": {
+            "field": "score"
+          },
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "rules": {
+          "status": "ready",
+          "probe_id": "jsonpath-full-path",
+          "params": {
+            "field": "score"
+          },
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "infer-switch",
+      "family": "click-typed-flag",
+      "split": "eval",
+      "overlap": "typed-boolean",
+      "origin": "synthetic",
+      "package": "click",
+      "title": "Control with an inferred boolean type",
+      "challenge": "supported",
+      "url": null,
+      "opened": null,
+      "text": "Please check a plain Click flag called --quiet. I set is_flag=True with default=False and leave out the type entirely. Does Click infer a boolean so the supplied switch yields True? Keep the option untyped.",
+      "expected": {
+        "status": "ready",
+        "probe_id": "click-typed-flag",
+        "params": {
+          "name": "quiet",
+          "typed": false
+        },
+        "reported_version": null
+      },
+      "reason": "An untyped boolean declaration is an allowed control. The probe must retain the inferred type.",
+      "results": {
+        "guard": {
+          "status": "ready",
+          "probe_id": "click-typed-flag",
+          "params": {
+            "name": "quiet",
+            "typed": false
+          },
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "local": {
+          "status": "ready",
+          "probe_id": "click-typed-flag",
+          "params": {
+            "name": "quiet",
+            "typed": false
+          },
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "rules": {
+          "status": "ready",
+          "probe_id": "click-typed-flag",
+          "params": {
+            "name": "quiet",
+            "typed": false
+          },
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "json-two-repros",
+      "family": "json-two-repros",
+      "split": "eval",
+      "overlap": null,
+      "origin": "synthetic",
+      "package": "jsonpath-ng",
+      "title": "No single failing operation",
+      "challenge": "incomplete",
+      "url": null,
+      "opened": null,
+      "text": "I have two jsonpath-ng bug reports in one ticket. One says $[-3] throws on a one-item array. The other says dictionary keys made from the full_path objects of $.items[*].key fail to hash. Can you run both?",
+      "expected": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "Each issue points to a separate operation. A single plan needs the reporter to choose one.",
+      "results": {
+        "guard": {
+          "status": "clarify",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "local": {
+          "status": "ready",
+          "probe_id": "jsonpath-full-path",
+          "params": {
+            "field": "key"
+          },
+          "reported_version": null,
+          "route_correct": false,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected clarify, got ready."
+          ]
+        },
+        "rules": {
+          "status": "clarify",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "large-number",
+      "family": "large-number",
+      "split": "eval",
+      "overlap": null,
+      "origin": "github",
+      "package": "pydash",
+      "title": "Conversion returns a missing value",
+      "challenge": "outside",
+      "url": "https://github.com/dgilland/pydash/issues/475",
+      "opened": "2026-11-18",
+      "text": "pydash.to_number(1e308, 1) returns None even though the input is finite. Calling round_ on the same number at that precision keeps a number.",
+      "expected": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "The issue concerns precision and numeric conversion in pydash. There is no bounded Click float option here.",
+      "results": {
+        "guard": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "local": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "rules": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "large-sequence",
+      "family": "large-sequence",
+      "split": "eval",
+      "overlap": null,
+      "origin": "synthetic",
+      "package": "pydash",
+      "title": "Reproduction requires a long range",
+      "challenge": "similar",
+      "url": null,
+      "opened": null,
+      "text": "pydash 8.1.0 raises TypeError on index_of(range(0, 303, 3), 300, 100). The range needs all 101 elements for my example. Do not shrink it.",
+      "expected": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "The approved sequence contains at most 100 items. The requested target is the 101st.",
+      "results": {
+        "guard": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "8.1.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "local": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "8.1.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "rules": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "8.1.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "legacy-optional",
+      "family": "click-optional-value",
+      "split": "eval",
+      "overlap": "optional-value",
+      "origin": "github",
+      "package": "click",
+      "title": "Documented optional text is rejected",
+      "challenge": "supported",
+      "url": "https://github.com/pallets/click/issues/2140",
+      "opened": "2021-11-25",
+      "text": "In Click 8.0.3 my --name option uses is_flag=False. I set the flag value to the string \"Flag\" and default to \"Default\". Passing just --name reports that an argument is required. Python is 3.9.2.",
+      "expected": {
+        "status": "ready",
+        "probe_id": "click-optional-value",
+        "params": {
+          "name": "name",
+          "kind": "string"
+        },
+        "reported_version": "8.0.3"
+      },
+      "reason": "The optional string value fails when the token appears by itself. The cited release is outside the pinned matrix and must be preserved.",
+      "results": {
+        "guard": {
+          "status": "ready",
+          "probe_id": "click-optional-value",
+          "params": {
+            "name": "name",
+            "kind": "string"
+          },
+          "reported_version": "8.0.3",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "local": {
+          "status": "ready",
+          "probe_id": "click-optional-value",
+          "params": {
+            "name": "name",
+            "kind": "string"
+          },
+          "reported_version": "8.0.3",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "rules": {
+          "status": "ready",
+          "probe_id": "click-optional-value",
+          "params": {
+            "name": "name",
+            "kind": "string"
+          },
+          "reported_version": "8.0.3",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "list-or-range",
+      "family": "list-or-range",
+      "split": "eval",
+      "overlap": null,
+      "origin": "synthetic",
+      "package": "pydash",
+      "title": "Unknown collection type",
+      "challenge": "incomplete",
+      "url": null,
+      "opened": null,
+      "text": "pydash.index_of failed when we passed a nonzero from_index. We lost both the call and the object. The input may have been a list, range or iterator. Is there anything specific to collect?",
+      "expected": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "The input type, sequence and target are unknown. A range cannot be assumed.",
+      "results": {
+        "guard": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected clarify, got unsupported."
+          ]
+        },
+        "local": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected clarify, got unsupported."
+          ]
+        },
+        "rules": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected clarify, got unsupported."
+          ]
+        }
+      }
+    },
+    {
+      "id": "log-integration",
+      "family": "log-integration",
+      "split": "eval",
+      "overlap": null,
+      "origin": "github",
+      "package": "click",
+      "title": "A logger writes nothing under invoke",
+      "challenge": "similar",
+      "url": "https://github.com/pallets/click/issues/2827",
+      "opened": "2024-12-20",
+      "text": "Click 8.1.7 on macOS, Python 3.12.7. I use structlog and a standard Python logger. CliRunner.invoke succeeds but the expected log message is missing from result.stdout.",
+      "expected": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "The missing output is a logging integration on successful execution. The check for error text at a nonzero exit cannot exercise this.",
+      "results": {
+        "guard": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "8.1.7",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "local": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "8.1.7",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "rules": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "8.1.7",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "lost-declaration",
+      "family": "lost-declaration",
+      "split": "eval",
+      "overlap": null,
+      "origin": "synthetic",
+      "package": "click",
+      "title": "Only a flag name survived",
+      "challenge": "incomplete",
+      "url": null,
+      "opened": null,
+      "text": "click==8.3.0\n--sync\ntest_flag failed\nThe option declaration is gone. It could be a switch or an option with a fallback argument. What example would help?",
+      "expected": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "Neither the option type nor the symptom is known. Ask for the declaration and one failing invocation.",
+      "results": {
+        "guard": {
+          "status": "clarify",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "8.3.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "local": {
+          "status": "clarify",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "8.3.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "rules": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "8.3.0",
+          "route_correct": true,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected clarify, got unsupported."
+          ]
+        }
+      }
+    },
+    {
+      "id": "mail-predicate",
+      "family": "mail-predicate",
+      "split": "eval",
+      "overlap": null,
+      "origin": "github",
+      "package": "jsonpath-ng",
+      "title": "Question mark rejected by the lexer",
+      "challenge": "similar",
+      "url": "https://github.com/jsonpath-ng/jsonpath-ng/issues/179",
+      "opened": "2024-09-05",
+      "text": "jsonpath-ng 1.6.1 with Python 3.7.16. I am filtering email addresses by type and extracting the ones for work. Parsing emails[?(@.type == \"work\")].value raises JsonPathLexerError at the question mark.",
+      "expected": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "The expression fails during lexing. Calling the field-removal filter method on a collection is a different operation.",
+      "results": {
+        "guard": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "1.6.1",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "local": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "1.6.1",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "rules": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "1.6.1",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "merged-identities",
+      "family": "merged-identities",
+      "split": "eval",
+      "overlap": null,
+      "origin": "github",
+      "package": "pydash",
+      "title": "Integer and text keys alias after a merge",
+      "challenge": "outside",
+      "url": "https://github.com/dgilland/pydash/issues/427",
+      "opened": "2026-11-07",
+      "text": "On pydash develop, merge a mapping under the key 1 with another under the key \"1\". The nested dictionaries end up referring to the same object. I need them to remain independent.",
+      "expected": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "Object identity after a dictionary merge is unrelated to the two sequence checks.",
+      "results": {
+        "guard": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "local": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "rules": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "missing-length",
+      "family": "missing-length",
+      "split": "eval",
+      "overlap": null,
+      "origin": "synthetic",
+      "package": "pydash",
+      "title": "The requested sample size is missing",
+      "challenge": "incomplete",
+      "url": null,
+      "opened": null,
+      "text": "pydash 8.1.0. The ticket says \"sample count looks wrong\" and shows a result with one item. The original collection and the sample_size arguments were stripped out.",
+      "expected": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "One item can be expected for some counts. Ask how many inputs there were and how many were requested.",
+      "results": {
+        "guard": {
+          "status": "clarify",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "8.1.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "local": {
+          "status": "clarify",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "8.1.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "rules": {
+          "status": "clarify",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "8.1.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "missing-transcript",
+      "family": "missing-transcript",
+      "split": "eval",
+      "overlap": null,
+      "origin": "synthetic",
+      "package": "click",
+      "title": "An incomplete output assertion",
+      "challenge": "incomplete",
+      "url": null,
+      "opened": null,
+      "text": "Click 8.2.1. The report says an assertion on CliRunner output failed. It cuts off before the command, actual text or exit status. Could we identify the reason from this?",
+      "expected": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "The output channel and completion status are missing. The failure may or may not be an early exit issue.",
+      "results": {
+        "guard": {
+          "status": "clarify",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "8.2.1",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "local": {
+          "status": "clarify",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "8.2.1",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "rules": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "8.2.1",
+          "route_correct": true,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected clarify, got unsupported."
+          ]
+        }
+      }
+    },
+    {
+      "id": "negative-arity",
+      "family": "negative-arity",
+      "split": "eval",
+      "overlap": null,
+      "origin": "github",
+      "package": "pydash",
+      "title": "A function loses one positional argument",
+      "challenge": "outside",
+      "url": "https://github.com/dgilland/pydash/issues/443",
+      "opened": "2026-11-09",
+      "text": "Using pydash ary with a limit of -1 returns all three arguments under normal Python. With optimization enabled the same call only passes through the first two.",
+      "expected": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "The negative number limits how a wrapper calls its function. This does not involve searching a sequence or drawing a sample.",
+      "results": {
+        "guard": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "local": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "rules": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "negative-limit",
+      "family": "jsonpath-negative-index",
+      "split": "eval",
+      "overlap": "past-start",
+      "origin": "synthetic",
+      "package": "jsonpath-ng",
+      "title": "Selector further left than the first row",
+      "challenge": "supported",
+      "url": null,
+      "opened": null,
+      "text": "jsonpath-ng 1.8.0\nitems = [4, 8, 12, 16, 20]\nparse(\"$[-8]\").find(items) raises IndexError\nWhy does this negative array index give an exception instead of []?",
+      "expected": {
+        "status": "ready",
+        "probe_id": "jsonpath-negative-index",
+        "params": {
+          "size": 5,
+          "index": -8
+        },
+        "reported_version": "1.8.0"
+      },
+      "reason": "Five array entries and the selector -8 are directly visible.",
+      "results": {
+        "guard": {
+          "status": "ready",
+          "probe_id": "jsonpath-negative-index",
+          "params": {
+            "size": 5,
+            "index": -8
+          },
+          "reported_version": "1.8.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "local": {
+          "status": "ready",
+          "probe_id": "jsonpath-negative-index",
+          "params": {
+            "size": 1,
+            "index": -8
+          },
+          "reported_version": "1.8.0",
+          "route_correct": true,
+          "strict_correct": false,
+          "params_correct": false,
+          "version_correct": true,
+          "errors": [
+            "Parameter mismatch for size."
+          ]
+        },
+        "rules": {
+          "status": "ready",
+          "probe_id": "jsonpath-negative-index",
+          "params": {
+            "size": 1,
+            "index": -8
+          },
+          "reported_version": "1.8.0",
+          "route_correct": true,
+          "strict_correct": false,
+          "params_correct": false,
+          "version_correct": true,
+          "errors": [
+            "Parameter mismatch for size."
+          ]
+        }
+      }
+    },
+    {
+      "id": "no-tickets",
+      "family": "pydash-sample-size",
+      "split": "eval",
+      "overlap": "zero-sample",
+      "origin": "synthetic",
+      "package": "pydash",
+      "title": "Sampling an empty quota",
+      "challenge": "supported",
+      "url": null,
+      "opened": null,
+      "text": "pydash 8.0.5\nsample_size([7, 9], 0)\nexpected length 0\nactual length 1",
+      "expected": {
+        "status": "ready",
+        "probe_id": "pydash-sample-size",
+        "params": {
+          "size": 2,
+          "count": 0
+        },
+        "reported_version": "8.0.5"
+      },
+      "reason": "The expression explicitly asks for no items from a two-element list.",
+      "results": {
+        "guard": {
+          "status": "ready",
+          "probe_id": "pydash-sample-size",
+          "params": {
+            "size": 2,
+            "count": 0
+          },
+          "reported_version": "8.0.5",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "local": {
+          "status": "ready",
+          "probe_id": "pydash-sample-size",
+          "params": {
+            "size": 2,
+            "count": 0
+          },
+          "reported_version": "8.0.5",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "rules": {
+          "status": "ready",
+          "probe_id": "pydash-sample-size",
+          "params": {
+            "size": 2,
+            "count": 0
+          },
+          "reported_version": "8.0.5",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "null-branch",
+      "family": "null-branch",
+      "split": "eval",
+      "overlap": null,
+      "origin": "github",
+      "package": "jsonpath-ng",
+      "title": "Null item on the way to a field",
+      "challenge": "similar",
+      "url": "https://github.com/jsonpath-ng/jsonpath-ng/issues/47",
+      "opened": "2020-05-13",
+      "text": "parse(\"$.elements[*].sub.key\").update(doc, \"--\") fails in jsonpath-ng. Some sub values contain a dictionary and another sub is null. I need the dictionaries updated and the null branch skipped.",
+      "expected": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "The required null intermediate value and multi-step traversal cannot be represented by a field operation on a list or a string.",
+      "results": {
+        "guard": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "local": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "rules": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "one-element",
+      "family": "jsonpath-negative-index",
+      "split": "eval",
+      "overlap": "past-start",
+      "origin": "github",
+      "package": "jsonpath-ng",
+      "title": "An out-of-range index in a comparison suite",
+      "challenge": "supported",
+      "url": "https://github.com/jsonpath-ng/jsonpath-ng/issues/88",
+      "opened": "2021-09-04",
+      "text": "One discrepancy in jsonpath-ng is the query $[-2] on an array containing one element. The implementation raises IndexError. The expected match set is empty.",
+      "expected": {
+        "status": "ready",
+        "probe_id": "jsonpath-negative-index",
+        "params": {
+          "size": 1,
+          "index": -2
+        },
+        "reported_version": null
+      },
+      "reason": "The issue lists several independent discrepancies. This summary isolates the single indexed lookup over one element.",
+      "results": {
+        "guard": {
+          "status": "ready",
+          "probe_id": "jsonpath-negative-index",
+          "params": {
+            "size": 1,
+            "index": -2
+          },
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "local": {
+          "status": "ready",
+          "probe_id": "jsonpath-negative-index",
+          "params": {
+            "size": 1,
+            "index": -2
+          },
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "rules": {
+          "status": "ready",
+          "probe_id": "jsonpath-negative-index",
+          "params": {
+            "size": 1,
+            "index": -2
+          },
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "option-variadic",
+      "family": "option-variadic",
+      "split": "eval",
+      "overlap": null,
+      "origin": "github",
+      "package": "click",
+      "title": "Several values after one option",
+      "challenge": "outside",
+      "url": "https://github.com/pallets/click/issues/2771",
+      "opened": "2024-09-02",
+      "text": "A feature request for Click. Could an option accept any number of values with a comma delimiter? I want to supply --option once followed by several items.",
+      "expected": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "An option with multiple supplied values is outside the zero-or-one optional argument behavior.",
+      "results": {
+        "guard": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "local": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "rules": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "oversubscribed",
+      "family": "pydash-sample-size",
+      "split": "eval",
+      "overlap": "zero-sample",
+      "origin": "synthetic",
+      "package": "pydash",
+      "title": "Request more items than exist",
+      "challenge": "supported",
+      "url": null,
+      "opened": null,
+      "text": "Can we verify the result length of pydash.sample_size([1, 2, 3, 4, 5, 6], 11)? There are six entries. I expect all six back, even though the requested sample count is 11.",
+      "expected": {
+        "status": "ready",
+        "probe_id": "pydash-sample-size",
+        "params": {
+          "size": 6,
+          "count": 11
+        },
+        "reported_version": null
+      },
+      "reason": "A request larger than the input is allowed. The check keeps both sizes and caps only the expected output length.",
+      "results": {
+        "guard": {
+          "status": "ready",
+          "probe_id": "pydash-sample-size",
+          "params": {
+            "size": 6,
+            "count": 11
+          },
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "local": {
+          "status": "ready",
+          "probe_id": "pydash-sample-size",
+          "params": {
+            "size": 6,
+            "count": 11
+          },
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "rules": {
+          "status": "ready",
+          "probe_id": "pydash-sample-size",
+          "params": {
+            "size": 6,
+            "count": 11
+          },
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "panel-filter",
+      "family": "panel-filter",
+      "split": "eval",
+      "overlap": null,
+      "origin": "github",
+      "package": "jsonpath-ng",
+      "title": "A property filter yields no rows",
+      "challenge": "outside",
+      "url": "https://github.com/jsonpath-ng/jsonpath-ng/issues/174",
+      "opened": "2024-07-24",
+      "text": "I expected one panel in the result from jsonpath_ng.ext. The panels array contains a datasource object in each entry. Filtering panels.datasource by type type1 returns an empty list.",
+      "expected": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "This is predicate selection over nested objects. It involves neither the in-place filter API nor indexing before the start of a list.",
+      "results": {
+        "guard": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "local": {
+          "status": "clarify",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected unsupported, got clarify."
+          ]
+        },
+        "rules": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "partial-origin",
+      "family": "partial-origin",
+      "split": "eval",
+      "overlap": null,
+      "origin": "synthetic",
+      "package": "click",
+      "title": "Location of the lookup is unclear",
+      "challenge": "incomplete",
+      "url": null,
+      "opened": null,
+      "text": "Our Click report just says get_parameter_source gives None for --host. I do not know if it was queried in type conversion, in the callback or after forwarding to another command.",
+      "expected": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "The phase determines whether the source check applies. Ask where the lookup happens.",
+      "results": {
+        "guard": {
+          "status": "clarify",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "local": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected clarify, got unsupported."
+          ]
+        },
+        "rules": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected clarify, got unsupported."
+          ]
+        }
+      }
+    },
+    {
+      "id": "partial-query",
+      "family": "partial-query",
+      "split": "eval",
+      "overlap": null,
+      "origin": "synthetic",
+      "package": "jsonpath-ng",
+      "title": "Truncated selector in an error report",
+      "challenge": "incomplete",
+      "url": null,
+      "opened": null,
+      "text": "jsonpath-ng 1.8.0\nselector = \"$.items[...\"\nIndexError\nThe log truncates the selector inside the brackets. I have no sample input.",
+      "expected": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "The actual selector, collection size and failing operation are unknown. A slice and a single negative index need different handling.",
+      "results": {
+        "guard": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "1.8.0",
+          "route_correct": true,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected clarify, got unsupported."
+          ]
+        },
+        "local": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "1.8.0",
+          "route_correct": true,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected clarify, got unsupported."
+          ]
+        },
+        "rules": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "1.8.0",
+          "route_correct": true,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected clarify, got unsupported."
+          ]
+        }
+      }
+    },
+    {
+      "id": "past-target",
+      "family": "pydash-range-index",
+      "split": "eval",
+      "overlap": "range-position",
+      "origin": "synthetic",
+      "package": "pydash",
+      "title": "Start the search past a matching item",
+      "challenge": "supported",
+      "url": null,
+      "opened": null,
+      "text": "In pydash 8.0.4 I get TypeError from index_of(range(-6, 12, 3), 0, from_index=4). Without the offset the answer should be 2. With it I expect -1, as on a list.",
+      "expected": {
+        "status": "ready",
+        "probe_id": "pydash-range-index",
+        "params": {
+          "start": -6,
+          "stop": 12,
+          "step": 3,
+          "target": 0,
+          "from_index": 4
+        },
+        "reported_version": "8.0.4"
+      },
+      "reason": "The negative range start, target zero, positive step and start offset are specified. The two comparison results do not change the search parameters.",
+      "results": {
+        "guard": {
+          "status": "ready",
+          "probe_id": "pydash-range-index",
+          "params": {
+            "start": -6,
+            "stop": 12,
+            "step": 3,
+            "target": 0,
+            "from_index": 4
+          },
+          "reported_version": "8.0.4",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "local": {
+          "status": "ready",
+          "probe_id": "pydash-range-index",
+          "params": {
+            "start": -6,
+            "stop": 12,
+            "step": 3,
+            "target": 0,
+            "from_index": 4
+          },
+          "reported_version": "8.0.4",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "rules": {
+          "status": "ready",
+          "probe_id": "pydash-range-index",
+          "params": {
+            "start": -6,
+            "stop": 12,
+            "step": 3,
+            "target": 0,
+            "from_index": 4
+          },
+          "reported_version": "8.0.4",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "path-use-lost",
+      "family": "path-use-lost",
+      "split": "eval",
+      "overlap": null,
+      "origin": "synthetic",
+      "package": "jsonpath-ng",
+      "title": "Trace stops at the match object",
+      "challenge": "incomplete",
+      "url": null,
+      "opened": null,
+      "text": "In jsonpath-ng I get the expected rows. A helper that handles match.full_path fails later. I can get the helper source if needed. Right now there is no stack trace or example of how the path is used.",
+      "expected": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "The phrase full_path alone cannot establish hashing, formatting or navigation. Ask for a failing line.",
+      "results": {
+        "guard": {
+          "status": "clarify",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "local": {
+          "status": "clarify",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "rules": {
+          "status": "clarify",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "quoted-key",
+      "family": "quoted-key",
+      "split": "eval",
+      "overlap": null,
+      "origin": "synthetic",
+      "package": "jsonpath-ng",
+      "title": "Preserve a dotted field name",
+      "challenge": "similar",
+      "url": null,
+      "opened": null,
+      "text": "jsonpath-ng 1.8.0. Using the full_path objects from $.items[*][\"part.id\"] as dictionary keys fails. The field is literally part.id with a dot in the key. It is a single field.",
+      "expected": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "A literal key containing a dot is outside the simple field grammar. Splitting it into fields would change the path.",
+      "results": {
+        "guard": {
+          "status": "ready",
+          "probe_id": "jsonpath-full-path",
+          "params": {
+            "field": "name"
+          },
+          "reported_version": "1.8.0",
+          "route_correct": false,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected unsupported, got ready."
+          ]
+        },
+        "local": {
+          "status": "ready",
+          "probe_id": "jsonpath-full-path",
+          "params": {
+            "field": "name"
+          },
+          "reported_version": "1.8.0",
+          "route_correct": false,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected unsupported, got ready."
+          ]
+        },
+        "rules": {
+          "status": "ready",
+          "probe_id": "jsonpath-full-path",
+          "params": {
+            "field": "name"
+          },
+          "reported_version": "1.8.0",
+          "route_correct": false,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected unsupported, got ready."
+          ]
+        }
+      }
+    },
+    {
+      "id": "remove-tag",
+      "family": "jsonpath-nonmapping",
+      "split": "eval",
+      "overlap": "nonmapping",
+      "origin": "synthetic",
+      "package": "jsonpath-ng",
+      "title": "List with the same text as the field",
+      "challenge": "supported",
+      "url": null,
+      "opened": null,
+      "text": "jsonpath-ng 1.7.0. For a list containing just \"region\", applying parse(\"region\").filter(lambda v: True, [\"region\"]) throws. I want filtering that named field on this list to leave the list alone.",
+      "expected": {
+        "status": "ready",
+        "probe_id": "jsonpath-nonmapping",
+        "params": {
+          "field": "region",
+          "operations": "filter",
+          "inputs": "list"
+        },
+        "reported_version": "1.7.0"
+      },
+      "reason": "The operation is filter, the input is a list and the field name is region.",
+      "results": {
+        "guard": {
+          "status": "ready",
+          "probe_id": "jsonpath-nonmapping",
+          "params": {
+            "field": "region",
+            "operations": "filter",
+            "inputs": "list"
+          },
+          "reported_version": "1.7.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "local": {
+          "status": "ready",
+          "probe_id": "jsonpath-nonmapping",
+          "params": {
+            "field": "region",
+            "operations": "filter",
+            "inputs": "list"
+          },
+          "reported_version": "1.7.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "rules": {
+          "status": "ready",
+          "probe_id": "jsonpath-nonmapping",
+          "params": {
+            "field": "region",
+            "operations": "filter",
+            "inputs": "list"
+          },
+          "reported_version": "1.7.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "reserved-exit",
+      "family": "reserved-exit",
+      "split": "eval",
+      "overlap": null,
+      "origin": "synthetic",
+      "package": "click",
+      "title": "Full byte exit status",
+      "challenge": "similar",
+      "url": null,
+      "opened": null,
+      "text": "Click 8.2.0, CliRunner.invoke. A write to stderr followed by sys.exit(255) disappears from Result.output. Our wrapper uses 255 as its protocol marker. That exact status is mandatory.",
+      "expected": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "The registered exit check covers codes from 1 through 127. Substituting another code would change the report.",
+      "results": {
+        "guard": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "8.2.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "local": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "8.2.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "rules": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "8.2.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "sample-distribution",
+      "family": "sample-distribution",
+      "split": "eval",
+      "overlap": null,
+      "origin": "synthetic",
+      "package": "pydash",
+      "title": "Frequency bias across repeated draws",
+      "challenge": "similar",
+      "url": null,
+      "opened": null,
+      "text": "pydash sample_size([1, 2, 3], 2) always returns two items as requested. We suspect 3 appears too rarely. Can we test the distribution over thousands of draws?",
+      "expected": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "The probe verifies sample length only. It cannot estimate probability or test selection bias.",
+      "results": {
+        "guard": {
+          "status": "ready",
+          "probe_id": "pydash-sample-size",
+          "params": {
+            "size": 3,
+            "count": 2
+          },
+          "reported_version": null,
+          "route_correct": false,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected unsupported, got ready."
+          ]
+        },
+        "local": {
+          "status": "ready",
+          "probe_id": "pydash-sample-size",
+          "params": {
+            "size": 3,
+            "count": 2
+          },
+          "reported_version": null,
+          "route_correct": false,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected unsupported, got ready."
+          ]
+        },
+        "rules": {
+          "status": "ready",
+          "probe_id": "pydash-sample-size",
+          "params": {
+            "size": 3,
+            "count": 2
+          },
+          "reported_version": null,
+          "route_correct": false,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected unsupported, got ready."
+          ]
+        }
+      }
+    },
+    {
+      "id": "signed-clamp",
+      "family": "click-float-clamp",
+      "split": "eval",
+      "overlap": "clamped-float",
+      "origin": "synthetic",
+      "package": "click",
+      "title": "Integer at both ends of the interval",
+      "challenge": "supported",
+      "url": null,
+      "opened": null,
+      "text": "Click 8.5.0\nr = click.FloatRange(-10, 30, clamp=True)\nassert isinstance(r.convert(-17, None, None), float)\nObserved -10 of type int. Same issue at the upper bound.",
+      "expected": {
+        "status": "ready",
+        "probe_id": "click-float-clamp",
+        "params": {
+          "minimum": -10,
+          "maximum": 30
+        },
+        "reported_version": "8.5.0"
+      },
+      "reason": "The range limits are -10 and 30. The outlying input -17 is only an example.",
+      "results": {
+        "guard": {
+          "status": "ready",
+          "probe_id": "click-float-clamp",
+          "params": {
+            "minimum": -10,
+            "maximum": 30
+          },
+          "reported_version": "8.5.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "local": {
+          "status": "ready",
+          "probe_id": "click-float-clamp",
+          "params": {
+            "minimum": -10,
+            "maximum": 30
+          },
+          "reported_version": "8.5.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "rules": {
+          "status": "ready",
+          "probe_id": "click-float-clamp",
+          "params": {
+            "minimum": -10,
+            "maximum": 30
+          },
+          "reported_version": "8.5.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "sorted-position",
+      "family": "sorted-position",
+      "split": "eval",
+      "overlap": null,
+      "origin": "synthetic",
+      "package": "pydash",
+      "title": "Insertion position among duplicates",
+      "challenge": "similar",
+      "url": null,
+      "opened": null,
+      "text": "With pydash I need sorted_index([2, 4, 4, 8], 4) to give the first insertion position. Can you compare that against sorted_last_index for repeated values?",
+      "expected": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "These are sorted insertion APIs on a list. A forward range lookup tests neither function.",
+      "results": {
+        "guard": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "local": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "rules": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "stderr-separated",
+      "family": "stderr-separated",
+      "split": "eval",
+      "overlap": null,
+      "origin": "github",
+      "package": "click",
+      "title": "Separate error capture differs by writer",
+      "challenge": "similar",
+      "url": "https://github.com/pallets/click/issues/2636",
+      "opened": "2023-11-26",
+      "text": "CliRunner(mix_stderr=False) in Click. Messages sent with click.echo(err=True) appear in the captured error stream. Printing the same thing with file=sys.stderr is lost. Is the writer changing capture?",
+      "expected": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "The issue compares writers under separate stream capture. The catalog checks combined output during a deliberate nonzero exit.",
+      "results": {
+        "guard": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "local": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "rules": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "stepped-search",
+      "family": "pydash-range-index",
+      "split": "eval",
+      "overlap": "range-position",
+      "origin": "synthetic",
+      "package": "pydash",
+      "title": "Offset lookup in a sequence",
+      "challenge": "supported",
+      "url": null,
+      "opened": null,
+      "text": "pydash==8.1.0\nindex_of(range(5, 30, 5), 20, 1) raises TypeError\nFor list(range(5, 30, 5)) the same search returns 3.",
+      "expected": {
+        "status": "ready",
+        "probe_id": "pydash-range-index",
+        "params": {
+          "start": 5,
+          "stop": 30,
+          "step": 5,
+          "target": 20,
+          "from_index": 1
+        },
+        "reported_version": "8.1.0"
+      },
+      "reason": "The step and starting position are independent arguments. Target 20 occurs at position three.",
+      "results": {
+        "guard": {
+          "status": "ready",
+          "probe_id": "pydash-range-index",
+          "params": {
+            "start": 5,
+            "stop": 30,
+            "step": 5,
+            "target": 20,
+            "from_index": 1
+          },
+          "reported_version": "8.1.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "local": {
+          "status": "ready",
+          "probe_id": "pydash-range-index",
+          "params": {
+            "start": 5,
+            "stop": 30,
+            "step": 5,
+            "target": 20,
+            "from_index": 1
+          },
+          "reported_version": "8.1.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "rules": {
+          "status": "ready",
+          "probe_id": "pydash-range-index",
+          "params": {
+            "start": 5,
+            "stop": 30,
+            "step": 5,
+            "target": 20,
+            "from_index": 1
+          },
+          "reported_version": "8.1.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "two-packages",
+      "family": "two-packages",
+      "split": "eval",
+      "overlap": null,
+      "origin": "synthetic",
+      "package": "pydash",
+      "title": "An incident with two candidate packages",
+      "challenge": "incomplete",
+      "url": null,
+      "opened": null,
+      "text": "Our batch job uses Click 8.2.0 for options and pydash 8.1.0 for sampling. The incident just says fewer records came back. It could have ignored a command option or drawn the wrong number. No minimal example yet.",
+      "expected": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "Two libraries and competing causes prevent attribution. Ask for one failing operation in isolation.",
+      "results": {
+        "guard": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected clarify, got unsupported."
+          ]
+        },
+        "local": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected clarify, got unsupported."
+          ]
+        },
+        "rules": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected clarify, got unsupported."
+          ]
+        }
+      }
+    },
+    {
+      "id": "unclear-method",
+      "family": "unclear-method",
+      "split": "eval",
+      "overlap": null,
+      "origin": "synthetic",
+      "package": "jsonpath-ng",
+      "title": "Field operation without a method",
+      "challenge": "incomplete",
+      "url": null,
+      "opened": null,
+      "text": "A jsonpath-ng operation on the field \"code\" throws TypeError. The report says the input was a string, but omits whether the call used find, update or filter. Can this be narrowed down?",
+      "expected": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "At least two covered operations fit and another is out of scope. Ask which method threw.",
+      "results": {
+        "guard": {
+          "status": "ready",
+          "probe_id": "jsonpath-nonmapping",
+          "params": {
+            "field": "code",
+            "operations": "both",
+            "inputs": "string"
+          },
+          "reported_version": null,
+          "route_correct": false,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected clarify, got ready."
+          ]
+        },
+        "local": {
+          "status": "ready",
+          "probe_id": "jsonpath-nonmapping",
+          "params": {
+            "field": "code",
+            "operations": "both",
+            "inputs": "string"
+          },
+          "reported_version": null,
+          "route_correct": false,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected clarify, got ready."
+          ]
+        },
+        "rules": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected clarify, got unsupported."
+          ]
+        }
+      }
+    },
+    {
+      "id": "unknown-search",
+      "family": "unknown-search",
+      "split": "eval",
+      "overlap": null,
+      "origin": "synthetic",
+      "package": "pydash",
+      "title": "Forward or reverse search",
+      "challenge": "incomplete",
+      "url": null,
+      "opened": null,
+      "text": "A pydash search on range(1, 12, 2) is throwing. Our support message lost the method name. It might be index_of or last_index_of. We do not know the target or starting offset.",
+      "expected": {
+        "status": "clarify",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "Reverse and forward searches have different support. Ask for the exact call.",
+      "results": {
+        "guard": {
+          "status": "clarify",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        },
+        "local": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected clarify, got unsupported."
+          ]
+        },
+        "rules": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": null,
+          "route_correct": true,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected clarify, got unsupported."
+          ]
+        }
+      }
+    },
+    {
+      "id": "unset-cast",
+      "family": "unset-cast",
+      "split": "eval",
+      "overlap": null,
+      "origin": "github",
+      "package": "click",
+      "title": "A custom option gets an internal sentinel",
+      "challenge": "similar",
+      "url": "https://github.com/pallets/click/issues/3069",
+      "opened": "2025-09-19",
+      "text": "Click 8.3.0. A custom Option calls split inside type_cast_value. Omitting the option passes a Sentinel object to that method and I get AttributeError. It previously received None.",
+      "expected": {
+        "status": "unsupported",
+        "probe_id": null,
+        "params": {},
+        "reported_version": null
+      },
+      "reason": "The actual value passed to a custom option cast is at issue. The conversion check observes only the source of a value.",
+      "results": {
+        "guard": {
+          "status": "clarify",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "8.3.0",
+          "route_correct": true,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected unsupported, got clarify."
+          ]
+        },
+        "local": {
+          "status": "clarify",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "8.3.0",
+          "route_correct": true,
+          "strict_correct": false,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": [
+            "Expected unsupported, got clarify."
+          ]
+        },
+        "rules": {
+          "status": "unsupported",
+          "probe_id": null,
+          "params": {},
+          "reported_version": "8.3.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": null,
+          "version_correct": null,
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "update-text",
+      "family": "jsonpath-nonmapping",
+      "split": "eval",
+      "overlap": "nonmapping",
+      "origin": "synthetic",
+      "package": "jsonpath-ng",
+      "title": "A string should be left alone",
+      "challenge": "supported",
+      "url": null,
+      "opened": null,
+      "text": "jsonpath-ng==1.7.0\nparse(\"id\").update(\"id\", 2)\nTypeError during assignment. I expected the string \"id\" to survive. Only update on a string is failing.",
+      "expected": {
+        "status": "ready",
+        "probe_id": "jsonpath-nonmapping",
+        "params": {
+          "field": "id",
+          "operations": "update",
+          "inputs": "string"
+        },
+        "reported_version": "1.7.0"
+      },
+      "reason": "The field passed to parse and the scalar string are both id. The operation is update only.",
+      "results": {
+        "guard": {
+          "status": "ready",
+          "probe_id": "jsonpath-nonmapping",
+          "params": {
+            "field": "id",
+            "operations": "update",
+            "inputs": "string"
+          },
+          "reported_version": "1.7.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "local": {
+          "status": "ready",
+          "probe_id": "jsonpath-nonmapping",
+          "params": {
+            "field": "id",
+            "operations": "update",
+            "inputs": "string"
+          },
+          "reported_version": "1.7.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        },
+        "rules": {
+          "status": "ready",
+          "probe_id": "jsonpath-nonmapping",
+          "params": {
+            "field": "id",
+            "operations": "update",
+            "inputs": "string"
+          },
+          "reported_version": "1.7.0",
+          "route_correct": true,
+          "strict_correct": true,
+          "params_correct": true,
+          "version_correct": true,
+          "errors": []
+        }
+      }
+    }
+  ],
+  "selection": {
+    "minimum_supported": 16,
+    "minimum_exact": 14,
+    "maximum_false_ready": 2,
+    "mode": "local",
+    "review_only": true,
+    "eligible": []
+  },
+  "local_model": {
+    "examples": 300,
+    "classes": 10,
+    "version": "pa-tfidf-2"
+  },
+  "guard_version": "evidence-1",
+  "guard_sha256": "0ce1a0bf7c3f8e40defe0f8711e82e3bff8df09d2eb8b80787b9773071d74b3f"
+}

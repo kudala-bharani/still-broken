@@ -1,0 +1,104 @@
+{
+  "markdown": {
+    "3.2.2": {
+      "filename": "Markdown-3.2.2-py3-none-any.whl",
+      "size": 88957,
+      "url": "https://files.pythonhosted.org/packages/a4/63/eaec2bd025ab48c754b55e8819af0f6a69e2b1e187611dd40cbbe101ee7f/Markdown-3.2.2-py3-none-any.whl",
+      "requires_python": ">=3.5",
+      "yanked": false,
+      "yanked_reason": null,
+      "sha256": "c467cd6233885534bf0fe96e62e3cf46cfc1605112356c4f9981512b8174de59",
+      "published_at": "2020-05-08T17:24:36.816788Z"
+    },
+    "3.3": {
+      "filename": "Markdown-3.3-py3-none-any.whl",
+      "size": 94543,
+      "url": "https://files.pythonhosted.org/packages/0e/ee/173f66a1954046debff7f4199cc826fc29d9e8521e1ae7a1c9d2bf858ea1/Markdown-3.3-py3-none-any.whl",
+      "requires_python": ">=3.6",
+      "yanked": false,
+      "yanked_reason": null,
+      "sha256": "fbb1ba54ca41e8991dc5a561d9c6f752f5e4546f8750e56413ea50f2385761d3",
+      "published_at": "2020-10-06T18:32:05.558009Z"
+    },
+    "3.3.1": {
+      "filename": "Markdown-3.3.1-py3-none-any.whl",
+      "size": 95542,
+      "url": "https://files.pythonhosted.org/packages/7a/2e/d769892bfb09144ad79ef525de0cb1765382e012cdd31aa117bef2ca7f66/Markdown-3.3.1-py3-none-any.whl",
+      "requires_python": ">=3.6",
+      "yanked": false,
+      "yanked_reason": null,
+      "sha256": "10db1204a6c4aff7c7cf3cf25cc02761703baea54b6fb5e2b9ce2c186d81116f",
+      "published_at": "2020-10-12T19:59:31.194712Z"
+    },
+    "3.3.3": {
+      "filename": "Markdown-3.3.3-py3-none-any.whl",
+      "size": 96264,
+      "url": "https://files.pythonhosted.org/packages/ac/ef/24a91ca96efa0d7802dffb83ccc7a3c677027bea19ec3c9ee80be740408e/Markdown-3.3.3-py3-none-any.whl",
+      "requires_python": ">=3.6",
+      "yanked": false,
+      "yanked_reason": null,
+      "sha256": "c109c15b7dc20a9ac454c9e6025927d44460b85bd039da028d85e2b6d0bcc328",
+      "published_at": "2020-10-25T20:21:59.650457Z"
+    },
+    "3.3.4": {
+      "filename": "Markdown-3.3.4-py3-none-any.whl",
+      "size": 97564,
+      "url": "https://files.pythonhosted.org/packages/6e/33/1ae0f71395e618d6140fbbc9587cc3156591f748226075e0f7d6f9176522/Markdown-3.3.4-py3-none-any.whl",
+      "requires_python": ">=3.6",
+      "yanked": false,
+      "yanked_reason": null,
+      "sha256": "96c3ba1261de2f7547b46a00ea8463832c921d3f9d6aba3f255a6f71386db20c",
+      "published_at": "2021-02-24T19:57:49.518528Z"
+    },
+    "3.3.6": {
+      "filename": "Markdown-3.3.6-py3-none-any.whl",
+      "size": 97797,
+      "url": "https://files.pythonhosted.org/packages/9f/d4/2c7f83915d437736996b2674300c6c4b578a6f897f34e40f5c04db146719/Markdown-3.3.6-py3-none-any.whl",
+      "requires_python": ">=3.6",
+      "yanked": false,
+      "yanked_reason": null,
+      "sha256": "9923332318f843411e9932237530df53162e29dc7a4e2b91e35764583c46c9a3",
+      "published_at": "2021-11-17T15:59:43.009774Z"
+    },
+    "3.3.7": {
+      "filename": "Markdown-3.3.7-py3-none-any.whl",
+      "size": 97778,
+      "url": "https://files.pythonhosted.org/packages/f3/df/ca72f352e15b6f8ce32b74af029f1189abffb906f7c137501ffe69c98a65/Markdown-3.3.7-py3-none-any.whl",
+      "requires_python": ">=3.6",
+      "yanked": false,
+      "yanked_reason": null,
+      "sha256": "f5da449a6e1c989a4cea2631aa8ee67caa5a2ef855d551c88f9e309f4634c621",
+      "published_at": "2022-05-05T19:08:38.155612Z"
+    },
+    "3.4": {
+      "filename": "Markdown-3.4-py3-none-any.whl",
+      "size": 93263,
+      "url": "https://files.pythonhosted.org/packages/fb/55/e4b2e4709b66b2e623cba7fda352e9d1166935d27e53d0e716728ccac51b/Markdown-3.4-py3-none-any.whl",
+      "requires_python": ">=3.7",
+      "yanked": false,
+      "yanked_reason": null,
+      "sha256": "e90f851d4b0f788ee2e9c352205d8a592fd0c713ca6b934f87b81bc14d24dab7",
+      "published_at": "2022-07-15T14:10:43.983294Z"
+    },
+    "3.5.1": {
+      "filename": "Markdown-3.5.1-py3-none-any.whl",
+      "size": 102151,
+      "url": "https://files.pythonhosted.org/packages/70/58/2c5a654173937d9f540a4971c569b44dcd55e5424a484d954cdaeebcf79c/Markdown-3.5.1-py3-none-any.whl",
+      "requires_python": ">=3.8",
+      "yanked": false,
+      "yanked_reason": null,
+      "sha256": "5874b47d4ee3f0b14d764324d2c94c03ea66bee56f2d929da9f2508d65e722dc",
+      "published_at": "2023-10-31T19:59:21.762545Z"
+    },
+    "3.8": {
+      "filename": "markdown-3.8-py3-none-any.whl",
+      "size": 106210,
+      "url": "https://files.pythonhosted.org/packages/51/3f/afe76f8e2246ffbc867440cbcf90525264df0e658f8a5ca1f872b3f6192a/markdown-3.8-py3-none-any.whl",
+      "requires_python": ">=3.9",
+      "yanked": false,
+      "yanked_reason": null,
+      "sha256": "794a929b79c5af141ef5ab0f2f642d0f7b1872981250230e72682346f7cc90dc",
+      "published_at": "2025-04-11T14:42:49.178103Z"
+    }
+  }
+}

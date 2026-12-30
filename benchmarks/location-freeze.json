@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "sha256": "89842cc0e62662a47f9aa07d359ed45c57f18f93eeb3bce8f93391918a6209d3",
+  "inputs": "77b11222385898001ebc5a27c8a2e81d84e8fc8f365ef988b56c5a23dfee6f71",
+  "frozen_at": "2026-12-28T19:30:38+00:00",
+  "files": {
+    "docs/retrieval-plan.md": "afc5c6bfceab9903552e273b2434e7d12d031b8881280bb887990ee9f3a44312",
+    "benchmarks/location_score.py": "edd6362de516399a2e94ee29990b3600fefb4a095ec1c71460f2b1c5df608fd3",
+    "stillbroken/retrieval.py": "4dd80ff1e52e01808f031b39beced4943a2b082ba2b578aa0c03c4518bbb7db0",
+    "stillbroken/test-index.json": "671b3a931c43d2baee540c9e298f1accda4d7231d0e2a6b0b1445c2dfa403ccc",
+    "stillbroken/embeddings.py": "c8bbb01ea658995a3bb13aba783f3278adf85f3a6c2daa35896e8036c943429a",
+    "stillbroken/potion-int8.bin": "d361ff840d898b2bc4d10d239b628cbcdf63b08d3e7cab54f63072996db3f7da"
+  }
+}

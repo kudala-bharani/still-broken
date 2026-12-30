@@ -1,0 +1,1406 @@
+[
+  {
+    "case": "N01",
+    "repo": "dosisod/refurb",
+    "number": 352,
+    "url": "https://github.com/dosisod/refurb/issues/352",
+    "created_at": "2025-02-07T14:06:47Z",
+    "sha256": "07342357a9872c643d1a146f0ec1dc8c0e4e02d67f4c0ae4612e14aa0d6c6265",
+    "skip": false,
+    "base": "c8db505b0cb45ea3b742ef4878cdef76238f33b6",
+    "merge": "0726924d7c2505cbff05ec714baf7a85f6b9b24e",
+    "pr": 363,
+    "runtime": [
+      "refurb/checks/readability/use_func_name.py"
+    ],
+    "tests": [
+      "test/data/err_111.py",
+      "test/test_checks.py"
+    ],
+    "assertions": [
+      [
+        "test/test_checks.py",
+        276
+      ]
+    ],
+    "context": [
+      [
+        "test/data/err_111.py",
+        57
+      ],
+      [
+        "test/test_checks.py",
+        10
+      ],
+      [
+        "test/test_checks.py",
+        22
+      ],
+      [
+        "test/test_checks.py",
+        265
+      ],
+      [
+        "test/test_checks.py",
+        270
+      ],
+      [
+        "test/test_checks.py",
+        273
+      ],
+      [
+        "test/test_checks.py",
+        274
+      ]
+    ],
+    "before_digest": "934e3db3620ff9aaeffe69181b9f2f0549635445ca7b4a0554a038c3b4038508",
+    "after_digest": "9a2ae09cd0668c63fee0af6db9c0a0f238595620e4c1640daf6b230ed460c66c",
+    "partial": [
+      true,
+      true
+    ]
+  },
+  {
+    "case": "N02",
+    "repo": "pycqa/autoflake",
+    "number": 229,
+    "url": "https://github.com/PyCQA/autoflake/issues/229",
+    "created_at": "2023-03-01T09:50:29Z",
+    "sha256": "b75ad8be59bb80a1d623589f4d14488ef212fe48d6f72b58969605b1925efe03",
+    "skip": false,
+    "base": "9697f3fc9b32296642589128e9a9c32a778c9de0",
+    "merge": "c136ba5188d0daf408b7ecc83bb56cffcb0326d9",
+    "pr": 232,
+    "runtime": [
+      "autoflake.py"
+    ],
+    "tests": [
+      "test_autoflake.py"
+    ],
+    "assertions": [
+      [
+        "test_autoflake.py",
+        631
+      ]
+    ],
+    "context": [
+      [
+        "test_autoflake.py",
+        633
+      ],
+      [
+        "test_autoflake.py",
+        634
+      ],
+      [
+        "test_autoflake.py",
+        635
+      ],
+      [
+        "test_autoflake.py",
+        636
+      ]
+    ],
+    "before_digest": "020b6e350206d3c180d3c3999ca21b2af4eae4b9c5b4bce87722f3a83f6f1cbf",
+    "after_digest": "b934409f2e1f2f98a7fbb51f84783110f7a4ad2d6c8024fb6d8967ba11f22fd4",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "N03",
+    "repo": "narwhals-dev/narwhals",
+    "number": 3192,
+    "url": "https://github.com/narwhals-dev/narwhals/issues/3192",
+    "created_at": "2025-10-10T13:54:15Z",
+    "sha256": "0ef768285cd8bf6858ad2d791455cd5d789d49e7c0c456e59f1b0a1ee890d982",
+    "skip": false,
+    "base": "e3fd9954422797f64e2fdaadede4513b8138d1bc",
+    "merge": "5838dde8e63dc368f7879f5bdd8e36a36d5bf066",
+    "pr": 3193,
+    "runtime": [
+      "narwhals/_pandas_like/series.py",
+      "narwhals/_pandas_like/utils.py"
+    ],
+    "tests": [
+      "tests/expr_and_series/cast_test.py"
+    ],
+    "assertions": [
+      [
+        "tests/expr_and_series/cast_test.py",
+        409
+      ],
+      [
+        "tests/expr_and_series/cast_test.py",
+        415
+      ],
+      [
+        "tests/expr_and_series/cast_test.py",
+        420
+      ]
+    ],
+    "context": [
+      [
+        "tests/expr_and_series/cast_test.py",
+        405
+      ],
+      [
+        "tests/expr_and_series/cast_test.py",
+        406
+      ],
+      [
+        "tests/expr_and_series/cast_test.py",
+        407
+      ],
+      [
+        "tests/expr_and_series/cast_test.py",
+        408
+      ],
+      [
+        "tests/expr_and_series/cast_test.py",
+        412
+      ],
+      [
+        "tests/expr_and_series/cast_test.py",
+        413
+      ],
+      [
+        "tests/expr_and_series/cast_test.py",
+        414
+      ],
+      [
+        "tests/expr_and_series/cast_test.py",
+        418
+      ],
+      [
+        "tests/expr_and_series/cast_test.py",
+        419
+      ]
+    ],
+    "before_digest": "6db0985e864cafd181b9acaa9d79e5d336042785e21454288ed209f23bb7dab8",
+    "after_digest": "7b726ab0b95529f305153ba7ff477d460d26ac6eaee4adf70e38168126391d81",
+    "partial": [
+      true,
+      true
+    ]
+  },
+  {
+    "case": "N04",
+    "repo": "numpy/numpy-financial",
+    "number": 17,
+    "url": "https://github.com/numpy/numpy-financial/issues/17",
+    "created_at": "2017-07-29T20:34:10Z",
+    "sha256": "592d380a2faf0c951600a1366250d67e7a4bcd63af4f7925dacc210b2b606942",
+    "skip": false,
+    "base": "60cc842ad11ec0f1a06abf32ba60f30ce563e170",
+    "merge": "b4e7a75d5af974e03cb2908a24c53029a1b34fb1",
+    "pr": 22,
+    "runtime": [
+      "numpy_financial/_financial.py"
+    ],
+    "tests": [
+      "numpy_financial/tests/test_financial.py"
+    ],
+    "assertions": [
+      [
+        "numpy_financial/tests/test_financial.py",
+        446
+      ],
+      [
+        "numpy_financial/tests/test_financial.py",
+        448
+      ],
+      [
+        "numpy_financial/tests/test_financial.py",
+        425
+      ],
+      [
+        "numpy_financial/tests/test_financial.py",
+        351
+      ]
+    ],
+    "context": [
+      [
+        "numpy_financial/tests/test_financial.py",
+        436
+      ],
+      [
+        "numpy_financial/tests/test_financial.py",
+        437
+      ],
+      [
+        "numpy_financial/tests/test_financial.py",
+        438
+      ],
+      [
+        "numpy_financial/tests/test_financial.py",
+        439
+      ],
+      [
+        "numpy_financial/tests/test_financial.py",
+        443
+      ],
+      [
+        "numpy_financial/tests/test_financial.py",
+        444
+      ],
+      [
+        "numpy_financial/tests/test_financial.py",
+        352
+      ]
+    ],
+    "before_digest": "6ae27bfea70d22b5f6b82ecd56b5ebc9392bdb7f5314bee09924520377f622e6",
+    "after_digest": "f13d1dd8bb45b6bb3c57371ae6591c892614a99e5f056b50629f365faad49c98",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "N05",
+    "repo": "holoviz/param",
+    "number": 1001,
+    "url": "https://github.com/holoviz/param/issues/1001",
+    "created_at": "2025-01-02T13:28:37Z",
+    "sha256": "a1903b9bc125d599b8d671dcf10a427ed75b534b5366d13edfebcc33bcb40160",
+    "skip": false,
+    "base": "f9ac89779c0b55882fa6c42b03a953ef0fc329cf",
+    "merge": "e8824c957ca8d380a6a3cb0374f771cd9b3f4010",
+    "pr": 1017,
+    "runtime": [
+      "param/parameterized.py"
+    ],
+    "tests": [
+      "tests/testparameterizedobject.py"
+    ],
+    "assertions": [
+      [
+        "tests/testparameterizedobject.py",
+        1316
+      ],
+      [
+        "tests/testparameterizedobject.py",
+        1320
+      ]
+    ],
+    "context": [
+      [
+        "tests/testparameterizedobject.py",
+        1309
+      ],
+      [
+        "tests/testparameterizedobject.py",
+        1310
+      ],
+      [
+        "tests/testparameterizedobject.py",
+        1312
+      ],
+      [
+        "tests/testparameterizedobject.py",
+        1313
+      ],
+      [
+        "tests/testparameterizedobject.py",
+        1318
+      ]
+    ],
+    "before_digest": "f5670d889533fd734107da0a98c65e4e34f183945eb8874354bcf856ebb52590",
+    "after_digest": "fcae127effafff66894428223e470938cd6fb30dea07df44f1c0a7a82b44b557",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "N06",
+    "repo": "instagram/monkeytype",
+    "number": 66,
+    "url": "https://github.com/Instagram/MonkeyType/issues/66",
+    "created_at": "2018-01-30T00:48:59Z",
+    "sha256": "ea8b45fb2974ad29ec37ffc585e9b3b2e9dfb91b9f08e91c62b65786fec911c9",
+    "skip": false,
+    "base": "321de7f4b39221fcf5d2f0c261f88cfcb0d63748",
+    "merge": "31151ee936ba51891fecc6eb449a4f39db30f7b9",
+    "pr": 69,
+    "runtime": [
+      "monkeytype/cli.py"
+    ],
+    "tests": [
+      "tests/test_cli.py",
+      "tests/testmodule/__init__.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_cli.py",
+        288
+      ],
+      [
+        "tests/test_cli.py",
+        289
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_cli.py",
+        277
+      ],
+      [
+        "tests/test_cli.py",
+        281
+      ],
+      [
+        "tests/test_cli.py",
+        286
+      ],
+      [
+        "tests/testmodule/__init__.py",
+        1
+      ],
+      [
+        "tests/testmodule/__init__.py",
+        2
+      ]
+    ],
+    "before_digest": "129c36464da9746b0c4ed3c3d7ca79649f744c16c6e72557df6ba71f1295e4b4",
+    "after_digest": "9cd3a583d54648759620ec4136380bcc23488782877199b7bb3829d161356f1f",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "N07",
+    "repo": "ibis-project/ibis",
+    "number": 8485,
+    "url": "https://github.com/ibis-project/ibis/issues/8485",
+    "created_at": "2024-02-28T01:48:09Z",
+    "sha256": "303aff3a62123b48fa1a62dc1c50209b0fa92d2962f137076e7206abedd60375",
+    "skip": false,
+    "base": "37c4c7c0092da38480ef0ae6e66b902c5b691afa",
+    "merge": "1371016f8d1766f0bca4b7361db2dd6f5834fedd",
+    "pr": 8486,
+    "runtime": [
+      "ibis/backends/duckdb/compiler.py"
+    ],
+    "tests": [
+      "ibis/backends/tests/test_struct.py"
+    ],
+    "assertions": [
+      [
+        "ibis/backends/tests/test_struct.py",
+        156
+      ]
+    ],
+    "context": [
+      [
+        "ibis/backends/tests/test_struct.py",
+        152
+      ],
+      [
+        "ibis/backends/tests/test_struct.py",
+        153
+      ],
+      [
+        "ibis/backends/tests/test_struct.py",
+        154
+      ],
+      [
+        "ibis/backends/tests/test_struct.py",
+        155
+      ]
+    ],
+    "before_digest": "c417516702a3e3e388b4be5b44414a77fc8fd5497822ed4358382e8f7462ce67",
+    "after_digest": "2fbae68b306f539d0dc44b72f775224ca086df46eb43c89eaadbd372a9866050",
+    "partial": [
+      true,
+      true
+    ]
+  },
+  {
+    "case": "N08",
+    "repo": "astropy/astroplan",
+    "number": 533,
+    "url": "https://github.com/astropy/astroplan/issues/533",
+    "created_at": "2022-11-16T09:48:32Z",
+    "sha256": "70d12d66cc4455a08496965afc06d5d7c66b4f2f3a349f4ae1de39178146a39a",
+    "skip": false,
+    "base": "7e7e61da0fa932bec32eb79290e63724bd533d1f",
+    "merge": "e81e1957c0632183eeb816f4e7bf2ea22f9d3468",
+    "pr": 656,
+    "runtime": [
+      "astroplan/observer.py"
+    ],
+    "tests": [
+      "astroplan/tests/test_observer.py"
+    ],
+    "assertions": [
+      [
+        "astroplan/tests/test_observer.py",
+        1480
+      ],
+      [
+        "astroplan/tests/test_observer.py",
+        1481
+      ]
+    ],
+    "context": [
+      [
+        "astroplan/tests/test_observer.py",
+        1444
+      ],
+      [
+        "astroplan/tests/test_observer.py",
+        1452
+      ],
+      [
+        "astroplan/tests/test_observer.py",
+        1453
+      ],
+      [
+        "astroplan/tests/test_observer.py",
+        1473
+      ],
+      [
+        "astroplan/tests/test_observer.py",
+        1479
+      ]
+    ],
+    "before_digest": "d07d7fec855d2ff14b7861073d5fd285f21463d0cd80e9b25c84ea01a3d376d5",
+    "after_digest": "51152194f9dd3214a399f797b84ec6f20ce1480cc37d9fb07ab033636c5bceb2",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "N09",
+    "repo": "pypa/setuptools-scm",
+    "number": 1231,
+    "url": "https://github.com/pypa/setuptools-scm/issues/1231",
+    "created_at": "2025-10-19T16:40:30Z",
+    "sha256": "ed0fe87faa48b60c5acb628ebaf06a17dd5b1d32afbdbde93c0886a62d9331f1",
+    "skip": false,
+    "base": "338f562e6a38f8d32fd5aeb4677b3f87fc5a0122",
+    "merge": "e56b78fcd4c1e79aa36c1e4700fca34c8ff540fe",
+    "pr": 1232,
+    "runtime": [
+      "src/setuptools_scm/_integration/pyproject_reading.py"
+    ],
+    "tests": [
+      "testing/test_pyproject_reading.py"
+    ],
+    "assertions": [
+      [
+        "testing/test_pyproject_reading.py",
+        177
+      ],
+      [
+        "testing/test_pyproject_reading.py",
+        180
+      ],
+      [
+        "testing/test_pyproject_reading.py",
+        181
+      ]
+    ],
+    "context": [
+      [
+        "testing/test_pyproject_reading.py",
+        159
+      ],
+      [
+        "testing/test_pyproject_reading.py",
+        161
+      ],
+      [
+        "testing/test_pyproject_reading.py",
+        163
+      ],
+      [
+        "testing/test_pyproject_reading.py",
+        164
+      ],
+      [
+        "testing/test_pyproject_reading.py",
+        167
+      ],
+      [
+        "testing/test_pyproject_reading.py",
+        175
+      ]
+    ],
+    "before_digest": "341db24f56d30b96bcaa68fa156b3667f29e3b01460938f3333fde90e87f37e0",
+    "after_digest": "dceb76033dbc01375a59ef1295f8b5651ed2996763f073f2c8fe49e44f0b3eeb",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "N10",
+    "repo": "sympy/sympy",
+    "number": 28407,
+    "url": "https://github.com/sympy/sympy/issues/28407",
+    "created_at": "2025-09-16T20:05:39Z",
+    "sha256": "96506e6c550f15b7c93b73143bba2ccd84128b8f38e17fd426e8281713595225",
+    "skip": false,
+    "base": "c17e3f5e7e9f55fb0e7c25981439e395be715503",
+    "merge": "8594f5d89248391655cbe310f48f094f4d0c9d5e",
+    "pr": 28428,
+    "runtime": [
+      "sympy/integrals/risch.py"
+    ],
+    "tests": [
+      "sympy/integrals/tests/test_risch.py"
+    ],
+    "assertions": [
+      [
+        "sympy/integrals/tests/test_risch.py",
+        713
+      ]
+    ],
+    "context": [
+      [
+        "sympy/integrals/tests/test_risch.py",
+        712
+      ],
+      [
+        "sympy/integrals/tests/test_risch.py",
+        714
+      ]
+    ],
+    "before_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+    "after_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+    "partial": [
+      true,
+      true
+    ]
+  },
+  {
+    "case": "N11",
+    "repo": "astropy/regions",
+    "number": 238,
+    "url": "https://github.com/astropy/regions/issues/238",
+    "created_at": "2019-01-22T17:25:02Z",
+    "sha256": "7c83cbbc4cdd4bc1be893938051df88b25183a7c0a269c79c050a92a6a4f1969",
+    "skip": false,
+    "base": "84bbc3d656c67e42fb6f60f97a79a0d9ceb15bc6",
+    "merge": "f1cd58860caba3e0a556b7c78c5cc6f774e932e8",
+    "pr": 381,
+    "runtime": [
+      "regions/io/ds9/read.py"
+    ],
+    "tests": [
+      "regions/io/ds9/tests/test_ds9.py"
+    ],
+    "assertions": [
+      [
+        "regions/io/ds9/tests/test_ds9.py",
+        307
+      ]
+    ],
+    "context": [
+      [
+        "regions/io/ds9/tests/test_ds9.py",
+        302
+      ],
+      [
+        "regions/io/ds9/tests/test_ds9.py",
+        303
+      ],
+      [
+        "regions/io/ds9/tests/test_ds9.py",
+        304
+      ],
+      [
+        "regions/io/ds9/tests/test_ds9.py",
+        306
+      ]
+    ],
+    "before_digest": "f94d79591a71676fbe7534119cf94835361af4d6392d2db4c504b56faa09ea6a",
+    "after_digest": "04d8bba7cedbfdc5b2b70f932bc87834e9e98c987dc6b12c299b83af9b76ca7b",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "N12",
+    "repo": "gawel/pyquery",
+    "number": 150,
+    "url": "https://github.com/gawel/pyquery/issues/150",
+    "created_at": "2016-10-11T18:27:55Z",
+    "sha256": "2ff67d06680732a07f1725fbabf9c6de61bd78b96049e01e341a87fe8def2a0d",
+    "skip": false,
+    "base": "834da980b83f91123e5cb1917cb7d8a081064e5b",
+    "merge": "1fbc9f4a17060fe07cba50a2cd94856867bb3693",
+    "pr": 151,
+    "runtime": [
+      "pyquery/pyquery.py"
+    ],
+    "tests": [
+      "tests/test_pyquery.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_pyquery.py",
+        431
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_pyquery.py",
+        429
+      ],
+      [
+        "tests/test_pyquery.py",
+        430
+      ]
+    ],
+    "before_digest": "2c5b9173a951481e08052c3f6accbeb4afe2023be56e0b149b88e346aa1e9d24",
+    "after_digest": "ec8fb4c3ac171913c63ea55e1c5ff8f90b35129383c64caaf7c6b6acc1d6f1de",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "N13",
+    "repo": "malthe/chameleon",
+    "number": 468,
+    "url": "https://github.com/malthe/chameleon/issues/468",
+    "created_at": "2026-11-20T17:03:48Z",
+    "sha256": "178bb7a83ba8f4d97e76e8f20bf1c64977195a993776a223b621ca4d763997c4",
+    "skip": false,
+    "base": "8c7e76e60670058ced252432aa5449b6cc86bfdf",
+    "merge": "71e32cc4d7598aa0fe7525062be835a2152659f7",
+    "pr": 469,
+    "runtime": [
+      "src/chameleon/astutil.py"
+    ],
+    "tests": [
+      "src/chameleon/tests/test_templates.py"
+    ],
+    "assertions": [
+      [
+        "src/chameleon/tests/test_templates.py",
+        679
+      ],
+      [
+        "src/chameleon/tests/test_templates.py",
+        682
+      ],
+      [
+        "src/chameleon/tests/test_templates.py",
+        690
+      ],
+      [
+        "src/chameleon/tests/test_templates.py",
+        696
+      ]
+    ],
+    "context": [
+      [
+        "src/chameleon/tests/test_templates.py",
+        678
+      ],
+      [
+        "src/chameleon/tests/test_templates.py",
+        681
+      ],
+      [
+        "src/chameleon/tests/test_templates.py",
+        685
+      ],
+      [
+        "src/chameleon/tests/test_templates.py",
+        686
+      ],
+      [
+        "src/chameleon/tests/test_templates.py",
+        687
+      ],
+      [
+        "src/chameleon/tests/test_templates.py",
+        688
+      ],
+      [
+        "src/chameleon/tests/test_templates.py",
+        694
+      ]
+    ],
+    "before_digest": "0a4b19901467081b296c4d065470e79c61c5351a3369ebe6d4201465465188cd",
+    "after_digest": "48fdecf3ee8d311b0f02ae84b2d6cb328e07781913f2f3151af740e786fc8bca",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "N14",
+    "repo": "litestar-org/polyfactory",
+    "number": 108,
+    "url": "https://github.com/litestar-org/polyfactory/issues/108",
+    "created_at": "2022-11-05T08:30:44Z",
+    "sha256": "3e82ed302764f82cd86c7985c124d6c45d7f5e0c0bb5604e6e205b491d0d1eba",
+    "skip": false,
+    "base": "51d9ef0a8f398be64b0f12bd34252d1cd3527a36",
+    "merge": "8e19c91b759aa34f0d5bb25f70aa64c135880818",
+    "pr": 109,
+    "runtime": [
+      "pydantic_factories/factory.py"
+    ],
+    "tests": [
+      "tests/test_constrained_attribute_parsing.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_constrained_attribute_parsing.py",
+        59
+      ],
+      [
+        "tests/test_constrained_attribute_parsing.py",
+        66
+      ],
+      [
+        "tests/test_constrained_attribute_parsing.py",
+        67
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_constrained_attribute_parsing.py",
+        37
+      ]
+    ],
+    "before_digest": "3eba017e5957294d870f77dff2b832851dcc441784bb80d0b8eff48105f280d6",
+    "after_digest": "153118f9b264db0959330db7c9cf613217c61d0fb3b3b0f92ff6d6fa7a8fb48e",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "N15",
+    "repo": "encode/django-rest-framework",
+    "number": 7279,
+    "url": "https://github.com/encode/django-rest-framework/issues/7279",
+    "created_at": "2020-04-18T18:56:58Z",
+    "sha256": "b1d86d5832ae9f4c099d0105d7f4f5c6fb948988fda2eb4c266f328983dae010",
+    "skip": false,
+    "base": "daac2f315ab9b258ea5d0a300956f4e21f9d2def",
+    "merge": "e6f4d85466ef76044253283b8290d91a9d6f18d1",
+    "pr": 9837,
+    "runtime": [
+      "rest_framework/serializers.py"
+    ],
+    "tests": [
+      "tests/test_serializer_lists.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_serializer_lists.py",
+        952
+      ],
+      [
+        "tests/test_serializer_lists.py",
+        953
+      ],
+      [
+        "tests/test_serializer_lists.py",
+        955
+      ],
+      [
+        "tests/test_serializer_lists.py",
+        956
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_serializer_lists.py",
+        902
+      ],
+      [
+        "tests/test_serializer_lists.py",
+        903
+      ],
+      [
+        "tests/test_serializer_lists.py",
+        904
+      ],
+      [
+        "tests/test_serializer_lists.py",
+        905
+      ],
+      [
+        "tests/test_serializer_lists.py",
+        933
+      ],
+      [
+        "tests/test_serializer_lists.py",
+        935
+      ],
+      [
+        "tests/test_serializer_lists.py",
+        937
+      ],
+      [
+        "tests/test_serializer_lists.py",
+        939
+      ],
+      [
+        "tests/test_serializer_lists.py",
+        941
+      ],
+      [
+        "tests/test_serializer_lists.py",
+        943
+      ],
+      [
+        "tests/test_serializer_lists.py",
+        947
+      ],
+      [
+        "tests/test_serializer_lists.py",
+        948
+      ],
+      [
+        "tests/test_serializer_lists.py",
+        950
+      ]
+    ],
+    "before_digest": "3960097c949b59c0ca6f751e67fca64b142c51c882becd640ba9f7d93be1e6a1",
+    "after_digest": "f86378c48edbef1d0dc741a88e01df529b1ec91fabfd3c78912e9dbc977f6aa3",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "N16",
+    "repo": "mkdocs/mkdocs",
+    "number": 1580,
+    "url": "https://github.com/mkdocs/mkdocs/issues/1580",
+    "created_at": "2018-08-07T18:33:09Z",
+    "sha256": "a69412b97e304441b1ccb6f65e3ea11d525dbe74faa9b134b766b07ca0282214",
+    "skip": false,
+    "base": "4076d7de433bd5bca8938283b8c9535d9333f6e3",
+    "merge": "c872896c49fb7b7d26845e1c1cbb92ff6beb3096",
+    "pr": 1582,
+    "runtime": [
+      "mkdocs/structure/files.py"
+    ],
+    "tests": [
+      "mkdocs/tests/structure/file_tests.py"
+    ],
+    "assertions": [
+      [
+        "mkdocs/tests/structure/file_tests.py",
+        563
+      ],
+      [
+        "mkdocs/tests/structure/file_tests.py",
+        564
+      ]
+    ],
+    "context": [
+      [
+        "mkdocs/tests/structure/file_tests.py",
+        554
+      ],
+      [
+        "mkdocs/tests/structure/file_tests.py",
+        555
+      ],
+      [
+        "mkdocs/tests/structure/file_tests.py",
+        556
+      ],
+      [
+        "mkdocs/tests/structure/file_tests.py",
+        559
+      ],
+      [
+        "mkdocs/tests/structure/file_tests.py",
+        560
+      ],
+      [
+        "mkdocs/tests/structure/file_tests.py",
+        561
+      ]
+    ],
+    "before_digest": "18fedb12329c4c6377c98776831b9b11d04a85991f3f08f25c5f843363904e2d",
+    "after_digest": "f89c819fe748aa5925a666ce7938ec619e033caccfdc38c00ef214057793cacb",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "N17",
+    "repo": "pypa/wheel",
+    "number": 505,
+    "url": "https://github.com/pypa/wheel/issues/505",
+    "created_at": "2023-02-14T08:48:44Z",
+    "sha256": "279ef009422ac4eec1e01a299d3f1d9deb9fadd6396cf1725da15f9c57497fbb",
+    "skip": false,
+    "base": "26d2e0d18830b31f42c67715b68504b50e13021c",
+    "merge": "934fe177ff912c8e03d5ae951d3805e1fd90ba5e",
+    "pr": 514,
+    "runtime": [
+      "src/wheel/cli/unpack.py"
+    ],
+    "tests": [
+      "tests/cli/test_unpack.py"
+    ],
+    "assertions": [
+      [
+        "tests/cli/test_unpack.py",
+        36
+      ]
+    ],
+    "context": [
+      [
+        "tests/cli/test_unpack.py",
+        25
+      ],
+      [
+        "tests/cli/test_unpack.py",
+        28
+      ],
+      [
+        "tests/cli/test_unpack.py",
+        30
+      ],
+      [
+        "tests/cli/test_unpack.py",
+        33
+      ],
+      [
+        "tests/cli/test_unpack.py",
+        34
+      ]
+    ],
+    "before_digest": "823bf810c89184895fbf80902b556a88aa94f0a8fcec999f42fe8a687c26edd2",
+    "after_digest": "0c73f2c4c6c671459881532e62008c344dbc3dde5b6116a102ee16b78b7efc8b",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "N18",
+    "repo": "asottile/add-trailing-comma",
+    "number": 79,
+    "url": "https://github.com/asottile/add-trailing-comma/issues/79",
+    "created_at": "2019-06-16T02:48:20Z",
+    "sha256": "566fc917732592debb458a3771062c1f7729cb043983bbaabd86d82ceed3df71",
+    "skip": false,
+    "base": "ad4d7331873a2c561ba2d62d743a6b6066b0de22",
+    "merge": "e199f6fd7ff0f4005f8b32700376e325a29f2d2e",
+    "pr": 80,
+    "runtime": [
+      "add_trailing_comma.py"
+    ],
+    "tests": [
+      "tests/add_trailing_comma_test.py"
+    ],
+    "assertions": [
+      [
+        "tests/add_trailing_comma_test.py",
+        663
+      ]
+    ],
+    "context": [
+      [
+        "tests/add_trailing_comma_test.py",
+        653
+      ],
+      [
+        "tests/add_trailing_comma_test.py",
+        654
+      ],
+      [
+        "tests/add_trailing_comma_test.py",
+        655
+      ],
+      [
+        "tests/add_trailing_comma_test.py",
+        656
+      ],
+      [
+        "tests/add_trailing_comma_test.py",
+        657
+      ],
+      [
+        "tests/add_trailing_comma_test.py",
+        658
+      ],
+      [
+        "tests/add_trailing_comma_test.py",
+        659
+      ]
+    ],
+    "before_digest": "73f57bba9b3a15112935ce6aa9b6d75f722bb85767009afcfd8e99154c57badd",
+    "after_digest": "e4317669dda1fd44b1d0408b70dcd694e9dccf6894f416bd3809a435b9a56036",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "N19",
+    "repo": "sqlalchemy/sqlalchemy",
+    "number": 11546,
+    "url": "https://github.com/sqlalchemy/sqlalchemy/issues/11546",
+    "created_at": "2024-06-28T17:21:51Z",
+    "sha256": "db88ce98e09babc0e44e449456935c6ff98bee4fc389b93866c6e62537fbd25b",
+    "skip": false,
+    "base": "98285331516597437f1a1151a4fc2fbd1a7784df",
+    "merge": "f979aff468a4bdc32aad7b073583823cddf8f21c",
+    "pr": 11555,
+    "runtime": [
+      "lib/sqlalchemy/orm/_orm_constructors.py",
+      "lib/sqlalchemy/sql/schema.py"
+    ],
+    "tests": [
+      "lib/sqlalchemy/testing/fixtures/mypy.py",
+      "test/typing/plain_files/orm/mapped_column.py",
+      "test/typing/plain_files/sql/core_ddl.py",
+      "test/typing/test_mypy.py"
+    ],
+    "assertions": [
+      [
+        "lib/sqlalchemy/testing/fixtures/mypy.py",
+        312
+      ]
+    ],
+    "context": [
+      [
+        "test/typing/plain_files/orm/mapped_column.py",
+        159
+      ],
+      [
+        "test/typing/plain_files/orm/mapped_column.py",
+        160
+      ],
+      [
+        "test/typing/plain_files/orm/mapped_column.py",
+        161
+      ],
+      [
+        "test/typing/plain_files/sql/core_ddl.py",
+        148
+      ],
+      [
+        "test/typing/plain_files/sql/core_ddl.py",
+        149
+      ],
+      [
+        "test/typing/test_mypy.py",
+        11
+      ],
+      [
+        "test/typing/test_mypy.py",
+        17
+      ],
+      [
+        "lib/sqlalchemy/testing/fixtures/mypy.py",
+        120
+      ],
+      [
+        "lib/sqlalchemy/testing/fixtures/mypy.py",
+        121
+      ],
+      [
+        "lib/sqlalchemy/testing/fixtures/mypy.py",
+        122
+      ],
+      [
+        "lib/sqlalchemy/testing/fixtures/mypy.py",
+        135
+      ]
+    ],
+    "before_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+    "after_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+    "partial": [
+      true,
+      true
+    ]
+  },
+  {
+    "case": "N20",
+    "repo": "geopy/geopy",
+    "number": 243,
+    "url": "https://github.com/geopy/geopy/issues/243",
+    "created_at": "2017-05-06T17:33:38Z",
+    "sha256": "9927201ef76261768b01d0b1fd17de371441505893914ec4f1d877d9897dec0f",
+    "skip": false,
+    "base": "b578ac149737c32d4513500be13b665009e7fd54",
+    "merge": "e3a368db13a743208668a530cc319d9808ec8f2f",
+    "pr": 294,
+    "runtime": [
+      "geopy/point.py"
+    ],
+    "tests": [
+      "test/test_point.py"
+    ],
+    "assertions": [
+      [
+        "test/test_point.py",
+        127
+      ]
+    ],
+    "context": [
+      [
+        "test/test_point.py",
+        129
+      ]
+    ],
+    "before_digest": "23c91bc9e4c8e5ac6ee37d457ecbf18e28ef1b52de168f1a6f764399aa50fce2",
+    "after_digest": "5abad7821649ac2363d4cfc2c62e09a9e74e9a0849c0d06a490f8197602072c1",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "N21",
+    "repo": "eliben/pycparser",
+    "number": 131,
+    "url": "https://github.com/eliben/pycparser/issues/131",
+    "created_at": "2016-07-12T06:46:38Z",
+    "sha256": "ed3ad0a0702453a66a6a598ad8258a26fef6537db7206542b9248a901757d18e",
+    "skip": false,
+    "base": "f76d192122df06813a42553b297d46ba5fd5888f",
+    "merge": "ffd8cb7dfc4b80c79a500e27736db8f7bfc1186e",
+    "pr": 132,
+    "runtime": [
+      "pycparser/c_generator.py"
+    ],
+    "tests": [
+      "tests/test_c_generator.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_c_generator.py",
+        73
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_c_generator.py",
+        92
+      ],
+      [
+        "tests/test_c_generator.py",
+        96
+      ]
+    ],
+    "before_digest": "11c6021866babe1b65c3341e7c0e7df875fa0e28bc8861f663cfc313f1a133ec",
+    "after_digest": "4fa2e79e6d4e9eca6f8243f40a68510978693163180ad90a946bc051bc6ecefa",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "N22",
+    "repo": "matplotlib/matplotlib",
+    "number": 27305,
+    "url": "https://github.com/matplotlib/matplotlib/issues/27305",
+    "created_at": "2023-11-10T18:42:32Z",
+    "sha256": "9209c3e66e94e1adc78133a557465d7b6c3602aaaaf4b0b8dd79c13798a821bd",
+    "skip": false,
+    "base": "f47f9a21bab672b72660ec7032092f052186a5a6",
+    "merge": "d797ee5a4073cd83220a584a8f4c0313abcada05",
+    "pr": 30098,
+    "runtime": [
+      "lib/matplotlib/axes/_base.py",
+      "lib/matplotlib/colorbar.py"
+    ],
+    "tests": [
+      "lib/matplotlib/tests/test_subplots.py"
+    ],
+    "assertions": [
+      [
+        "lib/matplotlib/tests/test_subplots.py",
+        33
+      ],
+      [
+        "lib/matplotlib/tests/test_subplots.py",
+        36
+      ],
+      [
+        "lib/matplotlib/tests/test_subplots.py",
+        41
+      ],
+      [
+        "lib/matplotlib/tests/test_subplots.py",
+        43
+      ]
+    ],
+    "context": [
+      [
+        "lib/matplotlib/tests/test_subplots.py",
+        123
+      ],
+      [
+        "lib/matplotlib/tests/test_subplots.py",
+        124
+      ],
+      [
+        "lib/matplotlib/tests/test_subplots.py",
+        125
+      ],
+      [
+        "lib/matplotlib/tests/test_subplots.py",
+        126
+      ]
+    ],
+    "before_digest": "58529f37a07499387bcef0b6bdddf115adcfb447bda4c9726c26c37d5ebf1561",
+    "after_digest": "2efa2413f740b62d18822052bc8de35f471030159a0e034379f4c37cbcf5ec5b",
+    "partial": [
+      true,
+      true
+    ]
+  },
+  {
+    "case": "N23",
+    "repo": "unionai-oss/pandera",
+    "number": 2085,
+    "url": "https://github.com/unionai-oss/pandera/issues/2085",
+    "created_at": "2025-07-22T12:57:10Z",
+    "sha256": "2549d61564024a0d04aa064b30bf7eeb45830753dd80aa33ed33a475f5120df0",
+    "skip": false,
+    "base": "3e2220d173b7ef5ce8e41d717b43b39ca4a61888",
+    "merge": "089134e140244a43c877e19c63c8b0a791208865",
+    "pr": 2346,
+    "runtime": [
+      "pandera/backends/polars/container.py"
+    ],
+    "tests": [
+      "tests/polars/test_polars_container.py"
+    ],
+    "assertions": [
+      [
+        "tests/polars/test_polars_container.py",
+        329
+      ],
+      [
+        "tests/polars/test_polars_container.py",
+        332
+      ]
+    ],
+    "context": [
+      [
+        "tests/polars/test_polars_container.py",
+        326
+      ],
+      [
+        "tests/polars/test_polars_container.py",
+        330
+      ],
+      [
+        "tests/polars/test_polars_container.py",
+        334
+      ]
+    ],
+    "before_digest": "de28e6a5cf950fe59d008ad1c0a8b8b57e3e59d06b7630f177da7ab7557e48f6",
+    "after_digest": "58534491e0925de7f98b34431bc94d5a177bad658f10d8619971754fc52d2486",
+    "partial": [
+      true,
+      true
+    ]
+  },
+  {
+    "case": "N24",
+    "repo": "pydata/sparse",
+    "number": 355,
+    "url": "https://github.com/pydata/sparse/issues/355",
+    "created_at": "2020-06-08T22:24:35Z",
+    "sha256": "ec7f790fabca9f77440b451befdcb36cc029533366bb2aa8659ae401230ad7f4",
+    "skip": false,
+    "base": "03ba77b398bdd874063f18b0dd2a7701f0708086",
+    "merge": "24d26c86eab309399308812e91c4799b4ba1d265",
+    "pr": 356,
+    "runtime": [
+      "sparse/_coo/core.py"
+    ],
+    "tests": [
+      "sparse/tests/test_coo.py"
+    ],
+    "assertions": [
+      [
+        "sparse/tests/test_coo.py",
+        2339
+      ],
+      [
+        "sparse/tests/test_coo.py",
+        2340
+      ]
+    ],
+    "context": [
+      [
+        "sparse/tests/test_coo.py",
+        2336
+      ],
+      [
+        "sparse/tests/test_coo.py",
+        2337
+      ]
+    ],
+    "before_digest": "25b054839e41f76cfb2869a442363906bff16893d284601b36fd059ff2fa6687",
+    "after_digest": "dc797b017be83f24b98b4e6b1ca2378e2c86f42eb47192f076239d33a2be02c2",
+    "partial": [
+      false,
+      false
+    ]
+  },
+  {
+    "case": "N25",
+    "repo": "django-import-export/django-import-export",
+    "number": 1421,
+    "url": "https://github.com/django-import-export/django-import-export/issues/1421",
+    "created_at": "2022-04-13T21:10:27Z",
+    "sha256": "2eb8608511a63027430c3ec46c5aa6db5f1d0485df7354d2083ca36d60ca7f97",
+    "skip": false,
+    "base": "3f41d37bf640b84cb86d61877e9a714a65e70300",
+    "merge": "bc14f5c1c7f08d9f3f4917fea21e53fce2890141",
+    "pr": 1665,
+    "runtime": [
+      "import_export/widgets.py"
+    ],
+    "tests": [
+      "tests/core/tests/test_admin_integration.py"
+    ],
+    "assertions": [
+      [
+        "tests/core/tests/test_admin_integration.py",
+        1222
+      ]
+    ],
+    "context": [
+      [
+        "tests/core/tests/test_admin_integration.py",
+        1217
+      ],
+      [
+        "tests/core/tests/test_admin_integration.py",
+        1223
+      ],
+      [
+        "tests/core/tests/test_admin_integration.py",
+        1224
+      ]
+    ],
+    "before_digest": "af10265b668d4bde511c9050a4b255f972348a3c7e748cc5a4c0b38cd05d13de",
+    "after_digest": "5467c1c55be6adfebfb056d0d9b3d0d29052312d1e0a429f9a1c562d57a13c0e",
+    "partial": [
+      false,
+      false
+    ]
+  }
+]

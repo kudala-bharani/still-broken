@@ -1,0 +1,182 @@
+{
+  "click": {
+    "7.1.2": {
+      "filename": "click-7.1.2-py2.py3-none-any.whl",
+      "size": 82780,
+      "sha256": "dacca89f4bfadd5de3d7489b7c8a566eee0d3676333fbb50030263894c38c0dc",
+      "url": "https://files.pythonhosted.org/packages/d2/3d/fa76db83bf75c4f8d338c2fd15c8d33fdd7ad23a9b5e57eb6c5de26b430e/click-7.1.2-py2.py3-none-any.whl",
+      "published_at": "2020-04-27T20:22:42.629571Z",
+      "requires_python": ">=2.7, !=3.0.*, !=3.1.*, !=3.2.*, !=3.3.*, !=3.4.*",
+      "yanked": false,
+      "yanked_reason": null
+    },
+    "8.0.0": {
+      "filename": "click-8.0.0-py3-none-any.whl",
+      "size": 96881,
+      "sha256": "e90e62ced43dc8105fb9a26d62f0d9340b5c8db053a814e25d95c19873ae87db",
+      "url": "https://files.pythonhosted.org/packages/80/11/597f9102867dc0972b698972f05f50925f586639e57beba4db352029e8f9/click-8.0.0-py3-none-any.whl",
+      "published_at": "2021-05-11T20:45:59.718195Z",
+      "requires_python": ">=3.6",
+      "yanked": false,
+      "yanked_reason": null
+    },
+    "8.0.1": {
+      "filename": "click-8.0.1-py3-none-any.whl",
+      "size": 97404,
+      "sha256": "fba402a4a47334742d782209a7c79bc448911afe1149d07bdabdf480b3e2f4b6",
+      "url": "https://files.pythonhosted.org/packages/76/0a/b6c5f311e32aeb3b406e03c079ade51e905ea630fc19d1262a46249c1c86/click-8.0.1-py3-none-any.whl",
+      "published_at": "2021-05-19T21:00:32.276722Z",
+      "requires_python": ">=3.6",
+      "yanked": false,
+      "yanked_reason": null
+    },
+    "8.0.2": {
+      "filename": "click-8.0.2-py3-none-any.whl",
+      "size": 97646,
+      "sha256": "3fab8aeb8f15f5452ae7511ad448977b3417325bceddd53df87e0bb81f3a8cf8",
+      "url": "https://files.pythonhosted.org/packages/a7/3b/7efef23f3d4ea464ee9a518168d155cf007dc650a25898818c1712844999/click-8.0.2-py3-none-any.whl",
+      "published_at": "2021-10-08T22:33:16.753720Z",
+      "requires_python": ">=3.6",
+      "yanked": false,
+      "yanked_reason": null
+    },
+    "8.0.3": {
+      "filename": "click-8.0.3-py3-none-any.whl",
+      "size": 97516,
+      "sha256": "353f466495adaeb40b6b5f592f9f91cb22372351c84caeb068132442a4518ef3",
+      "url": "https://files.pythonhosted.org/packages/48/58/c8aa6a8e62cc75f39fee1092c45d6b6ba684122697d7ce7d53f64f98a129/click-8.0.3-py3-none-any.whl",
+      "published_at": "2021-10-10T18:07:30.752051Z",
+      "requires_python": ">=3.6",
+      "yanked": false,
+      "yanked_reason": null
+    },
+    "8.0.4": {
+      "filename": "click-8.0.4-py3-none-any.whl",
+      "size": 97486,
+      "sha256": "6a7a62563bbfabfda3a38f3023a1db4a35978c0abd76f6c9605ecd6554d6d9b1",
+      "url": "https://files.pythonhosted.org/packages/4a/a8/0b2ced25639fb20cc1c9784de90a8c25f9504a7f18cd8b5397bd61696d7d/click-8.0.4-py3-none-any.whl",
+      "published_at": "2022-02-18T20:31:27.733169Z",
+      "requires_python": ">=3.6",
+      "yanked": false,
+      "yanked_reason": null
+    },
+    "8.1.3": {
+      "filename": "click-8.1.3-py3-none-any.whl",
+      "size": 96588,
+      "sha256": "bb4d8133cb15a609f44e8213d9b391b0809795062913b383c62be0ee95b1db48",
+      "url": "https://files.pythonhosted.org/packages/c2/f1/df59e28c642d583f7dacffb1e0965d0e00b218e0186d7858ac5233dce840/click-8.1.3-py3-none-any.whl",
+      "published_at": "2022-04-28T17:36:06.952869Z",
+      "requires_python": ">=3.7",
+      "yanked": false,
+      "yanked_reason": null
+    },
+    "8.1.7": {
+      "filename": "click-8.1.7-py3-none-any.whl",
+      "size": 97941,
+      "sha256": "ae74fb96c20a0277a1d615f1e4d73c8414f5a98db8b799a7931d1582f3390c28",
+      "url": "https://files.pythonhosted.org/packages/00/2e/d53fa4befbf2cfa713304affc7ca780ce4fc1fd8710527771b58311a3229/click-8.1.7-py3-none-any.whl",
+      "published_at": "2023-08-17T17:29:10.080169Z",
+      "requires_python": ">=3.7",
+      "yanked": false,
+      "yanked_reason": null
+    }
+  },
+  "jsonpath-ng": {
+    "1.4.3": {
+      "filename": "jsonpath_ng-1.4.3-py2.py3-none-any.whl",
+      "size": 29166,
+      "sha256": "0aeb1e9f5232bb9e1b34f02b90ac51a80100b66ffc742e0b11df93ccbde82765",
+      "url": "https://files.pythonhosted.org/packages/95/32/ab29fef829c129e5847b8241541bec858515af2bd57a845fad78efde25f5/jsonpath_ng-1.4.3-py2.py3-none-any.whl",
+      "published_at": "2017-08-24T18:37:21.129963Z",
+      "requires_python": null,
+      "yanked": false,
+      "yanked_reason": null
+    },
+    "1.5.3": {
+      "filename": "jsonpath_ng-1.5.3-py3-none-any.whl",
+      "size": 29004,
+      "sha256": "292a93569d74029ba75ac2dc3d3630fc0e17b2df26119a165fa1d498ca47bf65",
+      "url": "https://files.pythonhosted.org/packages/4c/b7/3627068d9aa6b2d49af117eb3897770a5dbc6bb3f4c09ed56a9eb749438e/jsonpath_ng-1.5.3-py3-none-any.whl",
+      "published_at": "2021-07-05T18:01:16.879557Z",
+      "requires_python": null,
+      "yanked": false,
+      "yanked_reason": null
+    },
+    "1.6.0": {
+      "filename": "jsonpath_ng-1.6.0-py3-none-any.whl",
+      "size": 29356,
+      "sha256": "6fd04833412c4b3d9299edf369542f5e67095ca84efa17cbb7f06a34958adc9f",
+      "url": "https://files.pythonhosted.org/packages/92/8d/f6592a8267fcf85d4066605d671b509b456866b962554112c562d2b8be4b/jsonpath_ng-1.6.0-py3-none-any.whl",
+      "published_at": "2023-09-14T12:57:19.855382Z",
+      "requires_python": null,
+      "yanked": false,
+      "yanked_reason": null
+    },
+    "1.16.0": {
+      "filename": "jsonpath_ng-1.16.0-py3-none-any.whl",
+      "size": 86201,
+      "sha256": "c5e28ddd70ebcaeba9af3c2b880933fbfeb108b5e68c9edb84e1b57803091218",
+      "url": "https://files.pythonhosted.org/packages/59/a7/189b9c567504a84670cac5375bac7a1a1e2e2de260caae4298bbfc9b3168/jsonpath_ng-1.16.0-py3-none-any.whl",
+      "published_at": "2026-11-04T14:37:00.784289Z",
+      "requires_python": ">=3.11",
+      "yanked": false,
+      "yanked_reason": null
+    }
+  },
+  "pydash": {
+    "5.0.1": {
+      "filename": "pydash-5.0.1-py3-none-any.whl",
+      "size": 84585,
+      "sha256": "70ac35e71722c50e8444675e2446d6b81f412efeee52765aae86c84a9f3a7a94",
+      "url": "https://files.pythonhosted.org/packages/5d/de/c380fc673c8c5fbf02bd7ab2d2ef2da83740e1adc24838bdcee767111ee4/pydash-5.0.1-py3-none-any.whl",
+      "published_at": "2021-06-27T18:21:07.048493Z",
+      "requires_python": ">=3.6",
+      "yanked": false,
+      "yanked_reason": null
+    },
+    "6.0.2": {
+      "filename": "pydash-6.0.2-py3-none-any.whl",
+      "size": 85390,
+      "sha256": "6d3ce5cbbc8ca3533c12782ac201c2ec756d1e1703ec3efc88f2b95d1ed2bb31",
+      "url": "https://files.pythonhosted.org/packages/03/42/a5996e99396ee8a7e23b68721b79404fdd00f7e6fe51cd0ef76c1a98df4a/pydash-6.0.2-py3-none-any.whl",
+      "published_at": "2023-02-24T03:01:29.725900Z",
+      "requires_python": ">=3.7",
+      "yanked": false,
+      "yanked_reason": null
+    },
+    "7.0.7": {
+      "filename": "pydash-7.0.7-py3-none-any.whl",
+      "size": 110286,
+      "sha256": "c3c5b54eec0a562e0080d6f82a14ad4d5090229847b7e554235b5c1558c745e1",
+      "url": "https://files.pythonhosted.org/packages/ad/bf/7f7413f9f2aad4c1167cb05a231903fe65847fc91b7115a4dd9d9ebd4f1f/pydash-7.0.7-py3-none-any.whl",
+      "published_at": "2024-01-28T02:22:31.355335Z",
+      "requires_python": ">=3.8",
+      "yanked": false,
+      "yanked_reason": null
+    }
+  },
+  "decorator": {
+    "5.2.1": {
+      "filename": "decorator-5.2.1-py3-none-any.whl",
+      "size": 9190,
+      "sha256": "d316bb415a2d9e2d2b3abcc4084c6502fc09240e292cd76a76afc106a1c8e04a",
+      "url": "https://files.pythonhosted.org/packages/4e/8c/f3147f5c4b73e7550fe5f9352eaa956ae838d5c51eb58e7a25b9f3e2643b/decorator-5.2.1-py3-none-any.whl",
+      "published_at": "2025-02-24T04:41:32.565879Z",
+      "requires_python": ">=3.8",
+      "yanked": false,
+      "yanked_reason": null
+    }
+  },
+  "six": {
+    "1.17.0": {
+      "filename": "six-1.17.0-py2.py3-none-any.whl",
+      "size": 11050,
+      "sha256": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274",
+      "url": "https://files.pythonhosted.org/packages/b7/ce/149a00dd41f10bc29e5921b496af8b574d8413afcd5e30dfa0ed46c2cc5e/six-1.17.0-py2.py3-none-any.whl",
+      "published_at": "2024-12-04T17:35:26.475808Z",
+      "requires_python": "!=3.0.*,!=3.1.*,!=3.2.*,>=2.7",
+      "yanked": false,
+      "yanked_reason": null
+    }
+  }
+}

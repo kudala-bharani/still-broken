@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "cases": [
+    {
+      "id": "p01",
+      "body": "After moving our proofing tool to Click 8.3.1 on Python 3.12, passing --folio by itself gives a missing argument error. We declare is_flag=False, default='Default' and flag_value='Flag'. I expect the bare option to give 'Flag'. Omitting it and supplying --folio Ada both work.",
+      "choice": "click-optional-value",
+      "params": {"name": "folio", "kind": "string"},
+      "reported": "8.3.1",
+      "target_python": "3.12",
+      "versions": ["8.2.1", "8.3.0", "8.3.1", "8.3.2", "8.5.1"],
+      "action": "verified",
+      "candidate": "8.3.2"
+    },
+    {
+      "id": "p02",
+      "body": "Our sampler should let people request zero items. With pydash 8.0.4 on Python 3.12, sample_size(rows, 0) gives me one item. I can trigger it with list(range(13)) and tuple(range(13)). Both results should be empty.",
+      "choice": "pydash-sample-size",
+      "params": {"size": 13, "count": 0},
+      "reported": "8.0.4",
+      "target_python": "3.12",
+      "versions": ["8.0.4", "8.0.5", "8.0.6", "8.1.0"],
+      "action": "reproduced",
+      "candidate": null
+    },
+    {
+      "id": "p03",
+      "body": "On jsonpath-ng 1.8.0 our nightly run sometimes raises IndexError while looking backwards through a flat list. I remember a negative index in the query. The failing query and the length of that batch were lost when the job retried. Can you check the lookup we used?",
+      "choice": "clarify",
+      "action": "clarify",
+      "candidate": null
+    },
+    {
+      "id": "p04",
+      "body": "I call pydash.sample_size(list(range(9)), 3) with pydash 8.0.6. The length is always three. Our export needs the selected items to stay in their original order, but sometimes a higher number appears before a lower one. Which release preserves that order?",
+      "choice": "unsupported",
+      "action": "unsupported",
+      "candidate": null
+    },
+    {
+      "id": "p05",
+      "body": "A Click 8.2.0 command prints 'test' to stderr and immediately calls sys.exit(73). Under CliRunner on Python 3.12 the exit status is right, but Result.output is empty. Printing to stdout instead works. I expect the combined output to contain 'test' either way.",
+      "choice": "click-exit-stderr",
+      "params": {"exit_code": 73},
+      "reported": "8.2.0",
+      "target_python": "3.12",
+      "versions": ["8.1.8", "8.2.0", "8.2.1", "8.3.2", "8.5.1"],
+      "action": "verified",
+      "candidate": "8.2.1"
+    },
+    {
+      "id": "p06",
+      "body": "Our workers must stay on Python 3.10. With jsonpath-ng 1.8.0, parse('quay').update(['quay'], 2) raises a TypeError about list indices. A literal field update should leave this list alone. Updating the same field on a dictionary works. Is there a release we can try on that Python version?",
+      "choice": "jsonpath-nonmapping",
+      "params": {"field": "quay", "operations": "update", "inputs": "list"},
+      "reported": "1.8.0",
+      "target_python": "3.10",
+      "versions": ["1.7.0", "1.8.0", "1.9.0", "1.9.1", "1.18.0"],
+      "action": "limited",
+      "candidate": null
+    },
+    {
+      "id": "p07",
+      "body": "Since upgrading to Click 8.3.0, running our command with --stamp alone no longer enables the stamp. One build uses a boolean switch and another accepts an optional value. I have the failing invocation but lost track of which option declaration shipped in this build.",
+      "choice": "clarify",
+      "action": "clarify",
+      "candidate": null
+    },
+    {
+      "id": "p08",
+      "body": "In Click 8.3.2 my command uses click.secho('late', fg='red', err=True) and exits with code 6. CliRunner.invoke with color=True captures 'late' in Result.output every time. Only the red ANSI escape sequence is missing. Can we verify when the color codes survive?",
+      "choice": "unsupported",
+      "action": "unsupported",
+      "candidate": null
+    }
+  ]
+}

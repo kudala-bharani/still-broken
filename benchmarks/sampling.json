@@ -1,0 +1,2927 @@
+{
+  "schema": 1,
+  "created_cutoff": "2026-12-28T21:08:50Z",
+  "groups": {
+    "queue": {
+      "cutoff": "2026-12-28T21:08:50Z",
+      "retrieved": "2026-12-28T21:10:17Z",
+      "source": "GitHub connector search_issues",
+      "sort": "created",
+      "order": "desc",
+      "topn": 200,
+      "states": "all",
+      "sample": {
+        "pallets/click": {
+          "query": "repo:pallets/click is:issue created:<=2026-12-28T21:08:50Z",
+          "returned": 100,
+          "prior_exclusions": 54,
+          "ineligible": 0,
+          "eligible": 46,
+          "selected": 30,
+          "newest": "2026-09-06T00:43:13Z",
+          "oldest": "2026-05-19T19:05:29Z"
+        },
+        "jsonpath-ng/jsonpath-ng": {
+          "query": "repo:jsonpath-ng/jsonpath-ng is:issue created:<=2026-12-28T21:08:50Z",
+          "returned": 100,
+          "prior_exclusions": 53,
+          "ineligible": 0,
+          "eligible": 47,
+          "selected": 30,
+          "newest": "2023-12-07T12:06:42Z",
+          "oldest": "2021-12-03T16:15:03Z"
+        },
+        "dgilland/pydash": {
+          "query": "repo:dgilland/pydash is:issue created:<=2026-12-28T21:08:50Z",
+          "returned": 100,
+          "prior_exclusions": 47,
+          "ineligible": 0,
+          "eligible": 53,
+          "selected": 30,
+          "newest": "2026-11-01T03:34:36Z",
+          "oldest": "2026-10-14T00:12:34Z"
+        }
+      },
+      "selected_count": 90,
+      "metadata_sha256": "719ff0f5a032a8c2513f9c745fd743044f9ec5f296331ecdf5c9f4d68a987d6a"
+    },
+    "topic": {
+      "source": "Anonymous public GitHub REST /search/issues",
+      "sort": "created",
+      "order": "desc",
+      "page": 1,
+      "per_page": 100,
+      "cutoff": "2026-12-28T21:08:50Z",
+      "retrieved_from": "2026-12-28T21:11:58Z",
+      "retrieved_through": "2026-12-28T21:15:48Z",
+      "locked_utc": "2026-12-28T21:11:36Z",
+      "lock_sha256": "f4e87e3208d0ce56c045f8438bd8556f2b9598ec2a2cf4cd112f610f78f59a6d",
+      "counts": {
+        "queries": 38,
+        "total_hits": 445,
+        "observed_hits": 445,
+        "empty_searches": [
+          3,
+          6,
+          24
+        ],
+        "incomplete_searches": [],
+        "truncated_searches": [],
+        "distinct_observed": 388,
+        "additional_hits": 57,
+        "changed_on_repeat": 0,
+        "distinct_prior_overlap": 70,
+        "distinct_queue_overlap": 13,
+        "rejected_distinct": {
+          "prior": 70,
+          "queue": 13,
+          "intake": 14,
+          "manual": 7,
+          "bot": 1
+        },
+        "lexical_rejections": 87,
+        "distinct_candidates": 196,
+        "reposts_skipped_during_selection": {},
+        "selected": 60,
+        "by_side": {
+          "upstream": 34,
+          "downstream": 26
+        },
+        "multiple_version_strings": 4,
+        "repetition_words": 5,
+        "selected_prior_overlap": 0,
+        "selected_queue_overlap": 0
+      },
+      "families": {
+        "pydash-sample-size": {
+          "target": 3,
+          "eligible": 3,
+          "retained": 3
+        },
+        "pydash-range-index": {
+          "target": 3,
+          "eligible": 5,
+          "retained": 4
+        },
+        "jsonpath-full-path": {
+          "target": 3,
+          "eligible": 1,
+          "retained": 1
+        },
+        "jsonpath-negative-index": {
+          "target": 4,
+          "eligible": 3,
+          "retained": 3
+        },
+        "jsonpath-nonmapping": {
+          "target": 5,
+          "eligible": 12,
+          "retained": 6
+        },
+        "click-float-clamp": {
+          "target": 3,
+          "eligible": 6,
+          "retained": 4
+        },
+        "click-parameter-source": {
+          "target": 6,
+          "eligible": 12,
+          "retained": 6
+        },
+        "click-typed-flag": {
+          "target": 9,
+          "eligible": 35,
+          "retained": 9
+        },
+        "click-optional-value": {
+          "target": 12,
+          "eligible": 39,
+          "retained": 12
+        },
+        "click-exit-stderr": {
+          "target": 12,
+          "eligible": 84,
+          "retained": 12
+        }
+      },
+      "queries": [
+        {
+          "fetch_utc": "2026-12-28T21:11:58Z",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z repo:dgilland/pydash \"sample_size\"",
+          "family": "pydash-sample-size",
+          "side": "upstream",
+          "total_count": 1,
+          "received": 1,
+          "incomplete_results": false,
+          "response_sha256": "185e20adb03d87204ff407e8d8bd65276e8641ddfb5f00af42db37f8d0c34caa",
+          "query_number": 1,
+          "screening_hits": {
+            "eligible": 1
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:12:00Z",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z repo:dgilland/pydash \"sample\"",
+          "family": "pydash-sample-size",
+          "side": "upstream",
+          "total_count": 5,
+          "received": 5,
+          "incomplete_results": false,
+          "response_sha256": "cd2d7dbca313826e3040cc26bf962e26c51dc97924fa826b00faf3f62f47879f",
+          "query_number": 2,
+          "screening_hits": {
+            "prior": 1,
+            "queue": 1,
+            "eligible": 3
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:12:01Z",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z -repo:dgilland/pydash \"pydash\" \"sample_size\"",
+          "family": "pydash-sample-size",
+          "side": "downstream",
+          "total_count": 0,
+          "received": 0,
+          "incomplete_results": false,
+          "response_sha256": "c9938edecb99d754b2d039ac9eec320a94c769b6a6417921e2dcbef9e2fe01a0",
+          "query_number": 3,
+          "screening_hits": {}
+        },
+        {
+          "fetch_utc": "2026-12-28T21:12:03Z",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z repo:dgilland/pydash \"index_of\"",
+          "family": "pydash-range-index",
+          "side": "upstream",
+          "total_count": 2,
+          "received": 2,
+          "incomplete_results": false,
+          "response_sha256": "4fa749315daf272bea07f97b55dca9531935d7b893ee92591eb5d2d372a6f7d7",
+          "query_number": 4,
+          "screening_hits": {
+            "prior": 2
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:12:04Z",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z repo:dgilland/pydash \"range\"",
+          "family": "pydash-range-index",
+          "side": "upstream",
+          "total_count": 14,
+          "received": 14,
+          "incomplete_results": false,
+          "response_sha256": "d97adecc6535d751c679f4f3ef8d1cc8c8b841b78007e4d785e972b141ac337a",
+          "query_number": 5,
+          "screening_hits": {
+            "prior": 4,
+            "queue": 3,
+            "eligible": 5,
+            "lexical": 2
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:12:06Z",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z -repo:dgilland/pydash \"pydash\" \"index_of\"",
+          "family": "pydash-range-index",
+          "side": "downstream",
+          "total_count": 0,
+          "received": 0,
+          "incomplete_results": false,
+          "response_sha256": "c9938edecb99d754b2d039ac9eec320a94c769b6a6417921e2dcbef9e2fe01a0",
+          "query_number": 6,
+          "screening_hits": {}
+        },
+        {
+          "fetch_utc": "2026-12-28T21:12:07Z",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z repo:jsonpath-ng/jsonpath-ng \"full_path\"",
+          "family": "jsonpath-full-path",
+          "side": "upstream",
+          "total_count": 3,
+          "received": 3,
+          "incomplete_results": false,
+          "response_sha256": "3131b1b8bb40b6cb85aa8c55239788f4910280a921e8e7bb7bcab05deeaeda38",
+          "query_number": 7,
+          "screening_hits": {
+            "prior": 3
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:12:08Z",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z -repo:jsonpath-ng/jsonpath-ng \"jsonpath_ng\" \"full_path\"",
+          "family": "jsonpath-full-path",
+          "side": "downstream",
+          "total_count": 1,
+          "received": 1,
+          "incomplete_results": false,
+          "response_sha256": "84308234927542b834ed62ba40ece64e61a293cb74e98e2ff47a95f33d063c0e",
+          "query_number": 8,
+          "screening_hits": {
+            "lexical": 1
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:12:10Z",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z -repo:jsonpath-ng/jsonpath-ng \"jsonpath-ng\" \"full_path\"",
+          "family": "jsonpath-full-path",
+          "side": "downstream",
+          "total_count": 3,
+          "received": 3,
+          "incomplete_results": false,
+          "response_sha256": "370150207a5de8a80c0e6ddfcbb223c8cefd25c572f25e08cb833030693b1847",
+          "query_number": 9,
+          "screening_hits": {
+            "lexical": 2,
+            "eligible": 1
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:12:12Z",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z repo:jsonpath-ng/jsonpath-ng \"index\"",
+          "family": "jsonpath-negative-index",
+          "side": "upstream",
+          "total_count": 15,
+          "received": 15,
+          "incomplete_results": false,
+          "response_sha256": "65372823044b15657e64aab6dbd657df9a4ef608ca58db9f71d4183bc449dd65",
+          "query_number": 10,
+          "screening_hits": {
+            "prior": 9,
+            "queue": 1,
+            "eligible": 3,
+            "lexical": 2
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:13:00Z",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z -repo:jsonpath-ng/jsonpath-ng \"jsonpath-ng\" \"negative\" \"index\"",
+          "family": "jsonpath-negative-index",
+          "side": "downstream",
+          "total_count": 6,
+          "received": 6,
+          "incomplete_results": false,
+          "response_sha256": "8130458a09a9fa1b653036334edb9af66f3e111fc0f5e347177af0597adffdde",
+          "query_number": 11,
+          "screening_hits": {
+            "lexical": 4,
+            "intake": 2
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:13:02Z",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z -repo:jsonpath-ng/jsonpath-ng \"jsonpath_ng\" \"IndexError\"",
+          "family": "jsonpath-negative-index",
+          "side": "downstream",
+          "total_count": 3,
+          "received": 3,
+          "incomplete_results": false,
+          "response_sha256": "199abecb817422eec08f62042843d920a34db1fbc6a9dfa18637bdd08aba1239",
+          "query_number": 12,
+          "screening_hits": {
+            "lexical": 3
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:13:04Z",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z repo:jsonpath-ng/jsonpath-ng \"update\"",
+          "family": "jsonpath-nonmapping",
+          "side": "upstream",
+          "total_count": 16,
+          "received": 16,
+          "incomplete_results": false,
+          "response_sha256": "abf7a203c13d3d6b94c9ad37bfa3e10fb352053c8a3c916b1328227f34f58e62",
+          "query_number": 13,
+          "screening_hits": {
+            "prior": 10,
+            "queue": 2,
+            "lexical": 3,
+            "eligible": 1
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:13:05Z",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z repo:jsonpath-ng/jsonpath-ng \"filter\"",
+          "family": "jsonpath-nonmapping",
+          "side": "upstream",
+          "total_count": 44,
+          "received": 44,
+          "incomplete_results": false,
+          "response_sha256": "ddef431585b3b4868241b5ae1075961d7eb0fdb1c48b9c9aa916940fa8a79222",
+          "query_number": 14,
+          "screening_hits": {
+            "prior": 13,
+            "queue": 6,
+            "lexical": 17,
+            "eligible": 8
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:13:07Z",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z -repo:jsonpath-ng/jsonpath-ng \"jsonpath_ng\" \"indices\"",
+          "family": "jsonpath-nonmapping",
+          "side": "downstream",
+          "total_count": 5,
+          "received": 5,
+          "incomplete_results": false,
+          "response_sha256": "cab75f4e12dce41ae8190f3ca2ed59dc4307e010fcc1bfa87d2499508ea443e1",
+          "query_number": 15,
+          "screening_hits": {
+            "lexical": 5
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:13:09Z",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z -repo:jsonpath-ng/jsonpath-ng \"jsonpath_ng\" \"update\" \"list\"",
+          "family": "jsonpath-nonmapping",
+          "side": "downstream",
+          "total_count": 9,
+          "received": 9,
+          "incomplete_results": false,
+          "response_sha256": "4979c3745c1619e801efe28c5b6df0152527d9d0fff446531d88ee717b6f8e82",
+          "query_number": 16,
+          "screening_hits": {
+            "eligible": 2,
+            "lexical": 6,
+            "intake": 1
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:13:13Z",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z -repo:jsonpath-ng/jsonpath-ng \"jsonpath-ng\" \"filter\" \"TypeError\"",
+          "family": "jsonpath-nonmapping",
+          "side": "downstream",
+          "total_count": 6,
+          "received": 6,
+          "incomplete_results": false,
+          "response_sha256": "cd1c5e4cd1be1c130cf4feb04b26d22383eb9a19f3ad6aaa25913aaa5e8f9c12",
+          "query_number": 17,
+          "screening_hits": {
+            "lexical": 4,
+            "eligible": 1,
+            "intake": 1
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:13:14Z",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z repo:pallets/click \"FloatRange\"",
+          "family": "click-float-clamp",
+          "side": "upstream",
+          "total_count": 7,
+          "received": 7,
+          "incomplete_results": false,
+          "response_sha256": "8ffb742612da04335b891ce7bf5b626899bfd0559bfd685fd72333d5a75d94da",
+          "query_number": 18,
+          "screening_hits": {
+            "prior": 5,
+            "lexical": 2
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:13:16Z",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z -repo:pallets/click \"click\" \"FloatRange\" \"clamp\"",
+          "family": "click-float-clamp",
+          "side": "downstream",
+          "total_count": 11,
+          "received": 11,
+          "incomplete_results": false,
+          "response_sha256": "fe0e06f413b9952e9053f70af55a7166e7306ac6d1fbbd5aac3b920bc48e3914",
+          "query_number": 19,
+          "screening_hits": {
+            "manual": 1,
+            "intake": 3,
+            "eligible": 5,
+            "lexical": 1,
+            "bot": 1
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:13:18Z",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z -repo:pallets/click \"click.FloatRange\" \"float\"",
+          "family": "click-float-clamp",
+          "side": "downstream",
+          "total_count": 16,
+          "received": 16,
+          "incomplete_results": false,
+          "response_sha256": "786e516d86dac79023bb90f61fe96bf5b7fb87220271e368eaa449eca36f2e4a",
+          "query_number": 20,
+          "screening_hits": {
+            "lexical": 10,
+            "intake": 2,
+            "eligible": 4
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:14:02Z",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z repo:pallets/click \"get_parameter_source\"",
+          "family": "click-parameter-source",
+          "side": "upstream",
+          "total_count": 4,
+          "received": 4,
+          "incomplete_results": false,
+          "response_sha256": "c5c9bef88cd6202804bb4c69f15b627498a0424407f340c0e79e8ec724cebaf8",
+          "query_number": 21,
+          "screening_hits": {
+            "prior": 2,
+            "eligible": 2
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:14:04Z",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z repo:pallets/click \"convert\" \"twice\"",
+          "family": "click-parameter-source",
+          "side": "upstream",
+          "total_count": 10,
+          "received": 10,
+          "incomplete_results": false,
+          "response_sha256": "29c666bcdea10cfda8ac6904a8e7ce361a3abffb913f86134282881471d2a57b",
+          "query_number": 22,
+          "screening_hits": {
+            "eligible": 9,
+            "lexical": 1
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:14:06Z",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z -repo:pallets/click \"click\" \"get_parameter_source\" \"convert\"",
+          "family": "click-parameter-source",
+          "side": "downstream",
+          "total_count": 3,
+          "received": 3,
+          "incomplete_results": false,
+          "response_sha256": "8a2fe3278993dcbd41d5f70d5e52a65b85e616f12988c55f1b6a836762f44f70",
+          "query_number": 23,
+          "screening_hits": {
+            "eligible": 1,
+            "manual": 2
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:14:07Z",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z -repo:pallets/click \"click.ParamType\" \"convert\" \"twice\"",
+          "family": "click-parameter-source",
+          "side": "downstream",
+          "total_count": 0,
+          "received": 0,
+          "incomplete_results": false,
+          "response_sha256": "c9938edecb99d754b2d039ac9eec320a94c769b6a6417921e2dcbef9e2fe01a0",
+          "query_number": 24,
+          "screening_hits": {}
+        },
+        {
+          "fetch_utc": "2026-12-28T21:14:09Z",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z repo:pallets/click \"is_flag\" \"bool\"",
+          "family": "click-typed-flag",
+          "side": "upstream",
+          "total_count": 17,
+          "received": 17,
+          "incomplete_results": false,
+          "response_sha256": "05bc40dddebc92cf682b34cc9172d84d7e418d73f37d5e5cec710e463b6c4ee4",
+          "query_number": 25,
+          "screening_hits": {
+            "queue": 1,
+            "prior": 3,
+            "eligible": 13
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:14:10Z",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z -repo:pallets/click \"click.BOOL\" \"is_flag\"",
+          "family": "click-typed-flag",
+          "side": "downstream",
+          "total_count": 1,
+          "received": 1,
+          "incomplete_results": false,
+          "response_sha256": "a28f3eb9a1c6b14dbece7d6b4256f7eca8e65b5fbf58e6926bcefc26a9f3ba0b",
+          "query_number": 26,
+          "screening_hits": {
+            "lexical": 1
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:14:11Z",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z -repo:pallets/click \"click\" \"is_flag\" \"8.2.0\"",
+          "family": "click-typed-flag",
+          "side": "downstream",
+          "total_count": 2,
+          "received": 2,
+          "incomplete_results": false,
+          "response_sha256": "efaeb964348de9a3dc3c3193127e088010c142566219f039ee8aa07e37472ff5",
+          "query_number": 27,
+          "screening_hits": {
+            "eligible": 2
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:14:46Z",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z -repo:pallets/click \"click\" \"is_flag\" \"type=bool\"",
+          "family": "click-typed-flag",
+          "side": "downstream",
+          "total_count": 22,
+          "received": 22,
+          "incomplete_results": false,
+          "response_sha256": "2aa58860bfda076223cee973a28f6887722b78d94cc3ba46c6ef9212149fc82c",
+          "query_number": 28,
+          "screening_hits": {
+            "eligible": 20,
+            "lexical": 1,
+            "manual": 1
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:14:48Z",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z repo:pallets/click \"flag_value\"",
+          "family": "click-optional-value",
+          "side": "upstream",
+          "total_count": 40,
+          "received": 40,
+          "incomplete_results": false,
+          "response_sha256": "fbb524dc61ffe4c05cd2817e6ed2f24450d0a8274a9da8b3fd0fe9b0b548eae2",
+          "query_number": 29,
+          "screening_hits": {
+            "prior": 19,
+            "lexical": 2,
+            "eligible": 19
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:14:50Z",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z repo:pallets/click \"optional value\"",
+          "family": "click-optional-value",
+          "side": "upstream",
+          "total_count": 19,
+          "received": 19,
+          "incomplete_results": false,
+          "response_sha256": "7479a3853b8edf57f280907c846f4669a853b9de58b6a0ef8195b129139d9d3a",
+          "query_number": 30,
+          "screening_hits": {
+            "prior": 7,
+            "lexical": 8,
+            "eligible": 4
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:14:52Z",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z -repo:pallets/click \"click\" \"flag_value\" \"is_flag\"",
+          "family": "click-optional-value",
+          "side": "downstream",
+          "total_count": 22,
+          "received": 22,
+          "incomplete_results": false,
+          "response_sha256": "6caada10779d582233d2b55e0f35f892f00f0f052fcaa93f86eb871a172d4b18",
+          "query_number": 31,
+          "screening_hits": {
+            "eligible": 16,
+            "manual": 3,
+            "lexical": 3
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:14:53Z",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z -repo:pallets/click \"click\" \"requires an argument\" \"8.3.0\"",
+          "family": "click-optional-value",
+          "side": "downstream",
+          "total_count": 3,
+          "received": 3,
+          "incomplete_results": false,
+          "response_sha256": "157f5f53539d8f6f67febc9790a5edd0fdc9d33a4f6e2d9bdee73f873372c34d",
+          "query_number": 32,
+          "screening_hits": {
+            "manual": 2,
+            "eligible": 1
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:14:55Z",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z -repo:pallets/click \"click\" \"requires an argument\" \"8.3.1\"",
+          "family": "click-optional-value",
+          "side": "downstream",
+          "total_count": 2,
+          "received": 2,
+          "incomplete_results": false,
+          "response_sha256": "ab4613accbeb5895d5645b4d9f5e8090c7f6fbe1565bac42808722dca4cb192b",
+          "query_number": 33,
+          "screening_hits": {
+            "eligible": 2
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:14:56Z",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z -repo:pallets/click \"click\" \"flag_value\" \"requires an argument\"",
+          "family": "click-optional-value",
+          "side": "downstream",
+          "total_count": 2,
+          "received": 2,
+          "incomplete_results": false,
+          "response_sha256": "4906f7576074810a3dd920a346e77806ce35a5076aceb8927b1f747ba709b533",
+          "query_number": 34,
+          "screening_hits": {
+            "manual": 2
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:14:58Z",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z repo:pallets/click \"CliRunner\" \"stderr\"",
+          "family": "click-exit-stderr",
+          "side": "upstream",
+          "total_count": 33,
+          "received": 33,
+          "incomplete_results": false,
+          "response_sha256": "d90eec0cb44dbc4d75ea6310778ba71c5d50c60513924777153b12ff6a8994a4",
+          "query_number": 35,
+          "screening_hits": {
+            "prior": 9,
+            "eligible": 21,
+            "lexical": 3
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:15:00Z",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z -repo:pallets/click \"CliRunner\" \"stderr\" \"sys.exit\"",
+          "family": "click-exit-stderr",
+          "side": "downstream",
+          "total_count": 25,
+          "received": 25,
+          "incomplete_results": false,
+          "response_sha256": "0fd66b00c61fc34f3cee2a57ab324eda747fa6c17b15df404ec661cde7b7b791",
+          "query_number": 36,
+          "screening_hits": {
+            "eligible": 21,
+            "intake": 3,
+            "lexical": 1
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:15:03Z",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z -repo:pallets/click \"CliRunner\" \"stderr\" \"8.2.0\"",
+          "family": "click-exit-stderr",
+          "side": "downstream",
+          "total_count": 15,
+          "received": 15,
+          "incomplete_results": false,
+          "response_sha256": "8b13e21bd05b25083d3422d1c73737e2a44e0066a1edcb2747c175bca19d2091",
+          "query_number": 37,
+          "screening_hits": {
+            "lexical": 11,
+            "eligible": 4
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:15:48Z",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z -repo:pallets/click \"CliRunner\" \"stderr\" \"exit_code\"",
+          "family": "click-exit-stderr",
+          "side": "downstream",
+          "total_count": 58,
+          "received": 58,
+          "incomplete_results": false,
+          "response_sha256": "a6966aefcfe0652edf4f77791bd49b40dceb302045aec668252ae56c1f07f068",
+          "query_number": 38,
+          "screening_hits": {
+            "lexical": 8,
+            "eligible": 44,
+            "intake": 6
+          }
+        }
+      ],
+      "selected": [
+        {
+          "repo": "dgilland/pydash",
+          "number": 2,
+          "family": "pydash-sample-size",
+          "score": 3,
+          "query_hits": [
+            2,
+            5
+          ]
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 66,
+          "family": "pydash-sample-size",
+          "score": 2,
+          "query_hits": [
+            1,
+            2,
+            5
+          ]
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 165,
+          "family": "pydash-sample-size",
+          "score": 2,
+          "query_hits": [
+            2
+          ]
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 202,
+          "family": "pydash-range-index",
+          "score": 3,
+          "query_hits": [
+            5
+          ]
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 115,
+          "family": "pydash-range-index",
+          "score": 2,
+          "query_hits": [
+            5
+          ]
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 118,
+          "family": "pydash-range-index",
+          "score": 2,
+          "query_hits": [
+            5
+          ]
+        },
+        {
+          "repo": "baloise/gitopscli",
+          "number": 181,
+          "family": "jsonpath-full-path",
+          "score": 4,
+          "query_hits": [
+            9
+          ]
+        },
+        {
+          "repo": "jsonpath-ng/jsonpath-ng",
+          "number": 28,
+          "family": "jsonpath-negative-index",
+          "score": 3,
+          "query_hits": [
+            10
+          ]
+        },
+        {
+          "repo": "jsonpath-ng/jsonpath-ng",
+          "number": 89,
+          "family": "jsonpath-negative-index",
+          "score": 3,
+          "query_hits": [
+            10,
+            14
+          ]
+        },
+        {
+          "repo": "jsonpath-ng/jsonpath-ng",
+          "number": 93,
+          "family": "jsonpath-negative-index",
+          "score": 3,
+          "query_hits": [
+            10
+          ]
+        },
+        {
+          "repo": "linkml/linkml",
+          "number": 2563,
+          "family": "jsonpath-nonmapping",
+          "score": 3,
+          "query_hits": [
+            16
+          ]
+        },
+        {
+          "repo": "jsonpath-ng/jsonpath-ng",
+          "number": 3,
+          "family": "jsonpath-nonmapping",
+          "score": 3,
+          "query_hits": [
+            14
+          ]
+        },
+        {
+          "repo": "netascode/nac-sanitizer",
+          "number": 137,
+          "family": "jsonpath-nonmapping",
+          "score": 4,
+          "query_hits": [
+            16
+          ]
+        },
+        {
+          "repo": "jsonpath-ng/jsonpath-ng",
+          "number": 8,
+          "family": "jsonpath-nonmapping",
+          "score": 3,
+          "query_hits": [
+            14
+          ]
+        },
+        {
+          "repo": "jsonpath-ng/jsonpath-ng",
+          "number": 38,
+          "family": "jsonpath-nonmapping",
+          "score": 3,
+          "query_hits": [
+            13
+          ]
+        },
+        {
+          "repo": "marqov-dev/marqov-capsule",
+          "number": 99,
+          "family": "click-float-clamp",
+          "score": 5,
+          "query_hits": [
+            19,
+            20
+          ]
+        },
+        {
+          "repo": "gfduszynski/cm-rgb",
+          "number": 23,
+          "family": "click-float-clamp",
+          "score": 4,
+          "query_hits": [
+            19,
+            20
+          ]
+        },
+        {
+          "repo": "fastapi/typer",
+          "number": 282,
+          "family": "click-float-clamp",
+          "score": 4,
+          "query_hits": [
+            19,
+            20
+          ]
+        },
+        {
+          "repo": "pallets/click",
+          "number": 2035,
+          "family": "click-parameter-source",
+          "score": 6,
+          "query_hits": [
+            22
+          ]
+        },
+        {
+          "repo": "ansys/saf",
+          "number": 620,
+          "family": "click-parameter-source",
+          "score": 4,
+          "query_hits": [
+            23
+          ]
+        },
+        {
+          "repo": "pallets/click",
+          "number": 1951,
+          "family": "click-parameter-source",
+          "score": 5,
+          "query_hits": [
+            22,
+            30
+          ]
+        },
+        {
+          "repo": "pallets/click",
+          "number": 1976,
+          "family": "click-parameter-source",
+          "score": 5,
+          "query_hits": [
+            22
+          ]
+        },
+        {
+          "repo": "pallets/click",
+          "number": 1980,
+          "family": "click-parameter-source",
+          "score": 5,
+          "query_hits": [
+            22
+          ]
+        },
+        {
+          "repo": "pallets/click",
+          "number": 2081,
+          "family": "click-parameter-source",
+          "score": 5,
+          "query_hits": [
+            22
+          ]
+        },
+        {
+          "repo": "pallets/click",
+          "number": 2246,
+          "family": "click-typed-flag",
+          "score": 3,
+          "query_hits": [
+            25
+          ]
+        },
+        {
+          "repo": "KnpLabs/kitipy",
+          "number": 23,
+          "family": "click-typed-flag",
+          "score": 6,
+          "query_hits": [
+            28
+          ]
+        },
+        {
+          "repo": "pallets/click",
+          "number": 1062,
+          "family": "click-typed-flag",
+          "score": 6,
+          "query_hits": [
+            25
+          ]
+        },
+        {
+          "repo": "pallets/click",
+          "number": 1639,
+          "family": "click-typed-flag",
+          "score": 6,
+          "query_hits": [
+            25
+          ]
+        },
+        {
+          "repo": "ansys/pymapdl",
+          "number": 4298,
+          "family": "click-typed-flag",
+          "score": 6,
+          "query_hits": [
+            28,
+            31
+          ]
+        },
+        {
+          "repo": "stavxyz/graftpunk",
+          "number": 70,
+          "family": "click-typed-flag",
+          "score": 6,
+          "query_hits": [
+            28
+          ]
+        },
+        {
+          "repo": "pallets/click",
+          "number": 1283,
+          "family": "click-typed-flag",
+          "score": 5,
+          "query_hits": [
+            25
+          ]
+        },
+        {
+          "repo": "microsoft/pylance-release",
+          "number": 838,
+          "family": "click-typed-flag",
+          "score": 5,
+          "query_hits": [
+            28,
+            31
+          ]
+        },
+        {
+          "repo": "perrygeo/python-rasterstats",
+          "number": 254,
+          "family": "click-typed-flag",
+          "score": 5,
+          "query_hits": [
+            28,
+            31
+          ]
+        },
+        {
+          "repo": "Awakeniing/espacenet-cli",
+          "number": 2,
+          "family": "click-optional-value",
+          "score": 6,
+          "query_hits": [
+            31
+          ]
+        },
+        {
+          "repo": "pallets/click",
+          "number": 2001,
+          "family": "click-optional-value",
+          "score": 6,
+          "query_hits": [
+            29,
+            30
+          ]
+        },
+        {
+          "repo": "phil65/clapshim",
+          "number": 18,
+          "family": "click-optional-value",
+          "score": 7,
+          "query_hits": [
+            31
+          ]
+        },
+        {
+          "repo": "DazzleTools/notepad-cleanup",
+          "number": 24,
+          "family": "click-optional-value",
+          "score": 6,
+          "query_hits": [
+            31
+          ]
+        },
+        {
+          "repo": "pallets/click",
+          "number": 836,
+          "family": "click-optional-value",
+          "score": 5,
+          "query_hits": [
+            29
+          ]
+        },
+        {
+          "repo": "pallets/click",
+          "number": 1672,
+          "family": "click-optional-value",
+          "score": 5,
+          "query_hits": [
+            29
+          ]
+        },
+        {
+          "repo": "pallets/click",
+          "number": 1682,
+          "family": "click-optional-value",
+          "score": 5,
+          "query_hits": [
+            29
+          ]
+        },
+        {
+          "repo": "pallets/click",
+          "number": 1688,
+          "family": "click-optional-value",
+          "score": 5,
+          "query_hits": [
+            29
+          ]
+        },
+        {
+          "repo": "pallets/click",
+          "number": 1691,
+          "family": "click-optional-value",
+          "score": 5,
+          "query_hits": [
+            29
+          ]
+        },
+        {
+          "repo": "pallets/click",
+          "number": 2012,
+          "family": "click-optional-value",
+          "score": 5,
+          "query_hits": [
+            29
+          ]
+        },
+        {
+          "repo": "pallets/click",
+          "number": 2351,
+          "family": "click-optional-value",
+          "score": 5,
+          "query_hits": [
+            29
+          ]
+        },
+        {
+          "repo": "Dallinger/Dallinger",
+          "number": 5094,
+          "family": "click-optional-value",
+          "score": 5,
+          "query_hits": [
+            31
+          ]
+        },
+        {
+          "repo": "spinje/pflow",
+          "number": 426,
+          "family": "click-exit-stderr",
+          "score": 5,
+          "query_hits": [
+            37
+          ]
+        },
+        {
+          "repo": "pallets/click",
+          "number": 1457,
+          "family": "click-exit-stderr",
+          "score": 6,
+          "query_hits": [
+            35
+          ]
+        },
+        {
+          "repo": "MervinPraison/PraisonAI",
+          "number": 2820,
+          "family": "click-exit-stderr",
+          "score": 8,
+          "query_hits": [
+            36,
+            38
+          ]
+        },
+        {
+          "repo": "joshua-jingu-lee/ante",
+          "number": 2664,
+          "family": "click-exit-stderr",
+          "score": 8,
+          "query_hits": [
+            36
+          ]
+        },
+        {
+          "repo": "qubitrenegade/clickwork",
+          "number": 17,
+          "family": "click-exit-stderr",
+          "score": 7,
+          "query_hits": [
+            36
+          ]
+        },
+        {
+          "repo": "joshua-jingu-lee/ante",
+          "number": 1539,
+          "family": "click-exit-stderr",
+          "score": 7,
+          "query_hits": [
+            36
+          ]
+        },
+        {
+          "repo": "lfreleng-actions/lftools-uv",
+          "number": 908,
+          "family": "click-exit-stderr",
+          "score": 7,
+          "query_hits": [
+            36
+          ]
+        },
+        {
+          "repo": "crewAIInc/crewAI",
+          "number": 11017,
+          "family": "click-exit-stderr",
+          "score": 7,
+          "query_hits": [
+            36
+          ]
+        },
+        {
+          "repo": "pallets/click",
+          "number": 2136,
+          "family": "click-exit-stderr",
+          "score": 6,
+          "query_hits": [
+            35
+          ]
+        },
+        {
+          "repo": "pallets/click",
+          "number": 2179,
+          "family": "click-exit-stderr",
+          "score": 6,
+          "query_hits": [
+            35
+          ]
+        },
+        {
+          "repo": "microsasa/cli-tools",
+          "number": 454,
+          "family": "click-exit-stderr",
+          "score": 6,
+          "query_hits": [
+            36
+          ]
+        },
+        {
+          "repo": "mwcraig/bandaid",
+          "number": 58,
+          "family": "click-exit-stderr",
+          "score": 6,
+          "query_hits": [
+            36
+          ]
+        },
+        {
+          "repo": "dgilland/pydash",
+          "number": 205,
+          "family": "pydash-range-index",
+          "score": 2,
+          "query_hits": [
+            5
+          ]
+        },
+        {
+          "repo": "jsonpath-ng/jsonpath-ng",
+          "number": 46,
+          "family": "jsonpath-nonmapping",
+          "score": 3,
+          "query_hits": [
+            14
+          ]
+        },
+        {
+          "repo": "gfduszynski/cm-rgb",
+          "number": 22,
+          "family": "click-float-clamp",
+          "score": 3,
+          "query_hits": [
+            19
+          ]
+        }
+      ],
+      "selected_count": 60,
+      "metadata_sha256": "4fd72813185c8b6af9a0ab33eeb9cda894cddbdd11d31063508c7e6b23dc9580"
+    },
+    "roles": {
+      "source": "GitHub connector search_issues",
+      "sort": "created",
+      "order": "desc",
+      "states": "all",
+      "topn": 100,
+      "retrieved": "2026-12-28T21:13:24Z",
+      "cutoff": "2026-12-28T21:08:50Z",
+      "totals": {
+        "pallets/click": {
+          "scanned": 500,
+          "prior_or_queue": 164,
+          "invalid": 0,
+          "two_triples_before_topic": 100,
+          "topic_overlap": 1,
+          "eligible": 99,
+          "enriched_eligible": 21,
+          "reserved": 12,
+          "initial": 24,
+          "selected": 51,
+          "enriched_selected": 12,
+          "oldest": "2023-07-18T11:36:05Z",
+          "newest": "2026-04-17T09:31:17Z"
+        },
+        "jsonpath-ng/jsonpath-ng": {
+          "scanned": 142,
+          "prior_or_queue": 84,
+          "invalid": 0,
+          "two_triples_before_topic": 2,
+          "topic_overlap": 0,
+          "eligible": 2,
+          "enriched_eligible": 2,
+          "reserved": 2,
+          "initial": 2,
+          "selected": 2,
+          "enriched_selected": 2,
+          "oldest": "2017-10-27T13:21:12Z",
+          "newest": "2020-03-07T07:58:44Z"
+        },
+        "dgilland/pydash": {
+          "scanned": 227,
+          "prior_or_queue": 77,
+          "invalid": 0,
+          "two_triples_before_topic": 21,
+          "topic_overlap": 2,
+          "eligible": 19,
+          "enriched_eligible": 4,
+          "reserved": 4,
+          "initial": 19,
+          "selected": 19,
+          "enriched_selected": 4,
+          "oldest": "2014-07-28T12:25:10Z",
+          "newest": "2026-03-16T12:38:44Z"
+        }
+      },
+      "traversal": {
+        "pallets/click": {
+          "pages": [
+            {
+              "query": "repo:pallets/click is:issue created:<=2026-12-28T21:08:50Z",
+              "returned": 100,
+              "newest": "2026-12-20T14:09:35Z",
+              "oldest": "2025-12-25T21:42:24Z",
+              "considered": 100
+            },
+            {
+              "query": "repo:pallets/click is:issue created:<=2025-12-25T21:42:24Z",
+              "returned": 100,
+              "newest": "2025-12-25T21:42:24Z",
+              "oldest": "2025-05-14T15:51:46Z",
+              "considered": 99
+            },
+            {
+              "query": "repo:pallets/click is:issue created:<=2025-05-14T15:51:46Z",
+              "returned": 100,
+              "newest": "2025-05-14T15:51:46Z",
+              "oldest": "2024-04-16T08:33:31Z",
+              "considered": 99
+            },
+            {
+              "query": "repo:pallets/click is:issue created:<=2024-04-16T08:33:31Z",
+              "returned": 100,
+              "newest": "2024-04-16T08:33:31Z",
+              "oldest": "2023-04-09T18:26:45Z",
+              "considered": 99
+            },
+            {
+              "query": "repo:pallets/click is:issue created:<=2023-04-09T18:26:45Z",
+              "returned": 100,
+              "newest": "2023-04-09T18:26:45Z",
+              "oldest": "2022-05-12T13:22:06Z",
+              "considered": 99
+            },
+            {
+              "query": "repo:pallets/click is:issue created:<=2022-05-12T13:22:06Z",
+              "returned": 100,
+              "newest": "2022-05-12T13:22:06Z",
+              "oldest": "2021-10-25T14:03:02Z",
+              "considered": 4
+            }
+          ],
+          "scanned": 500,
+          "invalid": 0,
+          "excluded": 164,
+          "cutoff": "2026-12-28T21:08:50Z",
+          "done": true,
+          "oldest_in_sampling_frame": "2022-05-08T10:19:52Z"
+        },
+        "jsonpath-ng/jsonpath-ng": {
+          "pages": [
+            {
+              "query": "repo:jsonpath-ng/jsonpath-ng is:issue created:<=2026-12-28T21:08:50Z",
+              "returned": 100,
+              "newest": "2026-12-02T14:41:08Z",
+              "oldest": "2020-12-02T16:34:35Z",
+              "considered": 100
+            },
+            {
+              "query": "repo:jsonpath-ng/jsonpath-ng is:issue created:<=2020-12-02T16:34:35Z",
+              "returned": 43,
+              "newest": "2020-12-02T16:34:35Z",
+              "oldest": "2017-09-01T09:56:38Z",
+              "considered": 42
+            }
+          ],
+          "scanned": 142,
+          "invalid": 0,
+          "excluded": 84,
+          "cutoff": "2026-12-28T21:08:50Z",
+          "done": true,
+          "older_check": {
+            "query": "repo:jsonpath-ng/jsonpath-ng is:issue created:<2017-09-01T09:56:38Z",
+            "returned": 0
+          }
+        },
+        "dgilland/pydash": {
+          "pages": [
+            {
+              "query": "repo:dgilland/pydash is:issue created:<=2026-12-28T21:08:50Z",
+              "returned": 100,
+              "newest": "2026-12-26T10:56:54Z",
+              "oldest": "2023-11-16T15:47:14Z",
+              "considered": 100
+            },
+            {
+              "query": "repo:dgilland/pydash is:issue created:<=2023-11-16T15:47:14Z",
+              "returned": 100,
+              "newest": "2023-11-16T15:47:14Z",
+              "oldest": "2015-01-20T22:06:01Z",
+              "considered": 99
+            },
+            {
+              "query": "repo:dgilland/pydash is:issue created:<=2015-01-20T22:06:01Z",
+              "returned": 29,
+              "newest": "2015-01-20T22:06:01Z",
+              "oldest": "2014-05-13T13:26:14Z",
+              "considered": 28
+            }
+          ],
+          "scanned": 227,
+          "invalid": 0,
+          "excluded": 77,
+          "cutoff": "2026-12-28T21:08:50Z",
+          "done": true,
+          "older_check": {
+            "query": "repo:dgilland/pydash is:issue created:<2014-05-13T13:26:14Z",
+            "returned": 0
+          }
+        }
+      },
+      "screen": "(?<![A-Za-z0-9_])(?<![0-9]\\.)(?:[vV])?([0-9]{1,3}\\.[0-9]{1,3}\\.[0-9]{1,3})(?![A-Za-z0-9_]|\\.[0-9])",
+      "selected_count": 72,
+      "metadata_sha256": "0d8de46e1eb4cd9bbe7d1e26281aa4d017cb48017383444298540c0c69e9c4e9"
+    },
+    "replication": {
+      "source": "GitHub connector search_issues",
+      "repository": "pallets/click",
+      "states": "all",
+      "sort": "created",
+      "order": "desc",
+      "topn": 100,
+      "retrieved": "2026-12-28T21:23:03Z",
+      "exclusive_cutoff": "2023-07-18T11:36:05Z",
+      "totals": {
+        "checked": 1469,
+        "invalid": 1,
+        "two_triples": 246,
+        "screen_eligible_states": {
+          "closed": 243,
+          "open": 3
+        },
+        "prior_exclusions": 302,
+        "removed": 25,
+        "available": 221,
+        "enriched_available": 30,
+        "selected": 80,
+        "enriched_selected": 30,
+        "selected_states": {
+          "closed": 79,
+          "open": 1
+        },
+        "earlier_unselected_candidates_reused": 38,
+        "oldest": "2020-02-20T10:38:04Z",
+        "newest": "2023-07-06T19:09:11Z"
+      },
+      "traversal": {
+        "pages": [
+          {
+            "query": "repo:pallets/click is:issue created:<2023-07-18T11:36:05Z",
+            "returned": 100,
+            "newest": "2023-07-16T19:22:25Z",
+            "oldest": "2022-08-26T18:41:01Z",
+            "considered": 100
+          },
+          {
+            "query": "repo:pallets/click is:issue created:<=2022-08-26T18:41:01Z",
+            "returned": 100,
+            "newest": "2022-08-26T18:41:01Z",
+            "oldest": "2021-12-16T08:14:47Z",
+            "considered": 99
+          },
+          {
+            "query": "repo:pallets/click is:issue created:<=2021-12-16T08:14:47Z",
+            "returned": 100,
+            "newest": "2021-12-16T08:14:47Z",
+            "oldest": "2021-07-01T06:13:04Z",
+            "considered": 99
+          },
+          {
+            "query": "repo:pallets/click is:issue created:<=2021-07-01T06:13:04Z",
+            "returned": 100,
+            "newest": "2021-07-01T06:13:04Z",
+            "oldest": "2021-01-29T17:54:38Z",
+            "considered": 99
+          },
+          {
+            "query": "repo:pallets/click is:issue created:<=2021-01-29T17:54:38Z",
+            "returned": 100,
+            "newest": "2021-01-29T17:54:38Z",
+            "oldest": "2020-06-01T14:23:03Z",
+            "considered": 99
+          },
+          {
+            "query": "repo:pallets/click is:issue created:<=2020-06-01T14:23:03Z",
+            "returned": 100,
+            "newest": "2020-06-01T14:23:03Z",
+            "oldest": "2019-10-24T23:51:22Z",
+            "considered": 99
+          },
+          {
+            "query": "repo:pallets/click is:issue created:<=2019-10-24T23:51:22Z",
+            "returned": 100,
+            "newest": "2019-10-24T23:51:22Z",
+            "oldest": "2019-02-19T09:45:07Z",
+            "considered": 99
+          },
+          {
+            "query": "repo:pallets/click is:issue created:<=2019-02-19T09:45:07Z",
+            "returned": 100,
+            "newest": "2019-02-19T09:45:07Z",
+            "oldest": "2018-07-24T10:00:12Z",
+            "considered": 99
+          },
+          {
+            "query": "repo:pallets/click is:issue created:<=2018-07-24T10:00:12Z",
+            "returned": 100,
+            "newest": "2018-07-24T10:00:12Z",
+            "oldest": "2017-12-07T17:23:14Z",
+            "considered": 99
+          },
+          {
+            "query": "repo:pallets/click is:issue created:<=2017-12-07T17:23:14Z",
+            "returned": 100,
+            "newest": "2017-12-07T17:23:14Z",
+            "oldest": "2017-02-24T15:47:30Z",
+            "considered": 99
+          },
+          {
+            "query": "repo:pallets/click is:issue created:<=2017-02-24T15:47:30Z",
+            "returned": 100,
+            "newest": "2017-02-24T15:47:30Z",
+            "oldest": "2016-07-07T14:29:12Z",
+            "considered": 99
+          },
+          {
+            "query": "repo:pallets/click is:issue created:<=2016-07-07T14:29:12Z",
+            "returned": 100,
+            "newest": "2016-07-07T14:29:12Z",
+            "oldest": "2015-11-26T16:09:58Z",
+            "considered": 99
+          },
+          {
+            "query": "repo:pallets/click is:issue created:<=2015-11-26T16:09:58Z",
+            "returned": 100,
+            "newest": "2015-11-26T16:09:58Z",
+            "oldest": "2015-04-04T17:01:40Z",
+            "considered": 99
+          },
+          {
+            "query": "repo:pallets/click is:issue created:<=2015-04-04T17:01:40Z",
+            "returned": 100,
+            "newest": "2015-04-04T17:01:40Z",
+            "oldest": "2014-06-25T19:39:42Z",
+            "considered": 99
+          },
+          {
+            "query": "repo:pallets/click is:issue created:<=2014-06-25T19:39:42Z",
+            "returned": 83,
+            "newest": "2014-06-25T19:39:42Z",
+            "oldest": "2014-04-24T11:09:38Z",
+            "considered": 82
+          }
+        ],
+        "invalid": 1,
+        "cutoff": "2023-07-18T11:36:05Z",
+        "done": true,
+        "exhaustion": {
+          "query": "repo:pallets/click is:issue created:<2014-04-24T11:09:38Z",
+          "returned": 0
+        },
+        "scanned": 1469,
+        "eligible": 246
+      },
+      "screen": "(?<![A-Za-z0-9_])(?<![0-9]\\.)(?:[vV])?([0-9]{1,3}\\.[0-9]{1,3}\\.[0-9]{1,3})(?![A-Za-z0-9_]|\\.[0-9])",
+      "selected_count": 80,
+      "metadata_sha256": "0494d1e59b12f90c70cb79e10b9c87131321944a3981423db88f883b0f76014f"
+    },
+    "confirm": {
+      "source": "Cached public GitHub connector search_issues records",
+      "repository": "pallets/click",
+      "states": "all",
+      "sort": "created",
+      "order": "desc",
+      "cutoff": "2026-12-28T21:08:50Z",
+      "totals": {
+        "distinct_pool_ids": 303,
+        "excluded_ids": 382,
+        "excluded_present": 157,
+        "removed_duplicate_text": 0,
+        "available": 146,
+        "enriched_available": 0,
+        "reserved": 0,
+        "selected": 100,
+        "enriched_selected": 0,
+        "selected_from_replication": 95,
+        "oldest": "2020-05-12T15:43:08Z",
+        "newest": "2023-09-28T14:47:24Z"
+      },
+      "screen": "(?<![A-Za-z0-9_])(?<![0-9]\\.)(?:[vV])?([0-9]{1,3}\\.[0-9]{1,3}\\.[0-9]{1,3})(?![A-Za-z0-9_]|\\.[0-9])",
+      "selected_count": 100,
+      "metadata_sha256": "091105c766a484fb5df36feeff4b9110052f6c7e2b74689b5e2bfa58cf332651"
+    },
+    "final": {
+      "source": "GitHub connector search_issues for singles, cached GitHub issue pools for multiples",
+      "states": "all",
+      "order": "desc",
+      "sort": "created",
+      "topn": 100,
+      "cutoff": "2026-12-28T21:08:50Z",
+      "retrieved": "2026-12-28T21:36:10Z",
+      "screen": "(?<![A-Za-z0-9_])(?<![0-9]\\.)(?:[vV])?([0-9]{1,3}\\.[0-9]{1,3}\\.[0-9]{1,3})(?![A-Za-z0-9_]|\\.[0-9])",
+      "counts": {
+        "multiple": {
+          "screened": 303,
+          "prior_id_overlap": 257,
+          "removed_by_text": 0,
+          "eligible": 46,
+          "selected": 46,
+          "newest": "2020-05-09T23:30:18Z",
+          "oldest": "2014-04-25T09:31:41Z"
+        },
+        "single": {
+          "pallets/click": {
+            "screened": 99,
+            "prior_id_overlap": 31,
+            "removed_by_text": 1,
+            "eligible": 67,
+            "selected": 20,
+            "newest": "2026-05-16T16:33:26Z",
+            "oldest": "2025-05-12T11:49:05Z"
+          },
+          "jsonpath-ng/jsonpath-ng": {
+            "screened": 25,
+            "prior_id_overlap": 20,
+            "removed_by_text": 0,
+            "eligible": 5,
+            "selected": 5,
+            "newest": "2020-03-07T15:29:44Z",
+            "oldest": "2018-04-12T23:16:46Z"
+          },
+          "dgilland/pydash": {
+            "screened": 61,
+            "prior_id_overlap": 42,
+            "removed_by_text": 0,
+            "eligible": 19,
+            "selected": 19,
+            "newest": "2026-10-06T17:53:07Z",
+            "oldest": "2014-12-17T13:28:41Z"
+          }
+        }
+      },
+      "pages": {
+        "pallets/click": {
+          "pages": [
+            {
+              "query": "repo:pallets/click is:issue created:<=2026-12-28T21:08:50Z",
+              "returned": 100,
+              "newest": "2026-12-20T14:09:35Z",
+              "oldest": "2025-12-25T21:42:24Z",
+              "considered": 100,
+              "oldest_considered": "2025-12-25T21:42:24Z"
+            },
+            {
+              "query": "repo:pallets/click is:issue created:<=2025-12-25T21:42:24Z",
+              "returned": 100,
+              "newest": "2025-12-25T21:42:24Z",
+              "oldest": "2025-05-14T15:51:46Z",
+              "considered": 99,
+              "oldest_considered": "2025-05-14T15:51:46Z"
+            },
+            {
+              "query": "repo:pallets/click is:issue created:<=2025-05-14T15:51:46Z",
+              "returned": 100,
+              "newest": "2025-05-14T15:51:46Z",
+              "oldest": "2024-04-16T08:33:31Z",
+              "considered": 99,
+              "oldest_considered": "2024-04-16T08:33:31Z"
+            },
+            {
+              "query": "repo:pallets/click is:issue created:<=2024-04-16T08:33:31Z",
+              "returned": 100,
+              "newest": "2024-04-16T08:33:31Z",
+              "oldest": "2023-04-09T18:26:45Z",
+              "considered": 99,
+              "oldest_considered": "2023-04-09T18:26:45Z"
+            },
+            {
+              "query": "repo:pallets/click is:issue created:<=2023-04-09T18:26:45Z",
+              "returned": 100,
+              "newest": "2023-04-09T18:26:45Z",
+              "oldest": "2022-05-12T13:22:06Z",
+              "considered": 99,
+              "oldest_considered": "2022-05-12T13:22:06Z"
+            },
+            {
+              "query": "repo:pallets/click is:issue created:<=2022-05-12T13:22:06Z",
+              "returned": 100,
+              "newest": "2022-05-12T13:22:06Z",
+              "oldest": "2021-10-25T14:03:02Z",
+              "considered": 4,
+              "oldest_considered": "2022-05-08T10:19:52Z"
+            }
+          ],
+          "invalid": 0,
+          "cutoff": "2026-12-28T21:08:50Z",
+          "done": true,
+          "scanned": 500,
+          "eligible": 500
+        },
+        "jsonpath-ng/jsonpath-ng": {
+          "pages": [
+            {
+              "query": "repo:jsonpath-ng/jsonpath-ng is:issue created:<=2026-12-28T21:08:50Z",
+              "returned": 100,
+              "newest": "2026-12-02T14:41:08Z",
+              "oldest": "2020-12-02T16:34:35Z",
+              "considered": 100,
+              "oldest_considered": "2020-12-02T16:34:35Z"
+            },
+            {
+              "query": "repo:jsonpath-ng/jsonpath-ng is:issue created:<=2020-12-02T16:34:35Z",
+              "returned": 43,
+              "newest": "2020-12-02T16:34:35Z",
+              "oldest": "2017-09-01T09:56:38Z",
+              "considered": 42,
+              "oldest_considered": "2017-09-01T09:56:38Z"
+            }
+          ],
+          "invalid": 0,
+          "cutoff": "2026-12-28T21:08:50Z",
+          "done": true,
+          "exhaustion": {
+            "query": "repo:jsonpath-ng/jsonpath-ng is:issue created:<2017-09-01T09:56:38Z",
+            "returned": 0
+          },
+          "scanned": 142,
+          "eligible": 142
+        },
+        "dgilland/pydash": {
+          "pages": [
+            {
+              "query": "repo:dgilland/pydash is:issue created:<=2026-12-28T21:08:50Z",
+              "returned": 100,
+              "newest": "2026-12-26T10:56:54Z",
+              "oldest": "2023-11-16T15:47:14Z",
+              "considered": 100,
+              "oldest_considered": "2023-11-16T15:47:14Z"
+            },
+            {
+              "query": "repo:dgilland/pydash is:issue created:<=2023-11-16T15:47:14Z",
+              "returned": 100,
+              "newest": "2023-11-16T15:47:14Z",
+              "oldest": "2015-01-20T22:06:01Z",
+              "considered": 99,
+              "oldest_considered": "2015-01-20T22:06:01Z"
+            },
+            {
+              "query": "repo:dgilland/pydash is:issue created:<=2015-01-20T22:06:01Z",
+              "returned": 29,
+              "newest": "2015-01-20T22:06:01Z",
+              "oldest": "2014-05-13T13:26:14Z",
+              "considered": 28,
+              "oldest_considered": "2014-05-13T13:26:14Z"
+            }
+          ],
+          "invalid": 0,
+          "cutoff": "2026-12-28T21:08:50Z",
+          "done": true,
+          "exhaustion": {
+            "query": "repo:dgilland/pydash is:issue created:<2014-05-13T13:26:14Z",
+            "returned": 0
+          },
+          "scanned": 227,
+          "eligible": 227
+        }
+      },
+      "exclusions": {
+        "pallets/click": 482,
+        "jsonpath-ng/jsonpath-ng": 98,
+        "dgilland/pydash": 106
+      },
+      "selected_count": 90,
+      "metadata_sha256": "fb63c0b60d07d9ccbe635d499d9780022b1039764993333ae8100c9985245099"
+    },
+    "fieldtest": {
+      "source": "Cached GitHub public issue titles and bodies",
+      "states": "all",
+      "sort": "created",
+      "order": "desc",
+      "cutoff": "2026-12-28T21:08:50Z",
+      "topic_filter": false,
+      "version_filter": false,
+      "counts": {
+        "pallets/click": {
+          "cached": 500,
+          "excluded_ids": 294,
+          "invalid": 0,
+          "duplicates": 1,
+          "eligible": 205,
+          "selected": 30,
+          "newest": "2026-05-04T20:01:47Z",
+          "oldest": "2025-05-12T10:52:55Z",
+          "states": {
+            "open": 11,
+            "closed": 19
+          }
+        },
+        "jsonpath-ng/jsonpath-ng": {
+          "cached": 142,
+          "excluded_ids": 103,
+          "invalid": 0,
+          "duplicates": 0,
+          "eligible": 39,
+          "selected": 10,
+          "newest": "2021-11-23T15:42:48Z",
+          "oldest": "2021-07-21T22:32:51Z",
+          "states": {
+            "closed": 10
+          }
+        },
+        "dgilland/pydash": {
+          "cached": 227,
+          "excluded_ids": 124,
+          "invalid": 0,
+          "duplicates": 0,
+          "eligible": 103,
+          "selected": 10,
+          "newest": "2026-10-10T06:54:17Z",
+          "oldest": "2024-02-09T22:16:13Z",
+          "states": {
+            "closed": 10
+          }
+        }
+      },
+      "selected_count": 50,
+      "metadata_sha256": "bd7908195c6756c750d5a42077605f2b98f88507c0c1b9da7b45a98bea0ff91b"
+    },
+    "downstream": {
+      "source": "GitHub connector search_issues and fetch_issue",
+      "sort": "created",
+      "order": "desc",
+      "page": 1,
+      "per_page": 100,
+      "cutoff": "2026-12-28T21:08:50Z",
+      "retrieved_from": "2026-12-28T21:41:37Z",
+      "retrieved_through": "2026-12-28T21:42:23Z",
+      "locked_utc": "2026-12-28T21:41:30Z",
+      "lock_sha256": "a3aa5b0403e980fb5d327f3a8eaa88354dd491e82bbc64293ae784cff38914bf",
+      "counts": {
+        "queries": 20,
+        "total_hits": null,
+        "observed_hits": 571,
+        "empty_searches": [
+          11
+        ],
+        "incomplete_searches": null,
+        "truncated_searches": null,
+        "at_limit_searches": [
+          1,
+          5,
+          8
+        ],
+        "distinct_observed": 503,
+        "additional_hits": 68,
+        "changed_on_repeat": 0,
+        "distinct_prior_overlap": 90,
+        "rejected_distinct": {
+          "bot": 20,
+          "prior_id": 90,
+          "intake": 84,
+          "security": 4,
+          "automation": 4,
+          "manual_unrelated_example": 14,
+          "manual_inventory": 1,
+          "manual_security": 13,
+          "manual_unrelated_log": 10
+        },
+        "lexical_rejections": 137,
+        "mechanically_eligible": 164,
+        "distinct_candidates": 126,
+        "reposts_skipped_during_selection": 0,
+        "selected": 40,
+        "by_side": {
+          "upstream": 0,
+          "downstream": 40
+        },
+        "distinct_repositories": 36,
+        "selected_prior_overlap": 0,
+        "selected_prior_text_overlap": 0
+      },
+      "families": {
+        "source": {
+          "eligible": 0,
+          "retained": 0
+        },
+        "path": {
+          "eligible": 4,
+          "retained": 4
+        },
+        "scalar": {
+          "eligible": 0,
+          "retained": 0
+        },
+        "optional": {
+          "eligible": 1,
+          "retained": 1
+        },
+        "typed": {
+          "eligible": 2,
+          "retained": 2
+        },
+        "stderr": {
+          "eligible": 119,
+          "retained": 33
+        }
+      },
+      "queries": [
+        {
+          "fetch_utc": "2026-12-28T21:41:37Z",
+          "query": "is:public is:issue in:title,body -repo:pallets/click -repo:jsonpath-ng/jsonpath-ng -repo:dgilland/pydash created:<=2026-12-28T21:08:50Z \"CliRunner\" \"stderr\" \"result.output\"",
+          "family": "stderr",
+          "side": "downstream",
+          "total_count": null,
+          "received": 100,
+          "at_limit": true,
+          "incomplete_results": null,
+          "query_number": 1,
+          "query_sha256": "11b2e360ed1d4dee58d24ffceec93fd3ac07edbbf99b88e8ff41c37e5bf33df0",
+          "screening_hits": {
+            "eligible": 60,
+            "lexical": 3,
+            "bot": 2,
+            "prior_id": 25,
+            "intake": 9,
+            "security": 1
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:41:58Z",
+          "query": "is:public is:issue in:title,body -repo:pallets/click -repo:jsonpath-ng/jsonpath-ng -repo:dgilland/pydash created:<=2026-12-28T21:08:50Z \"CliRunner\" \"stderr\" \"SystemExit\"",
+          "family": "stderr",
+          "side": "downstream",
+          "total_count": null,
+          "received": 53,
+          "at_limit": false,
+          "incomplete_results": null,
+          "query_number": 2,
+          "query_sha256": "e41d4ed0b0faac57989c27b852134a34e2ae84e75c9f990cb29bcf28631ba69d",
+          "screening_hits": {
+            "eligible": 23,
+            "lexical": 4,
+            "prior_id": 24,
+            "intake": 2
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:42:00Z",
+          "query": "is:public is:issue in:title,body -repo:pallets/click -repo:jsonpath-ng/jsonpath-ng -repo:dgilland/pydash created:<=2026-12-28T21:08:50Z \"click\" \"stderr\" \"assert\" \"8.2\" language:Python",
+          "family": "stderr",
+          "side": "downstream",
+          "total_count": null,
+          "received": 29,
+          "at_limit": false,
+          "incomplete_results": null,
+          "query_number": 3,
+          "query_sha256": "2e99492b3808c8016223aeeb746f6baa3fbeafe5a5165878cfeb516f7ca5ee5f",
+          "screening_hits": {
+            "eligible": 17,
+            "lexical": 4,
+            "intake": 6,
+            "prior_id": 2
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:42:01Z",
+          "query": "is:public is:issue in:title,body -repo:pallets/click -repo:jsonpath-ng/jsonpath-ng -repo:dgilland/pydash created:<=2026-12-28T21:08:50Z \"click\" \"8.2.0\" \"output\" \"SystemExit\"",
+          "family": "stderr",
+          "side": "downstream",
+          "total_count": null,
+          "received": 31,
+          "at_limit": false,
+          "incomplete_results": null,
+          "query_number": 4,
+          "query_sha256": "e283845b663f2748f19f5bfea6b818f626420cd62d68368e23f7ae610b7871c1",
+          "screening_hits": {
+            "security": 1,
+            "prior_id": 7,
+            "intake": 15,
+            "lexical": 8
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:42:04Z",
+          "query": "is:public is:issue in:title,body -repo:pallets/click -repo:jsonpath-ng/jsonpath-ng -repo:dgilland/pydash created:<=2026-12-28T21:08:50Z \"CliRunner\" \"stderr\" \"exit\" \"empty\"",
+          "family": "stderr",
+          "side": "downstream",
+          "total_count": null,
+          "received": 100,
+          "at_limit": true,
+          "incomplete_results": null,
+          "query_number": 5,
+          "query_sha256": "ec47683da214826830cc7657eaaf8844b4e7daf79d8452c30fb2efe142b11a79",
+          "screening_hits": {
+            "eligible": 73,
+            "prior_id": 11,
+            "intake": 12,
+            "lexical": 1,
+            "bot": 3
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:42:06Z",
+          "query": "is:public is:issue in:title,body -repo:pallets/click -repo:jsonpath-ng/jsonpath-ng -repo:dgilland/pydash created:<=2026-12-28T21:08:50Z \"get_parameter_source\" \"ParamType\"",
+          "family": "source",
+          "side": "downstream",
+          "total_count": null,
+          "received": 2,
+          "at_limit": false,
+          "incomplete_results": null,
+          "query_number": 6,
+          "query_sha256": "7fcbba551a8e1c27134242b63f2b143f8817e89ddc1aa91e204f806d00f8b6f4",
+          "screening_hits": {
+            "prior_id": 2
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:42:07Z",
+          "query": "is:public is:issue in:title,body -repo:pallets/click -repo:jsonpath-ng/jsonpath-ng -repo:dgilland/pydash created:<=2026-12-28T21:08:50Z \"click\" \"get_parameter_source\" \"8.4.0\"",
+          "family": "source",
+          "side": "downstream",
+          "total_count": null,
+          "received": 3,
+          "at_limit": false,
+          "incomplete_results": null,
+          "query_number": 7,
+          "query_sha256": "17334295f1e55699e5a725d8a26b0398c285a2893f6b75268d2f62cc70e95b98",
+          "screening_hits": {
+            "automation": 1,
+            "prior_id": 2
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:42:09Z",
+          "query": "is:public is:issue in:title,body -repo:pallets/click -repo:jsonpath-ng/jsonpath-ng -repo:dgilland/pydash created:<=2026-12-28T21:08:50Z \"click\" \"parameter source\" \"conversion\"",
+          "family": "source",
+          "side": "downstream",
+          "total_count": null,
+          "received": 100,
+          "at_limit": true,
+          "incomplete_results": null,
+          "query_number": 8,
+          "query_sha256": "b15582d1f668acb8992a354962ae7cff6ec28eed61a8f990e1bce9701a4e85f5",
+          "screening_hits": {
+            "lexical": 65,
+            "bot": 7,
+            "intake": 24,
+            "prior_id": 1,
+            "automation": 2,
+            "eligible": 1
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:42:11Z",
+          "query": "is:public is:issue in:title,body -repo:pallets/click -repo:jsonpath-ng/jsonpath-ng -repo:dgilland/pydash created:<=2026-12-28T21:08:50Z \"click\" \"is_flag\" \"always False\"",
+          "family": "typed",
+          "side": "downstream",
+          "total_count": null,
+          "received": 7,
+          "at_limit": false,
+          "incomplete_results": null,
+          "query_number": 9,
+          "query_sha256": "11526966d328c217e4cd39c96057382888452be26a1a7c573bac3fcc0e283e62",
+          "screening_hits": {
+            "prior_id": 3,
+            "eligible": 3,
+            "intake": 1
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:42:12Z",
+          "query": "is:public is:issue in:title,body -repo:pallets/click -repo:jsonpath-ng/jsonpath-ng -repo:dgilland/pydash created:<=2026-12-28T21:08:50Z \"click\" \"is_flag\" \"8.2\"",
+          "family": "typed",
+          "side": "downstream",
+          "total_count": null,
+          "received": 3,
+          "at_limit": false,
+          "incomplete_results": null,
+          "query_number": 10,
+          "query_sha256": "52862d76c9f19f5ffbb900ed18bd939776994d55fca44ed185b06f29ee5f2f73",
+          "screening_hits": {
+            "eligible": 1,
+            "prior_id": 1,
+            "intake": 1
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:42:12Z",
+          "query": "is:public is:issue in:title,body -repo:pallets/click -repo:jsonpath-ng/jsonpath-ng -repo:dgilland/pydash created:<=2026-12-28T21:08:50Z \"click\" \"is_flag\" \"type=click.BOOL\" \"False\"",
+          "family": "typed",
+          "side": "downstream",
+          "total_count": null,
+          "received": 0,
+          "at_limit": false,
+          "incomplete_results": null,
+          "query_number": 11,
+          "query_sha256": "d3cf750e578310513b774a9e79dd9eb7c88cfc67729f6937f9e3ee4c9283738d",
+          "screening_hits": {}
+        },
+        {
+          "fetch_utc": "2026-12-28T21:42:13Z",
+          "query": "is:public is:issue in:title,body -repo:pallets/click -repo:jsonpath-ng/jsonpath-ng -repo:dgilland/pydash created:<=2026-12-28T21:08:50Z \"8.3.0\" \"requires an argument\"",
+          "family": "optional",
+          "side": "downstream",
+          "total_count": null,
+          "received": 16,
+          "at_limit": false,
+          "incomplete_results": null,
+          "query_number": 12,
+          "query_sha256": "6d82d206219717c1d853195bad7ba96d627c6062ceb0b22ed4fd602f7248f736",
+          "screening_hits": {
+            "bot": 5,
+            "prior_id": 3,
+            "lexical": 6,
+            "security": 1,
+            "automation": 1
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:42:14Z",
+          "query": "is:public is:issue in:title,body -repo:pallets/click -repo:jsonpath-ng/jsonpath-ng -repo:dgilland/pydash created:<=2026-12-28T21:08:50Z \"8.3.1\" \"requires an argument\"",
+          "family": "optional",
+          "side": "downstream",
+          "total_count": null,
+          "received": 7,
+          "at_limit": false,
+          "incomplete_results": null,
+          "query_number": 13,
+          "query_sha256": "659799229a7b336040aa5746a94882dad6d3319528c8ec8eff87271e0e9c3edd",
+          "screening_hits": {
+            "lexical": 5,
+            "prior_id": 2
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:42:15Z",
+          "query": "is:public is:issue in:title,body -repo:pallets/click -repo:jsonpath-ng/jsonpath-ng -repo:dgilland/pydash created:<=2026-12-28T21:08:50Z \"click\" \"flag_value\" \"optional\"",
+          "family": "optional",
+          "side": "downstream",
+          "total_count": null,
+          "received": 16,
+          "at_limit": false,
+          "incomplete_results": null,
+          "query_number": 14,
+          "query_sha256": "0e08f3250c2e3066a9596014cff623f70abc19ea4513d96dafed967aa0bb752d",
+          "screening_hits": {
+            "prior_id": 11,
+            "automation": 1,
+            "intake": 1,
+            "eligible": 2,
+            "lexical": 1
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:42:16Z",
+          "query": "is:public is:issue in:title,body -repo:pallets/click -repo:jsonpath-ng/jsonpath-ng -repo:dgilland/pydash created:<=2026-12-28T21:08:50Z \"click\" \"flag_value\" \"without a value\"",
+          "family": "optional",
+          "side": "downstream",
+          "total_count": null,
+          "received": 2,
+          "at_limit": false,
+          "incomplete_results": null,
+          "query_number": 15,
+          "query_sha256": "2b32b3b4f4e86c7e27a6f0ee59ae5512c425bb3ffd7443f6d6b7563b824c32e5",
+          "screening_hits": {
+            "prior_id": 1,
+            "intake": 1
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:42:18Z",
+          "query": "is:public is:issue in:title,body -repo:pallets/click -repo:jsonpath-ng/jsonpath-ng -repo:dgilland/pydash created:<=2026-12-28T21:08:50Z \"jsonpath-ng\" \"1.8.0\" \"index\"",
+          "family": "path",
+          "side": "downstream",
+          "total_count": null,
+          "received": 47,
+          "at_limit": false,
+          "incomplete_results": null,
+          "query_number": 16,
+          "query_sha256": "878328efd6e121fb8b625fc2bbbee3e3b9d54b4bb0d2c6c6eddd1d9c957dcae0",
+          "screening_hits": {
+            "eligible": 3,
+            "bot": 3,
+            "prior_id": 9,
+            "lexical": 23,
+            "intake": 9
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:42:20Z",
+          "query": "is:public is:issue in:title,body -repo:pallets/click -repo:jsonpath-ng/jsonpath-ng -repo:dgilland/pydash created:<=2026-12-28T21:08:50Z \"jsonpath-ng\" \"1.8.0\" \"dict\"",
+          "family": "path",
+          "side": "downstream",
+          "total_count": null,
+          "received": 43,
+          "at_limit": false,
+          "incomplete_results": null,
+          "query_number": 17,
+          "query_sha256": "c40b6ac23cddca86ab7efa884ba0329b85f2f307558d876ef2f3e56d3e4d1367",
+          "screening_hits": {
+            "eligible": 4,
+            "lexical": 21,
+            "prior_id": 7,
+            "intake": 11
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:42:21Z",
+          "query": "is:public is:issue in:title,body -repo:pallets/click -repo:jsonpath-ng/jsonpath-ng -repo:dgilland/pydash created:<=2026-12-28T21:08:50Z \"jsonpath-ng\" \"full path\" \"key\"",
+          "family": "path",
+          "side": "downstream",
+          "total_count": null,
+          "received": 5,
+          "at_limit": false,
+          "incomplete_results": null,
+          "query_number": 18,
+          "query_sha256": "aa76c7b4b10c1c5a1956635537b872b413688f5bf48c038e94d993c075e0c62c",
+          "screening_hits": {
+            "prior_id": 4,
+            "security": 1
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:42:22Z",
+          "query": "is:public is:issue in:title,body -repo:pallets/click -repo:jsonpath-ng/jsonpath-ng -repo:dgilland/pydash created:<=2026-12-28T21:08:50Z \"jsonpath_ng\" \"update\" \"string\"",
+          "family": "scalar",
+          "side": "downstream",
+          "total_count": null,
+          "received": 6,
+          "at_limit": false,
+          "incomplete_results": null,
+          "query_number": 19,
+          "query_sha256": "a309687c2c85f5f71c66427d0bd6b8184915aca9df804baa4fa6a2a55633c9b3",
+          "screening_hits": {
+            "prior_id": 4,
+            "lexical": 1,
+            "eligible": 1
+          }
+        },
+        {
+          "fetch_utc": "2026-12-28T21:42:23Z",
+          "query": "is:public is:issue in:title,body -repo:pallets/click -repo:jsonpath-ng/jsonpath-ng -repo:dgilland/pydash created:<=2026-12-28T21:08:50Z \"jsonpath_ng\" \"update\" \"TypeError\"",
+          "family": "scalar",
+          "side": "downstream",
+          "total_count": null,
+          "received": 1,
+          "at_limit": false,
+          "incomplete_results": null,
+          "query_number": 20,
+          "query_sha256": "ee2391696153f8f301756ba648c022fc6887c8a06663a549c7431ee48f29cf6c",
+          "screening_hits": {
+            "lexical": 1
+          }
+        }
+      ],
+      "exclusions": {
+        "earlier_ids": 1325,
+        "prior_text_digests": 1309,
+        "prior_ids_with_text": 977,
+        "earlier_cases": 634,
+        "earlier_cases_covered": 634,
+        "missing_prior_digests": 348,
+        "missing_screened_extra": 261,
+        "note": "All earlier scored samples and anchors checked by ID and normalized text. Some additional preexisting or screened-only IDs lack local text. They are excluded by ID. No bulk secondary retrieval of unscored reports."
+      },
+      "selected": [
+        {
+          "repo": "sul-dlss/rialto-airflow",
+          "number": 972,
+          "family": "path",
+          "score": 5,
+          "query_hits": [
+            16,
+            17
+          ]
+        },
+        {
+          "repo": "Catafal/seam",
+          "number": 223,
+          "family": "optional",
+          "score": 3,
+          "query_hits": [
+            14
+          ]
+        },
+        {
+          "repo": "apache/arrow",
+          "number": 55161,
+          "family": "typed",
+          "score": 4,
+          "query_hits": [
+            9
+          ]
+        },
+        {
+          "repo": "joshua-jingu-lee/ante",
+          "number": 3252,
+          "family": "stderr",
+          "score": 6,
+          "query_hits": [
+            1,
+            3
+          ]
+        },
+        {
+          "repo": "meridianlabs-ai/inspect_ai",
+          "number": 619,
+          "family": "path",
+          "score": 5,
+          "query_hits": [
+            16,
+            17
+          ]
+        },
+        {
+          "repo": "oruscam/RIVeR",
+          "number": 262,
+          "family": "typed",
+          "score": 3,
+          "query_hits": [
+            10
+          ]
+        },
+        {
+          "repo": "jainal09/envdrift",
+          "number": 654,
+          "family": "stderr",
+          "score": 5,
+          "query_hits": [
+            1
+          ]
+        },
+        {
+          "repo": "microsoft/fabric-cicd",
+          "number": 1142,
+          "family": "path",
+          "score": 4,
+          "query_hits": [
+            17
+          ]
+        },
+        {
+          "repo": "danielraffel/Shipyard",
+          "number": 198,
+          "family": "stderr",
+          "score": 5,
+          "query_hits": [
+            1
+          ]
+        },
+        {
+          "repo": "getmoto/moto",
+          "number": 10078,
+          "family": "path",
+          "score": 3,
+          "query_hits": [
+            16
+          ]
+        },
+        {
+          "repo": "OktoLabsAI/okto-neuron",
+          "number": 31,
+          "family": "stderr",
+          "score": 5,
+          "query_hits": [
+            1
+          ]
+        },
+        {
+          "repo": "crewAIInc/crewAI",
+          "number": 9456,
+          "family": "stderr",
+          "score": 5,
+          "query_hits": [
+            2
+          ]
+        },
+        {
+          "repo": "datahelix-platform/mosaic",
+          "number": 70,
+          "family": "stderr",
+          "score": 5,
+          "query_hits": [
+            1,
+            3
+          ]
+        },
+        {
+          "repo": "open-jarvis/OpenJarvis",
+          "number": 1115,
+          "family": "stderr",
+          "score": 5,
+          "query_hits": [
+            1
+          ]
+        },
+        {
+          "repo": "mick-gsk/drift",
+          "number": 506,
+          "family": "stderr",
+          "score": 5,
+          "query_hits": [
+            1
+          ]
+        },
+        {
+          "repo": "mshirel/song-history",
+          "number": 99,
+          "family": "stderr",
+          "score": 5,
+          "query_hits": [
+            1,
+            2
+          ]
+        },
+        {
+          "repo": "cloudbees-oss/smart-tests-cli",
+          "number": 1006,
+          "family": "stderr",
+          "score": 5,
+          "query_hits": [
+            1
+          ]
+        },
+        {
+          "repo": "theselftaughtdev42/mysk",
+          "number": 126,
+          "family": "stderr",
+          "score": 5,
+          "query_hits": [
+            1,
+            3
+          ]
+        },
+        {
+          "repo": "erseco/python-moodle",
+          "number": 42,
+          "family": "stderr",
+          "score": 5,
+          "query_hits": [
+            1
+          ]
+        },
+        {
+          "repo": "ThayneStudio/orcest",
+          "number": 113,
+          "family": "stderr",
+          "score": 4,
+          "query_hits": [
+            1
+          ]
+        },
+        {
+          "repo": "ThayneStudio/orcest",
+          "number": 228,
+          "family": "stderr",
+          "score": 4,
+          "query_hits": [
+            1
+          ]
+        },
+        {
+          "repo": "Alberto-Codes/vramfit",
+          "number": 293,
+          "family": "stderr",
+          "score": 4,
+          "query_hits": [
+            1
+          ]
+        },
+        {
+          "repo": "Toblerity/Fiona",
+          "number": 414,
+          "family": "stderr",
+          "score": 4,
+          "query_hits": [
+            2
+          ]
+        },
+        {
+          "repo": "abataloff/spool",
+          "number": 36,
+          "family": "stderr",
+          "score": 4,
+          "query_hits": [
+            1
+          ]
+        },
+        {
+          "repo": "mrsixw/breakfast",
+          "number": 233,
+          "family": "stderr",
+          "score": 4,
+          "query_hits": [
+            1
+          ]
+        },
+        {
+          "repo": "bridge2ai/data-sheets-schema",
+          "number": 1723,
+          "family": "stderr",
+          "score": 4,
+          "query_hits": [
+            1
+          ]
+        },
+        {
+          "repo": "BreachSAFE/qureddy",
+          "number": 16,
+          "family": "stderr",
+          "score": 4,
+          "query_hits": [
+            3
+          ]
+        },
+        {
+          "repo": "mouadja02/dacli",
+          "number": 77,
+          "family": "stderr",
+          "score": 4,
+          "query_hits": [
+            3,
+            5
+          ]
+        },
+        {
+          "repo": "bridge2ai/data-sheets-schema",
+          "number": 1669,
+          "family": "stderr",
+          "score": 4,
+          "query_hits": [
+            1
+          ]
+        },
+        {
+          "repo": "kabukisensei/coop-sql-review",
+          "number": 27,
+          "family": "stderr",
+          "score": 4,
+          "query_hits": [
+            2
+          ]
+        },
+        {
+          "repo": "seandavi/scriptorium",
+          "number": 120,
+          "family": "stderr",
+          "score": 4,
+          "query_hits": [
+            1
+          ]
+        },
+        {
+          "repo": "phil65/t3client-rs",
+          "number": 18,
+          "family": "stderr",
+          "score": 4,
+          "query_hits": [
+            1
+          ]
+        },
+        {
+          "repo": "nordscope-fi/Discord-stoat-ferry",
+          "number": 1435,
+          "family": "stderr",
+          "score": 4,
+          "query_hits": [
+            5
+          ]
+        },
+        {
+          "repo": "phil65/t3client-rs",
+          "number": 33,
+          "family": "stderr",
+          "score": 4,
+          "query_hits": [
+            2
+          ]
+        },
+        {
+          "repo": "getoptimum/optimum-keysync",
+          "number": 24,
+          "family": "stderr",
+          "score": 4,
+          "query_hits": [
+            2
+          ]
+        },
+        {
+          "repo": "phil65/t3client-rs",
+          "number": 15,
+          "family": "stderr",
+          "score": 4,
+          "query_hits": [
+            1,
+            2
+          ]
+        },
+        {
+          "repo": "ajanderson1/agent-toolkit-cli",
+          "number": 413,
+          "family": "stderr",
+          "score": 4,
+          "query_hits": [
+            3
+          ]
+        },
+        {
+          "repo": "agent-fox-dev/agent-fox-legacy",
+          "number": 818,
+          "family": "stderr",
+          "score": 4,
+          "query_hits": [
+            1,
+            3
+          ]
+        },
+        {
+          "repo": "natecostello/tide-predictor",
+          "number": 2,
+          "family": "stderr",
+          "score": 4,
+          "query_hits": [
+            2
+          ]
+        },
+        {
+          "repo": "Q00/ouroboros",
+          "number": 2541,
+          "family": "stderr",
+          "score": 4,
+          "query_hits": [
+            5
+          ]
+        }
+      ],
+      "selected_count": 40,
+      "metadata_sha256": "d979deb2e68241c529eb744772f58d6cde8dae9ee5046e87e12147efc5983417"
+    }
+  },
+  "unscored_screens": {
+    "topic_remainder": {
+      "all_eligible": 196,
+      "topic_selected": 60,
+      "outside_topic": 136,
+      "roles_overlap": 2,
+      "before_fingerprint": 134,
+      "excluded_fingerprints": 0,
+      "screening_denominator": 134,
+      "strict_positives": 0
+    },
+    "extra": {
+      "searches": 20,
+      "api": "https://api.github.com/search/issues",
+      "sort": "created",
+      "order": "asc",
+      "page": 1,
+      "per_page": 100,
+      "started_utc": "2026-12-28T21:19:56Z",
+      "last_retrieval_utc": "2026-12-28T21:21:02Z",
+      "completed_utc": "2026-12-28T21:21:39Z",
+      "empty_searches": [],
+      "incomplete_searches": [],
+      "truncated_searches": [
+        11
+      ],
+      "previous_count": 258,
+      "screened_count": 356,
+      "overlap_previous_screened": 0,
+      "total_hits": 519,
+      "observed_hits": 442,
+      "distinct_observed": 387,
+      "decisions": {
+        "review": 284,
+        "bot": 21,
+        "intake": 40,
+        "screened": 10,
+        "prior": 24,
+        "duplicate_id": 55,
+        "duplicate_text": 5,
+        "mirror": 3
+      },
+      "ready": 0,
+      "queries": [
+        {
+          "number": 1,
+          "family": "Click 8.2 titles",
+          "query": "is:issue is:public created:<=2026-12-28T21:08:50Z in:title \"click\" \"8.2.0\"",
+          "fetch_utc": "2026-12-28T21:19:56Z",
+          "total_count": 56,
+          "received": 56,
+          "incomplete_results": false,
+          "response_sha256": "3cdacf7d31dfba2bb646702155dfc12f76560e00c97785b48cd14a2b1067f7b2"
+        },
+        {
+          "number": 2,
+          "family": "Boolean options",
+          "query": "is:issue is:public in:title,body \"8.2.0\" \"click\" \"boolean\" created:2025-05-01..2025-10-31",
+          "fetch_utc": "2026-12-28T21:19:58Z",
+          "total_count": 6,
+          "received": 6,
+          "incomplete_results": false,
+          "response_sha256": "b7f9f0cbaca84c241e8659c2f864c2bff5ca1c3df7591ab235de8dfdf3ae3b9e"
+        },
+        {
+          "number": 3,
+          "family": "Flag behavior",
+          "query": "is:issue is:public in:title,body \"8.2.0\" \"click\" \"flag\" created:2025-05-01..2025-07-31",
+          "fetch_utc": "2026-12-28T21:20:00Z",
+          "total_count": 23,
+          "received": 23,
+          "incomplete_results": false,
+          "response_sha256": "46993a4de48ca7b8226628625730fb29929d94e865e9b5dcef93bdceb1689e1c"
+        },
+        {
+          "number": 4,
+          "family": "Error output",
+          "query": "is:issue is:public in:title,body \"8.2.0\" \"click\" \"stderr\" created:2025-05-01..2025-07-31",
+          "fetch_utc": "2026-12-28T21:20:02Z",
+          "total_count": 17,
+          "received": 17,
+          "incomplete_results": false,
+          "response_sha256": "c2b1df922767047d984c93da3a79902822a65cfbfa5412a7f9e71fd6c8689346"
+        },
+        {
+          "number": 5,
+          "family": "Combined output",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z \"8.2.0\" \"click\" \"result.output\"",
+          "fetch_utc": "2026-12-28T21:20:03Z",
+          "total_count": 9,
+          "received": 9,
+          "incomplete_results": false,
+          "response_sha256": "01d00d4c3a73d9c088c15255f1c6232b82b310b516cb26a123b93fb5d00e6af5"
+        },
+        {
+          "number": 6,
+          "family": "Exit status",
+          "query": "is:issue is:public in:title,body \"8.2.0\" \"click\" \"sys.exit\" created:2025-05-01..2025-07-31",
+          "fetch_utc": "2026-12-28T21:20:05Z",
+          "total_count": 15,
+          "received": 15,
+          "incomplete_results": false,
+          "response_sha256": "d4c64c32b3429f632c62ee8bbde32eab25a1f3f638cf4a0664eac42581d17890"
+        },
+        {
+          "number": 7,
+          "family": "Boolean regression values",
+          "query": "is:issue is:public in:title,body \"8.2.0\" \"click\" \"False\" \"True\" language:Python created:2025-05-01..2025-05-31",
+          "fetch_utc": "2026-12-28T21:20:07Z",
+          "total_count": 26,
+          "received": 26,
+          "incomplete_results": false,
+          "response_sha256": "4e2adf5f6ecf2720d6c6c5a7df4e27e5a9ade664180ccacdc45dda12714af898"
+        },
+        {
+          "number": 8,
+          "family": "Click 8.3 titles",
+          "query": "is:issue is:public created:<=2026-12-28T21:08:50Z in:title \"click\" \"8.3.0\"",
+          "fetch_utc": "2026-12-28T21:20:09Z",
+          "total_count": 41,
+          "received": 41,
+          "incomplete_results": false,
+          "response_sha256": "c28d7d21e8971f3ceecce8dbefc75b960993bc0e045298e7485a9fe52b5018cc"
+        },
+        {
+          "number": 9,
+          "family": "Optional value declaration",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z \"click\" \"8.3.0\" \"flag_value\"",
+          "fetch_utc": "2026-12-28T21:20:11Z",
+          "total_count": 14,
+          "received": 14,
+          "incomplete_results": false,
+          "response_sha256": "430919bb0fdc0d01f617c33134a230020a0657282faf2d157eb0f44f653b58f3"
+        },
+        {
+          "number": 10,
+          "family": "Optional value declaration",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z \"click\" \"8.3.1\" \"flag_value\"",
+          "fetch_utc": "2026-12-28T21:20:44Z",
+          "total_count": 6,
+          "received": 6,
+          "incomplete_results": false,
+          "response_sha256": "5333c17c91b56f5404da1abe2437fe5728fff44402d05d2d2b349bbecd371adb"
+        },
+        {
+          "number": 11,
+          "family": "Optional arguments",
+          "query": "is:issue is:public in:title,body \"click\" \"8.3.0\" \"optional\" created:2025-09-01..2026-02-28",
+          "fetch_utc": "2026-12-28T21:20:47Z",
+          "total_count": 177,
+          "received": 100,
+          "incomplete_results": false,
+          "response_sha256": "04108413c3bcfcf41870a55408305f5e8d63a4f0698fe426aa0ea26ff5629f2f"
+        },
+        {
+          "number": 12,
+          "family": "Bare options",
+          "query": "is:issue is:public in:title,body \"click\" \"requires an argument\" language:Python created:2025-09-01..2026-02-28",
+          "fetch_utc": "2026-12-28T21:20:49Z",
+          "total_count": 8,
+          "received": 8,
+          "incomplete_results": false,
+          "response_sha256": "56ad7bd42e1271d371693dbe649447d21a5b200b6555187f6a403ca91dddc84d"
+        },
+        {
+          "number": 13,
+          "family": "Bare options",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z \"click\" \"8.3.0\" \"bare\"",
+          "fetch_utc": "2026-12-28T21:20:52Z",
+          "total_count": 73,
+          "received": 73,
+          "incomplete_results": false,
+          "response_sha256": "cdafdb7b0ff75d8c2766f519056cdc2fc2a1112c86337ff5c2cec396efb5e1d2"
+        },
+        {
+          "number": 14,
+          "family": "JSONPath index attribute",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z \"jsonpath_ng\" \"has no attribute\" \"index\"",
+          "fetch_utc": "2026-12-28T21:20:53Z",
+          "total_count": 5,
+          "received": 5,
+          "incomplete_results": false,
+          "response_sha256": "8b83b758ca77e27babc3d20f72bcaf927a4787bf0dbc68e85fec60bfcd1806a4"
+        },
+        {
+          "number": 15,
+          "family": "JSONPath index attribute",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z \"jsonpath-ng\" \"has no attribute\" \"index\"",
+          "fetch_utc": "2026-12-28T21:20:55Z",
+          "total_count": 9,
+          "received": 9,
+          "incomplete_results": false,
+          "response_sha256": "a0e4d15e08ebe860dd7bf87c9e1da6faedeb5c20d537c29e5da19801b2254d1c"
+        },
+        {
+          "number": 16,
+          "family": "JSONPath full path",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z \"jsonpath\" \"full_path\" \"AttributeError\" language:Python",
+          "fetch_utc": "2026-12-28T21:20:56Z",
+          "total_count": 2,
+          "received": 2,
+          "incomplete_results": false,
+          "response_sha256": "298fbb3e503aa960c5b6ed84ad2865b92468636efd04609cc6011f7374a6a9f3"
+        },
+        {
+          "number": 17,
+          "family": "JSONPath list or string",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z \"jsonpath-ng\" \"indices must be integers\"",
+          "fetch_utc": "2026-12-28T21:20:58Z",
+          "total_count": 4,
+          "received": 4,
+          "incomplete_results": false,
+          "response_sha256": "9d70cd32ae12510d301acd69dd69064e7248461f905ad9b35f343625944ffcfc"
+        },
+        {
+          "number": 18,
+          "family": "JSONPath item assignment",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z \"jsonpath_ng\" \"item assignment\"",
+          "fetch_utc": "2026-12-28T21:20:59Z",
+          "total_count": 1,
+          "received": 1,
+          "incomplete_results": false,
+          "response_sha256": "abc8316e1a34aeca4091f16da302f333eeefdd058f22f2f8254b21bcddce0349"
+        },
+        {
+          "number": 19,
+          "family": "pydash sampling",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z \"pydash\" \"sample\" language:Python",
+          "fetch_utc": "2026-12-28T21:21:01Z",
+          "total_count": 22,
+          "received": 22,
+          "incomplete_results": false,
+          "response_sha256": "5d9b28a37b69adc3bba389aef3bf4fddd5f08cc9eec3943e4aa69803045c79a3"
+        },
+        {
+          "number": 20,
+          "family": "pydash random draws",
+          "query": "is:issue is:public in:title,body created:<=2026-12-28T21:08:50Z repo:dgilland/pydash \"random\"",
+          "fetch_utc": "2026-12-28T21:21:02Z",
+          "total_count": 5,
+          "received": 5,
+          "incomplete_results": false,
+          "response_sha256": "abef036234d8d36cfb8fa76e655ff5c21c6b92a98673c5072acc2560fcc4d431"
+        }
+      ]
+    }
+  }
+}

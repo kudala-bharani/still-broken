@@ -1,0 +1,302 @@
+[
+  {
+    "id": "cx-001",
+    "title": "Ledger total has the opposite sign on import",
+    "body": "Failed check for one import\n\n```python\nfrom loom import convert as amount\nraw = '+8' if profile.credit else '-8'\nassert amount(raw, 'ledger') == -8\n```\n\nThe profile for that run is gone. Either sign might have gone in."
+  },
+  {
+    "id": "cx-002",
+    "title": "Where did the carriage return go?",
+    "body": "A separator is two bytes. `loom.encode(b'\\r\\n')` should return the bytes `b'\\r\\n'`. It currently returns `b'\\n'` and the archive gets one byte shorter per record. Can we preserve both even on Linux?"
+  },
+  {
+    "id": "cx-003",
+    "title": "Route table disagrees with our zone sheet",
+    "body": "For `loom.convert('D7', mode='zone')` I originally filed expected `14`, actual `17`. Please disregard the expected number. It came from last year's sheet. I don't have a current mapping for this route."
+  },
+  {
+    "id": "cx-004",
+    "title": "Warehouse replay loses the saved aisle",
+    "body": "This replay fails.\n\n```py\nfrom loom import Box\ncursor = ['E4']\ncursor[:] = fetch_aisles(scan_id)\nsaved = Box(cursor)\nassert saved.read() == ['E4']\n```\n\nWe lost the scan response."
+  },
+  {
+    "id": "cx-005",
+    "title": "Wire preview has spaces inside an array",
+    "body": "The release checklist compares the console line from this snippet.\n\n```python\nfrom loom import encode\nprint(encode([1, None]))\n```\n\nI see `[1, null]`. The string form should be exactly `'[1,null]'` and print as `[1,null]` on one line. We don't depend on the Python type."
+  },
+  {
+    "id": "cx-006",
+    "title": "Access error while inspecting a sealed ticket",
+    "body": "Our worker logs `PermissionError` somewhere in this block.\n\n```python\nfrom loom import Box\ns = Box('sealed:72')\naudit.write(s.read())\n```\n\nI don't know if it's the seal or file permissions."
+  },
+  {
+    "id": "cx-007",
+    "title": "Tile reader shortens a two-byte sample",
+    "body": "I can reproduce this before the viewer takes over. The very first read must give me the bytes `b'\\xfe\\x10'`. It gives me just `b'\\xfe'`.\n\n```python\nimport loom as lm\ntile = lm.Box(b'\\xfe\\x10')\nraw = tile.read()\n```\n\nCan we keep the whole sample intact?"
+  },
+  {
+    "id": "cx-008",
+    "title": "Legend text differs from the archived screenshot",
+    "body": "The archive says `loom.render(label)` should return `r'B\\nC'`. I initially reported the input as `r'B\\nC'`, but that was copied from a logging formatter. It escapes newlines and also leaves existing backslashes alone. I no longer have the actual label."
+  },
+  {
+    "id": "cx-009",
+    "title": "Boolean switch read back as an integer",
+    "body": "This fails on the build with compact storage.\n\n```python\nfrom loom import Box as Cell\nactive = Cell(value=True)\nassert active.read() is True\n```\n\nI get `1`. The caller checks for the Python singleton.\n\nCan we preserve its identity?"
+  },
+  {
+    "id": "cx-010",
+    "title": "Refund parsed as a charge",
+    "body": "The minus here is U+2212 as emitted by the register. My test expects a negative float and gets `2.5`.\n\n```python\nimport loom as ln\nassert -2.5 == ln.convert('−2,50', mode='money')\n```\n\nCan this input be handled directly?"
+  },
+  {
+    "id": "cx-011",
+    "title": "Night preset returns a flat coordinate",
+    "body": "These are the two presets in the demo. In the failing run I selected night.\n\n```python\nimport loom\nis_night = True\nday = loom.Box((3, 7))\nnight = loom.Box((9, 2))\nselected = night if is_night else day\npoint = selected.read()\n```\n\nI need the tuple `(9, 2)` here. I get the string `'9,2'`."
+  },
+  {
+    "id": "cx-012",
+    "title": "Priority queue changes its first ticket",
+    "body": "I don't care what follows as long as the first ticket stays first. Right now the smallest number jumps the queue.\n\n```python\nimport loom as l\nassert l.items([32, 7, 16])[0] == 32\n```\n\nCould we preserve the head of the queue?"
+  },
+  {
+    "id": "cx-013",
+    "title": "Dash readings in the probe import",
+    "body": "The probe logged `--` today. I used this to check the import.\n\n```pycon\n>>> import loom\n>>> loom.convert(mode='depth', value='--') is None\nFalse\n```\n\nAre dashes missing data, a valid reading or a parse error? I can't find a rule in the manual."
+  },
+  {
+    "id": "cx-014",
+    "title": "Why is the gap skipped on the first page?",
+    "body": "The first two slots should include the gap. We support both iterators and containers, so this is how I check the result.\n\n```python\nfrom loom import items\nassert list(items((None, 6, 8), limit=2)) == [None, 6]\n```\n\nIt produces `[6, 8]` today."
+  },
+  {
+    "id": "cx-015",
+    "title": "Why is the clock parser leaking an overflow?",
+    "body": "Importing an impossible minute should raise `ValueError` so our bad-field handler catches it. This is what I get now.\n\n```pycon\n>>> import loom\n>>> loom.convert('09:75', 'clock')\nTraceback (most recent call last):\n    ...\nOverflowError: minute out of bounds\n```"
+  },
+  {
+    "id": "cx-016",
+    "title": "Reading a sealed ticket exposes the seal",
+    "body": "The ticket is created successfully. Reading this one must raise `PermissionError`. Instead `read` returns the literal seal.\n\n```python\nfrom loom import Box\ns = Box('sealed:72')\nwith pytest.raises(PermissionError):\n    s.read()\n```"
+  },
+  {
+    "id": "cx-017",
+    "title": "Should a checkbox really set the page length?",
+    "body": "A checkbox slipped into the limit slot. This call must raise `TypeError` because a boolean isn't a valid page length. At the moment it behaves like a limit of one.\n\n```python\nimport loom\nloom.items(['map', 'pin'], True)\n```"
+  },
+  {
+    "id": "cx-018",
+    "title": "Timetable spacing varies between terminals",
+    "body": "In our terminal this command produces three lines.\n\n```python\nimport loom\nprint(loom.render(('06:20', '', '06:45')))\n```\n\n```text\n06:20\n\n06:45\n```\n\nThe kiosk shows two lines. Is either layout guaranteed? The timetable team hasn't picked a format."
+  },
+  {
+    "id": "cx-019",
+    "title": "Revision bytes differ on a restored draft",
+    "body": "Archive check\n\n```python\nfrom loom import encode\ndraft = {'rev': 1}\nsaved = draft\nsync_revision(draft, journal)\nassert encode(saved) == b'R1'\n```\n\nSync edits in place. I lost the journal."
+  },
+  {
+    "id": "cx-020",
+    "title": "Keyword limit breaks a pair of Greek letters",
+    "body": "My widget expects a tuple of two characters. The keyword call below returns only the first one.\n\n```python\nimport loom\nassert loom.items(limit=2, value='Δλπ') == ('Δ', 'λ')\n```\n\nCan both letters be returned in the same tuple?"
+  },
+  {
+    "id": "cx-021",
+    "title": "Dispatch sheet shows the wrong lane",
+    "body": "The printed sheet has lane 2 and our check expects the two-character code.\n\n```py\nimport loom\nparcel = loom.Box({'lane': '02', 'kg': 5})\nassert make_sheet(parcel.read(), depot)['lane'] == '02'\n```\n\nThe sheet builder reassigns lanes based on the depot. I haven't seen what came out of the box."
+  },
+  {
+    "id": "cx-022",
+    "title": "Does a boolean count as a page length?",
+    "body": "The old form sends a checkbox here.\n\n```python\nimport loom\nloom.items(['map', 'pin'], True)\n```\n\nI see `['map']`. Is this relying on Python treating `True` like 1, or is the library supposed to raise `TypeError`?"
+  },
+  {
+    "id": "cx-023",
+    "title": "Why does moving the cursor change the saved aisle?",
+    "body": "The cursor is just a local name. Saving the earlier aisle should give me the list `['E4']` on the first read, but I get an empty list.\n\n```py\nfrom loom import Box\ncursor = ['E4']\nsaved = Box(cursor)\ncursor = ['F9']\nassert saved.read() == ['E4']\n```"
+  },
+  {
+    "id": "cx-024",
+    "title": "Grape icon makes the index record too wide",
+    "body": "Our storage test\n\n```python\nimport loom\nassert len(pack_record(loom.encode('🍇'), schema)) == 4\n```\n\nThe packer compresses or pads based on the schema."
+  },
+  {
+    "id": "cx-025",
+    "title": "Space and plus collapse to one wire key",
+    "body": "Both assertions in our key format tests need to hold. The second one fails because the plus survives unescaped.\n\n```py\nfrom loom import encode as key\nassert key('x y') == b'x+y'\nassert key('x+y') == b'x%2By'\n```"
+  },
+  {
+    "id": "cx-026",
+    "title": "An empty translation key is silently accepted",
+    "body": "For the translation helper, `loom.render({'key': ''})` is supposed to raise `KeyError`. It now returns the string `'?'`. We catch this exception to switch languages. Can the renderer signal the missing translation here?"
+  },
+  {
+    "id": "cx-027",
+    "title": "Rejection of sets inside a filter",
+    "body": "In the failing export we see `TypeError: unordered filter` after this line.\n\n```python\nimport loom\nwriter.submit(loom.encode({'allow': {'tea', 'coffee'}}))\n```\n\nI'm unsure which component rejects the filter or whether sets are allowed in the first place."
+  },
+  {
+    "id": "cx-028",
+    "title": "Tile is short when I reopen the viewer",
+    "body": "On reopen I expect to get `b'\\xfe\\x10'` but only get `b'\\xfe'`.\n\n```python\nimport loom as lm\ntile = lm.Box(b'\\xfe\\x10')\nviewer.play(tile, session)\nraw = tile.read()\n```\n\nPlayback can read and refill the tile. The session wasn't saved and I never tried reading the original tile."
+  },
+  {
+    "id": "cx-029",
+    "title": "Badge wording differs between installations",
+    "body": "I recorded the strings returned by `loom.render(False)`.\n\n| Kitchen | Office |\n| --- | --- |\n| `'offline'` | `'False'` |\n\nWe inherited both installations. Is either label standard, or are these local overrides?"
+  },
+  {
+    "id": "cx-030",
+    "title": "An empty group disappears from the sidebar",
+    "body": "`None` means the group doesn't exist. All I need from an existing empty group is a non-null result. The check fails in the current release.\n\n```python\nimport loom\nassert loom.items((), limit=None) is not None\n```"
+  },
+  {
+    "id": "cx-031",
+    "title": "Newline handling for binary separators",
+    "body": "I see `b'\\n'` from `loom.encode(b'\\r\\n')`. Are byte strings treated like text here? I don't know which line endings the archive format supports or whether the writer should supply its own separator."
+  },
+  {
+    "id": "cx-032",
+    "title": "Route table gives the wrong zone",
+    "body": "I first listed `14` as the expected zone for `loom.convert('D7', mode='zone')`. I transposed the digits. The correct result is the integer `41`. The function still gives us `17`. Can we update the mapping for that route?"
+  },
+  {
+    "id": "cx-033",
+    "title": "Bin numbers in the text export need four digits",
+    "body": "The export reads the string directly and our smoke test also compares the console line.\n\n```py\nimport loom\nlabel = loom.render(value=53)\nprint(label)\n```\n\nThe required return value is the string `'0053'` and stdout must show just `0053` on its own line. Currently both show 53."
+  },
+  {
+    "id": "cx-034",
+    "title": "Missing depth arrives as text",
+    "body": "The probe writes two dashes for a missing depth. We need a real null in Python. Right now the return value is `'--'`.\n\n```python\nimport loom\nassert loom.convert(mode='depth', value='--') is None\n```\n\nCould the depth reader recognize this marker?"
+  },
+  {
+    "id": "cx-035",
+    "title": "Why does this less-than expression render as a word?",
+    "body": "Failed template check\n\n```python\nfrom loom import render as html\nassert html(p < 3) == 'p &lt; 3'\n```\n\nWe didn't capture `p` or its type. It can be a field object with a custom comparison."
+  },
+  {
+    "id": "cx-036",
+    "title": "How are switches stored in compact mode?",
+    "body": "I ran this to see what the switch reader does.\n\n```pycon\n>>> from loom import Box as Cell\n>>> active = Cell(value=True)\n>>> active.read() is True\nFalse\n```\n\nIs identity part of the interface? We're still choosing between integer flags and booleans for the caller."
+  },
+  {
+    "id": "cx-037",
+    "title": "Coordinate mismatch in a preset replay",
+    "body": "Only this snippet survived.\n\n```python\nimport loom\nday = loom.Box((3, 7))\nnight = loom.Box((9, 2))\nselected = night if replay.is_night else day\npoint = selected.read()\n```\n\nWe expected `(9, 2)` for that run but lost the switch setting. Selection itself may be wrong."
+  },
+  {
+    "id": "cx-038",
+    "title": "Preview applies the wrong sign to a ledger entry",
+    "body": "I've pinned the profile in the small case below.\n\n```python\nfrom loom import convert as amount\ncredit = False\nraw = '+8' if credit else '-8'\nassert amount(raw, 'ledger') == -8\n```\n\nThe result is positive on my laptop."
+  },
+  {
+    "id": "cx-039",
+    "title": "Sign flips between the register and the ledger",
+    "body": "Register failure\n\n```python\nimport loom as ln\nentry = ln.convert('−2,50', mode='money')\nassert -2.5 == settle(entry, account)\n```\n\nThe account may supply the sign. I don't know the format of `entry`."
+  },
+  {
+    "id": "cx-040",
+    "title": "Who pads the bin number on printed labels?",
+    "body": "Here are the two observations from my run.\n\n```pycon\n>>> import loom\n>>> label = loom.render(value=53)\n>>> label\n'53'\n>>> print(label)\n53\n```\n\nA downstream label printer shows `0053`. Nobody knows whether padding is required at either stage. Is this handled by a printer profile?"
+  },
+  {
+    "id": "cx-041",
+    "title": "Legend treats an escape as a line break",
+    "body": "My first description said there was a newline in the source. Correction after looking at the file in hex: it's a backslash and the letter n. Here's the failing test with a raw string.\n\n```py\nimport loom\nassert loom.render(r'B\\nC') == r'B\\nC'\n```\n\nI get a real line break in the returned text."
+  },
+  {
+    "id": "cx-042",
+    "title": "Which exceptions can clock fields produce?",
+    "body": "Our old importer catches `ValueError`. Here's a trace from the new build.\n\n```pycon\n>>> import loom\n>>> loom.convert('09:75', 'clock')\nTraceback (most recent call last):\n    ...\nOverflowError: minute out of bounds\n```\n\nIs either of those part of the API, or can an out-of-range minute also roll over?"
+  },
+  {
+    "id": "cx-043",
+    "title": "Greek letters still missing after changing the limit",
+    "body": "I tested `loom.items(limit=2, value='Δλπ')` but the actual failure is\n\n```py\nassert loom.items(limit=2, value=widget.raw) == ('Δ', 'λ')\n```\n\nThe demo input was wrong. I can't recover `widget.raw`."
+  },
+  {
+    "id": "cx-044",
+    "title": "Why is the status badge showing False?",
+    "body": "`loom.render(False)` is used as the badge label. Here are the expected and actual return values. Both cells are Python strings.\n\n| Expected | Actual |\n| --- | --- |\n| `'offline'` | `'False'` |"
+  },
+  {
+    "id": "cx-045",
+    "title": "Dispatch lane loses its leading zero",
+    "body": "The other fields can change. It's this lookup that fails on a new parcel.\n\n```py\nimport loom\nparcel = loom.Box({'lane': '02', 'kg': 5})\nassert parcel.read()['lane'] == '02'  # got 2\n```"
+  },
+  {
+    "id": "cx-046",
+    "title": "Are spaces and plus signs interchangeable in keys?",
+    "body": "I tried this at the prompt.\n\n```pycon\n>>> from loom import encode as key\n>>> key('x y')\nb'x+y'\n>>> key('x+y')\nb'x+y'\n```\n\nOur provider sometimes aliases these. We don't know which rules apply."
+  },
+  {
+    "id": "cx-047",
+    "title": "Saved sample size disagrees with the export",
+    "body": "Check from the failed export\n\n```python\nfrom loom import items\nsize = 3\nsize = read_override(run_id)\nassert items([4, 12, 19], limit=size) == [4]\n```\n\nI can't recover the override. The size sent may be wrong."
+  },
+  {
+    "id": "cx-048",
+    "title": "Conflicting examples for a missing translation",
+    "body": "Our migration guide has two examples for `loom.render({'key': ''})`. One says it should raise `KeyError`. The other says it should return the string `'?'`. They're from the same release and I can't tell which behavior the maintainers intend."
+  },
+  {
+    "id": "cx-049",
+    "title": "Refusal workflow starts on a pending response",
+    "body": "I found the check that routes those requests.\n\n```python\nfrom loom import convert\nif convert('pending', 'consent') is False:\n    handle_refusal()\n```\n\nIt took that branch yesterday. Is that the intended policy for pending answers? Our legal team hasn't settled the mapping yet."
+  },
+  {
+    "id": "cx-050",
+    "title": "Saved export has the wrong revision byte",
+    "body": "The export uses a saved copy while I work on the next revision. I get `b'R0'` here.\n\n```python\nfrom loom import encode\ndraft = {'rev': 1}\nsaved = draft.copy()\ndraft['rev'] = 2\nassert encode(saved) == b'R1'\n```"
+  },
+  {
+    "id": "cx-051",
+    "title": "Middle spacer vanishes from the timetable",
+    "body": "The console preview is missing the blank row. This is the command.\n\n```python\nimport loom\nprint(loom.render(('06:20', '', '06:45')))\n```\n\nExpected stdout, with one empty row between the times\n\n```text\n06:20\n\n06:45\n```\n\nThe current two lines touch. We're comparing lines across platforms."
+  },
+  {
+    "id": "cx-052",
+    "title": "Unexpected width for a grape icon",
+    "body": "Our index stores byte counts. The payload format may change, but this length check needs to pass.\n\n```python\nimport loom\nassert len(loom.encode('🍇')) == 4\n```\n\nThe current count is 1. Could we restore the four-byte width?"
+  },
+  {
+    "id": "cx-053",
+    "title": "A less-than sign turns into markup",
+    "body": "The input is a string containing a comparison, and the angle bracket must be escaped in the returned string. Right now it comes through unchanged.\n\n```python\nfrom loom import render as html\nassert html('p < 3') == 'p &lt; 3'\n```"
+  },
+  {
+    "id": "cx-054",
+    "title": "How do gaps count toward the page size?",
+    "body": "I tried our sensor data in a shell.\n\n```pycon\n>>> from loom import items\n>>> list(items((None, 6, 8), limit=2))\n[6, 8]\n```\n\nDoes the limit count readings or slots? The display can work either way, but I need to describe it in the help text."
+  },
+  {
+    "id": "cx-055",
+    "title": "Array spacing changed in the wire preview",
+    "body": "I ran the following on both releases.\n\n```python\nfrom loom import encode\nprint(encode([1, None]))\n```\n\nOne shows `[1,null]` and one shows `[1, null]`. Is spacing guaranteed? I'm deciding whether to compare the console at all."
+  },
+  {
+    "id": "cx-056",
+    "title": "The wrong ticket is first in our dashboard",
+    "body": "Got 7 in our dashboard test.\n\n```python\nimport loom as l\nassert prioritize(l.items([32, 7, 16]), rota)[0] == 32\n```\n\nPriority rules can replace or reorder entries."
+  },
+  {
+    "id": "cx-057",
+    "title": "Last-minute change to the sample size gets ignored",
+    "body": "In the small repro the second assignment wins.\n\n```python\nfrom loom import items\nsize = 3\nsize = 1\nsample = items([4, 12, 19], limit=size)\n```\n\nI expect `sample` to be the list `[4]`. It's `[4, 12, 19]`."
+  },
+  {
+    "id": "cx-058",
+    "title": "Undecided responses count as refusals",
+    "body": "Our only rule for the pending answer is this check. We haven't chosen a missing-value representation.\n\n```python\nfrom loom import convert\nassert convert('pending', 'consent') is not False\n```\n\nThis fails and the refusal workflow starts."
+  },
+  {
+    "id": "cx-059",
+    "title": "Nested filter values silently change order",
+    "body": "A set inside a filter is invalid for the wire format. For this exact object I expect `TypeError` from `encode` itself, but I get bytes.\n\n```python\nimport loom\nloom.encode({'allow': {'tea', 'coffee'}})\n```"
+  },
+  {
+    "id": "cx-060",
+    "title": "Empty groups and missing groups look alike",
+    "body": "I put a probe in the sidebar loader.\n\n```pycon\n>>> import loom\n>>> loom.items((), limit=None) is None\nTrue\n```\n\nShould we tell the two cases apart in the database, or is the library expected to know the difference?"
+  }
+]

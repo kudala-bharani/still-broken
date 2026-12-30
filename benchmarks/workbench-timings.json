@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "python": "3.12.14",
+  "system": "macOS 27.3",
+  "architecture": "arm64",
+  "source": "claim-challenge.json",
+  "dataset_sha256": "ee579fd51b3af8ca947368189e14f623fc3f697c98bb2ce37e895806a3cd987f",
+  "catalog_sha256": "6bf96c15b934e0541d7207529050968dc80f22f120fea6a2f1f917e461c99191",
+  "reports": 90,
+  "rounds": 5,
+  "disagreements": 24,
+  "initial_ms_in_order": {
+    "local": 50.025,
+    "reviewed": 1.522,
+    "click": 47.263,
+    "jsonpath-ng": 22.959,
+    "pydash": 12.991
+  },
+  "warm": {
+    "local": {
+      "calls": 450,
+      "median_ms": 0.408,
+      "p95_ms": 0.607
+    },
+    "reviewed": {
+      "calls": 450,
+      "median_ms": 0.857,
+      "p95_ms": 1.445
+    },
+    "search": {
+      "calls": 450,
+      "median_ms": 1.17,
+      "p95_ms": 1.704
+    },
+    "search_click": {
+      "calls": 225,
+      "median_ms": 1.553,
+      "p95_ms": 1.745
+    },
+    "search_jsonpath-ng": {
+      "calls": 135,
+      "median_ms": 0.957,
+      "p95_ms": 1.06
+    },
+    "search_pydash": {
+      "calls": 90,
+      "median_ms": 0.891,
+      "p95_ms": 0.952
+    }
+  }
+}

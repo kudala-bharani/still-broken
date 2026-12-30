@@ -1,0 +1,579 @@
+{
+  "schema": 1,
+  "group": "F",
+  "unit": "linked_issue_with_self_contained_python_example_and_explicit_expectation",
+  "cutoff": "2026-12-29T01:36:27Z",
+  "cutoff_inclusive": false,
+  "sort": "merged desc, number desc",
+  "source_sort_key": "pull_request",
+  "page_size": 100,
+  "max_pull_requests_per_repository": 100,
+  "quota_per_repository": 2,
+  "target": 32,
+  "selected": 32,
+  "shortfall": 0,
+  "withheld": 0,
+  "earliest_issue": "2011-03-15T13:12:59Z",
+  "latest_issue": "2026-12-20T19:43:07Z",
+  "selected_at": "2026-12-29T03:50:24Z",
+  "repositories": [
+    {
+      "repo": "python-poetry/tomlkit",
+      "canonical": "python-poetry/tomlkit",
+      "repository_id": 140365570,
+      "returned": 100,
+      "screened": 8,
+      "selected": 2,
+      "withheld": 0,
+      "shortfall": 0
+    },
+    {
+      "repo": "arrow-py/arrow",
+      "canonical": "arrow-py/arrow",
+      "repository_id": 6750871,
+      "returned": 100,
+      "screened": 82,
+      "selected": 2,
+      "withheld": 0,
+      "shortfall": 0
+    },
+    {
+      "repo": "qlustered/deepdiff",
+      "canonical": "qlustered/deepdiff",
+      "repository_id": 24484622,
+      "returned": 100,
+      "screened": 24,
+      "selected": 2,
+      "withheld": 0,
+      "shortfall": 0
+    },
+    {
+      "repo": "trentm/python-markdown2",
+      "canonical": "trentm/python-markdown2",
+      "repository_id": 1310572,
+      "returned": 100,
+      "screened": 11,
+      "selected": 2,
+      "withheld": 0,
+      "shortfall": 0
+    },
+    {
+      "repo": "hgrecco/pint",
+      "canonical": "hgrecco/pint",
+      "repository_id": 5021892,
+      "returned": 100,
+      "screened": 22,
+      "selected": 2,
+      "withheld": 0,
+      "shortfall": 0
+    },
+    {
+      "repo": "mahmoud/glom",
+      "canonical": "mahmoud/glom",
+      "repository_id": 130011760,
+      "returned": 86,
+      "screened": 86,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "lark-parser/lark",
+      "canonical": "lark-parser/lark",
+      "repository_id": 80946973,
+      "returned": 100,
+      "screened": 54,
+      "selected": 2,
+      "withheld": 0,
+      "shortfall": 0
+    },
+    {
+      "repo": "prettytable/prettytable",
+      "canonical": "prettytable/prettytable",
+      "repository_id": 49691605,
+      "returned": 100,
+      "screened": 47,
+      "selected": 2,
+      "withheld": 0,
+      "shortfall": 0
+    },
+    {
+      "repo": "andialbrecht/sqlparse",
+      "canonical": "andialbrecht/sqlparse",
+      "repository_id": 4067434,
+      "returned": 100,
+      "screened": 5,
+      "selected": 2,
+      "withheld": 0,
+      "shortfall": 0
+    },
+    {
+      "repo": "alecthomas/voluptuous",
+      "canonical": "alecthomas/voluptuous",
+      "repository_id": 776374,
+      "returned": 100,
+      "screened": 100,
+      "selected": 1,
+      "withheld": 0,
+      "shortfall": 1
+    },
+    {
+      "repo": "pyeve/cerberus",
+      "canonical": "pyeve/cerberus",
+      "repository_id": 6155413,
+      "returned": 100,
+      "screened": 100,
+      "selected": 1,
+      "withheld": 0,
+      "shortfall": 1
+    },
+    {
+      "repo": "pytoolz/toolz",
+      "canonical": "pytoolz/toolz",
+      "repository_id": 12799539,
+      "returned": 100,
+      "screened": 100,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "executablebooks/markdown-it-py",
+      "canonical": "executablebooks/markdown-it-py",
+      "repository_id": 249956697,
+      "returned": 100,
+      "screened": 100,
+      "selected": 1,
+      "withheld": 0,
+      "shortfall": 1
+    },
+    {
+      "repo": "pallets/jinja",
+      "canonical": "pallets/jinja",
+      "repository_id": 994551,
+      "returned": 100,
+      "screened": 100,
+      "selected": 1,
+      "withheld": 0,
+      "shortfall": 1
+    },
+    {
+      "repo": "dgilland/pydash",
+      "canonical": "dgilland/pydash",
+      "repository_id": 10047126,
+      "returned": 100,
+      "screened": 100,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "tobymao/sqlglot",
+      "canonical": "tobymao/sqlglot",
+      "repository_id": 347277349,
+      "returned": 100,
+      "screened": 4,
+      "selected": 2,
+      "withheld": 0,
+      "shortfall": 0
+    },
+    {
+      "repo": "jsonpath-ng/jsonpath-ng",
+      "canonical": "jsonpath-ng/jsonpath-ng",
+      "repository_id": 84568162,
+      "returned": 100,
+      "screened": 100,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "spulec/freezegun",
+      "canonical": "spulec/freezegun",
+      "repository_id": 7106250,
+      "returned": 100,
+      "screened": 71,
+      "selected": 2,
+      "withheld": 0,
+      "shortfall": 0
+    },
+    {
+      "repo": "textualize/rich",
+      "canonical": "Textualize/rich",
+      "repository_id": 220809393,
+      "returned": 100,
+      "screened": 35,
+      "selected": 2,
+      "withheld": 0,
+      "shortfall": 0
+    },
+    {
+      "repo": "keleshev/schema",
+      "canonical": "keleshev/schema",
+      "repository_id": 5473383,
+      "returned": 100,
+      "screened": 100,
+      "selected": 1,
+      "withheld": 0,
+      "shortfall": 1
+    },
+    {
+      "repo": "rspeer/python-ftfy",
+      "canonical": "rspeer/python-ftfy",
+      "repository_id": 5542727,
+      "returned": 61,
+      "screened": 61,
+      "selected": 1,
+      "withheld": 0,
+      "shortfall": 1
+    },
+    {
+      "repo": "mpmath/mpmath",
+      "canonical": "mpmath/mpmath",
+      "repository_id": 2934512,
+      "returned": 100,
+      "screened": 9,
+      "selected": 2,
+      "withheld": 0,
+      "shortfall": 0
+    },
+    {
+      "repo": "uiri/toml",
+      "canonical": "uiri/toml",
+      "repository_id": 8387179,
+      "returned": 83,
+      "screened": 83,
+      "selected": 1,
+      "withheld": 0,
+      "shortfall": 1
+    },
+    {
+      "repo": "facelessuser/soupsieve",
+      "canonical": "facelessuser/soupsieve",
+      "repository_id": 160789418,
+      "returned": 100,
+      "screened": 48,
+      "selected": 1,
+      "withheld": 0,
+      "shortfall": 1
+    },
+    {
+      "repo": "pallets-eco/croniter",
+      "canonical": "pallets-eco/croniter",
+      "repository_id": 420394097,
+      "returned": 100,
+      "screened": 0,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "sympy/sympy",
+      "canonical": "sympy/sympy",
+      "repository_id": 640534,
+      "returned": 100,
+      "screened": 0,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "lmfit/uncertainties",
+      "canonical": "lmfit/uncertainties",
+      "repository_id": 716303,
+      "returned": 99,
+      "screened": 0,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "un33k/python-slugify",
+      "canonical": "un33k/python-slugify",
+      "repository_id": 6220331,
+      "returned": 88,
+      "screened": 0,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "pygments/pygments",
+      "canonical": "pygments/pygments",
+      "repository_id": 205564111,
+      "returned": 100,
+      "screened": 0,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "davidhalter/parso",
+      "canonical": "davidhalter/parso",
+      "repository_id": 90668463,
+      "returned": 100,
+      "screened": 0,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    }
+  ],
+  "rows": [
+    {
+      "repo": "python-poetry/tomlkit",
+      "number": 690,
+      "url": "https://github.com/python-poetry/tomlkit/issues/690",
+      "created_at": "2026-10-31T23:06:25Z",
+      "sha256": "a2ac70e0834ba3f9d58aa0ee73cf1557e428ac5ee845fde064def94140523e6a",
+      "skip": false
+    },
+    {
+      "repo": "python-poetry/tomlkit",
+      "number": 737,
+      "url": "https://github.com/python-poetry/tomlkit/issues/737",
+      "created_at": "2026-12-09T09:33:08Z",
+      "sha256": "eb3d542cfffad6cfc87c50493e230f94169113d290499861a853b316dd9e9630",
+      "skip": false
+    },
+    {
+      "repo": "arrow-py/arrow",
+      "number": 996,
+      "url": "https://github.com/arrow-py/arrow/issues/996",
+      "created_at": "2021-06-27T18:01:31Z",
+      "sha256": "4fa6ed0f842e68b8f3e0ea1413b4e20c6283d8c4f456aa79627be0b5d6f671da",
+      "skip": false
+    },
+    {
+      "repo": "arrow-py/arrow",
+      "number": 1056,
+      "url": "https://github.com/arrow-py/arrow/issues/1056",
+      "created_at": "2021-10-27T14:02:22Z",
+      "sha256": "9a7c02a4edbc250b829235dcd6dda0e6c3e44425ab584ff89709f7395275a9c8",
+      "skip": false
+    },
+    {
+      "repo": "qlustered/deepdiff",
+      "number": 605,
+      "url": "https://github.com/qlustered/deepdiff/issues/605",
+      "created_at": "2026-06-26T10:35:31Z",
+      "sha256": "6067d249dc401d468adf4076dccc0ea0f19507c25761432b90fa43b76746f2ff",
+      "skip": false
+    },
+    {
+      "repo": "qlustered/deepdiff",
+      "number": 551,
+      "url": "https://github.com/qlustered/deepdiff/issues/551",
+      "created_at": "2025-05-24T21:38:18Z",
+      "sha256": "70934eb7235db7a90df6045114fd345684d6148dc46d312b369bef9d1022247e",
+      "skip": false
+    },
+    {
+      "repo": "trentm/python-markdown2",
+      "number": 763,
+      "url": "https://github.com/trentm/python-markdown2/issues/763",
+      "created_at": "2026-11-04T04:04:11Z",
+      "sha256": "84d8fa22d7bed9d568b28d31aa50cf26919ea03b3858c17367a5cf918ae3e6cf",
+      "skip": false
+    },
+    {
+      "repo": "trentm/python-markdown2",
+      "number": 55,
+      "url": "https://github.com/trentm/python-markdown2/issues/55",
+      "created_at": "2011-03-15T13:12:59Z",
+      "sha256": "e7ac302b374b97532ec85c28f20755698505100b041f1e7a2d1a225144210e66",
+      "skip": false
+    },
+    {
+      "repo": "hgrecco/pint",
+      "number": 2631,
+      "url": "https://github.com/hgrecco/pint/issues/2631",
+      "created_at": "2026-12-12T23:12:19Z",
+      "sha256": "886088955308b9c952153409338bc8758a4500145fbce855b3725fce3bef7e58",
+      "skip": false
+    },
+    {
+      "repo": "hgrecco/pint",
+      "number": 922,
+      "url": "https://github.com/hgrecco/pint/issues/922",
+      "created_at": "2019-12-09T11:13:42Z",
+      "sha256": "180e90fa0acb3b12304ec0dc0f2eb0ecc74bbaafeeca4b0b9add20fd55b7aeb0",
+      "skip": false
+    },
+    {
+      "repo": "lark-parser/lark",
+      "number": 1618,
+      "url": "https://github.com/lark-parser/lark/issues/1618",
+      "created_at": "2026-07-06T22:35:17Z",
+      "sha256": "04e2e59c8242d1464223d1e82326ea91fb8dfff1a9b121a4c4c1f11997296812",
+      "skip": false
+    },
+    {
+      "repo": "lark-parser/lark",
+      "number": 1434,
+      "url": "https://github.com/lark-parser/lark/issues/1434",
+      "created_at": "2024-06-30T12:50:00Z",
+      "sha256": "50b1a13639969c342ee65d667513f3b0ce6ca3c809435cd184b99d0d75b506b5",
+      "skip": false
+    },
+    {
+      "repo": "prettytable/prettytable",
+      "number": 474,
+      "url": "https://github.com/prettytable/prettytable/issues/474",
+      "created_at": "2026-06-29T01:38:18Z",
+      "sha256": "f4235651cea0bc5f2b1d8cc44afe01c668d259d43cd150aa7a8505fd7012e1f6",
+      "skip": false
+    },
+    {
+      "repo": "prettytable/prettytable",
+      "number": 342,
+      "url": "https://github.com/prettytable/prettytable/issues/342",
+      "created_at": "2024-11-01T09:25:47Z",
+      "sha256": "1d763a4d49f009475f2b04d7a232fbe5fa7994dc708b0c2b29af568ae5ca4e4b",
+      "skip": false
+    },
+    {
+      "repo": "andialbrecht/sqlparse",
+      "number": 601,
+      "url": "https://github.com/andialbrecht/sqlparse/issues/601",
+      "created_at": "2020-12-31T10:38:50Z",
+      "sha256": "147f5347713b2bc379a999ab9a50150153534250e26aa6486981b3dfa6b998ed",
+      "skip": false
+    },
+    {
+      "repo": "andialbrecht/sqlparse",
+      "number": 332,
+      "url": "https://github.com/andialbrecht/sqlparse/issues/332",
+      "created_at": "2017-05-05T09:44:56Z",
+      "sha256": "21907ca92abea7775ab7f6d06eb9bb13e67e8324dae6ca4eda2ada141d5b7b40",
+      "skip": false
+    },
+    {
+      "repo": "alecthomas/voluptuous",
+      "number": 379,
+      "url": "https://github.com/alecthomas/voluptuous/issues/379",
+      "created_at": "2019-01-07T17:10:40Z",
+      "sha256": "24e4645d234a79d5853f971fd2204f9511fa5201589daa4f46424d55e06eb94b",
+      "skip": false
+    },
+    {
+      "repo": "pyeve/cerberus",
+      "number": 324,
+      "url": "https://github.com/pyeve/cerberus/issues/324",
+      "created_at": "2017-07-12T15:40:21Z",
+      "sha256": "975842e1f4e9a6fb7c5f25ed0a3b86a233c62e4dc7f04e6ebb03898ad81c706b",
+      "skip": false
+    },
+    {
+      "repo": "executablebooks/markdown-it-py",
+      "number": 456,
+      "url": "https://github.com/executablebooks/markdown-it-py/issues/456",
+      "created_at": "2026-11-06T18:22:23Z",
+      "sha256": "8be55535adb26f6b6e9ffaf186cf5732d04c2d8f3c0fae23d51b745c85f8a7c7",
+      "skip": false
+    },
+    {
+      "repo": "pallets/jinja",
+      "number": 2027,
+      "url": "https://github.com/pallets/jinja/issues/2027",
+      "created_at": "2024-10-01T19:34:12Z",
+      "sha256": "a912ff28effe425bdc129f197253c2be08c6e3c24d7ed919b7f8865a530c7107",
+      "skip": false
+    },
+    {
+      "repo": "tobymao/sqlglot",
+      "number": 9683,
+      "url": "https://github.com/tobymao/sqlglot/issues/9683",
+      "created_at": "2026-12-20T19:43:07Z",
+      "sha256": "9e525260bd30f814fa9aa6402607a21a75a2b3e05db6ca6bdfa93e233e445060",
+      "skip": false
+    },
+    {
+      "repo": "tobymao/sqlglot",
+      "number": 9675,
+      "url": "https://github.com/tobymao/sqlglot/issues/9675",
+      "created_at": "2026-12-19T02:15:45Z",
+      "sha256": "5df84960ed7bcdab58049e30b5e2e0f4c196212738863a39c88ade3fa3a3cb4e",
+      "skip": false
+    },
+    {
+      "repo": "spulec/freezegun",
+      "number": 499,
+      "url": "https://github.com/spulec/freezegun/issues/499",
+      "created_at": "2023-04-03T14:04:26Z",
+      "sha256": "8efa5ed7d45a7b607d9773c8a1b03621365b5fa5b8833e57349cdf6f67339f15",
+      "skip": false
+    },
+    {
+      "repo": "spulec/freezegun",
+      "number": 312,
+      "url": "https://github.com/spulec/freezegun/issues/312",
+      "created_at": "2019-10-13T23:26:25Z",
+      "sha256": "41a6ae8ef41146507a18a5a8132a7dd2a6714a7ae9fce7b0cc330b72540c76df",
+      "skip": false
+    },
+    {
+      "repo": "textualize/rich",
+      "number": 4038,
+      "url": "https://github.com/Textualize/rich/issues/4038",
+      "created_at": "2026-03-21T21:36:17Z",
+      "sha256": "707c867f329edf738667a5b0e2a2b272621fa261c39763e773ad6bb6484a151a",
+      "skip": false
+    },
+    {
+      "repo": "textualize/rich",
+      "number": 3897,
+      "url": "https://github.com/Textualize/rich/issues/3897",
+      "created_at": "2025-11-27T12:13:11Z",
+      "sha256": "307d07d41a80aaca3433f768cef48601de03cfa452df5a6a7a0af2715470228e",
+      "skip": false
+    },
+    {
+      "repo": "keleshev/schema",
+      "number": 345,
+      "url": "https://github.com/keleshev/schema/issues/345",
+      "created_at": "2026-03-11T05:24:51Z",
+      "sha256": "a556353cf35f23d48b3d9f614f231b4dc9b84295fe80a0f7e632a95c155702b3",
+      "skip": false
+    },
+    {
+      "repo": "rspeer/python-ftfy",
+      "number": 97,
+      "url": "https://github.com/rspeer/python-ftfy/issues/97",
+      "created_at": "2018-05-31T18:40:13Z",
+      "sha256": "4089f94e36b9b90f79cecc48284d285dc6de3cdf1920ec5082b9ea7be973d628",
+      "skip": false
+    },
+    {
+      "repo": "mpmath/mpmath",
+      "number": 1273,
+      "url": "https://github.com/mpmath/mpmath/issues/1273",
+      "created_at": "2026-12-06T21:41:55Z",
+      "sha256": "e086c0e818e3d1bdc1d6bac2b6f71c3349285bfff2564b1e9d2d3e9dce5851c3",
+      "skip": false
+    },
+    {
+      "repo": "mpmath/mpmath",
+      "number": 1278,
+      "url": "https://github.com/mpmath/mpmath/issues/1278",
+      "created_at": "2026-12-10T00:44:55Z",
+      "sha256": "af45c3f42ace0e4d264c9d241e2fd372b14a86eec6606f3b1999be0ef6d52eae",
+      "skip": false
+    },
+    {
+      "repo": "uiri/toml",
+      "number": 308,
+      "url": "https://github.com/uiri/toml/issues/308",
+      "created_at": "2020-08-07T21:56:32Z",
+      "sha256": "43f8ba99fcf36a8200149ca277520c511fa35c2d92d8f9c1d93c2920e5e68549",
+      "skip": false
+    },
+    {
+      "repo": "facelessuser/soupsieve",
+      "number": 338,
+      "url": "https://github.com/facelessuser/soupsieve/issues/338",
+      "created_at": "2026-10-29T02:29:22Z",
+      "sha256": "2577b85bd530616f34073de0abb6de54a4387846d40944223079504178b7c0d9",
+      "skip": false
+    }
+  ]
+}

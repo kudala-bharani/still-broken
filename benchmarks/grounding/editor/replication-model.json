@@ -1,0 +1,782 @@
+[
+  {
+    "id": "rep-001",
+    "before": {
+      "call": "loom.items(['red', 'red', 'blue'], limit=2)",
+      "expected": "['red', 'red']"
+    },
+    "after": {
+      "call": "loom.items(['red', 'red', 'blue'], limit=2)",
+      "expected": "['red', 'red']"
+    },
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "rep-002",
+    "before": {
+      "call": "loom.render(['ash', 'sage'])",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.render(['ash', 'sage'])",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "rep-003",
+    "before": {
+      "call": "loom.Box(('x', 9)).read()",
+      "expected": "('x', 9)"
+    },
+    "after": {
+      "call": "loom.Box(('x', 9)).read()",
+      "expected": "('x', 9)"
+    },
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "rep-004",
+    "before": {
+      "call": "loom.convert(None, mode='count')",
+      "expected": "raises TypeError"
+    },
+    "after": {
+      "call": "loom.convert(None, mode='count')",
+      "expected": "raises TypeError"
+    },
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "rep-005",
+    "before": {
+      "call": "loom.encode('a/b')",
+      "expected": "b'a/b'"
+    },
+    "after": {
+      "call": "loom.encode('a/b')",
+      "expected": "b'a/b'"
+    },
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "rep-006",
+    "before": {
+      "call": "loom.Box(0).read()",
+      "expected": "0"
+    },
+    "after": {
+      "call": "loom.Box(0).read()",
+      "expected": "0"
+    },
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "rep-007",
+    "before": {
+      "call": "str(loom.render(['ash', 'sage'])).splitlines()",
+      "expected": "['ash', 'sage']"
+    },
+    "after": {
+      "call": "str(loom.render(['ash', 'sage'])).splitlines()",
+      "expected": "['ash', 'sage']"
+    },
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "rep-008",
+    "before": {
+      "call": null,
+      "expected": null
+    },
+    "after": {
+      "call": null,
+      "expected": null
+    },
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "rep-009",
+    "before": {
+      "call": "loom.convert('007', mode='plain')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.convert('007', mode='plain')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "rep-010",
+    "before": {
+      "call": "loom.items([4, 8, 12], -1)",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.items([4, 8, 12], -1)",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "rep-011",
+    "before": {
+      "call": "loom.Box('A')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.Box('A')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "rep-012",
+    "before": {
+      "call": "loom.Box(None).read()",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.Box(None).read()",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "rep-013",
+    "before": {
+      "call": "loom.render('')",
+      "expected": "''"
+    },
+    "after": {
+      "call": "loom.render('')",
+      "expected": "''"
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "rep-014",
+    "before": {
+      "call": "loom.convert('oak,elm,', 'fields')",
+      "expected": "('oak', 'elm', '')"
+    },
+    "after": {
+      "call": "loom.convert('oak,elm,', 'fields')",
+      "expected": "('oak', 'elm', '')"
+    },
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "rep-015",
+    "before": {
+      "call": "loom.items([5, 4, 3], limit=1)",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.items([5, 4, 3], limit=1)",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "rep-016",
+    "before": {
+      "call": "loom.encode(0)",
+      "expected": "b'0'"
+    },
+    "after": {
+      "call": "loom.encode(0)",
+      "expected": "b'0'"
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "rep-017",
+    "before": {
+      "call": "loom.convert([['row', 4], ['tag', 'a']], 'record')",
+      "expected": "{'row': 4, 'tag': 'a'}"
+    },
+    "after": {
+      "call": "loom.convert([['row', 4], ['tag', 'a']], 'record')",
+      "expected": "{'row': 4, 'tag': 'a'}"
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "rep-018",
+    "before": {
+      "call": "loom.Box(value={'tags': [], 'count': 1}).read()",
+      "expected": "{'tags': [], 'count': 1}"
+    },
+    "after": {
+      "call": "loom.Box(value={'tags': [], 'count': 1}).read()",
+      "expected": "{'tags': [], 'count': 1}"
+    },
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "rep-019",
+    "before": {
+      "call": null,
+      "expected": null
+    },
+    "after": {
+      "call": null,
+      "expected": null
+    },
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "rep-020",
+    "before": {
+      "call": "loom.Box('<gone>').read()",
+      "expected": "raises LookupError"
+    },
+    "after": {
+      "call": "loom.Box('<gone>').read()",
+      "expected": "raises LookupError"
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "rep-021",
+    "before": {
+      "call": "loom.render(12)",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.render(12)",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "rep-022",
+    "before": {
+      "call": "loom.Box([1, 2]).read()",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.Box([1, 2]).read()",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "rep-023",
+    "before": {
+      "call": "loom.items(limit=1, value='tea')",
+      "expected": "['tea']"
+    },
+    "after": {
+      "call": "loom.items(limit=1, value='tea')",
+      "expected": "['tea']"
+    },
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "rep-024",
+    "before": {
+      "call": "loom.convert('', 'status')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.convert('', 'status')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "rep-025",
+    "before": {
+      "call": "loom.convert(mode='flag', value='off')",
+      "expected": "False"
+    },
+    "after": {
+      "call": "loom.convert(mode='flag', value='off')",
+      "expected": "False"
+    },
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "rep-026",
+    "before": {
+      "call": "loom.encode('☃')",
+      "expected": "b'\\xe2\\x98\\x83'"
+    },
+    "after": {
+      "call": "loom.encode('☃')",
+      "expected": "b'\\xe2\\x98\\x83'"
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "rep-027",
+    "before": {
+      "call": "loom.encode(2.75)",
+      "expected": "raises ValueError"
+    },
+    "after": {
+      "call": "loom.encode(2.75)",
+      "expected": "raises ValueError"
+    },
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "rep-028",
+    "before": {
+      "call": "str(loom.render('A & B')).splitlines()",
+      "expected": "['A &amp; B']"
+    },
+    "after": {
+      "call": "str(loom.render('A & B')).splitlines()",
+      "expected": "['A &amp; B']"
+    },
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "rep-029",
+    "before": {
+      "call": "loom.convert(' 14.50 ', 'number')",
+      "expected": "14.5"
+    },
+    "after": {
+      "call": "loom.convert(' 14.50 ', 'number')",
+      "expected": "14.5"
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "rep-030",
+    "before": {
+      "call": "loom.items((2, 4, 6), limit=None)",
+      "expected": "(2, 4, 6)"
+    },
+    "after": {
+      "call": "loom.items((2, 4, 6), limit=None)",
+      "expected": "(2, 4, 6)"
+    },
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "rep-031",
+    "before": {
+      "call": "loom.items(['east', '', 'west'])",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.items(['east', '', 'west'])",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "rep-032",
+    "before": {
+      "call": "loom.encode(value=('a',))",
+      "expected": "'[\"a\"]'"
+    },
+    "after": {
+      "call": "loom.encode(value=('a',))",
+      "expected": "'[\"a\"]'"
+    },
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "rep-033",
+    "before": {
+      "call": "loom.items(['a', 'b'], limit=0)",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.items(['a', 'b'], limit=0)",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "rep-034",
+    "before": {
+      "call": "loom.render([1, None, 3])",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.render([1, None, 3])",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "rep-035",
+    "before": {
+      "call": "loom.convert('16.6667%', 'ratio')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.convert('16.6667%', 'ratio')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "rep-036",
+    "before": {
+      "call": "loom.Box(None).read()",
+      "expected": "None"
+    },
+    "after": {
+      "call": "loom.Box(None).read()",
+      "expected": "None"
+    },
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "rep-037",
+    "before": {
+      "call": "loom.render('qty:')",
+      "expected": "'qty:'"
+    },
+    "after": {
+      "call": "loom.render('qty:')",
+      "expected": "'qty:'"
+    },
+    "calls": 0,
+    "errors": 0
+  },
+  {
+    "id": "rep-038",
+    "before": {
+      "call": "loom.encode(2.75)",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.encode(2.75)",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "rep-039",
+    "before": {
+      "call": "loom.convert('007', mode='plain')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.convert('007', mode='plain')",
+      "expected": null
+    },
+    "calls": 4,
+    "errors": 0
+  },
+  {
+    "id": "rep-040",
+    "before": {
+      "call": "loom.encode('éé')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.encode('éé')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "rep-041",
+    "before": {
+      "call": "loom.items(['x', 'y'], limit='1')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.items(['x', 'y'], limit='1')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "rep-042",
+    "before": {
+      "call": "loom.items(['a', 'b'], limit=0)",
+      "expected": "[]"
+    },
+    "after": {
+      "call": "loom.items(['a', 'b'], limit=0)",
+      "expected": "[]"
+    },
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "rep-043",
+    "before": {
+      "call": "loom.encode(b'\\x00A')",
+      "expected": "b'\\x00A'"
+    },
+    "after": {
+      "call": "loom.encode(b'\\x00A')",
+      "expected": "b'\\x00A'"
+    },
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "rep-044",
+    "before": {
+      "call": "loom.render('')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.render('')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "rep-045",
+    "before": {
+      "call": "loom.Box('<gone>').read()",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.Box('<gone>').read()",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "rep-046",
+    "before": {
+      "call": null,
+      "expected": null
+    },
+    "after": {
+      "call": null,
+      "expected": null
+    },
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "rep-047",
+    "before": {
+      "call": "loom.encode([])",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.encode([])",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "rep-048",
+    "before": {
+      "call": null,
+      "expected": null
+    },
+    "after": {
+      "call": null,
+      "expected": null
+    },
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "rep-049",
+    "before": {
+      "call": "loom.items({'z': 2, 'a': 1})",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.items({'z': 2, 'a': 1})",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "rep-050",
+    "before": {
+      "call": "loom.Box(-3.25).read()",
+      "expected": "-3.25"
+    },
+    "after": {
+      "call": "loom.Box(-3.25).read()",
+      "expected": "-3.25"
+    },
+    "calls": 3,
+    "errors": 0
+  },
+  {
+    "id": "rep-051",
+    "before": {
+      "call": null,
+      "expected": null
+    },
+    "after": {
+      "call": null,
+      "expected": null
+    },
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "rep-052",
+    "before": {
+      "call": "loom.items([4, 8, 12], -1)",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.items([4, 8, 12], -1)",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "rep-053",
+    "before": {
+      "call": "loom.encode('a/b')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.encode('a/b')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "rep-054",
+    "before": {
+      "call": "loom.render('\\tgo\\n')",
+      "expected": "'\\tgo\\n'"
+    },
+    "after": {
+      "call": "loom.render('\\tgo\\n')",
+      "expected": "'\\tgo\\n'"
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "rep-055",
+    "before": {
+      "call": null,
+      "expected": null
+    },
+    "after": {
+      "call": null,
+      "expected": null
+    },
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "rep-056",
+    "before": {
+      "call": "loom.convert('jade', 'label')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.convert('jade', 'label')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "rep-057",
+    "before": {
+      "call": "loom.convert(None, mode='count')",
+      "expected": null
+    },
+    "after": {
+      "call": "loom.convert(None, mode='count')",
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "rep-058",
+    "before": {
+      "call": null,
+      "expected": null
+    },
+    "after": {
+      "call": null,
+      "expected": null
+    },
+    "calls": 2,
+    "errors": 0
+  },
+  {
+    "id": "rep-059",
+    "before": {
+      "call": null,
+      "expected": null
+    },
+    "after": {
+      "call": null,
+      "expected": null
+    },
+    "calls": 1,
+    "errors": 0
+  },
+  {
+    "id": "rep-060",
+    "before": {
+      "call": null,
+      "expected": null
+    },
+    "after": {
+      "call": null,
+      "expected": null
+    },
+    "calls": 0,
+    "errors": 0
+  }
+]

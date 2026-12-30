@@ -1,0 +1,16 @@
+Click archive transfer sample
+Selection rules sealed 2026-12-28T23:22:10Z before retrieval.
+Coverage transfer plan SHA-256 5e4dfec5e5e378d4f4fbd1f74a50043b7a1175d3b882c88f893b1e5792bccb9d.
+Prior exclusion union SHA-256 d40e207d4402dbc626a7648a2a49a8fa961910f8309c8d76d04d1c852f4b578e.
+
+Use read-only GitHub connector search_issues. Only original public issue title and body, both states. No content, programming, version, topic, label or keyword filters. Exclude pull requests. No linked context, comments, execution, interpretation or manual selection. The common creation cutoff is 2026-12-28T22:10:51Z.
+
+Use repo:pallets/click is:issue created:YYYY-01-01T00:00:00Z..YYYY-12-31T23:59:59Z. Work from 2023 through 2014 inclusive. Retain up to 15 of the newest remaining eligible public reports per UTC calendar year. No transfer of unused quota to a different year.
+
+Request 100 results per call, sorted by creation descending. Advance on a full page using the oldest timestamp inclusively, deduplicating overlapping identities. If further results are needed after a short page, check strictly earlier, subtracting one second from the upper bound. Stop once the quota and all boundary ties are covered or the search is exhausted. Record any irrecoverable paging limitation. Rank by descending UTC creation timestamp then higher issue number. Resume paging if deduplication removes a required row. No redistribution.
+
+Exclude every identity and digest in benchmarks/coverage-expansion-exclusions.json, the prior union including all six earlier samples. Include normalized hashes of excluded identities encountered during collection. Deduplicate retained normalized hashes. Excess unreviewed hits are not prior study records. Collect Click first, Python-Markdown second and python-dateutil third. Also exclude from each later sample all retained identities and normalized hashes from earlier samples, including withheld reports, and newly observed prior hashes. Keep all three samples separate.
+
+Require a matching upstream issue URL, repository, positive number and timestamp. Convert null body to empty. Require a nonblank title up to 512 characters, raw body up to 32000 characters and at most 31980 with the stripped title. Reject NUL and unpaired surrogate. Use SHA-256 of UTF-8 title and body separately stripped with Python str.strip(), nonempty parts joined with two LF characters. Keep case and internal line endings. Require 4 to 32000 characters of normalized text. Raw HTTP response size unavailable.
+
+Apply conservative automated screening for security reports, CVEs, exploits, cross-site scripting, exposed secrets and other sensitive subjects. Avoid flagging neutral syntax or tests on that basis alone. Withheld reports consume quota and count in the denominator. Store only identity, creation time, normalized hash, skip flag and empty title and body for those reports. Keep unedited title and body otherwise. Retain documentation, questions, requests, difficult and unrelated reports. Record search counts, age, gaps, digest checks and limitations. Freeze methods, sources, exclusions and inputs before triage, prediction or review.

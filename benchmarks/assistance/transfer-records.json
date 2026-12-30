@@ -1,0 +1,5032 @@
+{
+  "seal": {
+    "plan": "2bc6df3f714615f02475fd6437071422398a16c3917ba0013df28f4b6eff9fad",
+    "at": "2026-12-29T04:49:02+00:00",
+    "records": {
+      "T01-original.json": "7509a1c75502ae67a4e85c6a1863579dcf0672680f316fe23c9188842dea810e",
+      "T01-rules.json": "5a22cbdb7ea5951744eff367b351919c859201b2da8208637a465d98eb02a8f2",
+      "T01-local.json": "181068d6a0e1af5343aa213336d2cf1eeec6aad23d36d4c6af6453a536c44d93",
+      "T02-original.json": "c35d900530fd4aaec7cd5dc3c3d1500270813061d1b636b9dc1a5f1857b5c899",
+      "T02-rules.json": "716e9d121a07295e916b73a9982dd9b9ca410f1fc6c6e6f1617408b7fdd5119f",
+      "T02-local.json": "bfb0a9a4644c8c476240bd13835909f6d998fe48013c48737688e747abdc17e8",
+      "T03-original.json": "e57423786e1aceb687481da76cef3624d8ec51ab302054a3d31e42a1d50c7425",
+      "T03-rules.json": "d88c1bf11167bcfd693736d14c58aa4c9bec92e96a2cdb6a3b8eca84eb522a08",
+      "T03-local.json": "63069def76fd481dbaad8bb6121455075f7f804b92fd313105cadcb3b99c3419",
+      "T04-original.json": "308e6a58402b1c716c2670f5bdd5ee66c5bcf90d99f6e068d10f86d00ba85cec",
+      "T04-rules.json": "22b6637d461bde4f4d4788985b2b2836001b49f1405b7759169d73ba65751a33",
+      "T04-local.json": "345d8c5f905136c7f3b3b35f3b188d658c0342458f703351a9cf2b7b8bc7474f",
+      "T05-original.json": "46fb53e3f83b37fb6e5e2f1c9c448676b7c1a45d9c514a314a2e81ba4cd6c9ec",
+      "T05-rules.json": "1f18cd5f79f56fcee54fc620680e1cbad04759881ae0b0de67fd2114731ffe94",
+      "T05-local.json": "2f23308c30e05bbf353ef2996ca0bd8307200e5eee46ea07019922cfb4242382",
+      "T06-original.json": "58a4714f8e48e971c53027caf98740051edc2a2b6e127821731ce1e839f1e6a0",
+      "T06-rules.json": "6a63145d9621d02d85f45b7f9b07a33fd2e78f36ab27e21827d26008d80ba0eb",
+      "T06-local.json": "8a0180b9474ebc905f3d0a59d0a083f86572529f9a1ff272b5421c523e002023",
+      "T07-original.json": "060684dbe8478b5583e4157ae820a56d89fd581111850b51a81bf5852bd923bf",
+      "T07-rules.json": "0a1c33390b909fed533306630a7008a034350fd898ced7d45977d2fb08748817",
+      "T07-local.json": "52812eee7565f3a23a3aa3d1fb2da532a37fa1e776af26d6ce3715ec13c9fd7c",
+      "T08-original.json": "3667b3277001f0c965a9627f192c913313ac0b997b1324280d4a040f079efe3b",
+      "T08-rules.json": "e2d93596fdfa3c11b2daf925938b1cbb084ef124796b1366ea1b4aeab029cac3",
+      "T08-local.json": "ee67778ea35af181dd1c503a247c89f41342010813764f178f8e2b4e08da443a",
+      "T09-original.json": "e945fdfcae8050c0508035950b1f4e2f27ffce51bae80cd434c583a2ca22559f",
+      "T09-rules.json": "8f77803a759bf44caeeed7701e382281a2fbc9d96d2eaa2a86b9c35e446cd58f",
+      "T09-local.json": "26bc6f7a461a149990696d18f33585b5c9dd38be7b5adf9a1e1a7c7c45253a5c",
+      "T10-original.json": "a023306cc585f447384cd4d0b54b930651bf2c63eba78d9d3814bbfca7dbf389",
+      "T10-rules.json": "9fe8158be185d1916abc2d81c72dd26a83c62572d4ad19bcf01424002ba04ef2",
+      "T10-local.json": "06a8a5206ea67ff692517c83c8b1ebd389c1a92bd7ea6e8e3046712a051ce094",
+      "T11-original.json": "0b6d722e99ce79b05d7bb1054f0528d6d91109cd05cc484a82f8c26bc0fb829c",
+      "T11-rules.json": "88685b4cdc8dfa23555a8d9d4ac360f2c2bf58c681a628c2f117ec54539166cb",
+      "T11-local.json": "1fe5dd2cd9a5bb5afd440cca6eb83de06f8c42f3e34e9eb4227fee3e068071df",
+      "T12-original.json": "3aeade7b0c13a854d1ea3bd42061178f0096c46a8139798e0a7afe7d8790c9bb",
+      "T12-rules.json": "a335bc5b6fb2f431aa9edd14fb783674d1a5fa3d418f19abaefc3fce1a28bc77",
+      "T12-local.json": "d3a2e2519f9c4feb3996485483947aefac4e525863469c67a354830248f945a8",
+      "T13-original.json": "f018702e2498ceeb137eca605f509108f0f9d885c31adf755317aa6c79aee540",
+      "T13-rules.json": "1a722a71c91f23f99310115b48d771aa2e9869e0592c115cd3ec143842f4b4c9",
+      "T13-local.json": "9b88a7017ca64e6d110a0bd6b5e09a4e887b48e324d7ef651c6c068900f5be23",
+      "T14-original.json": "9fd1f18f58524d8e1d4f6dc225783216e3bb5cad9f53adae31cf7b9c397a3a4d",
+      "T14-rules.json": "3bdec04ffa46a264869cf2fcebc42e9b21a369c6658aab8bce8bfdfe956b6d71",
+      "T14-local.json": "4a56ffec588d50e41d279241c835a797a9f0f6378ac7e45fe3bb951a33f4ac90",
+      "T15-original.json": "03c10b12ab496bb53b6623291eb9adef1fc3cfc2154560f91c750e0ae3484c11",
+      "T15-rules.json": "0d635f631d1c98c87188bfad1e922b12c5eb2d58337f642added759cc799732b",
+      "T15-local.json": "7a8733cb7fd2d14e49f157fda0f1b3679fe75f9af1d09a6212a5fc4464360cf4",
+      "T16-original.json": "d9adbbc20ddf27652fcb29a060e491219007407fe2d7d5223b048d38321d0d13",
+      "T16-rules.json": "f0a78dee1bc617b9ac9c37ec076d79afd379bdda89fba209ae231d221e91230c",
+      "T16-local.json": "09d07cb54e3ad333a257f5b3538ec38fb410cd7548efd45649cc12de605a1cb9",
+      "T17-original.json": "08828c47b7f711ccc1d7c2dfb0313b79295b9854ae4675ee3ad908c3b61bb1c6",
+      "T17-rules.json": "59023c2c0c70daf1d2ccc8399e78966d73e0ce2dade2d8923543e7102bc0a227",
+      "T17-local.json": "015d36047bbc93a116d861b52ba398a78de40ba56806f991ee1cb46337c8856c",
+      "T18-original.json": "5026ddba3dab5e49aa5384b9b71126c84e60c7088cc3f3cd337b240565170da0",
+      "T18-rules.json": "c70d85aca84a4dc45447856ef041754f4339a1830ed4749c97d771b7df64af86",
+      "T18-local.json": "1fb4909b7641016f2b12b0bb34e7c08f3b790c7f72e3d6923ef58670070fe8a6",
+      "T19-original.json": "6d50698696e5812558d046a4e82eaa060ad806c2e27106d649db703c1310ce4c",
+      "T19-rules.json": "ea5934364465cd903297d538e702798563057cee604a68a7870e2ac480196592",
+      "T19-local.json": "80ab54be3f435297b5734f8104f51071edfa10ebf44bc88e3511e38d3e4cfbe1",
+      "T20-original.json": "268d6e7a7aa7a1d1d937f692c368c3815158acf089f3686721357e8d730d63de",
+      "T20-rules.json": "996bfa713887be0fe79a5b61150f40a19ae4365315cab75c73d39340ff5f60ba",
+      "T20-local.json": "aab40bd5fd8e6b9c62a8bbe8589ef1befb7c3a30df488537c206825fd270c423",
+      "T21-original.json": "2649ad2b7c98e21112bd9041e04513903c2ab28001c1834eeea1bc854cc7adaa",
+      "T21-rules.json": "bff8c011923fc74ac9ef08569055f944be42e030e13c186d674d7c0a8099b3cc",
+      "T21-local.json": "bff8c011923fc74ac9ef08569055f944be42e030e13c186d674d7c0a8099b3cc",
+      "T22-original.json": "387eb3b1a9986266432079034163b515f147d52ee9fbfadfae028f7553f60f02",
+      "T22-rules.json": "af5f36a63642de4f3045967761dfab680de9a1b20ba17acc05ec2fc12824c6d6",
+      "T22-local.json": "f16331b56a4825ac2429e801fb6ac4b81e06df2a590444a522730fef762f7ad5",
+      "T23-original.json": "3e94d86ee769e2e55eb759f38df9fc717a2df6d49b24ee7d6f66d9ac34c274f8",
+      "T23-rules.json": "3b5bdfa3ed7dbf9fd6454aad9ce05e469bee76f3ac034431f25155281d4a4f11",
+      "T23-local.json": "d93bcd306d39fada6f566668f32fc6c73dfcd245d63061352249c00b47a665bc",
+      "T24-original.json": "a31ced389e44c323507e2e2026c2c236e6b780b84e427e395594116dbf024661",
+      "T24-rules.json": "2fdc1e0f6cc868142bc0364d22f00e58999a9c33593501c2a81dd293b1d8fb3a",
+      "T24-local.json": "ae0ced0f51e2fd04891a228129be58abeaa64b46a66e9ba17dad93046446c68a",
+      "T25-original.json": "f4d43ae82f04016baf17008119aecbc9c09b81488fff02ec2b43bc0878781694",
+      "T25-rules.json": "6b3cd13f0ec2771723302fd10ffe8ec01278ea5ab62b48837e83e7c5be709b99",
+      "T25-local.json": "8072e617a92a8dd543f544a9ee94c1b14b9fedfda9a4ef5ed9658fdcad556502",
+      "T26-original.json": "c6f12fc25ad4e7f67c318c8c14ffc7d615a28c94648a6f966278850d0a432da3",
+      "T26-rules.json": "a7e91fbd6c0f8fc3fa07a5480fe404d616200f5526d1cc043a7afb0fdf34a959",
+      "T26-local.json": "27ff859d4953fbb70c99bf97b95ab1c0b871c533441118eafe3d5e9d27a46bad",
+      "T27-original.json": "6385c5504ed14790b086f875f42d0545afd6ed3f3b3956a37dafeae21db73088",
+      "T27-rules.json": "4dffee27583ebfbe410531c4e879a4969025fced97546206145b2bbd27c6a892",
+      "T27-local.json": "749fd9ad0dc72e4dda40c41c9bf5f139513b810d0d479b3a2b9a6a7fa33aeb5a",
+      "T28-original.json": "3615ab7220464a6d4132e8b4261843db5bf4ec1d754ff65c99188fb55d318c5d",
+      "T28-rules.json": "0c3ab2e34bd7aab7d465f1a18ba37858b3426a04aacd5ccf8a58f583801c048f",
+      "T28-local.json": "3f6e2dd1f9fb5832cdd1bfd5524ccfce90a68a3494703a297647eb792c1bc0bc",
+      "T29-original.json": "438302ad66c9bf9cd80dad747aea3e0c16b4fa22e3b19109f0852cb6443f8621",
+      "T29-rules.json": "0d635f631d1c98c87188bfad1e922b12c5eb2d58337f642added759cc799732b",
+      "T29-local.json": "7a8733cb7fd2d14e49f157fda0f1b3679fe75f9af1d09a6212a5fc4464360cf4",
+      "T30-original.json": "1426c980cce7fb137471347b638a680573dd250bcc426d3a41cde95eccd64761",
+      "T30-rules.json": "1c7c7fada88261f4865ba763fc83e12bc16e0f46125523e790b34483bfeb78a1",
+      "T30-local.json": "edbde543533cc6ecc84e3872fb223b18b5661c61080a4b26a33a02410a667ad3",
+      "T31-original.json": "34012ae5fb488146db61db867d8583387a45cc17e7c74feb5870e4df35fced16",
+      "T31-rules.json": "30a6fb1abf99360d90a49bee99cbc3ab14153e9df01af48aaf2fa19982d1964b",
+      "T31-local.json": "de616762fed8a8b958337aedfcde88ccc27e9c7013639b69f574f3f4879b4099",
+      "T32-original.json": "94db13317179c6d94a291b61e1dfd90582745af2b99f74474f798f3167fb696e",
+      "T32-rules.json": "662a37021c8c288fea8c4a83d8ea13cbd523790c36bfafae3470d0992f7754a3",
+      "T32-local.json": "662a37021c8c288fea8c4a83d8ea13cbd523790c36bfafae3470d0992f7754a3",
+      "T33-original.json": "32fd89ce1b055d1fa30df58bd276fa70b41f4d04bfaa32a8b7a6f9fcc7951af6",
+      "T33-rules.json": "9260eb0a1b7745b7760676f92d75c3cfb70b8ce9f47615f5e32972465ccab254",
+      "T33-local.json": "b5b30e5e92ba9c67361db77fcb214c258d662dfc546f90e107b4582ec4a0a73c",
+      "T34-original.json": "db0e90c2097a57a6baffc67fd066156442c851fd992263e9a6e5d58e91924714",
+      "T34-rules.json": "da1d74a186e981465c8d74568da4ce802374c6742300fbfeba40115ce93f9ad8",
+      "T34-local.json": "220085597d24dd8de227b1217defabbc6065b95109a5d679bfa83401e53484da",
+      "T35-original.json": "e8467fc295a0d57182e34cc9673d240ac06898cdb753210e92c825a7cf0d6ba0",
+      "T35-rules.json": "8aa55e3e46d086792e9eb432fa4584272dc0615cc50721fbdecbad95fd86d49b",
+      "T35-local.json": "cae4a69a2718dd1a7c59f6aff14b1e84ed5476603ae8a799c6b3d1cb097baef1",
+      "T36-original.json": "a0b4c3ea80a9ed4a2abc9ccccf7e7bfcb3501ee0d6729c18ef4dfc7eedfe06ee",
+      "T36-rules.json": "28f68cf7614925a1ad1f5b8770af5ffd6848d1b0d1ddec6f2063603a4d6fcbb4",
+      "T36-local.json": "50828e89ff9b4f5f56e39006767dedb76096e798632d5ad1c9a21b8f6063cb77",
+      "T37-original.json": "d770ebcc9c2b838d64c1e607c2464bad4c7d5f7bb82fb50228e747d2c5dbb0ff",
+      "T37-rules.json": "b0cdcc710337d32fa8d37be6271a4233f02071a00c3367caebed66f6dec3e11c",
+      "T37-local.json": "025a368f95ed05bc31456443ee56ccf7b0bb05309298b8fb9e19d56316502169",
+      "T38-original.json": "32fd89ce1b055d1fa30df58bd276fa70b41f4d04bfaa32a8b7a6f9fcc7951af6",
+      "T38-rules.json": "f03c14528600597a104685a35b3fbcd17cf40584b2ec5e53dbd26fb51d91b0d7",
+      "T38-local.json": "b5b30e5e92ba9c67361db77fcb214c258d662dfc546f90e107b4582ec4a0a73c",
+      "T39-original.json": "1c39cecd6daa7d4b1d36d4b47631900babe53d25b2e63d29bca9e7c782033e56",
+      "T39-rules.json": "0bb5fec38a8715d1a53852313a3e656feca0a1d92f225ef0dabbe0b2d5474115",
+      "T39-local.json": "6c0f9368978695f08d9424f7f1a3b960c24e471abac53e30cacb6fbe93750a7e",
+      "T40-original.json": "16de905cb179c260a1d94781078dad4df32f6099c3f7334067a0a3b7d10bb59b",
+      "T40-rules.json": "f681aaa167eacb08be875c4da1df361ca3db194662fd3f493e51c85a2bd46ac0",
+      "T40-local.json": "4a6960eea36992d844a3ebc068a9d974337fed2b0fe8894e10932ec1df2835c4",
+      "T41-original.json": "df561aa28eff6503ae8c69b42bb5f607453ee9af31de40a4bcb628ca38f55823",
+      "T41-rules.json": "305b1eaa71d07d0976cd6ac73156f9257fea7103a60b55b5532dece5f1d907b2",
+      "T41-local.json": "ae0ced0f51e2fd04891a228129be58abeaa64b46a66e9ba17dad93046446c68a",
+      "T42-original.json": "3615ab7220464a6d4132e8b4261843db5bf4ec1d754ff65c99188fb55d318c5d",
+      "T42-rules.json": "22b70b652bdcc8ff714c1b761539b2310629f8942eace58275ee721e7c79751b",
+      "T42-local.json": "3f6e2dd1f9fb5832cdd1bfd5524ccfce90a68a3494703a297647eb792c1bc0bc",
+      "T43-original.json": "00439f6c3a2b948d97e6b3b17f04559ada167fb202e121cd80d7abefbc43f438",
+      "T43-rules.json": "ddf880ab058d83fc2a55ce147ab2bb3af09bc931ad87eddda9848116bbcfdaf7",
+      "T43-local.json": "775981a61999db916d61adb20f472fb06ee500e3e84547053c2f86064bcf8423",
+      "T44-original.json": "9deb71dd6931e1ddbb3979846bc522ea7949e8a567d6f54e6b9b70aded95e837",
+      "T44-rules.json": "429ffce3fba2af0cced2cd594e04b1bf7065a282c0e3141554558ede0b404aae",
+      "T44-local.json": "1528cf797ec9ab2f77b5fc1b81c17d5a97f91779770affde584cbde2547e3ccf",
+      "T45-original.json": "1796cf45cabddc36b61c052389cea51da78362690c8ff60854e5333642049485",
+      "T45-rules.json": "e5fb0bf3c3fcca56f69738dd62f86676a0aa61ce2083e79dcacb9cc8599def6b",
+      "T45-local.json": "42da3bfc784e4bc346871506f2aac2d04c81e59427c8420436b70828fe2ca697",
+      "T46-original.json": "551e73b3cbd35b19d4d9bc96376450e2226483fb71be403d37b44da8c377faed",
+      "T46-rules.json": "0e4ccb411093dcbb6dfe45d8ebb219c392d3613edf26c687bae58fb2366f7048",
+      "T46-local.json": "0f766ae89c41b65fa962abd4cd20f2643eab812efdb69d80882052476af1ee40",
+      "T47-original.json": "3a08e6d2c59c11d61eb9d1ddd7c0fba94dd000f59b2a22c96c511d250654f729",
+      "T47-rules.json": "7b8f66c48e1fc063b8e9ccb0a4236556f37773e00b5479689ab5505229170d3c",
+      "T47-local.json": "10e7a455658ec456b495167b25192addcd344328c32bfbdc6a1dbbc4c56d1940",
+      "T48-original.json": "40c4422562b0d6fa499af7768940c396960a75e81a877e49a31e737c3515d3aa",
+      "T48-rules.json": "3b5bdfa3ed7dbf9fd6454aad9ce05e469bee76f3ac034431f25155281d4a4f11",
+      "T48-local.json": "d93bcd306d39fada6f566668f32fc6c73dfcd245d63061352249c00b47a665bc",
+      "T49-original.json": "69f5c3dde921dc6bb5f6ee6b69342321ca9b92e984fe20226088d95e69c9e19e",
+      "T49-rules.json": "212f7655ed7f6568e49eefe1c0a2c6eec5544c08efe6511fa0802d8b8fa7d229",
+      "T49-local.json": "57fe3caa05b94efa6211ec772e7a251401260e01aa3ac9b940fbed8d9df75935",
+      "T50-original.json": "6ab325e5adaf74821e41de004fb41dec85c7280c66eb32ffc571759b8c4ecc40",
+      "T50-rules.json": "0bb5fec38a8715d1a53852313a3e656feca0a1d92f225ef0dabbe0b2d5474115",
+      "T50-local.json": "6c0f9368978695f08d9424f7f1a3b960c24e471abac53e30cacb6fbe93750a7e",
+      "T51-original.json": "626877ff0bb6175f9a21dea74179d49749b7ff7b7bac090175521d163a99c320",
+      "T51-rules.json": "54d7146c7d20dc53a813c7e42b375758aaeddb25aa9155221f7046c67e103c4d",
+      "T51-local.json": "0737c4ffb9a448bce94b114f2a4bc66339551c3e5b4976eeba78d55d9874daa5",
+      "T52-original.json": "ce04f0360a8770ba664cfb7973175475db52bba5ac7288c9e63bf259d09a2a3c",
+      "T52-rules.json": "f83860120ea4581f0a7d9452eb59e460ce636e1fa6a9a2ee2188688279576222",
+      "T52-local.json": "81f6d2d2d347890b0ef8ec74a520708a26376b5a9239263bd8300247b721a5a0",
+      "T53-original.json": "867e6d202e23e232d9157bc436aa419c2aac08ad8c406a55db46874be6b1e9e8",
+      "T53-rules.json": "bce5b8db9c4661a01be8593f428af4ae0f5fede9f3bb0489dc1a0099c8d6ffd7",
+      "T53-local.json": "544c15fb196f0cce0ff583f5caa2d7947bcebfa3c9e5277d5bc951be07d4b692",
+      "T54-original.json": "338d4a07d8ae68dd3680a4ded6873e05ee008d08ae9a9444bd28f7b1cad1521e",
+      "T54-rules.json": "d2d7c4d065384bb534eff3cf723cc8e6543c960da1e94216a18eb00863cfbe92",
+      "T54-local.json": "3443c1d2c8c0baa66b954d315eeac12fad21ae68e6a74d2d6ffa75898fbca224",
+      "T55-original.json": "4e03bbdcc5c9b7f9d93847c02c9a2ff5b6eb12a4fdaca0bbffcb1ba15c2c6e5f",
+      "T55-rules.json": "814e640c30a37d0501daa008be136f534cd1c6e9d4d7c7043f4dca670143313c",
+      "T55-local.json": "9898fb50d079e5c3bf1c07b0865d1f9e8fcf7f7a4f4f46b334f0627144e42336",
+      "T56-original.json": "b033a651950723c694c2e820600e8517e34e998fa66f26869950ec8556e15fb5",
+      "T56-rules.json": "6aa8297d41c0869490ff8a0b52034fad0d9e09d6e331e8b710ad906cff4822d1",
+      "T56-local.json": "25c472b59730c62d293e48c937cb437b77ae1883674b80cbd935ce09d5d5fdbb",
+      "T57-original.json": "6615b0fb9336bc9b483b5644cfb2b967c4342c2e30efcf9c1471de9a6d429e59",
+      "T57-rules.json": "c0c0f0ed73c44314b8bde1b2b100ccf4d2d96bc7ccf87b6f569d43d0a9f28615",
+      "T57-local.json": "513aa995ec3e3cc89ebc7739989d138e2bd6c51853bea0dcb47fc2a86cbde103",
+      "T58-original.json": "767a540c559650975395f65570837448cefaf4402c74a53ece7ad8e81879fb43",
+      "T58-rules.json": "fa9476c8b05670cb72f848391e7476cc45db63ecfb7ddf2ad6fc6a474dc8b998",
+      "T58-local.json": "e41543f729d55520630bc1204fa4c0a61c14d5d15b8e0b184b2151e8f1aacf0d",
+      "T59-original.json": "9deb71dd6931e1ddbb3979846bc522ea7949e8a567d6f54e6b9b70aded95e837",
+      "T59-rules.json": "980ab7d733f13965123f45e7a14347980b08c8eb5277be048e1c586e9d6821f7",
+      "T59-local.json": "f52a470bd9b9378735a97e49a5f015c65a753055039fa4bca6e2d094d67af90c",
+      "T60-original.json": "d8acddb0a8cab2689d9a2540430a1ad4e84b941a25c77ab7810be2e86702ffb7",
+      "T60-rules.json": "4875a7d99aff60ed79ad5ac302f29a5a03571fddb6bf84f70215d6e8887a7035",
+      "T60-local.json": "984e37e96d8ad62e657f4ca1bf4f9e20d4f5fd542d0406218be89de06b34a3ed",
+      "T61-original.json": "2b59479e5e3c5f436cf38ca907a306ad94a54f03fe83feb8b941edb4743363fa",
+      "T61-rules.json": "67768d9b94677ef487b8e399c8bf411e89e9c19d3edceea07a959d8c5a725a39",
+      "T61-local.json": "98cc3d5c0f59fc5e65bca03198846836c23a98bac6112064f093392d2cc95beb",
+      "T62-original.json": "a1f9cbfd5f0f2e463dc7a83e404b28cbfd9e09d05f4ab3e86bfeddd5afd389b3",
+      "T62-rules.json": "e5fb0bf3c3fcca56f69738dd62f86676a0aa61ce2083e79dcacb9cc8599def6b",
+      "T62-local.json": "42da3bfc784e4bc346871506f2aac2d04c81e59427c8420436b70828fe2ca697",
+      "T63-original.json": "5021f83f091387c177bbf3a7dc3934da9f487cedaea1dd4142fcbc478a5627e6",
+      "T63-rules.json": "a4559f666132797a24a5dce39000428f343c675974570fd2815425b629739e47",
+      "T63-local.json": "1f7395128b9f3665def00904af6212036284102f56224e884a6b6f1b1def7564",
+      "T64-original.json": "0045ed7ef9fd7be31c56308cf54cf978143775023ec96e2a3d3ab055b114615f",
+      "T64-rules.json": "e0e6bbe8dda77f7083f1ef3b56d128f60dd932434e4751135e2ca38e3c3361a0",
+      "T64-local.json": "aae2342b2c613a85ba9ad6bb96912763fe2dcc63b90e02ba668089835bfafa19",
+      "T65-original.json": "54db47c97073947b446c32d4348c653221ecaf158621acd9b73125f0b5dfb2db",
+      "T65-rules.json": "54d7146c7d20dc53a813c7e42b375758aaeddb25aa9155221f7046c67e103c4d",
+      "T65-local.json": "0737c4ffb9a448bce94b114f2a4bc66339551c3e5b4976eeba78d55d9874daa5",
+      "T66-original.json": "2a404d9b6dbd6e22d3d6434a0418a7a7489c1252d50ae2a243b679315b2a457e",
+      "T66-rules.json": "4cd1a2a6426ec16b76cf6b944f328061fca786af61cac2c48ce0ca8082f2251f",
+      "T66-local.json": "14c2453fe2c81d2aedd3460fc78096fdaf1e28491bb28aa22cc8315cf39b3fa2",
+      "T67-original.json": "6cdc7c10cbf0ea66f685bf732b7284c79c3d5bf3bef8786dd15c1a809dc5650d",
+      "T67-rules.json": "318ee1308b8f8599a84b2175c90a08a84340022064d2dc00c9b611e2c6cdb308",
+      "T67-local.json": "ac48ef936abcef0a0a881e35b552ca1825419dbda9b482155be2a948ab846342",
+      "T68-original.json": "2cf7459b9f66c7a8507a394e6fdb564ffec37a170696abb20924304527fe03b1",
+      "T68-rules.json": "1c93f2e58e8c5a4d820ead07ad17773d6d36afabd7113d441cbd3750770382b7",
+      "T68-local.json": "4662096370bbfd3135a6ffa22f174f1c2f1f08f69ff133fd6a1e77964c3b3391",
+      "T69-original.json": "71b069db7abfec9d46b60df297c97157e294e16c672d169dd6b495b50edd395a",
+      "T69-rules.json": "e22ae91e80215d0311a9ca827a65bab9f8954efc3650131c42f08c3e4caf62a7",
+      "T69-local.json": "d8c1285c2eaeedb9f8e15db5667962a9be2d0cd83ab16577fa9cc41c38ac026b",
+      "T70-original.json": "767a540c559650975395f65570837448cefaf4402c74a53ece7ad8e81879fb43",
+      "T70-rules.json": "fa9476c8b05670cb72f848391e7476cc45db63ecfb7ddf2ad6fc6a474dc8b998",
+      "T70-local.json": "e41543f729d55520630bc1204fa4c0a61c14d5d15b8e0b184b2151e8f1aacf0d",
+      "T71-original.json": "b06cc45861d499b3f0dc0e65b1b73a09d409407b879ce0ab23fa4e73cac49b55",
+      "T71-rules.json": "4c1ec3e9001bf22811d6c7e53614cb9bd9424babcf801b1c5220624bc34810ed",
+      "T71-local.json": "3c77df431b3e20a01c8d4755bc96425afa7bfdd38f84dbcbf81cee2d6c985132",
+      "T72-original.json": "41b94eb6a203721bf9506d11d1bfe17849f110a4b3b64fd34e8565ee0a187827",
+      "T72-rules.json": "36495b8e19e06510df5942cdfd95ba250b421bfd06c2ed9fddc0b5846cc6f0b1",
+      "T72-local.json": "f6602d965e2230f8f0b64f9086b2783c983f05ac2f5fa8917bc65894550cbcdb",
+      "T73-original.json": "2675e75487c1bd3212bc999b3674b135c9cbb0be9211b34b7bcd9ac67a4076b6",
+      "T73-rules.json": "ddf880ab058d83fc2a55ce147ab2bb3af09bc931ad87eddda9848116bbcfdaf7",
+      "T73-local.json": "4a244fc37bf5f1797ab20fab84d76ba7890cb9b12cad28e7d82be74c593e83ca",
+      "T74-original.json": "b6b037aed91a3d447839c563f20d3fe532a52c00a9ca08ab357fd1afee0bcabc",
+      "T74-rules.json": "6f20e282d06caf0910035062005c8f7f4d8ff60b249b335587cd8037e927f760",
+      "T74-local.json": "76243ff13f4fa1d30e1ee1e380eac0652397682b4793b603df6be059dcf87fc5",
+      "T75-original.json": "e3548c0628d39b5387d6029bd682f296badef3214edd9bd34fa1620f9282ea18",
+      "T75-rules.json": "67768d9b94677ef487b8e399c8bf411e89e9c19d3edceea07a959d8c5a725a39",
+      "T75-local.json": "98cc3d5c0f59fc5e65bca03198846836c23a98bac6112064f093392d2cc95beb",
+      "T76-original.json": "40e1f07cc3c1bde8469c3c4e0f1b787d563581fb577cf87361b7a2722b4ce54f",
+      "T76-rules.json": "1e1dede20682c5873e137559d3404b575e2f4d269f8056cac43c79436187ef91",
+      "T76-local.json": "bca7733b5f1f29f5ff39128a1f94da9a72aa10585dd5a68fc607142a3204a29d",
+      "T77-original.json": "da15523ce34b1548931ed0de2f9de5a536f54bc83f1c130db99d6ce7f5d5e1ad",
+      "T77-rules.json": "b0ca681ba5933043725c295495501ffb823a81e32b886f5dc908b304e535f6e7",
+      "T77-local.json": "03c008e53d1ed1c6849207a00e9f9dcd0eb8802c0ae05ac57ae3e4f7a0a4df44",
+      "T78-original.json": "de5c8b6cade765abbcfac07f8fb068810f2a96b66faffd00142b7fbea75727e1",
+      "T78-rules.json": "f8b207c92b0d61c73f883d89b7d4039cb0613c7cbab2bc208f4be741c5ed51ba",
+      "T78-local.json": "0489b536f3a6e241ae9045960e3e22a173bbc5f7532b793be66e2b58a7e60444",
+      "T79-original.json": "3a423b9d7442721c9ae9262fa64c9ca86ae4c1bb7895355ab73ce061ea6f8dfc",
+      "T79-rules.json": "e0e6bbe8dda77f7083f1ef3b56d128f60dd932434e4751135e2ca38e3c3361a0",
+      "T79-local.json": "aae2342b2c613a85ba9ad6bb96912763fe2dcc63b90e02ba668089835bfafa19",
+      "T80-original.json": "77788e6eb1c14940611b7ef968e6eb90c0f959abef17ca5ad22e9514f5900501",
+      "T80-rules.json": "07a8ff18724f2d9a30400e0ce98951abed9b0ce6f40b2feef2884543bc9f8dbe",
+      "T80-local.json": "c9b2c09961203728a442c977be66ca909b7cf2e06601d465d625defded935bf3"
+    }
+  },
+  "records": {
+    "T01-original.json": {
+      "info": {
+        "call": "clean_caption(\"  #  \")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 33
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T01-rules.json": {
+      "info": {
+        "call": "clean_caption(\"  #  \")",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 34
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T01-local.json": {
+      "info": {
+        "call": "clean_caption(\"  #  \")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 36
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T02-original.json": {
+      "info": {
+        "call": "split_relay(\"red@ship@sea\")",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/1",
+        "candidate": {
+          "kind": "value",
+          "literal": "('red', 'ship@sea')",
+          "line": 7,
+          "end": 7,
+          "quote": "assert route == (\"red\", \"ship@sea\")"
+        },
+        "elapsed_ms": 352
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 437,
+        "output_tokens": 6,
+        "model_ms": 321,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T02-rules.json": {
+      "info": {
+        "call": "split_relay(\"red@ship@sea\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "offered",
+        "version": "result-review/2",
+        "candidate": {
+          "kind": "value",
+          "literal": "('red', 'ship@sea')",
+          "line": 7,
+          "end": 7,
+          "quote": "assert route == (\"red\", \"ship@sea\")"
+        },
+        "elapsed_ms": 37
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T02-local.json": {
+      "info": {
+        "call": "split_relay(\"red@ship@sea\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "offered",
+        "version": "result-review/2",
+        "candidate": {
+          "kind": "value",
+          "literal": "('red', 'ship@sea')",
+          "line": 7,
+          "end": 7,
+          "quote": "assert route == (\"red\", \"ship@sea\")"
+        },
+        "elapsed_ms": 34
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T03-original.json": {
+      "info": {
+        "call": "tick_delta(\"00:04\", \"00:01\")",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/1",
+        "candidate": {
+          "kind": "value",
+          "literal": "-3",
+          "line": 6,
+          "end": 6,
+          "quote": "    self.assertEqual(tick_delta(\"00:04\", \"00:01\"), -3)"
+        },
+        "elapsed_ms": 373
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 474,
+        "output_tokens": 6,
+        "model_ms": 342,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T03-rules.json": {
+      "info": {
+        "call": "tick_delta(\"00:04\", \"00:01\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "offered",
+        "version": "result-review/2",
+        "candidate": {
+          "kind": "value",
+          "literal": "-3",
+          "line": 6,
+          "end": 6,
+          "quote": "    self.assertEqual(tick_delta(\"00:04\", \"00:01\"), -3)"
+        },
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T03-local.json": {
+      "info": {
+        "call": "tick_delta(\"00:04\", \"00:01\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "offered",
+        "version": "result-review/2",
+        "candidate": {
+          "kind": "value",
+          "literal": "-3",
+          "line": 6,
+          "end": 6,
+          "quote": "    self.assertEqual(tick_delta(\"00:04\", \"00:01\"), -3)"
+        },
+        "elapsed_ms": 34
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T04-original.json": {
+      "info": {
+        "call": "wrap_banner(\"ECHO\", 6)",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 30
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T04-rules.json": {
+      "info": {
+        "call": "wrap_banner(\"ECHO\", 6)",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 36
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T04-local.json": {
+      "info": {
+        "call": "wrap_banner(\"ECHO\", 6)",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 34
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T05-original.json": {
+      "info": {
+        "call": "scan_marker(b\"\\x1b\")",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/1",
+        "candidate": {
+          "kind": "value",
+          "literal": "50",
+          "line": 6,
+          "end": 6,
+          "quote": "Desired result: scan_marker(b\"\\x1b\") should finish within 50 ms."
+        },
+        "elapsed_ms": 347
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 420,
+        "output_tokens": 6,
+        "model_ms": 316,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T05-rules.json": {
+      "info": {
+        "call": "scan_marker(b\"\\x1b\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 34
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T05-local.json": {
+      "info": {
+        "call": "scan_marker(b\"\\x1b\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 34
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T06-original.json": {
+      "info": {
+        "call": "section_rows(\"Map\\n\\n\\n \")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 30
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T06-rules.json": {
+      "info": {
+        "call": "section_rows(\"Map\\n\\n\\n \")",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 34
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T06-local.json": {
+      "info": {
+        "call": "section_rows(\"Map\\n\\n\\n \")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T07-original.json": {
+      "info": {
+        "call": "unit_label(1, locale=\"fr-short\")",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/1",
+        "candidate": {
+          "kind": "value",
+          "literal": "'1 essai'",
+          "line": 8,
+          "end": 8,
+          "quote": "    expected = \"1 essai\""
+        },
+        "elapsed_ms": 361
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 435,
+        "output_tokens": 6,
+        "model_ms": 328,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T07-rules.json": {
+      "info": {
+        "call": "unit_label(1, locale=\"fr-short\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "offered",
+        "version": "result-review/2",
+        "candidate": {
+          "kind": "value",
+          "literal": "'1 essai'",
+          "line": 8,
+          "end": 8,
+          "quote": "    expected = \"1 essai\""
+        },
+        "elapsed_ms": 39
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T07-local.json": {
+      "info": {
+        "call": "unit_label(1, locale=\"fr-short\")",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/2",
+        "candidate": {
+          "kind": "value",
+          "literal": "'1 essai'",
+          "line": 8,
+          "end": 8,
+          "quote": "    expected = \"1 essai\""
+        },
+        "elapsed_ms": 428
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 599,
+        "output_tokens": 6,
+        "model_ms": 389,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T08-original.json": {
+      "info": {
+        "call": "ingredient_id({\"unit\": \"g\"})",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/1",
+        "candidate": {
+          "kind": "exception",
+          "literal": "KeyError",
+          "line": 5,
+          "end": 5,
+          "quote": "Expected behavior for ingredient_id({\"unit\": \"g\"}): raise KeyError. The caller can then flag the row and keep going."
+        },
+        "elapsed_ms": 347
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 434,
+        "output_tokens": 6,
+        "model_ms": 314,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T08-rules.json": {
+      "info": {
+        "call": "ingredient_id({\"unit\": \"g\"})",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 38
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T08-local.json": {
+      "info": {
+        "call": "ingredient_id({\"unit\": \"g\"})",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/2",
+        "candidate": {
+          "kind": "exception",
+          "literal": "KeyError",
+          "line": 5,
+          "end": 5,
+          "quote": "Expected behavior for ingredient_id({\"unit\": \"g\"}): raise KeyError. The caller can then flag the row and keep going."
+        },
+        "elapsed_ms": 420
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 598,
+        "output_tokens": 6,
+        "model_ms": 385,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T09-original.json": {
+      "info": {
+        "call": "step_inverse(0)",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 31
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T09-rules.json": {
+      "info": {
+        "call": "step_inverse(0)",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T09-local.json": {
+      "info": {
+        "call": "step_inverse(0)",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T10-original.json": {
+      "info": {
+        "call": "path_pairs(\"a/b/c\", width=2)",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 31
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T10-rules.json": {
+      "info": {
+        "call": "path_pairs(\"a/b/c\", width=2)",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 34
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T10-local.json": {
+      "info": {
+        "call": "path_pairs(\"a/b/c\", width=2)",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 36
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T11-original.json": {
+      "info": {
+        "call": "field_count(\"a::::b::\", profile=\"aux\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 31
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T11-rules.json": {
+      "info": {
+        "call": "field_count(\"a::::b::\", profile=\"aux\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 36
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T11-local.json": {
+      "info": {
+        "call": "field_count(\"a::::b::\", profile=\"aux\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 37
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T12-original.json": {
+      "info": {
+        "call": "display_token(None)",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/1",
+        "candidate": {
+          "kind": "value",
+          "literal": "'None'",
+          "line": 7,
+          "end": 7,
+          "quote": "    assert token == \"None\""
+        },
+        "elapsed_ms": 349
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 420,
+        "output_tokens": 6,
+        "model_ms": 317,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T12-rules.json": {
+      "info": {
+        "call": "display_token(None)",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 38
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T12-local.json": {
+      "info": {
+        "call": "display_token(None)",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 36
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T13-original.json": {
+      "info": {
+        "call": "wrap_banner(\"ECHO\", 6)",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/1",
+        "candidate": {
+          "kind": "value",
+          "literal": "' ECHO \\n------\\n'",
+          "line": 9,
+          "end": 9,
+          "quote": "The first row looks right. The complete return string should be ' ECHO \\n------\\n', including the last LF."
+        },
+        "elapsed_ms": 368
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 430,
+        "output_tokens": 6,
+        "model_ms": 337,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T13-rules.json": {
+      "info": {
+        "call": "wrap_banner(\"ECHO\", 6)",
+        "conflict": false,
+        "route": "rules",
+        "state": "offered",
+        "version": "result-review/2",
+        "candidate": {
+          "kind": "value",
+          "literal": "' ECHO \\n------\\n'",
+          "line": 9,
+          "end": 9,
+          "quote": "The first row looks right. The complete return string should be ' ECHO \\n------\\n', including the last LF."
+        },
+        "elapsed_ms": 37
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T13-local.json": {
+      "info": {
+        "call": "wrap_banner(\"ECHO\", 6)",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/2",
+        "candidate": {
+          "kind": "value",
+          "literal": "' ECHO \\n------\\n'",
+          "line": 9,
+          "end": 9,
+          "quote": "The first row looks right. The complete return string should be ' ECHO \\n------\\n', including the last LF."
+        },
+        "elapsed_ms": 429
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 594,
+        "output_tokens": 6,
+        "model_ms": 392,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T14-original.json": {
+      "info": {
+        "call": "clean_caption(\"  #  \")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 31
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T14-rules.json": {
+      "info": {
+        "call": "clean_caption(\"  #  \")",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T14-local.json": {
+      "info": {
+        "call": "clean_caption(\"  #  \")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T15-original.json": {
+      "info": {
+        "call": "can_dock(\"B8\", status=\"offline\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 34
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T15-rules.json": {
+      "info": {
+        "call": "can_dock(\"B8\", status=\"offline\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T15-local.json": {
+      "info": {
+        "call": "can_dock(\"B8\", status=\"offline\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T16-original.json": {
+      "info": {
+        "call": "read_quarter(\"2030-Q5\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 33
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T16-rules.json": {
+      "info": {
+        "call": "read_quarter(\"2030-Q5\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T16-local.json": {
+      "info": {
+        "call": "read_quarter(\"2030-Q5\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T17-original.json": {
+      "info": {
+        "call": "mail_stub(\"Fête / Río\", ascii_only=False)",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 30
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T17-rules.json": {
+      "info": {
+        "call": "mail_stub(\"Fête / Río\", ascii_only=False)",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 34
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T17-local.json": {
+      "info": {
+        "call": "mail_stub(\"Fête / Río\", ascii_only=False)",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T18-original.json": {
+      "info": {
+        "call": "retry_limit(1)",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 31
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T18-rules.json": {
+      "info": {
+        "call": "retry_limit(1)",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T18-local.json": {
+      "info": {
+        "call": "retry_limit(1)",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T19-original.json": {
+      "info": {
+        "call": "parse_count(\"-2\")",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/1",
+        "candidate": {
+          "kind": "exception",
+          "literal": "ValueError",
+          "line": 10,
+          "end": 10,
+          "quote": "assert exc.type is ValueError"
+        },
+        "elapsed_ms": 352
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 444,
+        "output_tokens": 6,
+        "model_ms": 321,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T19-rules.json": {
+      "info": {
+        "call": "parse_count(\"-2\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 36
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T19-local.json": {
+      "info": {
+        "call": "parse_count(\"-2\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 37
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T20-original.json": {
+      "info": {
+        "call": "first_stencil([])",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/1",
+        "candidate": {
+          "kind": "value",
+          "literal": "None",
+          "line": 5,
+          "end": 5,
+          "quote": "What I want from that call is the Python value None. The string \"None\" ends up getting printed as part of the sheet."
+        },
+        "elapsed_ms": 340
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 407,
+        "output_tokens": 6,
+        "model_ms": 309,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T20-rules.json": {
+      "info": {
+        "call": "first_stencil([])",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 36
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T20-local.json": {
+      "info": {
+        "call": "first_stencil([])",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/2",
+        "candidate": {
+          "kind": "value",
+          "literal": "None",
+          "line": 5,
+          "end": 5,
+          "quote": "What I want from that call is the Python value None. The string \"None\" ends up getting printed as part of the sheet."
+        },
+        "elapsed_ms": 403
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 571,
+        "output_tokens": 6,
+        "model_ms": 367,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T21-original.json": {
+      "info": {
+        "call": "selected_codes(\"A9\")",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/1",
+        "candidate": {
+          "kind": "value",
+          "literal": "('A9',)",
+          "line": 6,
+          "end": 6,
+          "quote": "    assert got == (\"A9\",)"
+        },
+        "elapsed_ms": 339
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 410,
+        "output_tokens": 6,
+        "model_ms": 308,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T21-rules.json": {
+      "info": {
+        "call": "selected_codes(\"A9\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "offered",
+        "version": "result-review/2",
+        "candidate": {
+          "kind": "value",
+          "literal": "('A9',)",
+          "line": 6,
+          "end": 6,
+          "quote": "    assert got == (\"A9\",)"
+        },
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T21-local.json": {
+      "info": {
+        "call": "selected_codes(\"A9\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "offered",
+        "version": "result-review/2",
+        "candidate": {
+          "kind": "value",
+          "literal": "('A9',)",
+          "line": 6,
+          "end": 6,
+          "quote": "    assert got == (\"A9\",)"
+        },
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T22-original.json": {
+      "info": {
+        "call": "load_track(\"demo/\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 31
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T22-rules.json": {
+      "info": {
+        "call": "load_track(\"demo/\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T22-local.json": {
+      "info": {
+        "call": "load_track(\"demo/\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T23-original.json": {
+      "info": {
+        "call": "day_runs([0, 1, 2, 5, 6])",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 31
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T23-rules.json": {
+      "info": {
+        "call": "day_runs([0, 1, 2, 5, 6])",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T23-local.json": {
+      "info": {
+        "call": "day_runs([0, 1, 2, 5, 6])",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T24-original.json": {
+      "info": {
+        "call": "line_options(\"\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 30
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T24-rules.json": {
+      "info": {
+        "call": "line_options(\"\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T24-local.json": {
+      "info": {
+        "call": "line_options(\"\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T25-original.json": {
+      "info": {
+        "call": "unit_label(1, locale=\"fr\")",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/1",
+        "candidate": {
+          "kind": "value",
+          "literal": "'1 essai'",
+          "line": 8,
+          "end": 8,
+          "quote": "    expected = \"1 essai\""
+        },
+        "elapsed_ms": 350
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 434,
+        "output_tokens": 6,
+        "model_ms": 316,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T25-rules.json": {
+      "info": {
+        "call": "unit_label(1, locale=\"fr\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "offered",
+        "version": "result-review/2",
+        "candidate": {
+          "kind": "value",
+          "literal": "'1 essai'",
+          "line": 8,
+          "end": 8,
+          "quote": "    expected = \"1 essai\""
+        },
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T25-local.json": {
+      "info": {
+        "call": "unit_label(1, locale=\"fr\")",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/2",
+        "candidate": {
+          "kind": "value",
+          "literal": "'1 essai'",
+          "line": 8,
+          "end": 8,
+          "quote": "    expected = \"1 essai\""
+        },
+        "elapsed_ms": 422
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 598,
+        "output_tokens": 6,
+        "model_ms": 388,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T26-original.json": {
+      "info": {
+        "call": "retry_limit(True)",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 31
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T26-rules.json": {
+      "info": {
+        "call": "retry_limit(True)",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T26-local.json": {
+      "info": {
+        "call": "retry_limit(True)",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 34
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T27-original.json": {
+      "info": {
+        "call": "field_count(\"a::::b::\", profile=\"aux\")",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/1",
+        "candidate": {
+          "kind": "value",
+          "literal": "2",
+          "line": 7,
+          "end": 7,
+          "quote": "    assert count == 2"
+        },
+        "elapsed_ms": 344
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 441,
+        "output_tokens": 6,
+        "model_ms": 314,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T27-rules.json": {
+      "info": {
+        "call": "field_count(\"a::::b::\", profile=\"aux\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T27-local.json": {
+      "info": {
+        "call": "field_count(\"a::::b::\", profile=\"aux\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T28-original.json": {
+      "info": {
+        "call": "read_stops(b\"7|3|\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 31
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T28-rules.json": {
+      "info": {
+        "call": "read_stops(b\"7|3|\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T28-local.json": {
+      "info": {
+        "call": "read_stops(b\"7|3|\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T29-original.json": {
+      "info": {
+        "call": "can_dock(\"B8\", status=\"offline\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 30
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T29-rules.json": {
+      "info": {
+        "call": "can_dock(\"B8\", status=\"offline\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T29-local.json": {
+      "info": {
+        "call": "can_dock(\"B8\", status=\"offline\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T30-original.json": {
+      "info": {
+        "call": "split_relay(\"red@ship@sea\")",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/1",
+        "candidate": {
+          "kind": "value",
+          "literal": "('red', 'ship@sea')",
+          "line": 7,
+          "end": 7,
+          "quote": "assert route == (\"red\", \"ship@sea\")"
+        },
+        "elapsed_ms": 350
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 445,
+        "output_tokens": 6,
+        "model_ms": 319,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T30-rules.json": {
+      "info": {
+        "call": "split_relay(\"red@ship@sea\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "offered",
+        "version": "result-review/2",
+        "candidate": {
+          "kind": "value",
+          "literal": "('red', 'ship@sea')",
+          "line": 7,
+          "end": 7,
+          "quote": "assert route == (\"red\", \"ship@sea\")"
+        },
+        "elapsed_ms": 36
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T30-local.json": {
+      "info": {
+        "call": "split_relay(\"red@ship@sea\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "offered",
+        "version": "result-review/2",
+        "candidate": {
+          "kind": "value",
+          "literal": "('red', 'ship@sea')",
+          "line": 7,
+          "end": 7,
+          "quote": "assert route == (\"red\", \"ship@sea\")"
+        },
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T31-original.json": {
+      "info": {
+        "call": "selected_codes(\"A9\")",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/1",
+        "candidate": {
+          "kind": "value",
+          "literal": "['A9']",
+          "line": 6,
+          "end": 6,
+          "quote": "    assert list(got) == [\"A9\"]"
+        },
+        "elapsed_ms": 336
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 416,
+        "output_tokens": 6,
+        "model_ms": 305,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T31-rules.json": {
+      "info": {
+        "call": "selected_codes(\"A9\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T31-local.json": {
+      "info": {
+        "call": "selected_codes(\"A9\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T32-original.json": {
+      "info": {
+        "call": "make_tile(3, 0)",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 31
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T32-rules.json": {
+      "info": {
+        "call": "make_tile(3, 0)",
+        "conflict": false,
+        "route": "rules",
+        "state": "offered",
+        "version": "result-review/2",
+        "candidate": {
+          "kind": "exception",
+          "literal": "ValueError",
+          "line": 6,
+          "end": 7,
+          "quote": "with self.assertRaises(ValueError):\n    make_tile(3, 0)"
+        },
+        "elapsed_ms": 34
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T32-local.json": {
+      "info": {
+        "call": "make_tile(3, 0)",
+        "conflict": false,
+        "route": "rules",
+        "state": "offered",
+        "version": "result-review/2",
+        "candidate": {
+          "kind": "exception",
+          "literal": "ValueError",
+          "line": 6,
+          "end": 7,
+          "quote": "with self.assertRaises(ValueError):\n    make_tile(3, 0)"
+        },
+        "elapsed_ms": 34
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T33-original.json": {
+      "info": {
+        "call": "tile_status(\"skip\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 31
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T33-rules.json": {
+      "info": {
+        "call": "tile_status(\"skip\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T33-local.json": {
+      "info": {
+        "call": "tile_status(\"skip\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T34-original.json": {
+      "info": {
+        "call": "mail_stub(\"Fête / Río\", ascii_only=True)",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 31
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T34-rules.json": {
+      "info": {
+        "call": "mail_stub(\"Fête / Río\", ascii_only=True)",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T34-local.json": {
+      "info": {
+        "call": "mail_stub(\"Fête / Río\", ascii_only=True)",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 34
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T35-original.json": {
+      "info": {
+        "call": "cell_preview(\"a\\\\tb\\\\n\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 31
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T35-rules.json": {
+      "info": {
+        "call": "cell_preview(\"a\\\\tb\\\\n\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T35-local.json": {
+      "info": {
+        "call": "cell_preview(\"a\\\\tb\\\\n\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T36-original.json": {
+      "info": {
+        "call": "share_load(8, 4)",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 31
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T36-rules.json": {
+      "info": {
+        "call": "share_load(8, 4)",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T36-local.json": {
+      "info": {
+        "call": "share_load(8, 4)",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 40
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T37-original.json": {
+      "info": {
+        "call": "margin_change(7, 8)",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/1",
+        "candidate": {
+          "kind": "value",
+          "literal": "-0.13",
+          "line": 5,
+          "end": 5,
+          "quote": "At the Python boundary, margin_change(7, 8) must return a float between -0.13 and -0.12. Any point in that interval is fine. The chart formatter takes care of the percent sign."
+        },
+        "elapsed_ms": 356
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 437,
+        "output_tokens": 6,
+        "model_ms": 325,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T37-rules.json": {
+      "info": {
+        "call": "margin_change(7, 8)",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T37-local.json": {
+      "info": {
+        "call": "margin_change(7, 8)",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/2",
+        "candidate": {
+          "kind": "value",
+          "literal": "-0.13",
+          "line": 5,
+          "end": 5,
+          "quote": "At the Python boundary, margin_change(7, 8) must return a float between -0.13 and -0.12. Any point in that interval is fine. The chart formatter takes care of the percent sign."
+        },
+        "elapsed_ms": 425
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 601,
+        "output_tokens": 6,
+        "model_ms": 388,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T38-original.json": {
+      "info": {
+        "call": "tile_status(\"skip\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 31
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T38-rules.json": {
+      "info": {
+        "call": "tile_status(\"skip\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 34
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T38-local.json": {
+      "info": {
+        "call": "tile_status(\"skip\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T39-original.json": {
+      "info": {
+        "call": "amount_text(1200, unit=\"kr\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 32
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T39-rules.json": {
+      "info": {
+        "call": "amount_text(1200, unit=\"kr\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T39-local.json": {
+      "info": {
+        "call": "amount_text(1200, unit=\"kr\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T40-original.json": {
+      "info": {
+        "call": "load_track(\"demo/\")",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/1",
+        "candidate": {
+          "kind": "exception",
+          "literal": "IsADirectoryError",
+          "line": 8,
+          "end": 8,
+          "quote": "Our API guide says this exact input must raise IsADirectoryError. This happens before the first file is read."
+        },
+        "elapsed_ms": 338
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 408,
+        "output_tokens": 6,
+        "model_ms": 307,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T40-rules.json": {
+      "info": {
+        "call": "load_track(\"demo/\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "offered",
+        "version": "result-review/2",
+        "candidate": {
+          "kind": "exception",
+          "literal": "IsADirectoryError",
+          "line": 8,
+          "end": 8,
+          "quote": "Our API guide says this exact input must raise IsADirectoryError. This happens before the first file is read."
+        },
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T40-local.json": {
+      "info": {
+        "call": "load_track(\"demo/\")",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/2",
+        "candidate": {
+          "kind": "exception",
+          "literal": "IsADirectoryError",
+          "line": 8,
+          "end": 8,
+          "quote": "Our API guide says this exact input must raise IsADirectoryError. This happens before the first file is read."
+        },
+        "elapsed_ms": 401
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 572,
+        "output_tokens": 6,
+        "model_ms": 366,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T41-original.json": {
+      "info": {
+        "call": "line_options(\"\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 31
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T41-rules.json": {
+      "info": {
+        "call": "line_options(\"\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 36
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T41-local.json": {
+      "info": {
+        "call": "line_options(\"\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T42-original.json": {
+      "info": {
+        "call": "read_stops(b\"7|3|\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 31
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T42-rules.json": {
+      "info": {
+        "call": "read_stops(b\"7|3|\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 34
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T42-local.json": {
+      "info": {
+        "call": "read_stops(b\"7|3|\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T43-original.json": {
+      "info": {
+        "call": "write_meter(65537)",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 31
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T43-rules.json": {
+      "info": {
+        "call": "write_meter(65537)",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T43-local.json": {
+      "info": {
+        "call": "write_meter(65537)",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 36
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T44-original.json": {
+      "info": {
+        "call": "podium([43, 44, 44])",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 31
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T44-rules.json": {
+      "info": {
+        "call": "podium([43, 44, 44])",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T44-local.json": {
+      "info": {
+        "call": "podium([43, 44, 44])",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T45-original.json": {
+      "info": {
+        "call": "arg_text(\"don't\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 30
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T45-rules.json": {
+      "info": {
+        "call": "arg_text(\"don't\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 36
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T45-local.json": {
+      "info": {
+        "call": "arg_text(\"don't\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T46-original.json": {
+      "info": {
+        "call": "unpack_lamp(\"G:0\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 31
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T46-rules.json": {
+      "info": {
+        "call": "unpack_lamp(\"G:0\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 36
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T46-local.json": {
+      "info": {
+        "call": "unpack_lamp(\"G:0\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T47-original.json": {
+      "info": {
+        "call": "ingredient_id({\"unit\": \"g\"})",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 350
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 427,
+        "output_tokens": 6,
+        "model_ms": 319,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T47-rules.json": {
+      "info": {
+        "call": "ingredient_id({\"unit\": \"g\"})",
+        "conflict": false,
+        "route": "rules",
+        "state": "offered",
+        "version": "result-review/2",
+        "candidate": {
+          "kind": "value",
+          "literal": "'g'",
+          "line": 5,
+          "end": 5,
+          "quote": "Expected behavior for ingredient_id({\"unit\": \"g\"}): raise an exception that the importer can catch. The caller can then flag the row and keep going."
+        },
+        "elapsed_ms": 37
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T47-local.json": {
+      "info": {
+        "call": "ingredient_id({\"unit\": \"g\"})",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 422
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 591,
+        "output_tokens": 6,
+        "model_ms": 387,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T48-original.json": {
+      "info": {
+        "call": "day_runs([0, 1, 2, 5, 6])",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 33
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T48-rules.json": {
+      "info": {
+        "call": "day_runs([0, 1, 2, 5, 6])",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T48-local.json": {
+      "info": {
+        "call": "day_runs([0, 1, 2, 5, 6])",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T49-original.json": {
+      "info": {
+        "call": "scan_marker(b\"\\x1b\")",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/1",
+        "candidate": {
+          "kind": "exception",
+          "literal": "EOFError",
+          "line": 6,
+          "end": 6,
+          "quote": "Desired result: scan_marker(b\"\\x1b\") should raise EOFError."
+        },
+        "elapsed_ms": 343
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 418,
+        "output_tokens": 6,
+        "model_ms": 312,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T49-rules.json": {
+      "info": {
+        "call": "scan_marker(b\"\\x1b\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "offered",
+        "version": "result-review/2",
+        "candidate": {
+          "kind": "exception",
+          "literal": "EOFError",
+          "line": 6,
+          "end": 6,
+          "quote": "Desired result: scan_marker(b\"\\x1b\") should raise EOFError."
+        },
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T49-local.json": {
+      "info": {
+        "call": "scan_marker(b\"\\x1b\")",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/2",
+        "candidate": {
+          "kind": "exception",
+          "literal": "EOFError",
+          "line": 6,
+          "end": 6,
+          "quote": "Desired result: scan_marker(b\"\\x1b\") should raise EOFError."
+        },
+        "elapsed_ms": 420
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 582,
+        "output_tokens": 6,
+        "model_ms": 385,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T50-original.json": {
+      "info": {
+        "call": "amount_text(1200, unit=\"kr\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 31
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T50-rules.json": {
+      "info": {
+        "call": "amount_text(1200, unit=\"kr\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T50-local.json": {
+      "info": {
+        "call": "amount_text(1200, unit=\"kr\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T51-original.json": {
+      "info": {
+        "call": "pack_levels(0, 255)",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/1",
+        "candidate": {
+          "kind": "value",
+          "literal": "b'\\x00\\xff'",
+          "line": 9,
+          "end": 9,
+          "quote": "For this run the exact bytes I expect in packet are b'\\x00\\xff'. The firmware team gave me just one sample. I don't have a description of the wire format."
+        },
+        "elapsed_ms": 345
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 435,
+        "output_tokens": 6,
+        "model_ms": 313,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T51-rules.json": {
+      "info": {
+        "call": "pack_levels(0, 255)",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 36
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T51-local.json": {
+      "info": {
+        "call": "pack_levels(0, 255)",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T52-original.json": {
+      "info": {
+        "call": "make_tile(0, 3)",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 31
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T52-rules.json": {
+      "info": {
+        "call": "make_tile(0, 3)",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 37
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T52-local.json": {
+      "info": {
+        "call": "make_tile(0, 3)",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T53-original.json": {
+      "info": {
+        "call": "unpack_lamp(\"G:0\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 30
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T53-rules.json": {
+      "info": {
+        "call": "unpack_lamp(\"G:0\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T53-local.json": {
+      "info": {
+        "call": "unpack_lamp(\"G:0\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 36
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T54-original.json": {
+      "info": {
+        "call": "read_quarter(\"2030-Q5\")",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/1",
+        "candidate": {
+          "kind": "exception",
+          "literal": "ValueError",
+          "line": 11,
+          "end": 11,
+          "quote": "The parser should raise ValueError here. Our form wraps all validation errors for display."
+        },
+        "elapsed_ms": 345
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 436,
+        "output_tokens": 6,
+        "model_ms": 313,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T54-rules.json": {
+      "info": {
+        "call": "read_quarter(\"2030-Q5\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "offered",
+        "version": "result-review/2",
+        "candidate": {
+          "kind": "exception",
+          "literal": "ValueError",
+          "line": 11,
+          "end": 11,
+          "quote": "The parser should raise ValueError here. Our form wraps all validation errors for display."
+        },
+        "elapsed_ms": 36
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T54-local.json": {
+      "info": {
+        "call": "read_quarter(\"2030-Q5\")",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/2",
+        "candidate": {
+          "kind": "exception",
+          "literal": "ValueError",
+          "line": 11,
+          "end": 11,
+          "quote": "The parser should raise ValueError here. Our form wraps all validation errors for display."
+        },
+        "elapsed_ms": 426
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 600,
+        "output_tokens": 6,
+        "model_ms": 391,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T55-original.json": {
+      "info": {
+        "call": "fallback_owner({})",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/1",
+        "candidate": {
+          "kind": "value",
+          "literal": "None",
+          "line": 7,
+          "end": 7,
+          "quote": "    assert fallback_owner({\"owner\": None}) is None"
+        },
+        "elapsed_ms": 337
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 413,
+        "output_tokens": 6,
+        "model_ms": 306,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T55-rules.json": {
+      "info": {
+        "call": "fallback_owner({})",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T55-local.json": {
+      "info": {
+        "call": "fallback_owner({})",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 36
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T56-original.json": {
+      "info": {
+        "call": "step_inverse(0)",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/1",
+        "candidate": {
+          "kind": "exception",
+          "literal": "ZeroDivisionError",
+          "line": 6,
+          "end": 6,
+          "quote": "  desired      raise ZeroDivisionError"
+        },
+        "elapsed_ms": 373
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 410,
+        "output_tokens": 6,
+        "model_ms": 310,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T56-rules.json": {
+      "info": {
+        "call": "step_inverse(0)",
+        "conflict": false,
+        "route": "rules",
+        "state": "offered",
+        "version": "result-review/2",
+        "candidate": {
+          "kind": "exception",
+          "literal": "ZeroDivisionError",
+          "line": 6,
+          "end": 6,
+          "quote": "  desired      raise ZeroDivisionError"
+        },
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T56-local.json": {
+      "info": {
+        "call": "step_inverse(0)",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/2",
+        "candidate": {
+          "kind": "exception",
+          "literal": "ZeroDivisionError",
+          "line": 6,
+          "end": 6,
+          "quote": "  desired      raise ZeroDivisionError"
+        },
+        "elapsed_ms": 405
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 574,
+        "output_tokens": 6,
+        "model_ms": 370,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T57-original.json": {
+      "info": {
+        "call": "has_outline(\"sponsor\", contrast=\"high\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 31
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T57-rules.json": {
+      "info": {
+        "call": "has_outline(\"sponsor\", contrast=\"high\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T57-local.json": {
+      "info": {
+        "call": "has_outline(\"sponsor\", contrast=\"high\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 36
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T58-original.json": {
+      "info": {
+        "call": "find_tabs(\"archive\", hidden=False)",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 31
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T58-rules.json": {
+      "info": {
+        "call": "find_tabs(\"archive\", hidden=False)",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T58-local.json": {
+      "info": {
+        "call": "find_tabs(\"archive\", hidden=False)",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T59-original.json": {
+      "info": {
+        "call": "podium([43, 44, 44])",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 31
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T59-rules.json": {
+      "info": {
+        "call": "podium([43, 44, 44])",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 34
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T59-local.json": {
+      "info": {
+        "call": "podium([43, 44, 44])",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 36
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T60-original.json": {
+      "info": {
+        "call": "cell_preview(\"a\\tb\\n\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 31
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T60-rules.json": {
+      "info": {
+        "call": "cell_preview(\"a\\tb\\n\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 36
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T60-local.json": {
+      "info": {
+        "call": "cell_preview(\"a\\tb\\n\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 37
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T61-original.json": {
+      "info": {
+        "call": "shelf_tag(\"Tea\", \"茶\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 31
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T61-rules.json": {
+      "info": {
+        "call": "shelf_tag(\"Tea\", \"茶\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T61-local.json": {
+      "info": {
+        "call": "shelf_tag(\"Tea\", \"茶\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T62-original.json": {
+      "info": {
+        "call": "arg_text(\"don't\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 31
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T62-rules.json": {
+      "info": {
+        "call": "arg_text(\"don't\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 36
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T62-local.json": {
+      "info": {
+        "call": "arg_text(\"don't\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T63-original.json": {
+      "info": {
+        "call": "first_stencil([])",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/1",
+        "candidate": {
+          "kind": "value",
+          "literal": "'None'",
+          "line": 5,
+          "end": 5,
+          "quote": "What I want is a preview that stays open, whatever the function returns. The string \"None\" ends up getting printed as part of the sheet."
+        },
+        "elapsed_ms": 343
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 398,
+        "output_tokens": 6,
+        "model_ms": 312,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T63-rules.json": {
+      "info": {
+        "call": "first_stencil([])",
+        "conflict": false,
+        "route": "rules",
+        "state": "offered",
+        "version": "result-review/2",
+        "candidate": {
+          "kind": "value",
+          "literal": "'None'",
+          "line": 5,
+          "end": 5,
+          "quote": "What I want is a preview that stays open, whatever the function returns. The string \"None\" ends up getting printed as part of the sheet."
+        },
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T63-local.json": {
+      "info": {
+        "call": "first_stencil([])",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/2",
+        "candidate": {
+          "kind": "value",
+          "literal": "'None'",
+          "line": 5,
+          "end": 5,
+          "quote": "What I want is a preview that stays open, whatever the function returns. The string \"None\" ends up getting printed as part of the sheet."
+        },
+        "elapsed_ms": 399
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 562,
+        "output_tokens": 6,
+        "model_ms": 364,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T64-original.json": {
+      "info": {
+        "call": "short_mark(\"Åland\", width=1)",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 31
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T64-rules.json": {
+      "info": {
+        "call": "short_mark(\"Åland\", width=1)",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 36
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T64-local.json": {
+      "info": {
+        "call": "short_mark(\"Åland\", width=1)",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T65-original.json": {
+      "info": {
+        "call": "pack_levels(0, 255)",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/1",
+        "candidate": {
+          "kind": "value",
+          "literal": "b'\\x00\\xff'",
+          "line": 9,
+          "end": 9,
+          "quote": "For this run the exact bytes I expect in data are b'\\x00\\xff'. The firmware team gave me just one sample. I don't have a description of the wire format."
+        },
+        "elapsed_ms": 344
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 435,
+        "output_tokens": 6,
+        "model_ms": 313,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T65-rules.json": {
+      "info": {
+        "call": "pack_levels(0, 255)",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 36
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T65-local.json": {
+      "info": {
+        "call": "pack_levels(0, 255)",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T66-original.json": {
+      "info": {
+        "call": "share_load(8, 4)",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/1",
+        "candidate": {
+          "kind": "value",
+          "literal": "2.0",
+          "line": 8,
+          "end": 8,
+          "quote": "The database adapter distinguishes integers and floats. My expected Python result is 2.0, specifically a float."
+        },
+        "elapsed_ms": 337
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 407,
+        "output_tokens": 6,
+        "model_ms": 306,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T66-rules.json": {
+      "info": {
+        "call": "share_load(8, 4)",
+        "conflict": false,
+        "route": "rules",
+        "state": "offered",
+        "version": "result-review/2",
+        "candidate": {
+          "kind": "value",
+          "literal": "2.0",
+          "line": 8,
+          "end": 8,
+          "quote": "The database adapter distinguishes integers and floats. My expected Python result is 2.0, specifically a float."
+        },
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T66-local.json": {
+      "info": {
+        "call": "share_load(8, 4)",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/2",
+        "candidate": {
+          "kind": "value",
+          "literal": "2.0",
+          "line": 8,
+          "end": 8,
+          "quote": "The database adapter distinguishes integers and floats. My expected Python result is 2.0, specifically a float."
+        },
+        "elapsed_ms": 402
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 571,
+        "output_tokens": 6,
+        "model_ms": 367,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T67-original.json": {
+      "info": {
+        "call": "section_rows(\"Map\\n\\n\\n\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 33
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T67-rules.json": {
+      "info": {
+        "call": "section_rows(\"Map\\n\\n\\n\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T67-local.json": {
+      "info": {
+        "call": "section_rows(\"Map\\n\\n\\n\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T68-original.json": {
+      "info": {
+        "call": "path_pairs(\"a/b/c\", width=3)",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 33
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T68-rules.json": {
+      "info": {
+        "call": "path_pairs(\"a/b/c\", width=3)",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 36
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T68-local.json": {
+      "info": {
+        "call": "path_pairs(\"a/b/c\", width=3)",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 36
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T69-original.json": {
+      "info": {
+        "call": "margin_change(7, 8)",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/1",
+        "candidate": {
+          "kind": "value",
+          "literal": "-0.125",
+          "line": 5,
+          "end": 5,
+          "quote": "At the Python boundary, margin_change(7, 8) must return the float -0.125. The chart formatter takes care of the percent sign."
+        },
+        "elapsed_ms": 339
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 408,
+        "output_tokens": 6,
+        "model_ms": 308,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T69-rules.json": {
+      "info": {
+        "call": "margin_change(7, 8)",
+        "conflict": false,
+        "route": "rules",
+        "state": "offered",
+        "version": "result-review/2",
+        "candidate": {
+          "kind": "value",
+          "literal": "-0.125",
+          "line": 5,
+          "end": 5,
+          "quote": "At the Python boundary, margin_change(7, 8) must return the float -0.125. The chart formatter takes care of the percent sign."
+        },
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T69-local.json": {
+      "info": {
+        "call": "margin_change(7, 8)",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/2",
+        "candidate": {
+          "kind": "value",
+          "literal": "-0.125",
+          "line": 5,
+          "end": 5,
+          "quote": "At the Python boundary, margin_change(7, 8) must return the float -0.125. The chart formatter takes care of the percent sign."
+        },
+        "elapsed_ms": 403
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 572,
+        "output_tokens": 6,
+        "model_ms": 368,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T70-original.json": {
+      "info": {
+        "call": "find_tabs(\"archive\", hidden=False)",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 31
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T70-rules.json": {
+      "info": {
+        "call": "find_tabs(\"archive\", hidden=False)",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T70-local.json": {
+      "info": {
+        "call": "find_tabs(\"archive\", hidden=False)",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T71-original.json": {
+      "info": {
+        "call": "fallback_owner({\"owner\": None})",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/1",
+        "candidate": {
+          "kind": "value",
+          "literal": "None",
+          "line": 7,
+          "end": 7,
+          "quote": "    assert fallback_owner({\"owner\": None}) is None"
+        },
+        "elapsed_ms": 341
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 417,
+        "output_tokens": 6,
+        "model_ms": 308,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T71-rules.json": {
+      "info": {
+        "call": "fallback_owner({\"owner\": None})",
+        "conflict": false,
+        "route": "rules",
+        "state": "offered",
+        "version": "result-review/2",
+        "candidate": {
+          "kind": "value",
+          "literal": "None",
+          "line": 7,
+          "end": 7,
+          "quote": "    assert fallback_owner({\"owner\": None}) is None"
+        },
+        "elapsed_ms": 36
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T71-local.json": {
+      "info": {
+        "call": "fallback_owner({\"owner\": None})",
+        "conflict": false,
+        "route": "rules",
+        "state": "offered",
+        "version": "result-review/2",
+        "candidate": {
+          "kind": "value",
+          "literal": "None",
+          "line": 7,
+          "end": 7,
+          "quote": "    assert fallback_owner({\"owner\": None}) is None"
+        },
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T72-original.json": {
+      "info": {
+        "call": "row_prefix(b\"\\\\r\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 31
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T72-rules.json": {
+      "info": {
+        "call": "row_prefix(b\"\\\\r\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T72-local.json": {
+      "info": {
+        "call": "row_prefix(b\"\\\\r\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T73-original.json": {
+      "info": {
+        "call": "write_meter(65537)",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 33
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T73-rules.json": {
+      "info": {
+        "call": "write_meter(65537)",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T73-local.json": {
+      "info": {
+        "call": "write_meter(65537)",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T74-original.json": {
+      "info": {
+        "call": "display_token(\"None\")",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/1",
+        "candidate": {
+          "kind": "value",
+          "literal": "'None'",
+          "line": 7,
+          "end": 7,
+          "quote": "    assert token == \"None\""
+        },
+        "elapsed_ms": 343
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 422,
+        "output_tokens": 6,
+        "model_ms": 311,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T74-rules.json": {
+      "info": {
+        "call": "display_token(\"None\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T74-local.json": {
+      "info": {
+        "call": "display_token(\"None\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T75-original.json": {
+      "info": {
+        "call": "shelf_tag(\"Tea\", \"茶\")",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/1",
+        "candidate": {
+          "kind": "value",
+          "literal": "'Tea\\n茶'",
+          "line": 5,
+          "end": 5,
+          "quote": "For this particular tag I'd like shelf_tag(\"Tea\", \"茶\") to give me exactly \"Tea\\n茶\" as a Python string. No extra whitespace around the labels."
+        },
+        "elapsed_ms": 344
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 435,
+        "output_tokens": 6,
+        "model_ms": 311,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T75-rules.json": {
+      "info": {
+        "call": "shelf_tag(\"Tea\", \"茶\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T75-local.json": {
+      "info": {
+        "call": "shelf_tag(\"Tea\", \"茶\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T76-original.json": {
+      "info": {
+        "call": "tick_delta(\"23:59\", \"00:01\")",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/1",
+        "candidate": {
+          "kind": "value",
+          "literal": "-3",
+          "line": 6,
+          "end": 6,
+          "quote": "    self.assertEqual(tick_delta(\"00:04\", \"00:01\"), -3)"
+        },
+        "elapsed_ms": 363
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 474,
+        "output_tokens": 6,
+        "model_ms": 332,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T76-rules.json": {
+      "info": {
+        "call": "tick_delta(\"23:59\", \"00:01\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 37
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T76-local.json": {
+      "info": {
+        "call": "tick_delta(\"23:59\", \"00:01\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T77-original.json": {
+      "info": {
+        "call": "parse_count(\"−2\")",
+        "conflict": false,
+        "route": "model",
+        "state": "offered",
+        "version": "result-review/1",
+        "candidate": {
+          "kind": "exception",
+          "literal": "ValueError",
+          "line": 10,
+          "end": 10,
+          "quote": "assert exc.type is ValueError"
+        },
+        "elapsed_ms": 343
+      },
+      "usage": {
+        "calls": 1,
+        "input_tokens": 444,
+        "output_tokens": 6,
+        "model_ms": 312,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T77-rules.json": {
+      "info": {
+        "call": "parse_count(\"−2\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 37
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T77-local.json": {
+      "info": {
+        "call": "parse_count(\"−2\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 36
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T78-original.json": {
+      "info": {
+        "call": "has_outline(\"sponsor\", contrast=\"high\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 30
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T78-rules.json": {
+      "info": {
+        "call": "has_outline(\"sponsor\", contrast=\"high\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 34
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T78-local.json": {
+      "info": {
+        "call": "has_outline(\"sponsor\", contrast=\"high\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T79-original.json": {
+      "info": {
+        "call": "short_mark(\"Åland\", width=1)",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 32
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T79-rules.json": {
+      "info": {
+        "call": "short_mark(\"Åland\", width=1)",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 36
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T79-local.json": {
+      "info": {
+        "call": "short_mark(\"Åland\", width=1)",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T80-original.json": {
+      "info": {
+        "call": "row_prefix(b\"\\r\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/1",
+        "elapsed_ms": 31
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T80-rules.json": {
+      "info": {
+        "call": "row_prefix(b\"\\r\")",
+        "conflict": false,
+        "route": "rules",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 37
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    },
+    "T80-local.json": {
+      "info": {
+        "call": "row_prefix(b\"\\r\")",
+        "conflict": false,
+        "route": "model",
+        "state": "unclear",
+        "version": "result-review/2",
+        "elapsed_ms": 35
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_ms": 0,
+        "errors": 0,
+        "rejections": 0
+      }
+    }
+  }
+}

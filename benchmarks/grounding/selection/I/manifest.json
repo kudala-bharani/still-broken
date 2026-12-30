@@ -1,0 +1,1615 @@
+{
+  "schema": 1,
+  "group": "I",
+  "unit": "linked_issue_with_literal_input_and_exact_transformation_expectation",
+  "cutoff": "2026-12-29T01:36:27Z",
+  "cutoff_inclusive": false,
+  "sort": "merged desc, number desc",
+  "source_sort_key": "pull_request",
+  "page_size": 120,
+  "max_pull_requests_per_repository": 120,
+  "quota_per_repository": 2,
+  "target": 32,
+  "selected": 14,
+  "shortfall": 18,
+  "withheld": 0,
+  "earliest_issue": "2017-09-13T19:12:22Z",
+  "latest_issue": "2026-11-16T20:22:19Z",
+  "selected_at": "2026-12-29T19:25:04Z",
+  "repositories": [
+    {
+      "repo": "python-rapidjson/python-rapidjson",
+      "canonical": "python-rapidjson/python-rapidjson",
+      "repository_id": 42155092,
+      "returned": 85,
+      "screened": 85,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "marshmallow-code/apispec",
+      "canonical": "marshmallow-code/apispec",
+      "repository_id": 25413181,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "hgrecco/pint",
+      "canonical": "hgrecco/pint",
+      "repository_id": 5021892,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "pandas-dev/pandas",
+      "canonical": "pandas-dev/pandas",
+      "repository_id": 858127,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "wireservice/csvkit",
+      "canonical": "wireservice/csvkit",
+      "repository_id": 1553944,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "closeio/ciso8601",
+      "canonical": "closeio/ciso8601",
+      "repository_id": 20633992,
+      "returned": 101,
+      "screened": 101,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "pygments/pygments",
+      "canonical": "pygments/pygments",
+      "repository_id": 205564111,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "vacanza/holidays",
+      "canonical": "vacanza/holidays",
+      "repository_id": 23284211,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "dpranke/pyjson5",
+      "canonical": "dpranke/pyjson5",
+      "repository_id": 32901126,
+      "returned": 81,
+      "screened": 81,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "joke2k/faker",
+      "canonical": "joke2k/faker",
+      "repository_id": 6662075,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "mpmath/mpmath",
+      "canonical": "mpmath/mpmath",
+      "repository_id": 2934512,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "python-jsonschema/check-jsonschema",
+      "canonical": "python-jsonschema/check-jsonschema",
+      "repository_id": 327808600,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "kozea/cssselect2",
+      "canonical": "Kozea/cssselect2",
+      "repository_id": 12507839,
+      "returned": 13,
+      "screened": 13,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "uiri/toml",
+      "canonical": "uiri/toml",
+      "repository_id": 8387179,
+      "returned": 0,
+      "screened": 0,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "python/typing_extensions",
+      "canonical": "python/typing_extensions",
+      "repository_id": 494077289,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "facelessuser/wcmatch",
+      "canonical": "facelessuser/wcmatch",
+      "repository_id": 132259841,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "tobymao/sqlglot",
+      "canonical": "tobymao/sqlglot",
+      "repository_id": 347277349,
+      "returned": 120,
+      "screened": 39,
+      "selected": 2,
+      "withheld": 0,
+      "shortfall": 0
+    },
+    {
+      "repo": "rspeer/wordfreq",
+      "canonical": "rspeer/wordfreq",
+      "repository_id": 13941524,
+      "returned": 74,
+      "screened": 74,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "ibis-project/ibis",
+      "canonical": "ibis-project/ibis",
+      "repository_id": 34139230,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "python-openxml/python-docx",
+      "canonical": "python-openxml/python-docx",
+      "repository_id": 13592924,
+      "returned": 3,
+      "screened": 3,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "rapidfuzz/levenshtein",
+      "canonical": "rapidfuzz/Levenshtein",
+      "repository_id": 369009015,
+      "returned": 29,
+      "screened": 29,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "petl-developers/petl",
+      "canonical": "petl-developers/petl",
+      "repository_id": 2233194,
+      "returned": 120,
+      "screened": 120,
+      "selected": 1,
+      "withheld": 0,
+      "shortfall": 1
+    },
+    {
+      "repo": "scrapy/cssselect",
+      "canonical": "scrapy/cssselect",
+      "repository_id": 3991517,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "facelessuser/pymdown-extensions",
+      "canonical": "facelessuser/pymdown-extensions",
+      "repository_id": 26947860,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "html5lib/html5lib-python",
+      "canonical": "html5lib/html5lib-python",
+      "repository_id": 9322649,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "python-attrs/attrs",
+      "canonical": "python-attrs/attrs",
+      "repository_id": 29918975,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "msgpack/msgpack-python",
+      "canonical": "msgpack/msgpack-python",
+      "repository_id": 2242705,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "sphinx-doc/sphinx",
+      "canonical": "sphinx-doc/sphinx",
+      "repository_id": 28710753,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "psf/black",
+      "canonical": "psf/black",
+      "repository_id": 125266328,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "pydantic/pydantic-core",
+      "canonical": "pydantic/pydantic-core",
+      "repository_id": 477896448,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "ubernostrum/webcolors",
+      "canonical": "ubernostrum/webcolors",
+      "repository_id": 12749544,
+      "returned": 2,
+      "screened": 2,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "pallets/click",
+      "canonical": "pallets/click",
+      "repository_id": 19103692,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "pydantic/pydantic-extra-types",
+      "canonical": "pydantic/pydantic-extra-types",
+      "repository_id": 598073877,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "py-pdf/pypdf",
+      "canonical": "py-pdf/pypdf",
+      "repository_id": 3119517,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "python-semver/python-semver",
+      "canonical": "python-semver/python-semver",
+      "repository_id": 3375726,
+      "returned": 63,
+      "screened": 63,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "life4/textdistance",
+      "canonical": "life4/textdistance",
+      "repository_id": 90356012,
+      "returned": 54,
+      "screened": 54,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "kayak/pypika",
+      "canonical": "kayak/pypika",
+      "repository_id": 62725884,
+      "returned": 120,
+      "screened": 120,
+      "selected": 1,
+      "withheld": 0,
+      "shortfall": 1
+    },
+    {
+      "repo": "davidhalter/parso",
+      "canonical": "davidhalter/parso",
+      "repository_id": 90668463,
+      "returned": 9,
+      "screened": 9,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "grantjenks/python-sortedcontainers",
+      "canonical": "grantjenks/python-sortedcontainers",
+      "repository_id": 17144859,
+      "returned": 30,
+      "screened": 30,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "networkx/networkx",
+      "canonical": "networkx/networkx",
+      "repository_id": 890377,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "pycqa/docformatter",
+      "canonical": "PyCQA/docformatter",
+      "repository_id": 4458025,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "python-quantities/python-quantities",
+      "canonical": "python-quantities/python-quantities",
+      "repository_id": 560911,
+      "returned": 96,
+      "screened": 96,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "pypa/packaging",
+      "canonical": "pypa/packaging",
+      "repository_id": 19837758,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "stefankoegl/python-json-patch",
+      "canonical": "stefankoegl/python-json-patch",
+      "repository_id": 1915437,
+      "returned": 120,
+      "screened": 120,
+      "selected": 1,
+      "withheld": 0,
+      "shortfall": 1
+    },
+    {
+      "repo": "alecthomas/voluptuous",
+      "canonical": "alecthomas/voluptuous",
+      "repository_id": 776374,
+      "returned": 19,
+      "screened": 19,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "explosion/spacy",
+      "canonical": "explosion/spaCy",
+      "repository_id": 21467110,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "numpy/numpy",
+      "canonical": "numpy/numpy",
+      "repository_id": 908607,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "arrow-py/arrow",
+      "canonical": "arrow-py/arrow",
+      "repository_id": 6750871,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "pdfminer/pdfminer.six",
+      "canonical": "pdfminer/pdfminer.six",
+      "repository_id": 23465887,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "pycqa/pycodestyle",
+      "canonical": "PyCQA/pycodestyle",
+      "repository_id": 324077,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "more-itertools/more-itertools",
+      "canonical": "more-itertools/more-itertools",
+      "repository_id": 4144530,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "executablebooks/markdown-it-py",
+      "canonical": "executablebooks/markdown-it-py",
+      "repository_id": 249956697,
+      "returned": 92,
+      "screened": 92,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "fatal1ty/mashumaro",
+      "canonical": "Fatal1ty/mashumaro",
+      "repository_id": 156855347,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "pydantic/pydantic",
+      "canonical": "pydantic/pydantic",
+      "repository_id": 90194616,
+      "returned": 120,
+      "screened": 120,
+      "selected": 1,
+      "withheld": 0,
+      "shortfall": 1
+    },
+    {
+      "repo": "python-markdown/markdown",
+      "canonical": "Python-Markdown/markdown",
+      "repository_id": 692146,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "lxml/lxml",
+      "canonical": "lxml/lxml",
+      "repository_id": 1353927,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "rspeer/python-ftfy",
+      "canonical": "rspeer/python-ftfy",
+      "repository_id": 5542727,
+      "returned": 0,
+      "screened": 0,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "suor/funcy",
+      "canonical": "Suor/funcy",
+      "repository_id": 6198326,
+      "returned": 68,
+      "screened": 68,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "seatgeek/thefuzz",
+      "canonical": "seatgeek/thefuzz",
+      "repository_id": 344908284,
+      "returned": 0,
+      "screened": 0,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "alir3z4/html2text",
+      "canonical": "Alir3z4/html2text",
+      "repository_id": 17001672,
+      "returned": 54,
+      "screened": 54,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "pydata/numexpr",
+      "canonical": "pydata/numexpr",
+      "repository_id": 14829536,
+      "returned": 34,
+      "screened": 34,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "macbre/sql-metadata",
+      "canonical": "macbre/sql-metadata",
+      "repository_id": 93537184,
+      "returned": 120,
+      "screened": 36,
+      "selected": 2,
+      "withheld": 0,
+      "shortfall": 0
+    },
+    {
+      "repo": "docopt/docopt",
+      "canonical": "docopt/docopt",
+      "repository_id": 3959394,
+      "returned": 36,
+      "screened": 36,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "hhatto/autopep8",
+      "canonical": "hhatto/autopep8",
+      "repository_id": 1206729,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "python-excel/xlrd",
+      "canonical": "python-excel/xlrd",
+      "repository_id": 3645885,
+      "returned": 105,
+      "screened": 105,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "jazzband/tablib",
+      "canonical": "jazzband/tablib",
+      "repository_id": 1535009,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "aio-libs/yarl",
+      "canonical": "aio-libs/yarl",
+      "repository_id": 64756820,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "trentm/python-markdown2",
+      "canonical": "trentm/python-markdown2",
+      "repository_id": 1310572,
+      "returned": 79,
+      "screened": 79,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "marshmallow-code/marshmallow",
+      "canonical": "marshmallow-code/marshmallow",
+      "repository_id": 14284859,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "tox-dev/pyproject-fmt",
+      "canonical": "tox-dev/pyproject-fmt",
+      "repository_id": 461861522,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "vinta/pangu.py",
+      "canonical": "vinta/pangu.py",
+      "repository_id": 16741015,
+      "returned": 12,
+      "screened": 12,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "pallets/jinja",
+      "canonical": "pallets/jinja",
+      "repository_id": 994551,
+      "returned": 120,
+      "screened": 120,
+      "selected": 1,
+      "withheld": 0,
+      "shortfall": 1
+    },
+    {
+      "repo": "python-poetry/tomlkit",
+      "canonical": "python-poetry/tomlkit",
+      "repository_id": 140365570,
+      "returned": 120,
+      "screened": 120,
+      "selected": 1,
+      "withheld": 0,
+      "shortfall": 1
+    },
+    {
+      "repo": "astropy/astropy",
+      "canonical": "astropy/astropy",
+      "repository_id": 2081289,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "fabiocaccamo/python-benedict",
+      "canonical": "fabiocaccamo/python-benedict",
+      "repository_id": 187202744,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "jpvanhal/inflection",
+      "canonical": "jpvanhal/inflection",
+      "repository_id": 3518430,
+      "returned": 29,
+      "screened": 29,
+      "selected": 1,
+      "withheld": 0,
+      "shortfall": 1
+    },
+    {
+      "repo": "pylint-dev/astroid",
+      "canonical": "pylint-dev/astroid",
+      "repository_id": 47649855,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "pypa/distlib",
+      "canonical": "pypa/distlib",
+      "repository_id": 436970140,
+      "returned": 90,
+      "screened": 90,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "un33k/python-slugify",
+      "canonical": "un33k/python-slugify",
+      "repository_id": 6220331,
+      "returned": 0,
+      "screened": 0,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "python-humanize/humanize",
+      "canonical": "python-humanize/humanize",
+      "repository_id": 466683324,
+      "returned": 83,
+      "screened": 70,
+      "selected": 2,
+      "withheld": 0,
+      "shortfall": 0
+    },
+    {
+      "repo": "pycqa/flake8",
+      "canonical": "PyCQA/flake8",
+      "repository_id": 24000265,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "python-attrs/cattrs",
+      "canonical": "python-attrs/cattrs",
+      "repository_id": 66779450,
+      "returned": 103,
+      "screened": 103,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "lark-parser/lark",
+      "canonical": "lark-parser/lark",
+      "repository_id": 80946973,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "hukkin/tomli",
+      "canonical": "hukkin/tomli",
+      "repository_id": 370616797,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "fonttools/fonttools",
+      "canonical": "fonttools/fonttools",
+      "repository_id": 11639637,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "ultrajson/ultrajson",
+      "canonical": "ultrajson/ultrajson",
+      "repository_id": 1418941,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "sympy/sympy",
+      "canonical": "sympy/sympy",
+      "repository_id": 640534,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "keleshev/schema",
+      "canonical": "keleshev/schema",
+      "repository_id": 5473383,
+      "returned": 27,
+      "screened": 27,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "chardet/chardet",
+      "canonical": "chardet/chardet",
+      "repository_id": 5196969,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "instagram/libcst",
+      "canonical": "Instagram/LibCST",
+      "repository_id": 200896124,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "prettytable/prettytable",
+      "canonical": "prettytable/prettytable",
+      "repository_id": 49691605,
+      "returned": 81,
+      "screened": 81,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "cdgriffith/box",
+      "canonical": "cdgriffith/Box",
+      "repository_id": 84624509,
+      "returned": 53,
+      "screened": 53,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "jaraco/inflect",
+      "canonical": "jaraco/inflect",
+      "repository_id": 730520,
+      "returned": 0,
+      "screened": 0,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "frostming/marko",
+      "canonical": "frostming/marko",
+      "repository_id": 143660809,
+      "returned": 108,
+      "screened": 108,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "dateutil/dateutil",
+      "canonical": "dateutil/dateutil",
+      "repository_id": 26876372,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "python-jsonschema/jsonschema",
+      "canonical": "python-jsonschema/jsonschema",
+      "repository_id": 3072629,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "pycqa/isort",
+      "canonical": "PyCQA/isort",
+      "repository_id": 12550138,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "rapidfuzz/rapidfuzz",
+      "canonical": "rapidfuzz/RapidFuzz",
+      "repository_id": 243985373,
+      "returned": 59,
+      "screened": 59,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "python-rope/rope",
+      "canonical": "python-rope/rope",
+      "repository_id": 14823414,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "colour-science/colour",
+      "canonical": "colour-science/colour",
+      "repository_id": 17114363,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "pallets/markupsafe",
+      "canonical": "pallets/markupsafe",
+      "repository_id": 734244,
+      "returned": 74,
+      "screened": 74,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "scipy/scipy",
+      "canonical": "scipy/scipy",
+      "repository_id": 1460385,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "ijl/orjson",
+      "canonical": "ijl/orjson",
+      "repository_id": 158618772,
+      "returned": 0,
+      "screened": 0,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "pydata/xarray",
+      "canonical": "pydata/xarray",
+      "repository_id": 13221727,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "python-babel/babel",
+      "canonical": "python-babel/babel",
+      "repository_id": 11150301,
+      "returned": 120,
+      "screened": 120,
+      "selected": 1,
+      "withheld": 0,
+      "shortfall": 1
+    },
+    {
+      "repo": "hynek/structlog",
+      "canonical": "hynek/structlog",
+      "repository_id": 12085960,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "jmcnamara/xlsxwriter",
+      "canonical": "jmcnamara/XlsxWriter",
+      "repository_id": 7433211,
+      "returned": 69,
+      "screened": 69,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "sloria/textblob",
+      "canonical": "sloria/TextBlob",
+      "repository_id": 11075275,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "sethmmorton/natsort",
+      "canonical": "SethMMorton/natsort",
+      "repository_id": 4209988,
+      "returned": 0,
+      "screened": 0,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "mozillazg/python-pinyin",
+      "canonical": "mozillazg/python-pinyin",
+      "repository_id": 12830126,
+      "returned": 0,
+      "screened": 0,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "textualize/rich",
+      "canonical": "Textualize/rich",
+      "repository_id": 220809393,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "john-kurkowski/tldextract",
+      "canonical": "john-kurkowski/tldextract",
+      "repository_id": 1413932,
+      "returned": 1,
+      "screened": 1,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "python-jsonschema/referencing",
+      "canonical": "python-jsonschema/referencing",
+      "repository_id": 569027868,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "scrapinghub/dateparser",
+      "canonical": "scrapinghub/dateparser",
+      "repository_id": 27086567,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "facelessuser/coloraide",
+      "canonical": "facelessuser/coloraide",
+      "repository_id": 291525442,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "thombashi/pytablewriter",
+      "canonical": "thombashi/pytablewriter",
+      "repository_id": 59484958,
+      "returned": 19,
+      "screened": 19,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "spulec/freezegun",
+      "canonical": "spulec/freezegun",
+      "repository_id": 7106250,
+      "returned": 81,
+      "screened": 81,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "nltk/nltk",
+      "canonical": "nltk/nltk",
+      "repository_id": 299862,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "sqlfluff/sqlfluff",
+      "canonical": "sqlfluff/sqlfluff",
+      "repository_id": 155790228,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "frictionlessdata/frictionless-py",
+      "canonical": "frictionlessdata/frictionless-py",
+      "repository_id": 28409905,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "pytoolz/toolz",
+      "canonical": "pytoolz/toolz",
+      "repository_id": 12799539,
+      "returned": 58,
+      "screened": 58,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "pycountry/pycountry",
+      "canonical": "pycountry/pycountry",
+      "repository_id": 203750459,
+      "returned": 70,
+      "screened": 70,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "scrapy/parsel",
+      "canonical": "scrapy/parsel",
+      "repository_id": 34527721,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "executablebooks/myst-parser",
+      "canonical": "executablebooks/MyST-Parser",
+      "repository_id": 240151150,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "dgilland/pydash",
+      "canonical": "dgilland/pydash",
+      "repository_id": 10047126,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "kozea/pyphen",
+      "canonical": "Kozea/Pyphen",
+      "repository_id": 7325672,
+      "returned": 32,
+      "screened": 32,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "scrapy/w3lib",
+      "canonical": "scrapy/w3lib",
+      "repository_id": 1624565,
+      "returned": 74,
+      "screened": 74,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "lmfit/uncertainties",
+      "canonical": "lmfit/uncertainties",
+      "repository_id": 716303,
+      "returned": 0,
+      "screened": 0,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "thombashi/pathvalidate",
+      "canonical": "thombashi/pathvalidate",
+      "repository_id": 54639247,
+      "returned": 0,
+      "screened": 0,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "kozea/tinycss2",
+      "canonical": "Kozea/tinycss2",
+      "repository_id": 9770554,
+      "returned": 21,
+      "screened": 21,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "pycqa/pydocstyle",
+      "canonical": "PyCQA/pydocstyle",
+      "repository_id": 3316803,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "mahmoud/ashes",
+      "canonical": "mahmoud/ashes",
+      "repository_id": 7662844,
+      "returned": 9,
+      "screened": 9,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "msgspec/msgspec",
+      "canonical": "msgspec/msgspec",
+      "repository_id": 332952543,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "marshmallow-code/webargs",
+      "canonical": "marshmallow-code/webargs",
+      "repository_id": 16899445,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "google/yapf",
+      "canonical": "google/yapf",
+      "repository_id": 32476524,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "phfaist/pylatexenc",
+      "canonical": "phfaist/pylatexenc",
+      "repository_id": 20764371,
+      "returned": 24,
+      "screened": 24,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "python-pendulum/pendulum",
+      "canonical": "python-pendulum/pendulum",
+      "repository_id": 62095504,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "emcconville/wand",
+      "canonical": "emcconville/wand",
+      "repository_id": 2492312,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "rnag/dataclass-wizard",
+      "canonical": "rnag/dataclass-wizard",
+      "repository_id": 392132441,
+      "returned": 95,
+      "screened": 95,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "python-validators/validators",
+      "canonical": "python-validators/validators",
+      "repository_id": 13642984,
+      "returned": 14,
+      "screened": 14,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "pycqa/pyflakes",
+      "canonical": "PyCQA/pyflakes",
+      "repository_id": 18508013,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "python-poetry/poetry-core",
+      "canonical": "python-poetry/poetry-core",
+      "repository_id": 238972646,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "cpburnz/python-pathspec",
+      "canonical": "cpburnz/python-pathspec",
+      "repository_id": 14648551,
+      "returned": 94,
+      "screened": 94,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "wireservice/agate",
+      "canonical": "wireservice/agate",
+      "repository_id": 19147961,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "hukkin/tomli-w",
+      "canonical": "hukkin/tomli-w",
+      "repository_id": 381473785,
+      "returned": 55,
+      "screened": 55,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "lidatong/dataclasses-json",
+      "canonical": "lidatong/dataclasses-json",
+      "repository_id": 130478940,
+      "returned": 120,
+      "screened": 120,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "yaml/pyyaml",
+      "canonical": "yaml/pyyaml",
+      "repository_id": 2700147,
+      "returned": 0,
+      "screened": 0,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "facelessuser/soupsieve",
+      "canonical": "facelessuser/soupsieve",
+      "repository_id": 160789418,
+      "returned": 11,
+      "screened": 11,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 2
+    }
+  ],
+  "rows": [
+    {
+      "repo": "tobymao/sqlglot",
+      "number": 9160,
+      "url": "https://github.com/tobymao/sqlglot/issues/9160",
+      "created_at": "2026-11-16T20:22:19Z",
+      "sha256": "85eddeb4806ece9d5e6622681f6b0f09de9dde3abda60e639d31d0da88d7d6de",
+      "skip": false
+    },
+    {
+      "repo": "tobymao/sqlglot",
+      "number": 9146,
+      "url": "https://github.com/tobymao/sqlglot/issues/9146",
+      "created_at": "2026-11-16T13:48:24Z",
+      "sha256": "3cc1bd728b2020a3312b96fd8ccb7bfead40f186af6b83f2c70e2da577393b52",
+      "skip": false
+    },
+    {
+      "repo": "petl-developers/petl",
+      "number": 821,
+      "url": "https://github.com/petl-developers/petl/issues/821",
+      "created_at": "2026-11-14T12:14:42Z",
+      "sha256": "feae04b32074960e8be91e5d3d4a3bcb1471ab84d3962d6ec39aba27ab006417",
+      "skip": false
+    },
+    {
+      "repo": "kayak/pypika",
+      "number": 3526,
+      "url": "https://github.com/kayak/pypika/issues/3526",
+      "created_at": "2026-09-27T01:06:26Z",
+      "sha256": "0d6b6f0598ae12ed19f554b8ae3a1d970d5863afe05e9e5c4b2dd34103a32b7b",
+      "skip": false
+    },
+    {
+      "repo": "stefankoegl/python-json-patch",
+      "number": 190,
+      "url": "https://github.com/stefankoegl/python-json-patch/issues/190",
+      "created_at": "2026-09-30T16:17:19Z",
+      "sha256": "b91e2e4e38a913b24a0216e463ecc2ad3ab80a25e518af506b766e430cbd146a",
+      "skip": false
+    },
+    {
+      "repo": "pydantic/pydantic",
+      "number": 14056,
+      "url": "https://github.com/pydantic/pydantic/issues/14056",
+      "created_at": "2026-10-22T10:23:40Z",
+      "sha256": "73315f1d366303c24112eb343d41ef22777bea681910549f9e26c5114726fbb5",
+      "skip": false
+    },
+    {
+      "repo": "macbre/sql-metadata",
+      "number": 693,
+      "url": "https://github.com/macbre/sql-metadata/issues/693",
+      "created_at": "2026-10-02T15:54:13Z",
+      "sha256": "07b80e39bfe0ac8ef0d7e12d2ec590ce4fff6299a522dc3e68715dc280e43659",
+      "skip": false
+    },
+    {
+      "repo": "macbre/sql-metadata",
+      "number": 688,
+      "url": "https://github.com/macbre/sql-metadata/issues/688",
+      "created_at": "2026-09-30T08:01:17Z",
+      "sha256": "c784f41d455387d69db840f7123365d49371e69fac1d023923cc103a9ab4f7e1",
+      "skip": false
+    },
+    {
+      "repo": "pallets/jinja",
+      "number": 769,
+      "url": "https://github.com/pallets/jinja/issues/769",
+      "created_at": "2017-09-13T19:12:22Z",
+      "sha256": "f0a185ab1dd40434be94fccdf9f50e8f3eac787937ac70254909543ff11232b0",
+      "skip": false
+    },
+    {
+      "repo": "python-poetry/tomlkit",
+      "number": 136,
+      "url": "https://github.com/python-poetry/tomlkit/issues/136",
+      "created_at": "2021-06-11T20:31:54Z",
+      "sha256": "73ef5af0f0fa10c5f62a2a857a6f47b511102122fbfd5da671872955b5e10110",
+      "skip": false
+    },
+    {
+      "repo": "jpvanhal/inflection",
+      "number": 56,
+      "url": "https://github.com/jpvanhal/inflection/issues/56",
+      "created_at": "2020-11-05T18:09:36Z",
+      "sha256": "df6a3e356f639fa8a2a5c593c66f21e9edf577f2ab3a3ff57e3acb548c64e9b7",
+      "skip": false
+    },
+    {
+      "repo": "python-humanize/humanize",
+      "number": 12,
+      "url": "https://github.com/python-humanize/humanize/issues/12",
+      "created_at": "2022-05-02T22:25:17Z",
+      "sha256": "781a6f0a303ed6954d5e71b49b9d24fec9cdbe3e44d46fe9c0971d6c442ac1ef",
+      "skip": false
+    },
+    {
+      "repo": "python-humanize/humanize",
+      "number": 24,
+      "url": "https://github.com/python-humanize/humanize/issues/24",
+      "created_at": "2022-06-20T23:44:45Z",
+      "sha256": "a410bae53508ae04f0394b96edd96ba83da6631fc0d8c80fe3d8c838f85fb078",
+      "skip": false
+    },
+    {
+      "repo": "python-babel/babel",
+      "number": 931,
+      "url": "https://github.com/python-babel/babel/issues/931",
+      "created_at": "2022-11-15T13:32:35Z",
+      "sha256": "fa021e6bedcf6cf8c8099bd9c57f33b0154c7f1d3cfd8aed55cfd3d7007f6248",
+      "skip": false
+    }
+  ]
+}

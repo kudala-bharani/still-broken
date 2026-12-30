@@ -1,0 +1,350 @@
+{
+  "nonmapping": {
+    "symptoms": {
+      "update-list": "['c']",
+      "update-string": "'c'",
+      "filter-list": "['c']",
+      "filter-string": "'c'"
+    },
+    "controls": {
+      "update-dict": "{'c': 2}",
+      "filter-dict": "{}"
+    },
+    "versions": [
+      "1.7.0",
+      "1.8.0",
+      "1.9.0",
+      "1.9.1",
+      "1.18.0"
+    ],
+    "failures": {
+      "1.7.0": [
+        "update-list",
+        "update-string",
+        "filter-list",
+        "filter-string"
+      ],
+      "1.8.0": [
+        "update-list",
+        "update-string"
+      ]
+    },
+    "candidate": "1.9.1",
+    "code": "verified",
+    "yanked": [
+      "1.9.0"
+    ],
+    "failure_values": {
+      "update-list": "TypeError",
+      "update-string": "TypeError",
+      "filter-list": "TypeError",
+      "filter-string": "TypeError"
+    }
+  },
+  "past-start": {
+    "symptoms": {
+      "negative": "[]"
+    },
+    "controls": {
+      "first": "[0]",
+      "last": "[0]",
+      "past-end": "[]"
+    },
+    "versions": [
+      "1.7.0",
+      "1.8.0",
+      "1.9.0",
+      "1.9.1",
+      "1.18.0"
+    ],
+    "failures": {
+      "1.7.0": [
+        "negative"
+      ],
+      "1.8.0": [
+        "negative"
+      ]
+    },
+    "candidate": "1.9.1",
+    "code": "verified",
+    "yanked": [
+      "1.9.0"
+    ],
+    "failure_values": {
+      "negative": "IndexError"
+    }
+  },
+  "path-keys": {
+    "symptoms": {
+      "key": "['first', 'second']"
+    },
+    "controls": {
+      "values": "['first', 'second']"
+    },
+    "versions": [
+      "1.7.0",
+      "1.8.0",
+      "1.9.0",
+      "1.9.1",
+      "1.18.0"
+    ],
+    "failures": {
+      "1.8.0": [
+        "key"
+      ]
+    },
+    "candidate": "1.9.1",
+    "code": "verified",
+    "yanked": [
+      "1.9.0"
+    ],
+    "failure_values": {
+      "key": "AttributeError"
+    }
+  },
+  "typed-boolean": {
+    "symptoms": {
+      "supplied": "True"
+    },
+    "controls": {
+      "omitted": "False",
+      "inferred": "True"
+    },
+    "versions": [
+      "8.1.8",
+      "8.2.0",
+      "8.2.1",
+      "8.3.2",
+      "8.5.1"
+    ],
+    "failures": {
+      "8.2.0": [
+        "supplied"
+      ]
+    },
+    "candidate": "8.2.1",
+    "code": "verified",
+    "yanked": [],
+    "failure_values": {
+      "supplied": "False"
+    }
+  },
+  "optional-value": {
+    "symptoms": {
+      "bare": "1"
+    },
+    "controls": {
+      "omitted": "0",
+      "explicit": "77"
+    },
+    "versions": [
+      "8.2.1",
+      "8.3.0",
+      "8.3.1",
+      "8.3.2",
+      "8.5.1"
+    ],
+    "failures": {
+      "8.3.0": [
+        "bare"
+      ],
+      "8.3.1": [
+        "bare"
+      ]
+    },
+    "candidate": "8.3.2",
+    "code": "verified",
+    "yanked": [],
+    "failure_values": {
+      "bare": "Error: Option '--number' requires an argument."
+    }
+  },
+  "stderr-at-exit": {
+    "symptoms": {
+      "stderr": "'test'"
+    },
+    "controls": {
+      "stdout": "'test'"
+    },
+    "versions": [
+      "8.1.8",
+      "8.2.0",
+      "8.2.1",
+      "8.3.2",
+      "8.5.1"
+    ],
+    "failures": {
+      "8.2.0": [
+        "stderr"
+      ]
+    },
+    "candidate": "8.2.1",
+    "code": "verified",
+    "yanked": [],
+    "failure_values": {
+      "stderr": "''"
+    }
+  },
+  "clamped-float": {
+    "symptoms": {
+      "lower": "0.0 (float)",
+      "upper": "1.0 (float)"
+    },
+    "controls": {
+      "middle": "0.5 (float)"
+    },
+    "versions": [
+      "8.3.3",
+      "8.4.0",
+      "8.4.1",
+      "8.4.2",
+      "8.5.0",
+      "8.5.1"
+    ],
+    "failures": {
+      "8.3.3": [
+        "lower",
+        "upper"
+      ],
+      "8.4.0": [
+        "lower",
+        "upper"
+      ],
+      "8.4.1": [
+        "lower",
+        "upper"
+      ],
+      "8.4.2": [
+        "lower",
+        "upper"
+      ],
+      "8.5.0": [
+        "lower",
+        "upper"
+      ],
+      "8.5.1": [
+        "lower",
+        "upper"
+      ]
+    },
+    "candidate": null,
+    "code": "reproduced",
+    "yanked": [],
+    "failure_values": {
+      "lower": "0 (int)",
+      "upper": "1 (int)"
+    }
+  },
+  "parameter-origin": {
+    "symptoms": {
+      "supplied": "COMMANDLINE",
+      "default": "DEFAULT"
+    },
+    "controls": {
+      "callback": "COMMANDLINE"
+    },
+    "versions": [
+      "8.3.3",
+      "8.4.0",
+      "8.4.1",
+      "8.4.2",
+      "8.5.0",
+      "8.5.1"
+    ],
+    "failures": {
+      "8.4.0": [
+        "supplied",
+        "default"
+      ]
+    },
+    "candidate": "8.4.1",
+    "code": "verified",
+    "yanked": [],
+    "failure_values": {
+      "supplied": "None",
+      "default": "None"
+    }
+  },
+  "zero-sample": {
+    "symptoms": {
+      "list": "0",
+      "tuple": "0"
+    },
+    "controls": {
+      "empty": "0",
+      "omitted": "1"
+    },
+    "versions": [
+      "8.0.4",
+      "8.0.5",
+      "8.0.6",
+      "8.1.0"
+    ],
+    "failures": {
+      "8.0.4": [
+        "list",
+        "tuple"
+      ],
+      "8.0.5": [
+        "list",
+        "tuple"
+      ],
+      "8.0.6": [
+        "list",
+        "tuple"
+      ],
+      "8.1.0": [
+        "list",
+        "tuple"
+      ]
+    },
+    "candidate": null,
+    "code": "reproduced",
+    "yanked": [],
+    "failure_values": {
+      "list": "1",
+      "tuple": "1"
+    }
+  },
+  "range-position": {
+    "symptoms": {
+      "range-base": "2",
+      "range-offset": "-1"
+    },
+    "controls": {
+      "list-base": "2",
+      "list-offset": "-1"
+    },
+    "versions": [
+      "8.0.4",
+      "8.0.5",
+      "8.0.6",
+      "8.1.0"
+    ],
+    "failures": {
+      "8.0.4": [
+        "range-base",
+        "range-offset"
+      ],
+      "8.0.5": [
+        "range-base",
+        "range-offset"
+      ],
+      "8.0.6": [
+        "range-base",
+        "range-offset"
+      ],
+      "8.1.0": [
+        "range-base",
+        "range-offset"
+      ]
+    },
+    "candidate": null,
+    "code": "reproduced",
+    "yanked": [],
+    "failure_values": {
+      "range-base": "TypeError",
+      "range-offset": "TypeError"
+    }
+  }
+}

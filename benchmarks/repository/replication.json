@@ -1,0 +1,12 @@
+{
+  "pyparsing/pyparsing": "pyparsing/pyparsing",
+  "jmespath/jmespath.py": "jmespath/jmespath.py",
+  "python-semver/python-semver": "python-semver/python-semver",
+  "sethmmorton/natsort": "SethMMorton/natsort",
+  "yaml/pyyaml": "yaml/pyyaml",
+  "pytest-dev/pluggy": "pytest-dev/pluggy",
+  "jd/tenacity": "jd/tenacity",
+  "python-attrs/attrs": "python-attrs/attrs",
+  "pycqa/pyflakes": "PyCQA/pyflakes",
+  "pycqa/pycodestyle": "PyCQA/pycodestyle"
+}

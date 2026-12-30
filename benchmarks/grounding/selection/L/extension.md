@@ -1,0 +1,3 @@
+# Extend metadata verification uniformly
+
+The [census](census.md) found 95 provisional candidates at 36 months. Use the prespecified stricter 24-month window for the actual roster. Verify all surviving candidates, including returning projects and those with declared requirements, using the same wheel [core metadata](https://packaging.python.org/en/latest/specifications/simple-repository-api/#serve-distribution-metadata-in-the-simple-repository-api) checks used for the first 24 missing declarations. This takes a further 68 read-only GETs to public metadata endpoints. Exclude unresolved or inconsistent results. This changes the provisional census query budget before starting additional retrieval. No issue, pull request or project source has been inspected.

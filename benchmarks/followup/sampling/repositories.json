@@ -1,0 +1,14 @@
+[
+  "lepture/mistune",
+  "martInblech/xmltodict",
+  "simplejson/simplejson",
+  "kvesteri/validators",
+  "scrapy/w3lib",
+  "python-attrs/cattrs",
+  "carpedm20/emoji",
+  "seatgeek/thefuzz",
+  "dbader/schedule",
+  "jaraco/inflect",
+  "pallets/markupsafe",
+  "chardet/chardet"
+]

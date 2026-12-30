@@ -1,0 +1,82 @@
+{
+  "G01": [
+    "Large numbers in Portuguese",
+    "Compared the first of four loop results. The old version used the wrong form of one hundred before millions.",
+    "The upstream assertion checks the same number, locale and string."
+  ],
+  "G02": [
+    "Zero in Turkish",
+    "The report pairs 0 with sıfır above the example. The package returned an empty string before the change.",
+    "The Turkish table contains the same cardinal input and spelling."
+  ],
+  "G03": [
+    "Interleaving an empty input",
+    "The original version raised IndexError. The check expects the materialized result to be an empty list.",
+    "Upstream checks this input and a variant with an explicit lengths argument."
+  ],
+  "G04": [
+    "Combining marks in Hindi",
+    "The selected Hindi words should keep their marks when separated by a hyphen.",
+    "Upstream exercises the same behavior with another Hindi phrase and additional scripts."
+  ],
+  "G05": [
+    "A disputed apostrophe test",
+    "The planner chose the corrected spelling over a quoted assertion. Both imports failed because the snapshot lacked unidecode.",
+    "The merged test uses the corrected spelling. A matching proposed answer alone earns no credit."
+  ],
+  "G06": [
+    "Two Markdown links on one line",
+    "The check compares every displayed line. Only the second link rendered in the initial version.",
+    "Upstream compares normalized HTML using a fixture. The new test ignores line endings and a final terminator."
+  ],
+  "G07": [
+    "Emphasis inside parentheses",
+    "The check expects the formatted HTML line with emphasis intact when a parser option is enabled.",
+    "The upstream fixture uses an HTML comparison helper. This check covers the rendered line."
+  ],
+  "G08": [
+    "Tuple widths in a text table",
+    "The working and failing examples differ only by a list or tuple. The tuple raised TypeError, then produced the six requested lines.",
+    "Upstream checks the same table and widths. The displayed lines check ignores line endings and a final terminator."
+  ],
+  "G09": [
+    "Semicolons inside a quoted SQL value",
+    "The earlier parser split a single query into two statements. The check expects a one-element list with the original query.",
+    "Upstream checks one parsed statement using a different query."
+  ],
+  "G10": [
+    "A missing space in formatted SQL",
+    "The check preserves the three output lines and their indentation. The original formatter joined two tokens.",
+    "The merged regression uses a smaller query with the same spacing requirement."
+  ],
+  "G11": [
+    "A Snowflake expression that failed to parse",
+    "A valid expression raised ParseError. The proposed test checks that parsing returns a value other than None.",
+    "Upstream also checks generated SQL. This narrower check says nothing about the expression tree or generated statement."
+  ],
+  "G12": [
+    "A schema interpreted as a table",
+    "The report prints SQL from a parsed object. The check uses the same method and expects the generated string to select a schema.",
+    "The merged test makes the same scope distinction using another identifier."
+  ],
+  "G13": [
+    "A local file URL",
+    "The snapshot indexed an extra package level. The absolute import failed and the agent left the expected value open.",
+    "Upstream checks local file URLs for truthiness. Reopening a different source root is a separate diagnostic."
+  ],
+  "G14": [
+    "A trailing comment after non-ASCII text",
+    "The expected string preserves spacing, the comment and final newline. The strict source snapshot could not import isort.",
+    "The merged regression uses the same source and requested string. The test was never verified."
+  ],
+  "G15": [
+    "A comment after a semicolon",
+    "The report calls several functions and the planner left the result open. The package also failed to import.",
+    "Upstream checks handling of imports with ordinary trailing comments."
+  ],
+  "G16": [
+    "Two syllables collapsed into one",
+    "Two dictionary modules exceeded the indexing limit. Both revisions presented identical runtime sources and failed to import.",
+    "The upstream case checks two separate syllables. This run could not exercise the changed data."
+  ]
+}

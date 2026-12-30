@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "frozen_at": "2026-12-28T19:43:40+00:00",
+  "files": {
+    "docs/transfer-plan.md": "3095807f642c50e3a9b350d37ef6ca8cc1061a1067a332e2510845ac664820ac",
+    "benchmarks/location_score.py": "edd6362de516399a2e94ee29990b3600fefb4a095ec1c71460f2b1c5df608fd3",
+    "benchmarks/transfer_score.py": "3f6e23774a19b5aee6f6953a90a12c8b44e41dd955ac08e97d77941a104dd3ab",
+    "scripts/index_tests.py": "04e2c58284d244df2bf19383bfbfb53c20cab2aaccf5fe0eb4ad96fbd5ea210e",
+    "stillbroken/intake.py": "dcfd9da23c098e3fc8635cdf4229887784d3a8f2b90240b4954d974b24b09b6b",
+    "stillbroken/project.py": "f863a6cffffdbe3dd8b5008b505855dc8347cb212751cb7df32e3d043100c717",
+    "stillbroken/retrieval.py": "4dd80ff1e52e01808f031b39beced4943a2b082ba2b578aa0c03c4518bbb7db0",
+    "stillbroken/embeddings.py": "c8bbb01ea658995a3bb13aba783f3278adf85f3a6c2daa35896e8036c943429a",
+    "stillbroken/potion-int8.bin": "d361ff840d898b2bc4d10d239b628cbcdf63b08d3e7cab54f63072996db3f7da"
+  },
+  "sha256": "0b29ba97fef6b10da8bbd74f6572c71c02af899022927b22286a6e70913deaa3"
+}

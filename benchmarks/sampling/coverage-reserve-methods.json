@@ -1,0 +1,185 @@
+{
+  "study": "Separate example-enriched challenge",
+  "protocol_sha256": "f61f0d9872cdca0d80695d43adf3fdf825e5270c11c4cdf6b95e6c134787f8c6",
+  "cutoff": "2026-12-28T22:10:51Z",
+  "source": "GitHub connector search_issues",
+  "sort": "created",
+  "order": "desc",
+  "topn": 100,
+  "states": [
+    "open",
+    "closed"
+  ],
+  "sort_and_paging": "Search each fixed query in declared order. Advance with inclusive oldest creation timestamp. Use strict older verification on short pages. Deduplicate by repository and issue number. Within a group take newest first, breaking ties by larger issue number and then ascending repository full name.",
+  "redistribution": false,
+  "expected_total": 140,
+  "selected": 112,
+  "skipped": 1,
+  "ordinary": 111,
+  "shortfall": 28,
+  "inputs": "Original public issue title and body only. Check case-insensitive literal substrings in the body. No comments, linked context or code execution. Null bodies become empty.",
+  "intake": "Apply frozen ordinary holdout character and text criteria to the original connector fields. Require matching public issue identity, no pull requests.",
+  "identity_exclusion": "Every ordinary holdout identity exclusion plus all retained holdout records.",
+  "identity_exclusions_total": 1549,
+  "normalization": "UTF-8 SHA-256 of separately Python-whitespace-stripped title and body, nonempty parts joined by two LF characters. Preserve case and internal line endings.",
+  "digest_exclusion": "Holdout exclusions and retained digests, hashes from excluded identities encountered in these searches, and earlier retained reserve records.",
+  "before_search_digests": 1791,
+  "additional_encountered_prior_digests": 28,
+  "prior_digests_total": 1819,
+  "sensitive_handling": "Heuristic screening for sensitive subjects or apparent secrets. Flagged rows remain in quota with empty text and must not be processed.",
+  "limitations": [
+    "GitHub returns indexed public reports at retrieval time. The creation cutoff does not freeze historical edits, deletions, visibility or search index. No independent total or completeness indicator.",
+    "GitHub text matching can omit literal matches or include tokenized matches. Require literal body matches in every retained result. The search deliberately enriches for examples and is kept separate from the ordinary sample.",
+    "Text checks cannot test the original HTTP response byte size. Some prior excluded identities have no available normalized digest.",
+    "One group exhausted searchable results before quota. No substitution."
+  ],
+  "groups": [
+    {
+      "group": "click",
+      "query": "repo:pallets/click is:issue in:body \"click.command\"",
+      "body_literals": [
+        "click.command"
+      ],
+      "target": 60,
+      "pages": [
+        {
+          "query": "repo:pallets/click is:issue in:body \"click.command\" created:<=2026-12-28T22:10:51Z",
+          "received": 100,
+          "unique_new_ids": 100,
+          "eligible_before_digest_check": 7,
+          "oldest": "2023-06-16T07:08:24Z"
+        },
+        {
+          "query": "repo:pallets/click is:issue in:body \"click.command\" created:<=2023-06-16T07:08:24Z",
+          "received": 100,
+          "unique_new_ids": 99,
+          "eligible_before_digest_check": 32,
+          "oldest": "2021-05-14T17:19:28Z"
+        },
+        {
+          "query": "repo:pallets/click is:issue in:body \"click.command\" created:<=2021-05-14T17:19:28Z",
+          "received": 100,
+          "unique_new_ids": 99,
+          "eligible_before_digest_check": 57,
+          "oldest": "2019-02-20T21:54:26Z"
+        }
+      ],
+      "received": 300,
+      "page_repeats": 2,
+      "unavailable_identity_or_pr": 0,
+      "unique_public_ids": 298,
+      "scope_mismatch": 0,
+      "prior_ids": 202,
+      "invalid_intake": 0,
+      "body_mismatch": 0,
+      "eligible_before_digest_check": 96,
+      "previous_text": 0,
+      "duplicate_text": 0,
+      "duplicate_id": 0,
+      "below_quota_cutoff": 36,
+      "selected": 60,
+      "sensitive_skips": 0,
+      "ordinary": 60,
+      "shortfall": 0,
+      "stop": "quota met with older results present",
+      "newest_selected": "2024-01-14T22:36:48Z",
+      "oldest_selected": "2020-05-09T19:25:14Z"
+    },
+    {
+      "group": "pydash",
+      "query": "repo:dgilland/pydash is:issue in:body \"pydash\"",
+      "body_literals": [
+        "pydash"
+      ],
+      "target": 40,
+      "pages": [
+        {
+          "query": "repo:dgilland/pydash is:issue in:body \"pydash\" created:<=2026-12-28T22:10:51Z",
+          "received": 100,
+          "unique_new_ids": 100,
+          "eligible_before_digest_check": 0,
+          "oldest": "2022-04-05T06:58:12Z"
+        },
+        {
+          "query": "repo:dgilland/pydash is:issue in:body \"pydash\" created:<=2022-04-05T06:58:12Z",
+          "received": 65,
+          "unique_new_ids": 64,
+          "eligible_before_digest_check": 12,
+          "oldest": "2014-07-23T01:29:10Z"
+        },
+        {
+          "query": "repo:dgilland/pydash is:issue in:body \"pydash\" created:<2014-07-23T01:29:10Z",
+          "received": 0,
+          "unique_new_ids": 0,
+          "eligible_before_digest_check": 0,
+          "oldest": null
+        }
+      ],
+      "received": 165,
+      "page_repeats": 1,
+      "unavailable_identity_or_pr": 0,
+      "unique_public_ids": 164,
+      "scope_mismatch": 0,
+      "prior_ids": 152,
+      "invalid_intake": 0,
+      "body_mismatch": 0,
+      "eligible_before_digest_check": 12,
+      "previous_text": 0,
+      "duplicate_text": 0,
+      "duplicate_id": 0,
+      "below_quota_cutoff": 0,
+      "selected": 12,
+      "sensitive_skips": 0,
+      "ordinary": 12,
+      "shortfall": 28,
+      "stop": "strict older search exhausted",
+      "newest_selected": "2015-08-14T17:50:44Z",
+      "oldest_selected": "2014-07-26T17:06:45Z"
+    },
+    {
+      "group": "downstream",
+      "query": "is:public is:issue -repo:jsonpath-ng/jsonpath-ng in:body \"jsonpath_ng\" \"parse\"",
+      "body_literals": [
+        "jsonpath_ng",
+        "parse"
+      ],
+      "target": 40,
+      "pages": [
+        {
+          "query": "is:public is:issue -repo:jsonpath-ng/jsonpath-ng in:body \"jsonpath_ng\" \"parse\" created:<=2026-12-28T22:10:51Z",
+          "received": 58,
+          "unique_new_ids": 58,
+          "eligible_before_digest_check": 41,
+          "oldest": "2019-12-09T19:58:52Z"
+        },
+        {
+          "query": "is:public is:issue -repo:jsonpath-ng/jsonpath-ng in:body \"jsonpath_ng\" \"parse\" created:<2019-12-09T19:58:52Z",
+          "received": 0,
+          "unique_new_ids": 0,
+          "eligible_before_digest_check": 0,
+          "oldest": null
+        }
+      ],
+      "received": 58,
+      "page_repeats": 0,
+      "unavailable_identity_or_pr": 0,
+      "unique_public_ids": 58,
+      "scope_mismatch": 0,
+      "prior_ids": 14,
+      "invalid_intake": 1,
+      "body_mismatch": 2,
+      "eligible_before_digest_check": 41,
+      "previous_text": 0,
+      "duplicate_text": 0,
+      "duplicate_id": 0,
+      "below_quota_cutoff": 1,
+      "selected": 40,
+      "sensitive_skips": 1,
+      "ordinary": 39,
+      "shortfall": 0,
+      "stop": "strict older search exhausted",
+      "newest_selected": "2026-12-27T10:19:44Z",
+      "oldest_selected": "2020-02-05T18:22:29Z"
+    }
+  ]
+}

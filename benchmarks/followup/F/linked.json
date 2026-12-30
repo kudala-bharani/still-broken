@@ -1,0 +1,1364 @@
+[
+  {
+    "case": "F01",
+    "repo": "python-poetry/tomlkit",
+    "number": 690,
+    "base": "3cbff92ce475dbf130bfd15ca4bb5609fac9d70d",
+    "merge": "38ef24895ffc04b7c51bbd14c663ac2c42f4b885",
+    "pr": 749,
+    "runtime": [
+      "tomlkit/container.py"
+    ],
+    "tests": [
+      "tests/test_toml_document.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_toml_document.py",
+        2079
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_toml_document.py",
+        2036
+      ],
+      [
+        "tests/test_toml_document.py",
+        2075
+      ],
+      [
+        "tests/test_toml_document.py",
+        2076
+      ],
+      [
+        "tests/test_toml_document.py",
+        2078
+      ]
+    ]
+  },
+  {
+    "case": "F02",
+    "repo": "python-poetry/tomlkit",
+    "number": 737,
+    "base": "e7a182469cb15a23332a093a278205181c8b4ff5",
+    "merge": "cb65540be3e66635ed3b400cb49d9a866e49222e",
+    "pr": 738,
+    "runtime": [
+      "tomlkit/parser.py"
+    ],
+    "tests": [
+      "tests/test_items.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_items.py",
+        1084
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_items.py",
+        1073
+      ],
+      [
+        "tests/test_items.py",
+        1082
+      ]
+    ]
+  },
+  {
+    "case": "F03",
+    "repo": "arrow-py/arrow",
+    "number": 996,
+    "base": "be57df5a7474dda3f6c16176ad181fa176039f2c",
+    "merge": "a2ebb7e20b4897ee7b7bf4676a5ac3e6c0f27f47",
+    "pr": 1077,
+    "runtime": [
+      "arrow/locales.py"
+    ],
+    "tests": [
+      "tests/test_arrow.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_arrow.py",
+        2954
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_arrow.py",
+        2930
+      ],
+      [
+        "tests/test_arrow.py",
+        2942
+      ],
+      [
+        "tests/test_arrow.py",
+        2944
+      ],
+      [
+        "tests/test_arrow.py",
+        2947
+      ],
+      [
+        "tests/test_arrow.py",
+        2948
+      ]
+    ]
+  },
+  {
+    "case": "F04",
+    "repo": "arrow-py/arrow",
+    "number": 1056,
+    "base": "3e50ae4b6c58e36bd32a672ce073f4c64d5bf182",
+    "merge": "baebfff4d1bb64b9cbf9be10a625c69abc5a1af7",
+    "pr": 1057,
+    "runtime": [
+      "arrow/locales.py"
+    ],
+    "tests": [
+      "tests/test_locales.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_locales.py",
+        275
+      ],
+      [
+        "tests/test_locales.py",
+        311
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_locales.py",
+        274
+      ],
+      [
+        "tests/test_locales.py",
+        310
+      ]
+    ]
+  },
+  {
+    "case": "F05",
+    "repo": "qlustered/deepdiff",
+    "number": 605,
+    "base": "a5ab083f079a641bcb24e789a1c27e8579ea18e1",
+    "merge": "e84901e07bb40d652ba08cfd56aa70cc10473e07",
+    "pr": 607,
+    "runtime": [
+      "deepdiff/diff.py"
+    ],
+    "tests": [
+      "tests/test_diff_text.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_diff_text.py",
+        78
+      ],
+      [
+        "tests/test_diff_text.py",
+        89
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_diff_text.py",
+        75
+      ],
+      [
+        "tests/test_diff_text.py",
+        76
+      ],
+      [
+        "tests/test_diff_text.py",
+        77
+      ],
+      [
+        "tests/test_diff_text.py",
+        79
+      ],
+      [
+        "tests/test_diff_text.py",
+        82
+      ],
+      [
+        "tests/test_diff_text.py",
+        84
+      ],
+      [
+        "tests/test_diff_text.py",
+        87
+      ]
+    ]
+  },
+  {
+    "case": "F06",
+    "repo": "qlustered/deepdiff",
+    "number": 551,
+    "base": "dd5c58eac3a9879f08ac9f0022ef9b84c42f40b7",
+    "merge": "611fbb398117b845dfa90143047cebcee131e84f",
+    "pr": 598,
+    "runtime": [
+      "deepdiff/helper.py"
+    ],
+    "tests": [
+      "tests/test_helper.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_helper.py",
+        197
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_helper.py",
+        172
+      ],
+      [
+        "tests/test_helper.py",
+        191
+      ],
+      [
+        "tests/test_helper.py",
+        192
+      ]
+    ]
+  },
+  {
+    "case": "F07",
+    "repo": "trentm/python-markdown2",
+    "number": 763,
+    "base": "53ca8ac89ecd86e9e785b3ba54932149145a0252",
+    "merge": "c52c79276316295979f872706c80e4f51bcf7837",
+    "pr": 768,
+    "runtime": [
+      "lib/markdown2.py"
+    ],
+    "tests": [
+      "test/test_markdown2.py"
+    ],
+    "assertions": [
+      [
+        "test/test_markdown2.py",
+        486
+      ]
+    ],
+    "context": [
+      [
+        "test/test_markdown2.py",
+        483
+      ],
+      [
+        "test/test_markdown2.py",
+        484
+      ],
+      [
+        "test/test_markdown2.py",
+        485
+      ]
+    ]
+  },
+  {
+    "case": "F08",
+    "repo": "trentm/python-markdown2",
+    "number": 55,
+    "base": "79755535df6ded5769e49898766f967a25429ecd",
+    "merge": "b7aa45c3a22a8bc646efe7ba7e19d82ae32b45c8",
+    "pr": 749,
+    "runtime": [
+      "lib/markdown2.py"
+    ],
+    "tests": [
+      "test/test_markdown2.py"
+    ],
+    "assertions": [
+      [
+        "test/test_markdown2.py",
+        114
+      ]
+    ],
+    "context": [
+      [
+        "test/tm-cases/link_patterns_url_encoding.html",
+        1
+      ],
+      [
+        "test/tm-cases/link_patterns_url_encoding.opts",
+        1
+      ],
+      [
+        "test/tm-cases/link_patterns_url_encoding.opts",
+        3
+      ],
+      [
+        "test/tm-cases/link_patterns_url_encoding.text",
+        1
+      ],
+      [
+        "test/test_markdown2.py",
+        56
+      ],
+      [
+        "test/test_markdown2.py",
+        68
+      ],
+      [
+        "test/test_markdown2.py",
+        80
+      ],
+      [
+        "test/test_markdown2.py",
+        148
+      ],
+      [
+        "test/test_markdown2.py",
+        154
+      ],
+      [
+        "test/test_markdown2.py",
+        176
+      ],
+      [
+        "test/test_markdown2.py",
+        198
+      ]
+    ]
+  },
+  {
+    "case": "F09",
+    "repo": "hgrecco/pint",
+    "number": 2631,
+    "base": "0e7f05dfa497c896c866ad6047fa79eaaa5e9c27",
+    "merge": "89d42b578ed58e7f79492ec2cd6d57063035d033",
+    "pr": 2632,
+    "runtime": [
+      "pint/delegates/formatter/html.py",
+      "pint/delegates/formatter/plain.py"
+    ],
+    "tests": [
+      "pint/testsuite/test_issues.py"
+    ],
+    "assertions": [
+      [
+        "pint/testsuite/test_issues.py",
+        1797
+      ],
+      [
+        "pint/testsuite/test_issues.py",
+        1798
+      ],
+      [
+        "pint/testsuite/test_issues.py",
+        1799
+      ]
+    ],
+    "context": [
+      [
+        "pint/testsuite/test_issues.py",
+        1795
+      ]
+    ]
+  },
+  {
+    "case": "F10",
+    "repo": "hgrecco/pint",
+    "number": 922,
+    "base": "8369fb092326c159a98437ba3319f584e7f9df9e",
+    "merge": "cb7e594ad803b49cd76cf097956390b656bcb677",
+    "pr": 2491,
+    "runtime": [
+      "pint/facets/plain/registry.py"
+    ],
+    "tests": [
+      "pint/testsuite/test_issues.py"
+    ],
+    "assertions": [
+      [
+        "pint/testsuite/test_issues.py",
+        1859
+      ]
+    ],
+    "context": [
+      [
+        "pint/testsuite/test_issues.py",
+        1856
+      ],
+      [
+        "pint/testsuite/test_issues.py",
+        1857
+      ],
+      [
+        "pint/testsuite/test_issues.py",
+        1858
+      ]
+    ]
+  },
+  {
+    "case": "F11",
+    "repo": "lark-parser/lark",
+    "number": 1618,
+    "base": "5892df12bd6badd3ee555db3b2ae54a4e5911147",
+    "merge": "332acf8982f1320a0b29a7c074e0da29a6d32b98",
+    "pr": 1619,
+    "runtime": [
+      "lark/lexer.py"
+    ],
+    "tests": [
+      "tests/test_grammar.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_grammar.py",
+        56
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_grammar.py",
+        44
+      ],
+      [
+        "tests/test_grammar.py",
+        45
+      ],
+      [
+        "tests/test_grammar.py",
+        46
+      ],
+      [
+        "tests/test_grammar.py",
+        53
+      ],
+      [
+        "tests/test_grammar.py",
+        54
+      ],
+      [
+        "tests/test_grammar.py",
+        55
+      ]
+    ]
+  },
+  {
+    "case": "F12",
+    "repo": "lark-parser/lark",
+    "number": 1434,
+    "base": "501689455b00ff643b7901994dcb6d2a92d4412e",
+    "merge": "be542c2ff6d968817df019b8bf03f37b3111c08c",
+    "pr": 1435,
+    "runtime": [
+      "lark/parsers/grammar_analysis.py"
+    ],
+    "tests": [
+      "tests/test_parser.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_parser.py",
+        989
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_parser.py",
+        981
+      ],
+      [
+        "tests/test_parser.py",
+        982
+      ],
+      [
+        "tests/test_parser.py",
+        983
+      ],
+      [
+        "tests/test_parser.py",
+        984
+      ],
+      [
+        "tests/test_parser.py",
+        987
+      ],
+      [
+        "tests/test_parser.py",
+        988
+      ]
+    ]
+  },
+  {
+    "case": "F13",
+    "repo": "prettytable/prettytable",
+    "number": 474,
+    "base": "5fec60c0fd85530e5299d8c6e39dc030bfd7ce9f",
+    "merge": "6f87f05d0b8128b880bf96fc7b06eef15338347f",
+    "pr": 475,
+    "runtime": [
+      "src/prettytable/prettytable.py"
+    ],
+    "tests": [
+      "tests/test_html.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_html.py",
+        34
+      ],
+      [
+        "tests/test_html.py",
+        37
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_html.py",
+        28
+      ],
+      [
+        "tests/test_html.py",
+        31
+      ],
+      [
+        "tests/test_html.py",
+        35
+      ]
+    ]
+  },
+  {
+    "case": "F14",
+    "repo": "prettytable/prettytable",
+    "number": 342,
+    "base": "74e20ed6f80db820e977d512a78b103c278239e1",
+    "merge": "f9880120b30d27793c75c6e2df6fdacb1c9fff4b",
+    "pr": 430,
+    "runtime": [
+      "src/prettytable/prettytable.py"
+    ],
+    "tests": [
+      "tests/test_style.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_style.py",
+        282
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_style.py",
+        183
+      ],
+      [
+        "tests/test_style.py",
+        185
+      ],
+      [
+        "tests/test_style.py",
+        187
+      ],
+      [
+        "tests/test_style.py",
+        188
+      ],
+      [
+        "tests/test_style.py",
+        280
+      ],
+      [
+        "tests/test_style.py",
+        281
+      ]
+    ]
+  },
+  {
+    "case": "F15",
+    "repo": "andialbrecht/sqlparse",
+    "number": 601,
+    "base": "cd4c1b66cb0a148b40f742d435c527f27cf0a9fb",
+    "merge": "a194d3187b04b0aed7a935c3401f068236fb6264",
+    "pr": 868,
+    "runtime": [
+      "sqlparse/keywords.py"
+    ],
+    "tests": [
+      "tests/test_regressions.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_regressions.py",
+        491
+      ],
+      [
+        "tests/test_regressions.py",
+        494
+      ],
+      [
+        "tests/test_regressions.py",
+        496
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_regressions.py",
+        482
+      ],
+      [
+        "tests/test_regressions.py",
+        489
+      ],
+      [
+        "tests/test_regressions.py",
+        490
+      ],
+      [
+        "tests/test_regressions.py",
+        493
+      ]
+    ]
+  },
+  {
+    "case": "F16",
+    "repo": "andialbrecht/sqlparse",
+    "number": 332,
+    "base": "df8e28495a87954a9d52de70c33ef7225c53b28f",
+    "merge": "f66d12c245412f28c58f045b646eb53c0e691b8b",
+    "pr": 865,
+    "runtime": [
+      "sqlparse/sql.py"
+    ],
+    "tests": [
+      "tests/test_parse.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_parse.py",
+        479
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_parse.py",
+        478
+      ]
+    ]
+  },
+  {
+    "case": "F17",
+    "repo": "alecthomas/voluptuous",
+    "number": 379,
+    "base": "7e18e1cf505f3a5d859546871e096481636fa21f",
+    "merge": "806d1c5954b82b51e69f03c80ec3bfbb4c6b3192",
+    "pr": 380,
+    "runtime": [
+      "voluptuous/validators.py"
+    ],
+    "tests": [
+      "voluptuous/tests/tests.py"
+    ],
+    "assertions": [
+      [
+        "voluptuous/tests/tests.py",
+        1333
+      ],
+      [
+        "voluptuous/tests/tests.py",
+        1336
+      ]
+    ],
+    "context": [
+      [
+        "voluptuous/tests/tests.py",
+        1328
+      ],
+      [
+        "voluptuous/tests/tests.py",
+        1331
+      ],
+      [
+        "voluptuous/tests/tests.py",
+        1332
+      ],
+      [
+        "voluptuous/tests/tests.py",
+        1334
+      ]
+    ]
+  },
+  {
+    "case": "F18",
+    "repo": "pyeve/cerberus",
+    "number": 324,
+    "base": "3510b3cf631f580e91be7699c60ad93678a078ab",
+    "merge": "9fd743fcb1b3fb8f0c1f33f4241b5cba4a9452c7",
+    "pr": 327,
+    "runtime": [
+      "cerberus/validator.py"
+    ],
+    "tests": [
+      "cerberus/tests/__init__.py",
+      "cerberus/tests/test_normalization.py"
+    ],
+    "assertions": [
+      [
+        "cerberus/tests/__init__.py",
+        141
+      ]
+    ],
+    "context": [
+      [
+        "cerberus/tests/test_normalization.py",
+        447
+      ],
+      [
+        "cerberus/tests/test_normalization.py",
+        448
+      ],
+      [
+        "cerberus/tests/test_normalization.py",
+        449
+      ],
+      [
+        "cerberus/tests/test_normalization.py",
+        450
+      ],
+      [
+        "cerberus/tests/test_normalization.py",
+        451
+      ],
+      [
+        "cerberus/tests/__init__.py",
+        137
+      ],
+      [
+        "cerberus/tests/__init__.py",
+        140
+      ]
+    ]
+  },
+  {
+    "case": "F19",
+    "repo": "executablebooks/markdown-it-py",
+    "number": 456,
+    "base": "759f39e95af31a8d69b2e77485ec27dc804fd143",
+    "merge": "2028cc2aad87d72cc4fa328f4695a2f76a996b91",
+    "pr": 457,
+    "runtime": [
+      "markdown_it/ruler.py"
+    ],
+    "tests": [
+      "tests/test_api/test_main.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_api/test_main.py",
+        182
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_api/test_main.py",
+        169
+      ],
+      [
+        "tests/test_api/test_main.py",
+        175
+      ],
+      [
+        "tests/test_api/test_main.py",
+        177
+      ],
+      [
+        "tests/test_api/test_main.py",
+        178
+      ],
+      [
+        "tests/test_api/test_main.py",
+        180
+      ],
+      [
+        "tests/test_api/test_main.py",
+        181
+      ]
+    ]
+  },
+  {
+    "case": "F20",
+    "repo": "pallets/jinja",
+    "number": 2027,
+    "base": "ba8847a466d0f3ad622502f86e819737a4b9fdc7",
+    "merge": "1dc04bccf9384cced4262d7ca7157638b0ebd970",
+    "pr": 2029,
+    "runtime": [
+      "src/jinja2/utils.py"
+    ],
+    "tests": [
+      "tests/test_utils.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_utils.py",
+        192
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_utils.py",
+        189
+      ],
+      [
+        "tests/test_utils.py",
+        190
+      ]
+    ]
+  },
+  {
+    "case": "F21",
+    "repo": "tobymao/sqlglot",
+    "number": 9683,
+    "base": "b7a989c9d33c8761a794496175a4f0ff9389ab7a",
+    "merge": "cabc6cf87ae02904791debae96dfcb55b8726330",
+    "pr": 9687,
+    "runtime": [
+      "sqlglot/expressions/properties.py",
+      "sqlglot/generator.py",
+      "sqlglot/parsers/snowflake.py"
+    ],
+    "tests": [
+      "tests/dialects/test_dialect.py",
+      "tests/dialects/test_snowflake.py"
+    ],
+    "assertions": [
+      [
+        "tests/dialects/test_snowflake.py",
+        7046
+      ],
+      [
+        "tests/dialects/test_dialect.py",
+        64
+      ]
+    ],
+    "context": [
+      [
+        "tests/dialects/test_snowflake.py",
+        7026
+      ],
+      [
+        "tests/dialects/test_snowflake.py",
+        7033
+      ],
+      [
+        "tests/dialects/test_snowflake.py",
+        7034
+      ],
+      [
+        "tests/dialects/test_snowflake.py",
+        7041
+      ],
+      [
+        "tests/dialects/test_snowflake.py",
+        7042
+      ],
+      [
+        "tests/dialects/test_snowflake.py",
+        7047
+      ],
+      [
+        "tests/dialects/test_snowflake.py",
+        7048
+      ],
+      [
+        "tests/dialects/test_dialect.py",
+        54
+      ],
+      [
+        "tests/dialects/test_dialect.py",
+        62
+      ],
+      [
+        "tests/dialects/test_dialect.py",
+        65
+      ]
+    ]
+  },
+  {
+    "case": "F22",
+    "repo": "tobymao/sqlglot",
+    "number": 9675,
+    "base": "66118c6676ec5a432ded97e42aa1a48bfeff0c8c",
+    "merge": "b7a989c9d33c8761a794496175a4f0ff9389ab7a",
+    "pr": 9688,
+    "runtime": [
+      "sqlglot/expressions/ddl.py",
+      "sqlglot/generator.py",
+      "sqlglot/generators/snowflake.py",
+      "sqlglot/parser.py",
+      "sqlglot/parsers/snowflake.py"
+    ],
+    "tests": [
+      "tests/dialects/test_snowflake.py"
+    ],
+    "assertions": [
+      [
+        "tests/dialects/test_snowflake.py",
+        5132
+      ],
+      [
+        "tests/dialects/test_snowflake.py",
+        5141
+      ]
+    ],
+    "context": [
+      [
+        "tests/dialects/test_snowflake.py",
+        5130
+      ],
+      [
+        "tests/dialects/test_snowflake.py",
+        5131
+      ],
+      [
+        "tests/dialects/test_snowflake.py",
+        5142
+      ],
+      [
+        "tests/dialects/test_snowflake.py",
+        5145
+      ]
+    ]
+  },
+  {
+    "case": "F23",
+    "repo": "spulec/freezegun",
+    "number": 499,
+    "base": "10924ba1b69ead08e6e9951988996df6ccf5bb03",
+    "merge": "4225fba53dd639a42fb364ffa71907bed14ae993",
+    "pr": 530,
+    "runtime": [
+      "freezegun/config.py"
+    ],
+    "tests": [
+      "tests/test_configure.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_configure.py",
+        97
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_configure.py",
+        72
+      ],
+      [
+        "tests/test_configure.py",
+        73
+      ],
+      [
+        "tests/test_configure.py",
+        79
+      ],
+      [
+        "tests/test_configure.py",
+        92
+      ],
+      [
+        "tests/test_configure.py",
+        93
+      ],
+      [
+        "tests/test_configure.py",
+        100
+      ]
+    ]
+  },
+  {
+    "case": "F24",
+    "repo": "spulec/freezegun",
+    "number": 312,
+    "base": "20a78f62ae7ccfb040de02cbe97137fa8d366d1c",
+    "merge": "2733b08f6c783f9af282bad15971812358265b8f",
+    "pr": 313,
+    "runtime": [
+      "freezegun/api.py"
+    ],
+    "tests": [
+      "tests/test_datetimes.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_datetimes.py",
+        693
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_datetimes.py",
+        683
+      ],
+      [
+        "tests/test_datetimes.py",
+        686
+      ],
+      [
+        "tests/test_datetimes.py",
+        688
+      ],
+      [
+        "tests/test_datetimes.py",
+        690
+      ],
+      [
+        "tests/test_datetimes.py",
+        691
+      ],
+      [
+        "tests/test_datetimes.py",
+        692
+      ]
+    ]
+  },
+  {
+    "case": "F25",
+    "repo": "textualize/rich",
+    "number": 4038,
+    "base": "19c67b9a3479841e9133bea94607c89ee931d3fc",
+    "merge": "ffe2edc5968eac19d5493c2d7b27965031a692e9",
+    "pr": 4079,
+    "runtime": [
+      "rich/markdown.py"
+    ],
+    "tests": [
+      "tests/test_markdown.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_markdown.py",
+        215
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_markdown.py",
+        208
+      ],
+      [
+        "tests/test_markdown.py",
+        209
+      ],
+      [
+        "tests/test_markdown.py",
+        210
+      ],
+      [
+        "tests/test_markdown.py",
+        211
+      ],
+      [
+        "tests/test_markdown.py",
+        213
+      ],
+      [
+        "tests/test_markdown.py",
+        214
+      ]
+    ]
+  },
+  {
+    "case": "F26",
+    "repo": "textualize/rich",
+    "number": 3897,
+    "base": "53757bc234cf18977cade41a5b64f3abaccb0b85",
+    "merge": "f000c3149166cc2091b801b63b0a55e806c5d49b",
+    "pr": 3930,
+    "runtime": [
+      "rich/cells.py"
+    ],
+    "tests": [
+      "tests/test_cells.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_cells.py",
+        181
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_cells.py",
+        170
+      ],
+      [
+        "tests/test_cells.py",
+        171
+      ],
+      [
+        "tests/test_cells.py",
+        177
+      ],
+      [
+        "tests/test_cells.py",
+        178
+      ]
+    ]
+  },
+  {
+    "case": "F27",
+    "repo": "keleshev/schema",
+    "number": 345,
+    "base": "27e268d4fc36a169b9a3296fe03d3b897fc0bf2f",
+    "merge": "310a1239b62f500284ce3bd91b7dabf70467f23e",
+    "pr": 348,
+    "runtime": [
+      "schema/__init__.py"
+    ],
+    "tests": [
+      "test_schema.py"
+    ],
+    "assertions": [
+      [
+        "test_schema.py",
+        457
+      ]
+    ],
+    "context": [
+      [
+        "test_schema.py",
+        452
+      ],
+      [
+        "test_schema.py",
+        453
+      ],
+      [
+        "test_schema.py",
+        455
+      ],
+      [
+        "test_schema.py",
+        456
+      ]
+    ]
+  },
+  {
+    "case": "F28",
+    "repo": "rspeer/python-ftfy",
+    "number": 97,
+    "base": "6afebcc135bea8bd29fa2d05d6721ef515f76195",
+    "merge": "fd114eff8757e30eb8a935ea406710c844a9961c",
+    "pr": 98,
+    "runtime": [
+      "ftfy/badness.py"
+    ],
+    "tests": [
+      "tests/test_examples_in_json.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_examples_in_json.py",
+        58
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_cases.json",
+        352
+      ],
+      [
+        "tests/test_cases.json",
+        354
+      ],
+      [
+        "tests/test_cases.json",
+        355
+      ],
+      [
+        "tests/test_examples_in_json.py",
+        34
+      ],
+      [
+        "tests/test_examples_in_json.py",
+        47
+      ],
+      [
+        "tests/test_examples_in_json.py",
+        49
+      ],
+      [
+        "tests/test_examples_in_json.py",
+        50
+      ]
+    ]
+  },
+  {
+    "case": "F29",
+    "repo": "mpmath/mpmath",
+    "number": 1273,
+    "base": "a22db9cd71b90a90e77f0a4d80dbe8b0231ecc73",
+    "merge": "e51389a6c212dc37d1cb6e78cb00b4ca7837a39b",
+    "pr": 1274,
+    "runtime": [
+      "mpmath/libmp/gammazeta.py"
+    ],
+    "tests": [
+      "mpmath/tests/test_gammazeta.py"
+    ],
+    "assertions": [
+      [
+        "mpmath/tests/test_gammazeta.py",
+        375
+      ]
+    ],
+    "context": [
+      [
+        "mpmath/tests/test_gammazeta.py",
+        373
+      ],
+      [
+        "mpmath/tests/test_gammazeta.py",
+        376
+      ]
+    ]
+  },
+  {
+    "case": "F30",
+    "repo": "mpmath/mpmath",
+    "number": 1278,
+    "base": "776dfbd4c133930ca41eb3284b5e564dcfd1fd01",
+    "merge": "202ad3962fe96da02044279ac83456beed1b9791",
+    "pr": 1292,
+    "runtime": [
+      "mpmath/libmp/libelefun.py",
+      "mpmath/libmp/libmpc.py"
+    ],
+    "tests": [
+      "mpmath/tests/test_power.py"
+    ],
+    "assertions": [
+      [
+        "mpmath/tests/test_power.py",
+        189
+      ]
+    ],
+    "context": [
+      [
+        "mpmath/tests/test_power.py",
+        177
+      ],
+      [
+        "mpmath/tests/test_power.py",
+        179
+      ],
+      [
+        "mpmath/tests/test_power.py",
+        180
+      ],
+      [
+        "mpmath/tests/test_power.py",
+        181
+      ],
+      [
+        "mpmath/tests/test_power.py",
+        182
+      ],
+      [
+        "mpmath/tests/test_power.py",
+        183
+      ],
+      [
+        "mpmath/tests/test_power.py",
+        184
+      ],
+      [
+        "mpmath/tests/test_power.py",
+        185
+      ],
+      [
+        "mpmath/tests/test_power.py",
+        186
+      ],
+      [
+        "mpmath/tests/test_power.py",
+        188
+      ]
+    ]
+  },
+  {
+    "case": "F31",
+    "repo": "uiri/toml",
+    "number": 308,
+    "base": "9be64582fff86b9c5bd94ce52a5fedcb3d4fac01",
+    "merge": "16a64414653979927e50a9ebb86deebfce7b0f95",
+    "pr": 309,
+    "runtime": [
+      "toml/tz.py"
+    ],
+    "tests": [
+      "tests/test_api.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_api.py",
+        281
+      ],
+      [
+        "tests/test_api.py",
+        282
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_api.py",
+        279
+      ],
+      [
+        "tests/test_api.py",
+        280
+      ]
+    ]
+  },
+  {
+    "case": "F32",
+    "repo": "facelessuser/soupsieve",
+    "number": 338,
+    "base": "c03fb8c5928e112a7cf472afd55b5717ccb4ecba",
+    "merge": "9b13018bea3e4307e114a6e88cde5748fe580b23",
+    "pr": 339,
+    "runtime": [
+      "soupsieve/css_parser.py"
+    ],
+    "tests": [
+      "tests/test_level4/test_attribute.py"
+    ],
+    "assertions": [
+      [
+        "tests/test_level4/test_attribute.py",
+        120
+      ]
+    ],
+    "context": [
+      [
+        "tests/test_level4/test_attribute.py",
+        108
+      ],
+      [
+        "tests/test_level4/test_attribute.py",
+        116
+      ],
+      [
+        "tests/test_level4/test_attribute.py",
+        118
+      ],
+      [
+        "tests/test_level4/test_attribute.py",
+        119
+      ]
+    ]
+  }
+]

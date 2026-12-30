@@ -1,0 +1,125 @@
+{
+  "frame": {
+    "missing_projects": 39,
+    "projects": 224,
+    "ranked": 71107,
+    "not_nominated": 44847,
+    "nominated": 26260,
+    "previous_pair": 24,
+    "fresh_nominations": 26236,
+    "fresh_projects": 211,
+    "scheduled": 192,
+    "scheduled_projects": 192
+  },
+  "visited": 16,
+  "unvisited": 176,
+  "stop": "invalid_request",
+  "groups": {
+    "ineligible": 13,
+    "unavailable": 2,
+    "selected": 1
+  },
+  "decisions": {
+    "withheld": 5,
+    "unlinked": 3,
+    "no_assertion": 2,
+    "not_bug": 2,
+    "incomplete": 1,
+    "no_implementation": 1,
+    "selected": 1,
+    "inaccessible": 1
+  },
+  "confirmed": 1,
+  "shortfall": 31,
+  "requests": 47,
+  "responses": {
+    "ok": 46,
+    "invalid_request": 1
+  },
+  "retries": 0,
+  "available": {
+    "AB": {
+      "records": 82,
+      "raw": 80,
+      "labels": 10,
+      "linked": 10
+    },
+    "C": {
+      "records": 25,
+      "raw": 25,
+      "labels": 25,
+      "linked": 25
+    },
+    "D": {
+      "records": 22,
+      "raw": 22,
+      "labels": 22,
+      "linked": 22
+    },
+    "E": {
+      "records": 20,
+      "raw": 20,
+      "labels": 20,
+      "linked": 20
+    },
+    "F": {
+      "records": 32,
+      "raw": 32,
+      "labels": 32,
+      "linked": 32
+    },
+    "G": {
+      "records": 16,
+      "raw": 16,
+      "labels": 16,
+      "linked": 16
+    },
+    "H": {
+      "records": 28,
+      "raw": 28,
+      "labels": 28,
+      "linked": 28
+    },
+    "I": {
+      "records": 14,
+      "raw": 14,
+      "labels": 14,
+      "linked": 14
+    },
+    "J": {
+      "records": 20,
+      "raw": 20,
+      "labels": 20,
+      "linked": 20
+    },
+    "K": {
+      "records": 24,
+      "raw": 24,
+      "labels": 24,
+      "linked": 24
+    },
+    "BC_coordinates": {
+      "linked": 35
+    },
+    "D_coordinates": {
+      "linked": 22
+    },
+    "E_coordinates": {
+      "linked": 20
+    },
+    "F_coordinates": {
+      "linked": 32
+    },
+    "G_coordinates": {
+      "linked": 16
+    },
+    "assist-real": {
+      "records": 14,
+      "raw": 14
+    },
+    "editor-field": {
+      "records": 28,
+      "raw": 28
+    }
+  }
+}

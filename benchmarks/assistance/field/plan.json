@@ -1,0 +1,24 @@
+{
+  "policy": {
+    "transfer_plan": "2bc6df3f714615f02475fd6437071422398a16c3917ba0013df28f4b6eff9fad",
+    "sources": {
+      "benchmarks/assistance/field.py": "5254c57ca150b08c64cfb23a3394433655b0f2956586164e643f28520c5d0582",
+      "benchmarks/assistance/score.py": "0f0c257bc3d3662e4e0a4dbb5f71ea3f11aa51acafeff0eb5a571f5737b17a79",
+      "benchmarks/assistance/transfer_score.py": "3f63bd4470a4f196c24cb02d3894e7f4bb50614f86eca7fcb409e91c0684d282",
+      "docs/editor-field-plan.md": "c70c4e9d7f2048211553a69b1fcd0187e9f5ce6543be1ed4750f259ecc771de4"
+    }
+  },
+  "pins": {
+    "method.md": "359256d96b5f111a9f5122102cb3e965c06c16c217c1954809ef2e16e7936e08",
+    "counts.json": "ba9ea88669d37eceecdf506f7a991bc4ed329907c2afa1d23770866fbe72c536",
+    "manifest.json": "4d032c5d4dc2c6e702dcc819fec4faa8b9ff930643ed2942c158afbfad597cf9",
+    "reports.json": "4b3612143d051d18d789b242a0e97c28ad763f1ae58831962289ff2647a5ce49",
+    "labels.json": "3b1363a3d9140573890e6e68f010d792d2745ae6f348458334c22e3f22b68daa",
+    "precommit.json": "85589aa098ed0e018c677bd247927df6c9ba24927497ded16755b5cc070d3e28",
+    "lock.json": "271528155c47e0a9698ef43f9842501368b60791e307ce4bd421e31e00851af1",
+    "second": "7b610fc2e8f2e7edee6cc787bbd0a0dff41e176329c0b00ef789f1f56a6b9f89"
+  },
+  "n": 28,
+  "python": "3.12.14",
+  "frozen": "2026-12-29T04:59:55+00:00"
+}

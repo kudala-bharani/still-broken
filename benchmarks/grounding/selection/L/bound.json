@@ -1,0 +1,15 @@
+{
+  "sealed_at": "2026-12-29T23:33:29Z",
+  "precommit": "a9a169a08e24c5dec12a4c8f883095da246205963b138c4007446a16c7638e08",
+  "K_freeze": "96497ee6504ec9db7d6e05bb185312b8826b39a6dbc10651918eacc74532d355",
+  "prior_windows": "cd43aed3478e594ffb35c3817cbd5b9c21f7408bf2517ba6583c302bcf9caa11",
+  "prior_body_hashes": 24311,
+  "ranked_or_seen_prs": 98271,
+  "prior_references": 104708,
+  "prior_exclusions": {
+    "identities": 204684,
+    "fingerprints": 54836,
+    "previous_repository_ids": 433,
+    "sha256": "4adb7f5687db8084078cb09e05bdcde43aa0473003918689dcbf18d191a3c0b4"
+  }
+}

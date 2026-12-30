@@ -1,0 +1,343 @@
+{
+  "schema": 1,
+  "group": "E",
+  "unit": "linked_issue_with_reporter_expression_and_explicit_expectation",
+  "cutoff": "2026-12-29T01:36:27Z",
+  "cutoff_inclusive": false,
+  "sort": "merged desc, number desc",
+  "source_sort_key": "pull_request",
+  "page_size": 100,
+  "max_pull_requests_per_repository": 100,
+  "quota_per_repository": 3,
+  "target": 48,
+  "selected": 20,
+  "shortfall": 28,
+  "withheld": 0,
+  "earliest_issue": "2016-06-09T09:15:33Z",
+  "latest_issue": "2026-12-26T22:40:15Z",
+  "selected_at": "2026-12-29T03:17:57Z",
+  "repositories": [
+    {
+      "repo": "pypa/packaging",
+      "canonical": "pypa/packaging",
+      "repository_id": 19837758,
+      "returned": 100,
+      "screened": 100,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 3
+    },
+    {
+      "repo": "python-humanize/humanize",
+      "canonical": "python-humanize/humanize",
+      "repository_id": 466683324,
+      "returned": 100,
+      "screened": 100,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 3
+    },
+    {
+      "repo": "more-itertools/more-itertools",
+      "canonical": "more-itertools/more-itertools",
+      "repository_id": 4144530,
+      "returned": 100,
+      "screened": 44,
+      "selected": 3,
+      "withheld": 0,
+      "shortfall": 0
+    },
+    {
+      "repo": "pyparsing/pyparsing",
+      "canonical": "pyparsing/pyparsing",
+      "repository_id": 91262163,
+      "returned": 100,
+      "screened": 100,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 3
+    },
+    {
+      "repo": "jquast/wcwidth",
+      "canonical": "jquast/wcwidth",
+      "repository_id": 18464187,
+      "returned": 100,
+      "screened": 100,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 3
+    },
+    {
+      "repo": "python-semver/python-semver",
+      "canonical": "python-semver/python-semver",
+      "repository_id": 3375726,
+      "returned": 100,
+      "screened": 100,
+      "selected": 2,
+      "withheld": 0,
+      "shortfall": 1
+    },
+    {
+      "repo": "python-markdown/markdown",
+      "canonical": "Python-Markdown/markdown",
+      "repository_id": 692146,
+      "returned": 100,
+      "screened": 100,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 3
+    },
+    {
+      "repo": "pallets/click",
+      "canonical": "pallets/click",
+      "repository_id": 19103692,
+      "returned": 100,
+      "screened": 100,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 3
+    },
+    {
+      "repo": "dateutil/dateutil",
+      "canonical": "dateutil/dateutil",
+      "repository_id": 26876372,
+      "returned": 100,
+      "screened": 100,
+      "selected": 2,
+      "withheld": 0,
+      "shortfall": 1
+    },
+    {
+      "repo": "python-jsonschema/jsonschema",
+      "canonical": "python-jsonschema/jsonschema",
+      "repository_id": 3072629,
+      "returned": 100,
+      "screened": 100,
+      "selected": 0,
+      "withheld": 0,
+      "shortfall": 3
+    },
+    {
+      "repo": "python-babel/babel",
+      "canonical": "python-babel/babel",
+      "repository_id": 11150301,
+      "returned": 100,
+      "screened": 44,
+      "selected": 3,
+      "withheld": 0,
+      "shortfall": 0
+    },
+    {
+      "repo": "marshmallow-code/marshmallow",
+      "canonical": "marshmallow-code/marshmallow",
+      "repository_id": 14284859,
+      "returned": 100,
+      "screened": 100,
+      "selected": 2,
+      "withheld": 0,
+      "shortfall": 1
+    },
+    {
+      "repo": "delgan/loguru",
+      "canonical": "Delgan/loguru",
+      "repository_id": 100401612,
+      "returned": 100,
+      "screened": 29,
+      "selected": 3,
+      "withheld": 0,
+      "shortfall": 0
+    },
+    {
+      "repo": "pycqa/pycodestyle",
+      "canonical": "PyCQA/pycodestyle",
+      "repository_id": 324077,
+      "returned": 100,
+      "screened": 100,
+      "selected": 2,
+      "withheld": 0,
+      "shortfall": 1
+    },
+    {
+      "repo": "python-pillow/pillow",
+      "canonical": "python-pillow/Pillow",
+      "repository_id": 5171600,
+      "returned": 100,
+      "screened": 100,
+      "selected": 1,
+      "withheld": 0,
+      "shortfall": 2
+    },
+    {
+      "repo": "pydata/numexpr",
+      "canonical": "pydata/numexpr",
+      "repository_id": 14829536,
+      "returned": 100,
+      "screened": 100,
+      "selected": 2,
+      "withheld": 0,
+      "shortfall": 1
+    }
+  ],
+  "rows": [
+    {
+      "repo": "more-itertools/more-itertools",
+      "number": 1275,
+      "url": "https://github.com/more-itertools/more-itertools/issues/1275",
+      "created_at": "2026-09-12T06:23:24Z",
+      "sha256": "6f208f16614a116798b3adebabcd6ddc2fd11fa23fc99121d0b0091efa03cd88",
+      "skip": false
+    },
+    {
+      "repo": "more-itertools/more-itertools",
+      "number": 1284,
+      "url": "https://github.com/more-itertools/more-itertools/issues/1284",
+      "created_at": "2026-09-17T13:48:51Z",
+      "sha256": "2999b3b9d1ee855af5b6d6de9db1f8a3ba53b28a8552dd10121b9ee95eae3978",
+      "skip": false
+    },
+    {
+      "repo": "more-itertools/more-itertools",
+      "number": 1277,
+      "url": "https://github.com/more-itertools/more-itertools/issues/1277",
+      "created_at": "2026-09-12T12:12:36Z",
+      "sha256": "926451e063b45f88db769fc75e13c01f50ec419df00f6dd64908a6e290180176",
+      "skip": false
+    },
+    {
+      "repo": "python-semver/python-semver",
+      "number": 484,
+      "url": "https://github.com/python-semver/python-semver/issues/484",
+      "created_at": "2026-09-22T20:38:22Z",
+      "sha256": "abde72eea8386fb98767b48abfd16ef437b9fd11011b6ebcfa269446c1170d4f",
+      "skip": false
+    },
+    {
+      "repo": "python-semver/python-semver",
+      "number": 426,
+      "url": "https://github.com/python-semver/python-semver/issues/426",
+      "created_at": "2023-09-28T12:07:08Z",
+      "sha256": "0adc9620499d90c38249e043f18e1ce9532b4e31b401786dbc5c6105a4b4a232",
+      "skip": false
+    },
+    {
+      "repo": "dateutil/dateutil",
+      "number": 1074,
+      "url": "https://github.com/dateutil/dateutil/issues/1074",
+      "created_at": "2020-08-26T09:37:34Z",
+      "sha256": "3e3a8573d2d0d33da67ee3ef617b0b3d3b1e26ea8498364664cd436a7e9d0e6d",
+      "skip": false
+    },
+    {
+      "repo": "dateutil/dateutil",
+      "number": 926,
+      "url": "https://github.com/dateutil/dateutil/issues/926",
+      "created_at": "2019-06-23T12:04:29Z",
+      "sha256": "c1bd79916d8d5d2ed7993c8161db787a06867105cda0b4ff9b46e8da933b8215",
+      "skip": false
+    },
+    {
+      "repo": "python-babel/babel",
+      "number": 1429,
+      "url": "https://github.com/python-babel/babel/issues/1429",
+      "created_at": "2026-11-04T12:03:38Z",
+      "sha256": "8b7e657f6d56ddd2ff9010dea2758d30b78a380169e9c71c4ea9fbac8e846a0f",
+      "skip": false
+    },
+    {
+      "repo": "python-babel/babel",
+      "number": 417,
+      "url": "https://github.com/python-babel/babel/issues/417",
+      "created_at": "2016-06-09T09:15:33Z",
+      "sha256": "c1a518774009a6576b957b481e2f28d9cbd6b3a330ef7515b4bba762e386d406",
+      "skip": false
+    },
+    {
+      "repo": "python-babel/babel",
+      "number": 1413,
+      "url": "https://github.com/python-babel/babel/issues/1413",
+      "created_at": "2026-10-29T21:54:00Z",
+      "sha256": "d6284f664868df90b18ba4af8942d85788c93953d1b73195b7dbcf25dadf21ad",
+      "skip": false
+    },
+    {
+      "repo": "marshmallow-code/marshmallow",
+      "number": 2869,
+      "url": "https://github.com/marshmallow-code/marshmallow/issues/2869",
+      "created_at": "2025-11-26T06:16:45Z",
+      "sha256": "5c9f2056004739a2ecda3f6ba66a30622114f057df1778565b9a9ab3b4244e41",
+      "skip": false
+    },
+    {
+      "repo": "marshmallow-code/marshmallow",
+      "number": 2891,
+      "url": "https://github.com/marshmallow-code/marshmallow/issues/2891",
+      "created_at": "2026-01-08T16:33:44Z",
+      "sha256": "48832d2d822503bdd241e2f7ece5f98fa64046ef9c4fa180cabfa9d867a602f5",
+      "skip": false
+    },
+    {
+      "repo": "delgan/loguru",
+      "number": 1608,
+      "url": "https://github.com/Delgan/loguru/issues/1608",
+      "created_at": "2026-12-26T22:40:15Z",
+      "sha256": "dda21b4bbcd8accbacd4fe9cf87ef8114bdc845d588a6f4d050c00a5b68b4203",
+      "skip": false
+    },
+    {
+      "repo": "delgan/loguru",
+      "number": 1550,
+      "url": "https://github.com/Delgan/loguru/issues/1550",
+      "created_at": "2026-11-24T12:54:03Z",
+      "sha256": "220b29b98356dea045cd8366538ecb4fbb5f3c48f709be754af2ae7f3d799fcb",
+      "skip": false
+    },
+    {
+      "repo": "delgan/loguru",
+      "number": 1542,
+      "url": "https://github.com/Delgan/loguru/issues/1542",
+      "created_at": "2026-11-15T00:43:01Z",
+      "sha256": "7a8dcc0e4f77777acc5841b67045c99d654d8c69733001c18b4781ccbd7c0424",
+      "skip": false
+    },
+    {
+      "repo": "pycqa/pycodestyle",
+      "number": 1277,
+      "url": "https://github.com/PyCQA/pycodestyle/issues/1277",
+      "created_at": "2025-03-17T21:22:06Z",
+      "sha256": "d26a34a3e1843ec6cbb51f5d0766ad411f0fd568fe7105c3c87229dffe212760",
+      "skip": false
+    },
+    {
+      "repo": "pycqa/pycodestyle",
+      "number": 1084,
+      "url": "https://github.com/PyCQA/pycodestyle/issues/1084",
+      "created_at": "2022-07-30T18:32:29Z",
+      "sha256": "3aaffb0a6a86d2ddc618edf69d6e5eadae7c473b825b4a0133e9d0ad8c8956b1",
+      "skip": false
+    },
+    {
+      "repo": "python-pillow/pillow",
+      "number": 10930,
+      "url": "https://github.com/python-pillow/Pillow/issues/10930",
+      "created_at": "2026-12-20T07:23:49Z",
+      "sha256": "2a2c5adfe94d375689b9f67e408431a8550df9914779f5c6f2ae04839c7b280c",
+      "skip": false
+    },
+    {
+      "repo": "pydata/numexpr",
+      "number": 558,
+      "url": "https://github.com/pydata/numexpr/issues/558",
+      "created_at": "2026-06-04T20:18:14Z",
+      "sha256": "d0b6870cf22f889a7e6203cf2f6faf7b0414d066572929faf515779e8a502ca9",
+      "skip": false
+    },
+    {
+      "repo": "pydata/numexpr",
+      "number": 310,
+      "url": "https://github.com/pydata/numexpr/issues/310",
+      "created_at": "2018-08-09T15:13:06Z",
+      "sha256": "7b9d6b1717fe3fa5f5514b8e0da220c57653b77a1f4fcbae5556bea9916bba6c",
+      "skip": false
+    }
+  ]
+}
