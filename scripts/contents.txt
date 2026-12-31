@@ -897,6 +897,7 @@ docs/observation-trial-plan.md
 docs/paired-trial-plan.md
 docs/pilot.md
 docs/planner.md
+docs/preview.webp
 docs/profile-trial-plan.md
 docs/project-overlap.md
 docs/projections.md
@@ -1322,6 +1323,7 @@ web/tests/reuse.mjs
 web/tests/review.test.mjs
 web/tests/route-features.mjs
 web/tests/search-parity.test.mjs
+web/tests/showcase.mjs
 web/tests/smoke.mjs
 web/tests/start-report.mjs
 web/tests/tour.mjs

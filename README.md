@@ -1,23 +1,20 @@
 # Still Broken?
 
-**A local AI copilot for Python maintainers.** Turn a bug report into a regression test, review the evidence for its expected result and run the same file on two revisions.
+**Turn a Python bug report into a regression test.** Review the lines that justify the expected result, then run the same test before and after a fix on your machine.
 
-[**Open the interactive demo**](https://kudala-bharani.github.io/still-broken/) · [Watch the 39-second walkthrough](https://kudala-bharani.github.io/still-broken/#demo) · [Download the workbench](https://github.com/kudala-bharani/still-broken/releases/latest/download/Still-Broken-Offline.zip) · [Run locally](#run-locally)
+[**Try the interactive demo**](https://kudala-bharani.github.io/still-broken/) · [Watch the 39-second walkthrough](https://kudala-bharani.github.io/still-broken/#demo) · [Download the workbench](https://github.com/kudala-bharani/still-broken/releases/latest/download/Still-Broken-Offline.zip) · [Run locally](#run-locally)
 
-[![Still Broken? showing the before and after results for a Turkish translation bug in num2words](docs/images/report-result.png)](https://kudala-bharani.github.io/still-broken/#case-G02)
+![Reviewing a Python bug report and comparing the test result before and after a fix](docs/preview.webp)
 
-## Try it in your browser
+[View the workbench screenshot](docs/images/report-result.png) · [Replay the translation bug](https://kudala-bharani.github.io/still-broken/#case-G02) · [Read the build notes](https://bharani-kudala.me/projects/still-broken/)
 
-- [**Inspect a real fix**](https://kudala-bharani.github.io/still-broken/#case-O16) for JSONata. Read the generated Python test, compare the recorded results and download both the test and its receipt.
-- [**Search existing tests**](https://kudala-bharani.github.io/still-broken/#search) by describing a bug in Click, jsonpath-ng or Pydash. Compare keyword, semantic and hybrid matches. The search runs in your browser and links to the relevant lines on GitHub.
+The demo replays three recorded investigations. You can also [search existing tests](https://kudala-bharani.github.io/still-broken/#search) in Click, jsonpath-ng and pydash directly in your browser. The local workbench opens your checkout, analyzes new reports and runs Python.
 
-The demo replays three selected investigations. Install the local workbench to analyze new reports, open a checkout or execute Python.
+## Should `true` equal `1`?
 
-## A report with two answers
+In [jsonata-python #21](https://github.com/rayokota/jsonata-python/issues/21), the reporter showed the same expression twice. The first transcript showed the bug. The words “instead should be” introduced the expected result in the second. A test built from the first transcript would have passed on the broken revision.
 
-In [jsonata-python #21](https://github.com/rayokota/jsonata-python/issues/21), the reporter showed the same expression twice. The first transcript returned `True`. The second described what should happen. Choosing the wrong transcript would turn the bug into a passing test.
-
-The local model selected the operation. The reader linked the requested result to the second transcript, then generated this check inside a Python `unittest`.
+[Open the recorded investigation](https://kudala-bharani.github.io/still-broken/#case-O16) and select **Replay**. The generated `unittest` checks the type as well as the value because Python considers `0` and `False` equal.
 
 ```python
 instance = subject('true = 1')
@@ -26,39 +23,52 @@ self.assertIs(type(actual), bool)
 self.assertEqual(actual, False)
 ```
 
-| Revision | Returned | Test |
+| Revision | Returned | Same test |
 | --- | --- | --- |
 | [Before the fix](https://github.com/rayokota/jsonata-python/commit/c3b9aa9f97de50c32430ea801c6948b5e859e99b) | `True` | Failed |
 | [After the fix](https://github.com/rayokota/jsonata-python/commit/6e2d081b9f2e9c2f0e6c5f6f98d36080955441d5) | `False` | Passed |
 
-The [maintainer’s test](https://github.com/rayokota/jsonata-python/blob/6e2d081b9f2e9c2f0e6c5f6f98d36080955441d5/tests/types_test.py#L48) checks this input and a second comparison involving zero. The generated file covers the first input.
+Open **Receipt** to see the run count, results and hashes of the source snapshots and test. This test covers one expression. The [maintainer’s test](https://github.com/rayokota/jsonata-python/blob/6e2d081b9f2e9c2f0e6c5f6f98d36080955441d5/tests/types_test.py#L48) also checks `false = 0`.
 
-## How it works
+## How the workbench checks a fix
 
-1. **Find the relevant code.** The workbench indexes Python definitions, signatures and tests in the earlier revision. You can paste a report or import a public GitHub issue.
-2. **Review the proposed check.** Qwen3 4B can select a call using bounded tools. The reader connects the input and expected behavior to lines in the report. If the answer is unclear, leave it open or supply your own.
-3. **Compare both revisions.** After you approve, isolated workers repeat the observation on each side. When the results are stable and an expectation is available, separate workers run the generated test.
-4. **Keep the evidence.** Export the Python file and a JSON receipt with the operation, snapshot hashes and outcomes. Reopen the receipt to check the same source again.
+```mermaid
+flowchart TD
+    Report["Bug report"] --> Draft["Proposed call and evidence"]
+    Index["Earlier revision · Python AST index"] --> Draft
+    Draft --> Review["Maintainer review"]
+    Review -->|Approve| Before["Run twice on earlier code"]
+    Review -->|Approve| After["Run twice on later code"]
+    Before --> Compare["Compare observations"]
+    After --> Compare
+    Compare -->|Stable with expected result| Test["Replay the test on both revisions"]
+```
 
-The best fit is a small Python example with observable behavior. Projects that depend on native modules, live services or complicated fixtures can need manual setup. Use trusted checkouts. The workbench binds to your machine and never posts a reply to GitHub.
+**Where does the expected answer come from?** The [report reader](workbench/report_reader.py) sees the issue and the earlier source. Keeping the fix out of this step prevents it from supplying its own expected answer. An optional local Qwen3 4B model can choose a call. [Citation checks](workbench/result_citations.py) tie the proposed result to the report. If the report leaves it open, enter your own expectation or choose **Observe only**.
+
+**What if a run is flaky?** The [runner](workbench/experiment.py) uses fresh, isolated workers. Disagreement between attempts makes the result inconclusive. Running twice adds work and can still miss an intermittent failure. For a stable check with an expectation, separate workers run the exported test. Save the JSON receipt to repeat the check against the same source.
 
 ## Run locally
 
-Use macOS or Linux with CPython 3.11–3.15. On Linux, configure [Docker or Podman](docs/repository-isolation.md). The optional [Qwen3 model](docs/repository-lab.md#optional-model-installation) runs through MLX on Apple silicon. The bundled literal examples and test search work without an API key.
+Use macOS or Linux with CPython 3.11–3.15. On Linux, configure [Docker or Podman](docs/repository-isolation.md). The bundled literal examples and test search need no API key. The optional [Qwen3 model](docs/repository-lab.md#optional-model-installation) runs through MLX on Apple silicon.
 
-**Quick start** · [Download the ZIP](https://github.com/kudala-bharani/still-broken/releases/latest/download/Still-Broken-Offline.zip), extract it completely and run the following command in the extracted `Still Broken` folder. Keep the hidden `.work/wheels` directory in place.
+[Download the ZIP](https://github.com/kudala-bharani/still-broken/releases/latest/download/Still-Broken-Offline.zip), extract it fully and keep the hidden `.work/wheels` directory in place. Launch the workbench from the extracted `Still Broken` folder.
 
 ```sh
 sh './Launch Still Broken.command'
 ```
 
-In **Repository lab**, choose **Overnight shift**. Select **Analyze report**, inspect the test and choose **Run on both**. The first version drops a shift that crosses midnight. The corrected version counts 225 minutes after the break.
+1. In **Repository lab**, choose **Overnight shift** and select **Analyze report**.
+2. Select **Preview test**. The shift runs from 23:45 to 00:15 the next day.
+3. Select **Run on both**. The [original code](workbench/fixtures/before/src/shiftlog/clock.py) returns `-1410` minutes. The [fix](workbench/fixtures/after/src/shiftlog/clock.py) returns `30`.
 
-To use your own project, point the launcher at a trusted checkout and a comparison revision.
+For a project of your own, compare a trusted working tree with the previous commit.
 
 ```sh
 sh './Launch Still Broken.command' --project /path/to/project --base-ref HEAD~1
 ```
+
+Small, self-contained examples work best. Tests that need live services, native extensions or complex fixtures may require your project’s full development environment. The workbench listens locally and never posts to GitHub. Review exported files for private inputs and outputs.
 
 <details>
 <summary><strong>Build from source</strong></summary>
@@ -69,6 +79,7 @@ Install Node.js 24, pnpm 11.25.0 and a supported CPython. The initial dependency
 git clone https://github.com/kudala-bharani/still-broken.git
 cd still-broken
 PYTHON="$(sh './Launch Still Broken.command' --python)"
+export PYTHON
 "$PYTHON" -IBS scripts/fetch_wheels.py
 "$PYTHON" -IBS scripts/fetch_examples.py
 pnpm --dir web install --frozen-lockfile
@@ -80,14 +91,10 @@ Run `"$PYTHON" -IBS scripts/verify.py` for the Python checks or `pnpm --dir web 
 
 </details>
 
-## Inside the project
+## Explore the implementation
 
-| Component | Implementation |
-| --- | --- |
-| [Repository lab](docs/repository-lab.md) | Python AST indexing, tool calls, cited expectations and approval |
-| [Test search](docs/test-search.md) | BM25, quantized Potion embeddings and reciprocal rank fusion |
-| [Execution](docs/repository-isolation.md) | Isolated macOS or Linux workers, time limits and replay receipts |
-| [Interface](web/src) | React, TypeScript and Playwright |
-| [System design](docs/architecture.md) | Model boundaries, storage and the local API |
+- [Repository lab](docs/repository-lab.md) covers importing an issue, editing a proposed call and replaying a receipt.
+- [Test search](docs/test-search.md) combines BM25 and quantized Potion embeddings with reciprocal rank fusion.
+- [System design](docs/architecture.md) traces the [React and TypeScript interface](web/src) through the Python API to [worker isolation](docs/repository-isolation.md).
 
 Built by [Bharani Kudala](https://github.com/kudala-bharani) with AI coding assistance. Third-party notices cover [curated wheels](docs/wheel-notices.txt), [additional wheels](docs/example-notices.txt), [early Click releases](docs/legacy-click-notices.txt), [the web build](docs/web-notices.txt), [indexed packages](docs/test-notices.txt) and [model weights](docs/embedding-notices.txt).
